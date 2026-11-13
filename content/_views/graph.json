@@ -3823,6 +3823,16 @@
    "effective": ""
   },
   {
+   "id": "B.thuyen-036",
+   "path": "world/characters/thuyen/beliefs/B.thuyen-036.md",
+   "title": "B.thuyen-036",
+   "layer": "world",
+   "kind": "belief",
+   "status": "proposed",
+   "weight": {},
+   "effective": ""
+  },
+  {
    "id": "CH.thuyen.beliefs",
    "path": "world/characters/thuyen/CH.thuyen.beliefs.md",
    "title": "CH.thuyen.beliefs · Niềm tin của Thuyên",
@@ -7316,6 +7326,11 @@
   },
   {
    "s": "ROM.TN",
+   "t": "B.thuyen-036",
+   "type": "link"
+  },
+  {
+   "s": "ROM.TN",
    "t": "SEC-001",
    "type": "link"
   },
@@ -7332,6 +7347,26 @@
   {
    "s": "ROM.TN",
    "t": "CH.nhi",
+   "type": "link"
+  },
+  {
+   "s": "ROM.TN",
+   "t": "B.thuyen-017",
+   "type": "link"
+  },
+  {
+   "s": "ROM.TN",
+   "t": "B.thuyen-014",
+   "type": "link"
+  },
+  {
+   "s": "ROM.TN",
+   "t": "FN.thuyen.cai-goi",
+   "type": "link"
+  },
+  {
+   "s": "ROM.TN",
+   "t": "FN.thuyen.teu",
    "type": "link"
   },
   {
@@ -7487,6 +7522,11 @@
   {
    "s": "SOL.HD",
    "t": "B.nhi-003",
+   "type": "link"
+  },
+  {
+   "s": "SOL.HD",
+   "t": "B.thuyen-036",
    "type": "link"
   },
   {
@@ -8895,6 +8935,61 @@
    "type": "link"
   },
   {
+   "s": "B.thuyen-036",
+   "t": "CH.thuyen",
+   "type": "character"
+  },
+  {
+   "s": "B.thuyen-036",
+   "t": "CH.thuyen.beliefs",
+   "type": "index"
+  },
+  {
+   "s": "B.thuyen-036",
+   "t": "CH.thuyen.beliefs",
+   "type": "link"
+  },
+  {
+   "s": "B.thuyen-036",
+   "t": "B.thuyen-017",
+   "type": "link"
+  },
+  {
+   "s": "B.thuyen-036",
+   "t": "B.thuyen-030",
+   "type": "link"
+  },
+  {
+   "s": "B.thuyen-036",
+   "t": "B.thuyen-024",
+   "type": "link"
+  },
+  {
+   "s": "B.thuyen-036",
+   "t": "SEC-001",
+   "type": "link"
+  },
+  {
+   "s": "B.thuyen-036",
+   "t": "B.thuyen-014",
+   "type": "link"
+  },
+  {
+   "s": "B.thuyen-036",
+   "t": "FN.thuyen.cai-goi",
+   "type": "link"
+  },
+  {
+   "s": "B.thuyen-036",
+   "t": "X-011",
+   "type": "link"
+  },
+  {
+   "s": "B.thuyen-036",
+   "t": "B.thuyen-034",
+   "type": "link"
+  },
+  {
    "s": "CH.thuyen.beliefs",
    "t": "B.thuyen-001",
    "type": "exports"
@@ -9041,6 +9136,11 @@
   },
   {
    "s": "CH.thuyen.beliefs",
+   "t": "B.thuyen-036",
+   "type": "exports"
+  },
+  {
+   "s": "CH.thuyen.beliefs",
    "t": "CH.thuyen",
    "type": "parent"
   },
@@ -9067,6 +9167,11 @@
   {
    "s": "CH.thuyen.beliefs",
    "t": "B.thuyen-023",
+   "type": "link"
+  },
+  {
+   "s": "CH.thuyen.beliefs",
+   "t": "B.thuyen-036",
    "type": "link"
   },
   {
@@ -9683,6 +9788,11 @@
    "s": "FN.thuyen.cai-goi",
    "t": "V.thuyen-011",
    "type": "from"
+  },
+  {
+   "s": "FN.thuyen.cai-goi",
+   "t": "B.thuyen-036",
+   "type": "link"
   },
   {
    "s": "FN.thuyen.cai-goi",
@@ -13012,6 +13122,11 @@
   {
    "s": "ROM.TN",
    "t": "03-kho-nhi-thich-thuyen",
+   "type": "ref"
+  },
+  {
+   "s": "ROM.TN",
+   "t": "goi-ten-cam-xuc",
    "type": "ref"
   },
   {

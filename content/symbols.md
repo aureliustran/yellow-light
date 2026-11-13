@@ -2,7 +2,7 @@
 
 Sinh bởi `npm run canon:check`. Không sửa tay. Mã → file → một câu. Mã viết trong backtick để file này không tạo cạnh trong đồ thị.
 
-Có phần đầu (frontmatter): 284 file. Chưa chuyển sang khuôn mới (legacy): 140 file.
+Có phần đầu (frontmatter): 285 file. Chưa chuyển sang khuôn mới (legacy): 140 file.
 
 | Mã | Loại | Trạng thái | File | Tóm tắt |
 | --- | --- | --- | --- | --- |
@@ -52,6 +52,7 @@ Có phần đầu (frontmatter): 284 file. Chưa chuyển sang khuôn mới (leg
 | `B.thuyen-033` | `belief` | `locked` | `world/characters/thuyen/beliefs/B.thuyen-033.md` | Cụm: [[CH.thuyen.beliefs#C3 · Lời nói/C3 · Lời nói]] |
 | `B.thuyen-034` | `belief` | `locked` | `world/characters/thuyen/beliefs/B.thuyen-034.md` | Cụm: [[CH.thuyen.beliefs#C2 · Cái cân/C2 · Cái cân]] |
 | `B.thuyen-035` | `belief` | `locked` | `world/characters/thuyen/beliefs/B.thuyen-035.md` | Cụm: [[CH.thuyen.beliefs#C2 · Cái cân/C2 · Cái cân]] |
+| `B.thuyen-036` | `belief` | `proposed` | `world/characters/thuyen/beliefs/B.thuyen-036.md` | Cụm: [[CH.thuyen.beliefs#C1 · Công nhận/C1 · Công nhận]] |
 | `B.vu-001` | `belief` | `locked` | `world/characters/vu/beliefs/B.vu-001.md` | Cụm: [[CH.vu.beliefs#C1 · Thương/C1 · Thương]] |
 | `CFG.calendar` | `config` | `proposed` | `config/calendar.md` | Một nguồn duy nhất cho ngày tháng. Luật `LAW.check.weekday` kiểm mọi ngày trong tài liệu theo file này. |
 | `CFG.ids` | `config` | `proposed` | `config/ids.md` | Dùng cho (1) script đổi mã ở B7, (2) `aliases` trong Obsidian để tìm bằng mã cũ vẫn ra, (3) `LAW.check.unique-id`. Chưa đổi mã nào ở B1; … |

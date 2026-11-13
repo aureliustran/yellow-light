@@ -3,7 +3,7 @@ id: ROM.TN
 kind: node
 parent: "[[ROM]]"
 status: proposed
-updated: 2026-11-10
+updated: 2026-11-14
 participants: ["[[CH.thuyen]]", "[[CH.nhi]]"]
 axes: [AX3, AX7, AX1, AX8]
 weight: {OPEN: B, P1: SS+, P2: SSS, BREAK: SS+, AFTER: S}
@@ -16,7 +16,7 @@ sources:
 
 **Khung, dựng dở** (T4, 10/11). Đã chuyển hết `_archive/tuyen/romance/thuyen-nhi.md`: lõi gương (`mirror`), register mặc định (`style`), hai lá tình tiết mẫu 05/11 (`events`). Cung, mục tiêu, quan hệ, trạng thái chờ chuyển từ BRIEF, KHO, RR (`gaps`).
 
-**Mục:** `mirror` · `nac-thich` · `weight` · `style` · `events` · `gaps` (khi chuyển đủ thêm: `arc` · `goals` · `relation` · `state` · `laws`).
+**Mục:** `mirror` · `nac-thich` · `relation` (một dòng) · `weight` · `style` · `events` · `gaps` (khi chuyển đủ thêm: `arc` · `goals` · `state` · `laws`).
 
 ## mirror
 
@@ -38,6 +38,7 @@ Lõi gương của quan hệ. **Phụ thuộc một chiều:** gương đọc ni
 | người khác | không được có quyền phán xét anh (tấm khiên, [[B.thuyen-024]]) | phải phán xét thật (cô chờ người nói thật) |
 | được nghe | bị trừ độ tin cậy vì người nói là anh ([[B.thuyen-001]]) | được cộng độ tin cậy vì người nói là cô ([[B.nhi-003]]); cùng tham chiếu Fricker |
 | chuyển hóa (AX3.4) | lực đẩy góp tay đặt vạch đích; áp mục tiêu của mình lên người khác | cây thước lâu đài sống tiếp ở chỗ cô đo người mình muốn (gia thế) |
+| chối (GĐ1) `proposed 14/11` | chối **kín** bằng lập luận: "Nhi không có lý do gì để thích mình" ([[B.thuyen-036]]); anh tin điều mình nói, nên người ngoài không bắt được | chối **lộ**: lời chối với hội đồng, hành vi không giấu được (nấc 4, `nac-thich`) |
 
 ### meeting
 
@@ -92,6 +93,14 @@ Nhi thích Thuyên tới đâu: tiến trình của quan hệ, nên ở node qua
 - Nấc 2 (phục) là chỗ cái thước của cô bắt đầu lung lay: lối nhận ra đi từ cái thước (gia thế) tới cái lõi (thực lực) `locked 31/10`.
 - Nấc 6 trở đi: hành vi chủ động kiểu Marin (đầu ra của [[FN.nhi.thich]]).
 - Nguồn: `03-kho-nhi-thich-thuyen.md` §1 (chưa chốt); thang trong thẻ Nhi cũ xây quanh Thảo đã mất gốc (Thảo bỏ 31/10).
+
+## relation
+
+Mới có một dòng (14/11); phần còn lại chờ B4c.
+
+| Chiều | Giai đoạn | Là gì với nhau | Niềm tin, hàm đang chạy | Trạng thái |
+| --- | --- | --- | --- | --- |
+| Thuyên → Nhi | GĐ1, tới đêm say | thích mà chối bằng lập luận: mọi dấu hiệu cô thích anh được giải thích lại (lịch sự, thói quen, gia sư, đối thủ); ai đem khoảng cách gia thế ra đánh anh (so với Phong, môn đăng hộ đối) thì anh đồng ý, và lấy chính sự đồng ý làm bằng chứng mình không thích. Lời kể không gọi tên "anh thích cô" (`rules/goi-ten-cam-xuc.md` §2) | [[B.thuyen-036]], [[B.thuyen-017]], [[B.thuyen-014]]; khóa 1 của [[FN.thuyen.cai-goi]]; câu đùa, câu mỉa của [[FN.thuyen.teu]] (giọng đùa cho chỗ chối) | `proposed 14/11` |
 
 ## weight
 

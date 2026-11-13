@@ -76,7 +76,7 @@ Cập nhật 13/11/2026. `[x]` đã giải quyết (cách giải quyết, commit
 
 ### Nhân vật, bí mật
 - [ ] **Hai lớp che tên Nhi** (13/11 đã chốt: B của [[PROP-001]], A của [[PROP-002]]; Tô Mẫn Nhi, Lý Quang Khải, Trần Thuyên – Aurelius; K10 bỏ câu Thảo). Khải là Adrian, Nhi là Daphne; IG ribbonhi, aurelthyn; kênh nhắn tin ở [[SET.nhan-tin]] (13/11). Còn: nhà ngoại; vai của mẹ; cách Thuyên chọc "Mĩ Nhân".
-- [ ] **Hội đồng**: tên và cá tính ba người (Claude đặt, chưa duyệt).
+- [ ] **Hội đồng**: motif, vai, cách đối đầu chốt 14/11 (SOL.HD); cá tính dựng lại 14/11 và tên vẫn `proposed`; còn: người yêu tham gia chiến dịch (ứng viên Vũ, ROM.VA); B.thuyen-036 "Nhi không có lý do gì để thích mình" `proposed`.
 - [ ] **SEC-001**: dòng K10 về Thảo sau khi bỏ Thảo.
 - [ ] **Mẹ Nhi trong lâu đài**: hướng "mẹ bị giữ" là đề xuất.
 

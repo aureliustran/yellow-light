@@ -41,6 +41,7 @@ exports:
   - "[[B.thuyen-033]]"
   - "[[B.thuyen-034]]"
   - "[[B.thuyen-035]]"
+  - "[[B.thuyen-036]]"
 parent: "[[CH.thuyen]]"
 sources:
   - "_archive/tuyen/qua-khu/README.md §4"
@@ -70,7 +71,7 @@ Trạng thái: `agreed` cho NT-01 … NT-10 (đã lên trang ở bản v2 cũ, n
 - **root:** B.thuyen-024
 - **axes:** AX7, AX5
 - **definition:** Giá trị con người được cấp từ bên ngoài, qua sự công nhận; người cấp là người cầm thước. Anh dịch nhu cầu được thương thành nhu cầu được công nhận, và từ cấp 2 giành sự công nhận bằng cái cân của mình. Đây là chỗ của AX5 (định giá): ai có quyền đặt giá cho anh.
-- **members:** [[B.thuyen-024]], [[B.thuyen-004]], [[B.thuyen-017]], [[B.thuyen-023]]
+- **members:** [[B.thuyen-024]], [[B.thuyen-004]], [[B.thuyen-017]], [[B.thuyen-023]], [[B.thuyen-036]] (`proposed` 14/11: "Nhi không có lý do gì để thích mình", con của 017)
 
 ## C2 · Cái cân
 

@@ -2,7 +2,7 @@
 id: FN.thuyen.cai-goi
 kind: function
 status: agreed
-updated: 2026-11-13
+updated: 2026-11-14
 parent: "[[CH.thuyen.mechanics]]"
 type: method
 from:
@@ -34,6 +34,7 @@ render    DV-014 (quy cách cái gối), DV-015 (câu gối để dành), DV-004
 - **Quy cách giọng gối** (DV-014): giống mẹ mà nhỏ hơn, chậm hơn; in nghiêng; chỉ dùng bộ chịu đựng; luôn có một con số đã đếm được (*Mười hai ngày*, *Bảy cái*).
 - **Luật:** gối nói tối đa hai lần ở ch.2, một lần ở ch.3 (số chương của quãng 1); câu gối không bao giờ khen cái giỏi; không nhân vật nào nói câu thuộc bộ chịu đựng với anh trước hồi phục; không để anh thắng cuộc cãi trên trang trước đáy; chỉ là cảnh khóc và an ủi, không có tự gây đau.
 - **Ôm gối giữ suốt đời anh** `locked 27/10`. Mốc từng giai đoạn: bảng `thuyen.md` §6.3 → `SELF.thuyen`, `PAST.T` (B3c).
+- **Khóa 1 có thêm đối tượng** `proposed 14/11`: từ GĐ1 (tới đêm say), cùng cách phủ nhận bằng lập luận với chính bằng chứng chạy trên tình cảm của anh với Nhi: "Nhi không có lý do gì để thích mình" ([[B.thuyen-036]]). Hệ quả: người ngoài không bắt được, vì lập luận ấy anh đã dùng với chính mình trước; ai đem khoảng cách gia thế ra đánh anh chỉ cấp thêm bằng chứng cho nó (hội đồng của Nhi, SOL.HD).
 
 ## detail
 

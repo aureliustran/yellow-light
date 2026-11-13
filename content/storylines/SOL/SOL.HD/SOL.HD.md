@@ -3,7 +3,7 @@ id: SOL.HD
 kind: node
 parent: "[[SOL]]"
 status: proposed
-updated: 2026-11-10
+updated: 2026-11-14
 participants: ["[[CH.nhi]]"]
 axes: [AX5, AX7]
 weight: {P1: A, P2: A, BREAK: B, AFTER: B}
@@ -27,16 +27,28 @@ Node này giữ cả định nghĩa của hội đồng (trước là nhóm `GRP
 - **Phòng họp:** một tiệm bánh ở Tây Hồ, bàn trong góc, luôn đặt trước; biên bản do Minh Châu ghi, đánh số nghị quyết `proposed`.
 - **Họ là ai:** bạn cùng lớp cấp 3 ở hệ thống trường quốc tế, và từ RMIT. Minh Châu, Bảo Ngọc vào nhóm từ lớp 10 (2020), sau khi qua radar thật – giả của Nhi; nhóm chat ra đời từ đó `locked 31/10`. Gốc của radar là [[B.nhi-003]] (người ta cười, khen vì cái họ), không còn là vụ người bạn thân năm lớp 9 `locked 31/10`.
 - **Họ lo thật**, chỉ là đo bằng cây thước sai: mỗi người một cái thước học từ nhà `locked 31/10`.
+- **Motif** `locked 14/11` (tác giả chọn từ danh sách đối chiếu romcom Nhật, ngôn tình Trung):
+  - **Lõi: nhà mẹ đẻ tự chọn** (ngôn tình: 娘家人, hội khuê mật sát hạch bạn trai). Hội đồng là gia đình thứ hai Nhi tự chọn, đặt gương với gia đình ruột coi cô là quân cờ của liên minh: một bên thật lòng muốn cô hạnh phúc nhưng đo sai thước, một bên dùng cô cho liên minh. Bài thử dành cho Thuyên đi theo thước của từng người (tài sản bảo đảm, rủi ro chưa định giá, chi phí xung đột).
+  - **Giọng hài: phòng tác chiến** (*Kaguya-sama: Love is War*). Mỗi buổi họp là một kế hoạch tác chiến có tên, nghị quyết đánh số, biên bản của Minh Châu; kế hoạch chạy sai một cách hài hước; Chủ tịch không bao giờ làm theo nghị quyết.
+  - **Định vị ngược:** người ngoài nhìn vào thấy tùy tùng của tiểu thư (*torimaki*, thể loại tiểu thư phản diện) hoặc giới danh viện đo người bằng môn đăng hộ đối (名媛圈, ngôn tình hào môn); thật ra Nhi chọn họ qua radar thật – giả, họ dám cãi Nhi, và cùng thước đo gia thế nhưng không ác ý (R2).
+- **Cách đối đầu với Thuyên** `locked 14/11` (tác giả; câu chữ, cảnh cụ thể `proposed`):
+  1. **Bảo Ngọc** thu thập thông tin và đối đầu trực tiếp (nói chuyện, tiếp xúc để moi tin); **An Nhiên** lẽo đẽo đi sau. Bằng chứng Ngọc gom bị câu đùa, câu mỉa thường ngày của Thuyên vô hiệu hóa; gặng tới cùng thì anh chứng minh mình không thích Nhi bằng lập luận, và lập luận ấy anh đã dùng với chính mình trước ([[B.thuyen-036]]), nên không có chỗ hở.
+  2. **Minh Châu** dùng tin của hai người để vạch mưu; mưu dựng trên dữ liệu rỗng nên trượt.
+  3. Thấy hai người kia quá "phế", **Minh Châu tấn công trực diện** Thuyên và thua nặng: vũ khí của hội đồng (khoảng cách gia thế, đánh gián tiếp: so anh với Phong, nói chuyện môn đăng hộ đối, không bao giờ nói thẳng) là cái khiên của anh; anh đồng ý, rồi lập luận về khoảng cách ấy chặt hơn cả hồ sơ của cô. Cô thua vì anh thắng hộ cô chính vụ kiện của cô; biên bản sau đó: "tài sản bảo đảm vô hình".
+  - **Nhịp lẻ của An Nhiên** `proposed`: một lần tách khỏi Ngọc, cô tình cờ nói chuyện bình thường với Thuyên, được anh giúp giải quyết một việc (gợi ý: máy ảnh phim kẹt, sở thích chung với Nhi; anh có mắt ảnh), thấy anh là người thế nào, suýt cảm nắng (chỉ dừng ở suýt, không thành tình địch), về họp lý nhí đòi ủng hộ Nhi. Anh giúp gọn, thật, không giảng; cô thấy con người anh qua cách làm.
+  - **Hai mặt trận:** Nhi cũng chối với hội đồng rằng không thích Thuyên (nấc 4 "thích mà chối" của quan hệ Thuyên – Nhi), nhưng hành vi không giấu được. Hội đồng đánh hai người chối theo hai kiểu ngược nhau: anh chối kín bằng lập luận, cô chối lộ bằng hành vi.
+  - **Thứ tự đổi ý** (giữ R4: cả hội cùng chuyển, không có phiếu lệch, nhưng không cùng lúc): An Nhiên thấy trước mà không dám nói to; Bảo Ngọc mềm thứ hai và giấu; Minh Châu cuối cùng, sau khi thua trực diện, sửa biên bản công khai `proposed`.
+  - **Người yêu tham gia chiến dịch** (ý tác giả 14/11, chưa chọn): ứng viên là Vũ, qua tuyến phụ tùy chọn Vũ – An Nhiên (ROM.VA); không phải thành viên, nên không chạm R1. Nếu dùng: An Nhiên không bao giờ kể với Vũ về nhà Nhi (R5, [[SEC-001]]).
 
 ## members
 
-| Tên | Vai | Nhà, học | Thước đo | Giọng | Vì sao cảm tình với Thuyên |
-| --- | --- | --- | --- | --- | --- |
-| **Minh Châu** | Giám đốc Chiến lược | bố là lãnh đạo khối ở một ngân hàng; RMIT, Tài chính | gia thế là **tài sản bảo đảm**; Thuyên là "một khoản vay không có tài sản bảo đảm" | "Ghi vào biên bản." / "Nghị quyết số bốn, hủy." / "theo dữ liệu thì…" | trong buổi "phỏng vấn", Thuyên chỉ ra một lỗ trong kế hoạch của cô; biên bản sửa: "tài sản bảo đảm vô hình" |
-| **Bảo Ngọc** | Giám đốc Truyền thông và Tình báo | nhà phất lên từ bất động sản vài năm gần đây (tiền mới); đồ có logo to | khắt khe về gia thế nhất hội, vì chính cô chưa chắc chỗ đứng của mình | "No cap." / "Cái này red flag to đùng luôn á."; tiếng Anh chen, emoji dày | mắt ảnh của anh; người đầu tiên xin anh chụp hộ một tấm |
-| **An Nhiên** | Trưởng ban Kiểm soát | mẹ là luật sư; học Luật, trường khác (bạn từ cấp 3) | "Môn đăng hộ đối là để giảm chi phí xung đột"; Thuyên là một rủi ro chưa được định giá | "Phản đối." / "Đề nghị làm rõ."; nói như văn bản pháp quy | người đầu tiên thấy cử chỉ dịu dàng anh không thừa nhận (ô hồng nghiêng, vai anh ướt); sổ riêng: "Chưa đủ căn cứ." |
+| Tên | Vai | Nhà, học | Thước đo | Cá tính | Giọng | Vì sao cảm tình với Thuyên |
+| --- | --- | --- | --- | --- | --- | --- |
+| **Minh Châu** | Giám đốc Chiến lược; **tham mưu** | bố là lãnh đạo khối ở một ngân hàng; RMIT, Tài chính | gia thế là **tài sản bảo đảm**; Thuyên là "một khoản vay không có tài sản bảo đảm" | điềm tĩnh, ghét thứ không tính được; thương Nhi bằng cách lo trước (luôn có kế hoạch B cho Nhi); tin hôn nhân êm nhờ hợp đồng rõ, nên gần cách nghĩ của bố mẹ Nhi hơn cô tưởng | "Ghi vào biên bản." / "Nghị quyết số bốn, hủy." / "theo dữ liệu thì…" | thua trực diện: Thuyên chỉ ra một lỗ trong kế hoạch của cô và thắng hộ cô vụ kiện của cô; biên bản sửa: "tài sản bảo đảm vô hình" |
+| **Bảo Ngọc** | Giám đốc Truyền thông và Tình báo; **tình báo, đối đầu trực tiếp** | nhà phất lên từ bất động sản vài năm gần đây (tiền mới); đồ có logo to | khắt khe về gia thế nhất hội, vì chính cô chưa chắc chỗ đứng của mình | ồn ào, nhanh nhạy, lãng mạn mà giấu; trung thành kiểu hổ mẹ. Nghịch lý: từng bị gọi "nhà giàu mới", giờ phán xét Thuyên bằng đúng thứ ấy | "No cap." / "Cái này red flag to đùng luôn á."; tiếng Anh chen, emoji dày; có thể đùa MBTI trong nhóm chat (không gọi MBTI ở lời kể) | mắt ảnh của anh; người đầu tiên xin anh chụp hộ một tấm |
+| **An Nhiên** | Trưởng ban Kiểm soát (chức danh thành chỗ hài: người bị kiểm soát nhiều nhất); **lính**, lẽo đẽo theo Ngọc, chạy việc vặt, thu chứng cứ | mẹ là luật sư (nhiều vụ ly hôn); học Luật, trường khác (bạn từ cấp 3) | "Môn đăng hộ đối là để giảm chi phí xung đột": điều cô tin lặng lẽ, học từ hồ sơ của mẹ, không tuyên bố; Thuyên là một rủi ro chưa được định giá | hướng nội, dịu dàng (khung dựng: INFP); cùng sở thích với Nhi (máy ảnh phim, đồ handmade); cùng bị hai người kia quản, nhưng ngoan còn Nhi thì không, nên Nhi che cho cô; là người ngoài trong nhóm (khác trường) | nói nhỏ nhẹ, câu ngắn, hay bỏ lửng; phản đối thì lý nhí ("Hay là… mình đừng…") | người đầu tiên thấy cử chỉ dịu dàng anh không thừa nhận (ô hồng nghiêng, vai anh ướt); được anh giúp trong một lần tình cờ; sổ riêng: "Chưa đủ căn cứ." |
 
-Tên và cá tính `proposed` (tác giả giao Claude đặt, 19/10; đang dùng ở brief và gala). Thước đo theo nghề nhà `locked 31/10`. Thành viên nào dùng ở từ hai node trở lên, hoặc có hàm riêng, thì tách thành gói `CH.<id>`.
+Vai và cách đối đầu `locked 14/11` (tác giả). Tên và cá tính khác `proposed` (tác giả giao Claude đặt, 19/10; cá tính dựng lại 14/11 theo motif; đang dùng ở brief và gala). Thước đo theo nghề nhà `locked 31/10`. Thành viên nào dùng ở từ hai node trở lên, hoặc có hàm riêng, thì tách thành gói `CH.<id>`.
 
 ## weight
 
