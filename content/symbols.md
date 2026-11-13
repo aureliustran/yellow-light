@@ -2,7 +2,7 @@
 
 Sinh bởi `npm run canon:check`. Không sửa tay. Mã → file → một câu. Mã viết trong backtick để file này không tạo cạnh trong đồ thị.
 
-Có phần đầu (frontmatter): 283 file. Chưa chuyển sang khuôn mới (legacy): 140 file.
+Có phần đầu (frontmatter): 284 file. Chưa chuyển sang khuôn mới (legacy): 140 file.
 
 | Mã | Loại | Trạng thái | File | Tóm tắt |
 | --- | --- | --- | --- | --- |
@@ -217,6 +217,7 @@ Có phần đầu (frontmatter): 283 file. Chưa chuyển sang khuôn mới (leg
 | `SEC-002` | `secret` | `locked` | `world/secrets/SEC-002.md` | Sau khi lượt 1 thất bại (2021), bố mẹ Nhi ngầm tạo điều kiện cho Phong, người có cảm tình với Nhi và có phụ huynh là đối tác của Astrea, … |
 | `SELF` | `node` | `agreed` | `storylines/SELF/SELF.md` | Gốc của các node `SELF.<id>`: mỗi nhân vật có hiện sinh một node, làm chủ thuộc tính nội tâm của người ấy theo giai đoạn. |
 | `SELF.thuyen` | `node` | `agreed` | `storylines/SELF/SELF.thuyen/SELF.thuyen.md` | Làm chủ các thuộc tính nội tâm của [[CH.thuyen]] theo giai đoạn: `cai-toi-doc`, `lang-kinh`, `cai-goi`, `luc-keo`, `luc-day`, và giọng lờ… |
+| `SET.nhan-tin` | `setting` | `locked` | `world/settings/SET.nhan-tin.md` | Không gian lặp lại của truyện: màn hình tin nhắn. Mỗi kênh một việc; cảnh nhắn tin dùng đúng kênh của việc ấy. |
 | `SOL` | `node` | `proposed` | `storylines/SOL/SOL.md` | Gốc của các node `SOL.*`. Khung (T2, 10/11): chỉ có `weight` và `children`; mọi mục khác chờ chuyển. |
 | `SOL.DT` | `node` | `proposed` | `storylines/SOL/SOL.DT/SOL.DT.md` | Phòng trọ, bún riêu (đơn vị tiền), Casio, Crocs, ảnh aesthetic, Locket; phần hiện tại của ch.1–6; *Nước lạnh*; câu đùa thưa dần, thôi quy… |
 | `SOL.HD` | `node` | `proposed` | `storylines/SOL/SOL.HD/SOL.HD.md` | Ba người bạn thân của Nhi, nhóm chat *HĐQT 🎀*. Phản đối Thuyên vì gia thế không xứng; càng phá càng bất lực, càng có cảm tình. Ba ghế, b… |

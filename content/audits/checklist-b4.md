@@ -76,13 +76,15 @@ Cập nhật 13/11/2026. `[x]` đã giải quyết (cách giải quyết, commit
 
 ### Nhân vật, bí mật
 - [ ] **Vũ** ở nhờ nhà bác trong khu tập thể (Q-052; trường đã chốt).
-- [ ] **Hai lớp che tên Nhi** (13/11 đã chốt: B của [[PROP-001]], A của [[PROP-002]]; Tô Mẫn Nhi, Lý Quang Khải, Trần Thuyên – Aurelius; K10 bỏ câu Thảo). Khải là Adrian, Nhi là Daphne (13/11). Còn: tên tài khoản legacy ch.15; nhà ngoại; vai của mẹ; cách Thuyên chọc "Mĩ Nhân".
+- [ ] **Hai lớp che tên Nhi** (13/11 đã chốt: B của [[PROP-001]], A của [[PROP-002]]; Tô Mẫn Nhi, Lý Quang Khải, Trần Thuyên – Aurelius; K10 bỏ câu Thảo). Khải là Adrian, Nhi là Daphne; IG ribbonhi, aurelthyn; kênh nhắn tin ở [[SET.nhan-tin]] (13/11). Còn: nhà ngoại; vai của mẹ; cách Thuyên chọc "Mĩ Nhân".
 - [ ] **Hội đồng**: tên và cá tính ba người (Claude đặt, chưa duyệt).
 - [ ] **SEC-001**: dòng K10 về Thảo sau khi bỏ Thảo.
 - [ ] **Mẹ Nhi trong lâu đài**: hướng "mẹ bị giữ" là đề xuất.
 
 ### Nhà Thuyên (FAM.T)
 - [ ] Em có bị đánh không; Lâm là bạn cùng lớp hay con nhà quen; "con nhà biết thương người" là Vũ hay đứa riêng; vết nứt của mẹ; Vũ có thăm bố mẹ không.
+
+- [x] **Zalo** (13/11, tác giả): mở rộng thành học tập, người nhà, bạn cùng quê, nhóm ngoài giờ ở lab; khớp ch.04 và bible cũ ([[SET.nhan-tin]]).
 
 ### Sửa trang đã đăng (canon cứng)
 - [ ] **ch.1, bible**: Vũ (Q-051, Q-052).

@@ -43,7 +43,7 @@ Nam chính, POV chính. Một chàng trai giỏi đọc người, mù với chí
 
 | Khóa | Giá trị | Trạng thái |
 | --- | --- | --- |
-| tên | **Trần Thuyên**; tên quốc tế ở công sở **Aurelius** (lúc thực tập; [[PROP-001]]) | `locked 13/11` |
+| tên | **Trần Thuyên**; tên quốc tế ở công sở **Aurelius** (lúc thực tập; [[PROP-001]]); Instagram **aurelthyn** | `locked 13/11` |
 | sinh | 17h, 8/5/2004 | `locked 31/10` |
 | tuổi | 20 ở summit (T7 12/10/2024), 21 ở ch.0 (CN 27/7/2025); bảng lớp ↔ năm ↔ tuổi: `config/calendar.md` | `locked 31/10` |
 | học | lớp 1 năm 2010–11; chuyên Toán tỉnh (thi chuyên 6/2019); lớp 10–11 trong dịch (2019–21); lớp 12 năm 2021–22; đại học 2022, K67; năm ba ở summit | `locked 31/10` |

@@ -29,7 +29,7 @@ sources:
 
 ## recommendation
 
-**B.** Tác giả chọn B (13/11); Thuyên: Trần Thuyên, tên quốc tế Aurelius; Khải: Adrian (13/11; Hadrian là người dọn đường kế vị cho Marcus Aurelius). Đã ghi vào `CH.thuyen`, `CH.nhi`, `SEC-001` L2. Nhi: **Daphne** (13/11). Lập luận (tác giả 13/11): con gái hay chọn tên quốc tế mang nghĩa đẹp dù tên thật là gì, và Daphne đẹp theo một truyền thuyết chứ không dịch thẳng "mĩ nhân", nên không suy ra được người có tên nói lái "Mĩ Nhân" là chủ cái tên (T2 đạt). Đêm 15/7 cái tên bật lại. Luật kèm: ai nhắc "Daphne" trước mặt Thuyên không kèm đặc điểm trùng với Nhi anh biết. Còn mở: câu hỏi 2–4.
+**B.** Tác giả chọn B (13/11); Thuyên: Trần Thuyên, tên quốc tế Aurelius; Khải: Adrian (13/11; Hadrian là người dọn đường kế vị cho Marcus Aurelius). Đã ghi vào `CH.thuyen`, `CH.nhi`, `SEC-001` L2. Nhi: **Daphne** (13/11). Lập luận (tác giả 13/11): con gái hay chọn tên quốc tế mang nghĩa đẹp dù tên thật là gì, và Daphne đẹp theo một truyền thuyết chứ không dịch thẳng "mĩ nhân", nên không suy ra được người có tên nói lái "Mĩ Nhân" là chủ cái tên (T2 đạt). Đêm 15/7 cái tên bật lại. Luật kèm: ai nhắc "Daphne" trước mặt Thuyên không kèm đặc điểm trùng với Nhi anh biết; mạng xã hội của Nhi không chứa "Daphne" (handle **ribbonhi**; "daphnhiee" bị loại 13/11 vì nối thẳng hai tên). Instagram của Thuyên: **aurelthyn**. Còn mở: câu hỏi 2–4.
 
 Kênh được lợi (số kênh theo `q-001…` §4):
 
@@ -57,6 +57,6 @@ Nhịp gợi thêm (tùy chọn, hợp L4): ở nhà Nhi kể về "anh Thuyên"
 ## questions
 
 1. ~~Chọn B hay C?~~ B (13/11).
-2. ~~Tên quốc tế của Nhi và Khải?~~ Daphne, Adrian (13/11). Còn: chi tiết legacy ch.15 (tài khoản nhắn tin hiện tên tiếng Anh cô tự đặt) có sang v2 không; nếu có, tên ở công ty phải khác.
+2. ~~Tên quốc tế của Nhi và Khải?~~ Daphne, Adrian (13/11). ~~Chi tiết legacy ch.15~~: bỏ, Thuyên và Nhi nhắn qua Messenger, không hiện tên tiếng Anh ([[SET.nhan-tin]], 13/11). Bản cũ: (tài khoản nhắn tin hiện tên tiếng Anh cô tự đặt) có sang v2 không; nếu có, tên ở công ty phải khác.
 3. Những ai khác dùng tên quốc tế (chị Hạnh, lão Tuấn, Diệp Anh, Phong, Morpheus)?
 4. Aurelius có từ đợt thực tập đa quốc gia (04aa) rồi mang sang lab, hay chỉ có ở lab?

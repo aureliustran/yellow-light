@@ -4253,6 +4253,16 @@
    "effective": ""
   },
   {
+   "id": "SET.nhan-tin",
+   "path": "world/settings/SET.nhan-tin.md",
+   "title": "SET.nhan-tin · Kênh nhắn tin",
+   "layer": "world",
+   "kind": "setting",
+   "status": "locked",
+   "weight": {},
+   "effective": ""
+  },
+  {
    "id": "SPEC.adr-001",
    "path": "docs/framework/adr/ADR-001-story-framework.md",
    "title": "ADR-001: the story repository as a typed codebase",
@@ -4416,6 +4426,11 @@
   },
   {
    "s": "checklist-b4",
+   "t": "SET.nhan-tin",
+   "type": "link"
+  },
+  {
+   "s": "checklist-b4",
    "t": "LAW.naming.emotion",
    "type": "link"
   },
@@ -4542,6 +4557,11 @@
   {
    "s": "PROP-001",
    "t": "PROP-002",
+   "type": "link"
+  },
+  {
+   "s": "PROP-001",
+   "t": "SET.nhan-tin",
    "type": "link"
   },
   {
@@ -10356,6 +10376,11 @@
   },
   {
    "s": "SEC-001",
+   "t": "SET.nhan-tin",
+   "type": "link"
+  },
+  {
+   "s": "SEC-001",
    "t": "PROP-001",
    "type": "link"
   },
@@ -10372,6 +10397,11 @@
   {
    "s": "SEC-002",
    "t": "B.nhi-005",
+   "type": "link"
+  },
+  {
+   "s": "SET.nhan-tin",
+   "t": "PROP-001",
    "type": "link"
   },
   {
