@@ -75,7 +75,6 @@ Cập nhật 13/11/2026. `[x]` đã giải quyết (cách giải quyết, commit
 ### Niềm tin
 
 ### Nhân vật, bí mật
-- [ ] **Vũ** ở nhờ nhà bác trong khu tập thể (Q-052; trường đã chốt).
 - [ ] **Hai lớp che tên Nhi** (13/11 đã chốt: B của [[PROP-001]], A của [[PROP-002]]; Tô Mẫn Nhi, Lý Quang Khải, Trần Thuyên – Aurelius; K10 bỏ câu Thảo). Khải là Adrian, Nhi là Daphne; IG ribbonhi, aurelthyn; kênh nhắn tin ở [[SET.nhan-tin]] (13/11). Còn: nhà ngoại; vai của mẹ; cách Thuyên chọc "Mĩ Nhân".
 - [ ] **Hội đồng**: tên và cá tính ba người (Claude đặt, chưa duyệt).
 - [ ] **SEC-001**: dòng K10 về Thảo sau khi bỏ Thảo.
@@ -87,7 +86,7 @@ Cập nhật 13/11/2026. `[x]` đã giải quyết (cách giải quyết, commit
 - [x] **Zalo** (13/11, tác giả): mở rộng thành học tập, người nhà, bạn cùng quê, nhóm ngoài giờ ở lab; khớp ch.04 và bible cũ ([[SET.nhan-tin]]).
 
 ### Sửa trang đã đăng (canon cứng)
-- [ ] **ch.1, bible**: Vũ (Q-051, Q-052).
+- [ ] **ch.1, bible**: Vũ (Q-051, Q-052). ch.01 đã sửa 13/11 theo ch.04 (ở nhờ nhà bác, bạn từ cấp hai); bản rookies.vn đã đồng bộ (13/11); còn bible và Q-052 phần 2–3.
 - [ ] **ch.6**: "một tháng ôn không lười" → ôn theo đường ngắn nhất.
 - [ ] **ch.3**: cảnh mẹ khen Nam; câu gối nói ở ch.2–3.
 

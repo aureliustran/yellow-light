@@ -25,7 +25,7 @@ sources:
 
 ## recommendation
 
-**A.** Tác giả chọn A, liên minh kinh doanh (13/11); họ tên: **Tô Mẫn Nhi**, **Lý Quang Khải** (bố họ Lý). Đã ghi vào `CH.nhi`, `SEC-001` L2, `q-001` K8 và §7 câu 4. Còn mở: câu hỏi 3–5.
+**A.** Tác giả chọn A, liên minh kinh doanh (13/11); họ tên: **Tô Mẫn Nhi**, **Lý Quang Khải** (bố họ Lý). Đã ghi vào [[FAM.N]] (`identity`, `members`: chủ sở hữu của hôn nhân, quy ước họ, nhà ngoại), `CH.nhi` (họ tên Nhi), `SEC-001` L2, `q-001` K8 và §7 câu 4. Còn mở: câu hỏi 3–5 (ghi `proposed` ở FAM.N).
 
 Lớp che ngoài công ty (số kênh theo `q-001…` §4):
 

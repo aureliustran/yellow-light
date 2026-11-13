@@ -54,7 +54,7 @@ Cần sửa ở nơi khác (chưa làm):
 
 | Nơi | Sửa | Trạng thái |
 | --- | --- | --- |
-| `content/posts/vercel/01-chuong-01-den-vang.md` | Vũ "người Hà Nội gốc, nhà ở chính cái khu tập thể", "bạn thân từ năm nhất" → ở nhờ nhà bác trong khu tập thể, bạn từ cấp hai | Cần tác giả cho phép (Q-052) |
+| `content/posts/vercel/01-chuong-01-den-vang.md` | Vũ "người Hà Nội gốc, nhà ở chính cái khu tập thể", "bạn thân từ năm nhất" → ở nhờ nhà bác trong khu tập thể, bạn từ cấp hai | Đã sửa 13/11 (Q-052 phần 1) |
 | `canon/bible-v2.md`, `01-mach-truyen-v2.md` §2.5 | "Ghen tị khi gái nhắn Thuyên" → không ghen, cười nhạo; thân hình, nguồn gốc theo [[CH.vu]] | Q-051 |
 | `qua-khu/thuyen-hai-cai-toi.md` §8.2 L2 | Tú → Vũ | Đã sửa 30/10 |
 | Kho v1 ch.7 | Bỏ câu lặp "Chơi không? Thiếu một." ở sân đại học | Khi viết lại ch.7 |

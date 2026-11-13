@@ -28,7 +28,7 @@ Bác gật gù như hiểu lắm, rồi chuyển sang chuyện rau muống dạo
 
 ---
 
-Tháng mười, Hà Nội vào mùa hoa sữa. Đầu ngõ có hai cây, mùi nồng như ai lỡ tay đổ nguyên lọ nước hoa rẻ tiền ra đường. Năm nào cũng có người viết status khen mùi này lãng mạn. Thuyên chưa bao giờ hiểu nổi. Chiếc Wave đời cũ là của Vũ, bạn thân từ năm nhất, người Hà Nội gốc, nhà ở chính cái khu tập thể có sân bóng này, chửi bậy như hát và ngủ nướng như làm nghĩa vụ. Hai tuần nay, từ hôm hết hạn thực tập, sáng nào ném xong anh cũng lấy chìa khóa treo ở chòi bảo vệ, chạy ra đầu phố mua hai ổ bánh mì: một cho mình, một trả công cho chủ xe đang ngủ nướng. Anh đội mũ, cài quai, phóng qua thật nhanh.
+Tháng mười, Hà Nội vào mùa hoa sữa. Đầu ngõ có hai cây, mùi nồng như ai lỡ tay đổ nguyên lọ nước hoa rẻ tiền ra đường. Năm nào cũng có người viết status khen mùi này lãng mạn. Thuyên chưa bao giờ hiểu nổi. Chiếc Wave đời cũ là của Vũ, bạn thân từ cấp hai, ở nhờ nhà bác trong chính cái khu tập thể có sân bóng này, chửi bậy như hát và ngủ nướng như làm nghĩa vụ. Hai tuần nay, từ hôm hết hạn thực tập, sáng nào ném xong anh cũng lấy chìa khóa treo ở chòi bảo vệ, chạy ra đầu phố mua hai ổ bánh mì: một cho mình, một trả công cho chủ xe đang ngủ nướng. Anh đội mũ, cài quai, phóng qua thật nhanh.
 
 Ba lô nhẹ hơn mọi khi. Không có laptop công ty. Ngăn trước vẫn còn sợi dây đeo thẻ màu xanh. Thẻ thì trả rồi, dây thì quên. Hai tuần nay sáng nào anh cũng sờ thấy nó lúc lấy ví, và sáng nào cũng tự nhủ để mai vứt.
 

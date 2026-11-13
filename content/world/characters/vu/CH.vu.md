@@ -29,7 +29,7 @@ Người bạn thân của Thuyên, "hội đồng một người" của anh. Y�
 | thân thể | béo, cao 1m78, trắng trẻo; phối đồ hợp dáng, một phần nhờ Thuyên. Biệt danh "Vũ Béo" có từ cấp 2 (Vũ cũng từng bị trêu); "vua hợi" giữ | `locked 30/10` |
 | quê | cùng huyện với Thuyên (Hà Tĩnh); cùng trường cấp 2, khác lớp | `locked 30/10` |
 | cấp 3 | nhà chuyển lên thành phố Hà Tĩnh khi Vũ vào cấp 3 (không ở trọ); học THPT Phan Đình Phùng; có mặt ở sân từ thời anh Long | `locked 30/10` |
-| đại học | cùng Thuyên ra Hà Nội; ở nhờ nhà bác trong khu tập thể có sân bóng. Trường: Đại học Kinh tế, ĐHQGHN (UEB; trong truyện gọi bằng tên tiếng Việt, `01-rules-viet.md`). Ngành: chưa có | chỗ ở `proposed` (Q-052: ch.01 đang ghi "người Hà Nội gốc") · trường `locked 13/11` |
+| đại học | cùng Thuyên ra Hà Nội; ở nhờ nhà bác trong khu tập thể có sân bóng. Trường: Đại học Kinh tế, ĐHQGHN (UEB; trong truyện gọi bằng tên tiếng Việt, `01-rules-viet.md`). Ngành: chưa có | chỗ ở `page` (ch.01 sửa 13/11, ch.04) · trường `locked 13/11` |
 | đồ uống | trà sữa (gu của Vũ, không phải của Thuyên) | `locked 31/10` (`nhi.md` §1.9) |
 
 ## record
@@ -66,4 +66,4 @@ Cơ chế: [[CH.vu.mechanics]] (2 hàm); niềm tin `B.vu-001`: [[CH.vu.beliefs]
 | --- | --- |
 | lớp 7 là đứa duy nhất không sợ "thằng dữ"; mốc L2 sau lần trượt quốc gia (4–5/2021, lịch `locked 31/10`; bản cũ ghi nhầm 2023): "Chơi không? Thiếu một." nói **một lần**, ở *Biết ơn*, thay Tú; ở đại học không lặp | `PAST.T` (neo 3.2) |
 | dòng của Vũ ở GĐ1 (lật cớ "môn đăng hộ đối", lật tim đen); gặp Nhi ở ngoại khóa số 2; rạn nứt 14/6/2025; tuyến phụ tùy chọn với An Nhiên | `SOL.VU`, `ROM.TN` |
-| ch.01 ghi Vũ "người Hà Nội gốc, nhà ở chính cái khu tập thể", "bạn thân từ năm nhất" | chương đã đăng thắng cho tới khi tác giả cho sửa (Q-052) |
+| ch.01 ghi Vũ "người Hà Nội gốc, nhà ở chính cái khu tập thể", "bạn thân từ năm nhất" | đã sửa ch.01 theo ch.04 (13/11, Q-052 phần 1) |
