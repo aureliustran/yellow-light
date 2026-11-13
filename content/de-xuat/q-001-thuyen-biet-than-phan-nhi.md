@@ -55,7 +55,7 @@ Mỗi kênh có thể làm lộ phải qua **ba phép thử**. Một kênh chỉ
 | --- | --- | --- |
 | **L1. Ngẫu nhiên** | Lỗi dữ liệu ở summit dựng ngăn đầu tiên | Không ai cố ý (thiệp mất, mã bị hủy) |
 | **L2. Cấu trúc** | Tập đoàn quá lớn; gia đình Chủ tịch không phải người của công chúng; tầng 17 cách tầng 18 một tầng mà xa về quyền; giới con nhà giàu không nói về bố mẹ | Cách thế giới vận hành |
-| **L3. Người giữ** | Mỗi người biết đều có lý do riêng để im | Nhi, Diệp Anh, lão Tuấn, chị Hạnh, Phong, hội đồng, Thảo |
+| **L3. Người giữ** | Mỗi người biết đều có lý do riêng để im | Nhi, Diệp Anh, lão Tuấn, chị Hạnh, Phong, hội đồng |
 | **L4. Người chơi** | **Khải chủ động giữ cho Thuyên không biết, rồi chọn lúc lật** | Khải: kênh Nhi – Thuyên chỉ có giá trị khi Thuyên không biết đầu kia là ai |
 
 **L4 là lớp mới, và là lớp gánh nặng nhất.** Thuyên không thua sự ngẫu nhiên; anh thua một người chơi giỏi hơn. Thân phận Nhi là **một lá bài Khải úp chín tháng**, đúng hệ cờ và bài đã chốt (doc 00 mục 6, nguyên văn: "**Khải là người chơi.**"; đề xuất: "trò thật là bài (lá úp, chọn lúc đánh)").
@@ -79,9 +79,9 @@ Mốc theo lịch 2024–2025; ngày gãy theo Q-004.
 | K5 | **Anh trai Nhi** | Nhi nhắc "anh em", "anh hai": hay đi công tác, làm bên công nghệ, hay bóc tôm cho cô | Chạm | Con nhà đối tác làm ở tập đoàn là chuyện thường: chính Diệp Anh là con giám đốc mảng ở Astrea. "Anh trai làm bên công nghệ của một tập đoàn" không trỏ tới riêng ai | Nhi gọi bằng vai vế, không gọi tên (cách gọi tự nhiên trong nhà) | L2, L3 |
 | K6 | **Tin nội bộ Nhi kể** (hướng khu công nghiệp) | "Anh em bảo tập đoàn đang dồn vào khu công nghiệp" | Chạm | Hướng khu công nghiệp là chuyện các đối tác bất động sản đều biết: chính họ là người xây khu công nghiệp. Một nhà "có mấy mảnh đất" biết hướng ấy là hợp lý. **Đây là kênh anh dùng để cắm cờ drone, và là gốc của phóng chiếu ngày gãy** | Nhi không biết đó là tin cần giữ | L2 |
 | K7 | **Khải ở tầng 18** (từ thang máy, bản cũ ch.16) | Một sếp lớn thân thiện, nói chuyện vụn (máy cà phê hỏng) | Chạm | Tổng giám đốc để ý một sinh viên làm phần lõi: hợp lý, vì anh đang làm phần lõi. Không có gì nối Khải với "anh hai" của Nhi: Khải không bao giờ nhắc em gái, không dùng chi tiết nào chỉ Nhi biết | **Khải** (L4) | L4 |
-| K8 | **Họ, tên trên giấy tờ** | Tên người chuyển khoản học phí; email, thẻ nhân viên của Khải | Chạm | Hai anh em mang một họ phổ biến (cần chốt họ). Nhi chuyển từ tài khoản của chính cô. Một họ phổ biến trùng nhau không phải bằng chứng | — | L2 |
+| K8 | **Họ, tên trên giấy tờ** | Tên người chuyển khoản học phí; email, thẻ nhân viên của Khải | Chạm | `locked 13/11`: hai anh em **khác họ** (Tô Mẫn Nhi theo mẹ, Lý Quang Khải theo bố; PROP-002); ở công ty Khải chỉ mang tên quốc tế (PROP-001). Nhi chuyển từ tài khoản của chính cô; "TO MAN NHI" không trỏ về Khải. (Bản trước: "một họ phổ biến", bỏ.) | — | L2 |
 | K9 | **Chủ tịch** | Không thấy mặt ở summit ("bố ngồi giữa, không nêu tên", bản cũ); gala: anh đến sau lời phát biểu | **Không chạm** | — | Chủ tịch ít xuất hiện trước báo chí; gia đình không bao giờ lên sân khấu (doc 05: "không giới thiệu gia đình lên sân khấu"). Thuyên cũng không có lý do để tra gia đình Chủ tịch: anh chỉ nhìn tầng 17 ("nhìn ra, nhìn xuống, không nhìn lên") | L2 |
-| K10 | **Nhi lên tầng 17** (tháng 12, bản cũ *Ánh xanh màn hình*) | Không thấy gì | **Không chạm**: Nhi chọn đúng giờ anh có lịch học trên trường | — | Chị Hạnh nhận ra "em gái anh Khải", dẫn lên tầng 18, báo Khải; **không kể với lab**, vì tin chỉ có giá khi ít người biết. Thảo thấy Nhi, cúi xuống, không bao giờ nhắc Nhi với ai | L3 |
+| K10 | **Nhi lên tầng 17** (tháng 12, bản cũ *Ánh xanh màn hình*) | Không thấy gì | **Không chạm**: Nhi chọn đúng giờ anh có lịch học trên trường | — | Chị Hạnh nhận ra "em gái anh Khải", dẫn lên tầng 18, báo Khải; **không kể với lab**, vì tin chỉ có giá khi ít người biết. (Câu "Thảo thấy Nhi" bỏ 13/11, theo việc bỏ Thảo khỏi quá khứ Nhi 31/10.) `locked 13/11`: Nhi lên công ty nhiều lần, ở đó cô là **Daphne** (PROP-001); dấu vết mang tên ấy, không kèm đặc điểm trùng với Nhi Thuyên biết | L2, L3 |
 | K11 | **Hội đồng** | Bị đánh vào cái nghèo của mình | Chạm | Họ so anh với Phong ("con nhà đối tác"), không bao giờ nói chức danh bố Nhi | (a) Nhi đã dập hội đồng một lần khi họ dùng gia thế (doc 04, 7a.1) và cấm nhắc; (b) trong giới ấy, nói "con Chủ tịch" là quê; (c) họ tưởng gia sư nhà Nhi thuê thì đương nhiên biết chủ nhà là ai | L3 |
 | K12 | **Phong** (quân sư bí mật từ 12/12) | Phong kể về Nhi, về hai gia đình | Chạm | Khi được hỏi, Phong chỉ nói: "Hai nhà làm ăn với nhau lâu rồi ạ." Hai nhà đối tác xếp đôi cho con: khớp hoàn toàn với ngăn cũ | Phong không bao giờ nhắc gia đình Nhi: (a) lịch sự, đúng luật của Phong; (b) cậu biết Nhi ghét bị nhìn là "con ai"; (c) cậu tưởng Thuyên biết | L3 |
 | K13 | **Diệp Anh** | Cô hỏi "Bạn ấy nhà làm gì?"; anh đáp "Con nhà đối tác…"; cô: "Ừ. Hàng thứ hai." (module Diệp Anh, nhịp 7) | Chạm | **Nguồn thứ hai xác nhận cùng khung**, từ một người anh biết là đọc phòng theo thứ bậc giỏi nhất anh từng gặp. Với anh, đây là bằng chứng mạnh | Cô giữ lá bài; cô nghĩ mình là người chơi | L3 |
@@ -116,7 +116,7 @@ Mốc theo lịch 2024–2025; ngày gãy theo Q-004.
 | 1 | Duyệt bản dàn xếp: ba phép thử, bốn lớp, sổ kênh | — |
 | 2 | Duyệt lớp L4: Khải chủ động giữ rồi chọn đêm lật | Khuyến nghị: có |
 | 3 | Gộp đêm 15/7 với tiệc Nhi đạt aim ở nhà Nhi? | Khuyến nghị: có |
-| 4 | Họ của Nhi và Khải | Một họ phổ biến |
+| 4 | Họ của Nhi và Khải | **Đã chốt 13/11:** Tô Mẫn Nhi (họ mẹ), Lý Quang Khải (họ bố) |
 | 5 | Chuỗi nhà hàng đứng tên mẹ Nhi (K4)? | Khuyến nghị: có |
 | 6 | Câu cửa miệng ở nhịp P4: dùng "Câu đúng thì để dành. Chỗ nào cần mới nói."? | Khuyến nghị: có |
 | 7 | Áp nguyên tắc "Thuyên sai do dàn xếp khách quan, không do lơ đãng" cho **mọi** lần anh đọc sai trong truyện (Morpheus thành *khách*, mặt Phong thành *đang chờ*, Diệp Anh)? | Thành Q-021 |

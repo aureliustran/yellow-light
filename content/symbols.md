@@ -2,7 +2,7 @@
 
 Sinh bởi `npm run canon:check`. Không sửa tay. Mã → file → một câu. Mã viết trong backtick để file này không tạo cạnh trong đồ thị.
 
-Có phần đầu (frontmatter): 281 file. Chưa chuyển sang khuôn mới (legacy): 140 file.
+Có phần đầu (frontmatter): 283 file. Chưa chuyển sang khuôn mới (legacy): 140 file.
 
 | Mã | Loại | Trạng thái | File | Tóm tắt |
 | --- | --- | --- | --- | --- |
@@ -166,6 +166,8 @@ Có phần đầu (frontmatter): 281 file. Chưa chuyển sang khuôn mới (leg
 | `PAST.T-025` | `event` | `page` | `storylines/PAST/PAST.T/PAST.T-025.md` | Đề tài nghiên cứu: nhận cả phần của Đức và Lan, tay bận thì cái đau ngủ; thầy Bình hỏi *Tại sao là em?* chưa trả lời được; đề tài lên cấp… |
 | `PAST.T-026` | `event` | `agreed` | `storylines/PAST/PAST.T/PAST.T-026.md` | Thư mục *sau-nay*, *Congratulations.*, đọc một lần rồi không mở. |
 | `PAST.T-027` | `event` | `page` | `storylines/PAST/PAST.T/PAST.T-027.md` | Sáu tháng thực tập ở tòa nhà kính; hết thực tập tháng 9, "không biết dậy sớm để làm gì"; mail summit đến thì nhẹ. |
+| `PROP-001` | `proposal` | `proposed` | `de-xuat/ten-quoc-te.md` | **Lớp che ở công ty** (hướng tác giả 13/11: dùng cùng [[PROP-002]], lớp che ở mọi nơi khác). Ở công ty, tập đoàn và khi giao thiệp với th… |
+| `PROP-002` | `proposal` | `proposed` | `de-xuat/ho-me-dam-cuoi-chinh-tri.md` | **Lớp che ngoài công ty** (hướng tác giả 13/11: dùng cùng [[PROP-001]], lớp che ở công ty). Bố mẹ Nhi cưới nhau theo liên minh của hai gi… |
 | `REG.dang` | `style` | `locked` | `lib/registers/REG.dang.md` | Mục của R9 trong thư viện (kind `style`, loại `bundle`). Luật đầy đủ, ma trận và luật chuyển vẫn ở `rules/registers.md` (§1, §2.2) cho tớ… |
 | `REG.dau-tri` | `style` | `agreed` | `lib/registers/REG.dau-tri.md` | Mục của R4 trong thư viện (kind `style`, loại `bundle`). Luật đầy đủ, ma trận và luật chuyển vẫn ở `rules/registers.md` (§1) cho tới khi … |
 | `REG.day` | `style` | `locked` | `lib/registers/REG.day.md` | Mục của R7 trong thư viện (kind `style`, loại `bundle`). Luật đầy đủ, ma trận và luật chuyển vẫn ở `rules/registers.md` (§1, §2.3) cho tớ… |

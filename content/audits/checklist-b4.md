@@ -68,16 +68,15 @@ Cập nhật 13/11/2026. `[x]` đã giải quyết (cách giải quyết, commit
 - [x] **Tách belief và value thành file riêng** (13/11): mỗi niềm tin một file `world/characters/<id>/beliefs/B.<id>-NNN.md` (36 niềm tin: Thuyên 29, Nhi 6, Vũ 1, trừ năm số đã gộp hoặc chuyển), mỗi value một file `values/V.<id>-NNN.md` (12). `CH.<id>.beliefs.md` và `CH.<id>.values.md` giữ làm mục lục (cụm, `members`, system/measure/blind/rank/gaps, các số đã gộp). `cluster`, `axis`, `status`, `from` nằm ở frontmatter. Link `[[CH.x.beliefs#B.x-NNN]]` đổi thành `[[B.x-NNN]]` ở 48 file. Luật mới `LAW.check.entity-file`; `value-from`, `belief-value`, `method-from` đọc theo file. Nhi, Vũ chưa có `axis` (cảnh báo).
 - [x] **Law và style** `locked 13/11` (tác giả): law trả lời *được viết gì, không được viết gì* (giữ tên `law`, `rules/` là thư mục; mục luật của node đổi tên `laws`); style trả lời *viết thế nào*, gộp register, pattern, technique thành một kind (`grain`: bundle, shape, move; `force`: bat-buoc, mac-dinh, tuy-chon). Hai bộ mặc định: [[STY.default]] (cứng: từ phức, thoại tự nhiên, cảnh hiện tại không tóm tắt, luật chuyển chung; mềm: R0 [[REG.default]] và sáu technique mặc định) và [[LAW.default]] (cứng: tám luật theo ART.0.1–0.6, 0.8, 0.9; mềm: gọi tên cảm xúc, người kể không biết hơn POV, chửi ba mức). R0 chỉ cho tình huống ít ảnh hưởng; rơi về R0 thì `LAW.check.default-style` báo theo mức của node (C, D ghi chú; A, B cảnh báo; S trở lên lỗi). Style mặc định theo tuyến: PAST R6, ROM R2, THR R4, SOL R1, FAM R1. R1–R9 có file `REG.*` (chép dòng bảng §1). `registers.md` §0.1 và `storylines/README.md` bước 7 sửa theo.
 
+- [x] **AX9, họ Nhi, trường Vũ** (13/11, tác giả): AX9 nhận đề xuất `thuyen-lang-kinh.md` §7 (kẻ mạnh kéo người từng làm mình đau xuống thành kẻ yếu để đè nén), đã sửa `root`; họ Nhi và Khải là **Tô** (`CH.nhi`, `SEC-001`); Vũ học Đại học Kinh tế, ĐHQGHN (UEB; `CH.vu`).
+
 ## B. Còn mở: cần tác giả quyết
 
 ### Niềm tin
 
-### Gốc
-- [ ] **AX9**: đề xuất cũ còn treo.
-
 ### Nhân vật, bí mật
-- [ ] **Q-001**: họ của Nhi và Khải.
-- [ ] **Vũ** học trường đại học nào; ở nhờ nhà bác trong khu tập thể (Q-052).
+- [ ] **Vũ** ở nhờ nhà bác trong khu tập thể (Q-052; trường đã chốt).
+- [ ] **Hai lớp che tên Nhi** (13/11 đã chốt: B của [[PROP-001]], A của [[PROP-002]]; Tô Mẫn Nhi, Lý Quang Khải, Trần Thuyên – Aurelius; K10 bỏ câu Thảo). Khải là Adrian, Nhi là Daphne (13/11). Còn: tên tài khoản legacy ch.15; nhà ngoại; vai của mẹ; cách Thuyên chọc "Mĩ Nhân".
 - [ ] **Hội đồng**: tên và cá tính ba người (Claude đặt, chưa duyệt).
 - [ ] **SEC-001**: dòng K10 về Thảo sau khi bỏ Thảo.
 - [ ] **Mẹ Nhi trong lâu đài**: hướng "mẹ bị giữ" là đề xuất.

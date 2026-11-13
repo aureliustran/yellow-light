@@ -400,6 +400,16 @@
    "effective": ""
   },
   {
+   "id": "PROP-002",
+   "path": "de-xuat/ho-me-dam-cuoi-chinh-tri.md",
+   "title": "PROP-002 · Họ mẹ và đám cưới chính trị",
+   "layer": "proposals",
+   "kind": "proposal",
+   "status": "proposed",
+   "weight": {},
+   "effective": ""
+  },
+  {
    "id": "hop-nhat-cay-tuyen",
    "path": "de-xuat/hop-nhat-cay-tuyen.md",
    "title": "Đèn vàng – Cây tuyến làm cây quyết định, hợp nhất với kiến trúc hiện hành",
@@ -516,6 +526,16 @@
    "layer": "proposals",
    "kind": "",
    "status": "",
+   "weight": {},
+   "effective": ""
+  },
+  {
+   "id": "PROP-001",
+   "path": "de-xuat/ten-quoc-te.md",
+   "title": "PROP-001 · Tên quốc tế ở công sở",
+   "layer": "proposals",
+   "kind": "proposal",
+   "status": "proposed",
    "weight": {},
    "effective": ""
   },
@@ -4386,6 +4406,16 @@
   },
   {
    "s": "checklist-b4",
+   "t": "PROP-001",
+   "type": "link"
+  },
+  {
+   "s": "checklist-b4",
+   "t": "PROP-002",
+   "type": "link"
+  },
+  {
+   "s": "checklist-b4",
    "t": "LAW.naming.emotion",
    "type": "link"
   },
@@ -4457,6 +4487,61 @@
   {
    "s": "CORE",
    "t": "TREE",
+   "type": "link"
+  },
+  {
+   "s": "PROP-002",
+   "t": "SEC-001",
+   "type": "touches"
+  },
+  {
+   "s": "PROP-002",
+   "t": "SEC-002",
+   "type": "touches"
+  },
+  {
+   "s": "PROP-002",
+   "t": "CH.nhi",
+   "type": "touches"
+  },
+  {
+   "s": "PROP-002",
+   "t": "q-001-thuyen-biet-than-phan-nhi",
+   "type": "sources"
+  },
+  {
+   "s": "PROP-002",
+   "t": "PROP-001",
+   "type": "link"
+  },
+  {
+   "s": "PROP-002",
+   "t": "SEC-002",
+   "type": "link"
+  },
+  {
+   "s": "PROP-001",
+   "t": "SEC-001",
+   "type": "touches"
+  },
+  {
+   "s": "PROP-001",
+   "t": "CH.thuyen",
+   "type": "touches"
+  },
+  {
+   "s": "PROP-001",
+   "t": "CH.nhi",
+   "type": "touches"
+  },
+  {
+   "s": "PROP-001",
+   "t": "q-001-thuyen-biet-than-phan-nhi",
+   "type": "sources"
+  },
+  {
+   "s": "PROP-001",
+   "t": "PROP-002",
    "type": "link"
   },
   {
@@ -7891,6 +7976,16 @@
   },
   {
    "s": "CH.nhi",
+   "t": "PROP-002",
+   "type": "link"
+  },
+  {
+   "s": "CH.nhi",
+   "t": "PROP-001",
+   "type": "link"
+  },
+  {
+   "s": "CH.nhi",
    "t": "SEC-002",
    "type": "link"
   },
@@ -9140,6 +9235,11 @@
    "type": "link"
   },
   {
+   "s": "CH.thuyen",
+   "t": "PROP-001",
+   "type": "link"
+  },
+  {
    "s": "CH.thuyen.values",
    "t": "V.thuyen-001",
    "type": "exports"
@@ -10252,6 +10352,16 @@
   {
    "s": "SEC-001",
    "t": "SOL.HD",
+   "type": "link"
+  },
+  {
+   "s": "SEC-001",
+   "t": "PROP-001",
+   "type": "link"
+  },
+  {
+   "s": "SEC-001",
+   "t": "PROP-002",
    "type": "link"
   },
   {
@@ -11517,6 +11627,16 @@
   {
    "s": "rm-x11-dem-say",
    "t": "cay-tuyen",
+   "type": "ref"
+  },
+  {
+   "s": "PROP-001",
+   "t": "02-mach-truyen",
+   "type": "ref"
+  },
+  {
+   "s": "PROP-001",
+   "t": "01-rules-viet",
    "type": "ref"
   },
   {
@@ -13072,6 +13192,11 @@
   {
    "s": "CH.vu.beliefs",
    "t": "SCH.belief",
+   "type": "ref"
+  },
+  {
+   "s": "CH.vu",
+   "t": "01-rules-viet",
    "type": "ref"
   },
   {

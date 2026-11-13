@@ -29,7 +29,7 @@ Người bạn thân của Thuyên, "hội đồng một người" của anh. Y�
 | thân thể | béo, cao 1m78, trắng trẻo; phối đồ hợp dáng, một phần nhờ Thuyên. Biệt danh "Vũ Béo" có từ cấp 2 (Vũ cũng từng bị trêu); "vua hợi" giữ | `locked 30/10` |
 | quê | cùng huyện với Thuyên (Hà Tĩnh); cùng trường cấp 2, khác lớp | `locked 30/10` |
 | cấp 3 | nhà chuyển lên thành phố Hà Tĩnh khi Vũ vào cấp 3 (không ở trọ); học THPT Phan Đình Phùng; có mặt ở sân từ thời anh Long | `locked 30/10` |
-| đại học | cùng Thuyên ra Hà Nội; ở nhờ nhà bác trong khu tập thể có sân bóng. Trường, ngành: chưa có | chỗ ở `proposed` (Q-052: ch.01 đang ghi "người Hà Nội gốc") · trường `needs-decision` |
+| đại học | cùng Thuyên ra Hà Nội; ở nhờ nhà bác trong khu tập thể có sân bóng. Trường: Đại học Kinh tế, ĐHQGHN (UEB; trong truyện gọi bằng tên tiếng Việt, `01-rules-viet.md`). Ngành: chưa có | chỗ ở `proposed` (Q-052: ch.01 đang ghi "người Hà Nội gốc") · trường `locked 13/11` |
 | đồ uống | trà sữa (gu của Vũ, không phải của Thuyên) | `locked 31/10` (`nhi.md` §1.9) |
 
 ## record
