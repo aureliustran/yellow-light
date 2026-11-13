@@ -3,7 +3,7 @@ id: FAM.N
 kind: node
 parent: "[[FAM]]"
 status: proposed
-updated: 2026-11-13
+updated: 2026-11-14
 participants: ["[[CH.nhi]]"]
 axes: [AX6]
 weight: {OPEN: C, P1: A, P2: A, BREAK: SS, AFTER: S, POST: pending}
@@ -27,8 +27,14 @@ Chủ tịch, danh sách mai mối, prom date do hai nhà xếp, Khải là anh,
 | ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------- |
 | hôn nhân của bố mẹ | đám cưới **liên minh kinh doanh** của hai gia tộc địa vị ngang nhau: nhà nội họ **Lý** (Astrea), nhà ngoại họ **Tô**. Là gốc của việc Nhi thành quân cờ: bố mẹ là sản phẩm của liên minh hôn nhân và coi nó là bình thường, nên sứ mệnh "lấy được chồng tử tế" và hai lượt mai mối ([[SEC-002]]) lặp lại mô hình ấy | `locked 13/11`                                                                                      |
 | họ của con         | con trai đầu theo họ bố (kế vị Astrea): **Lý Quang Khải**; con gái theo họ mẹ (giữ dòng nhà ngoại): **Tô Mẫn Nhi**. Hợp pháp (BLDS 2015 Điều 26: họ cha hoặc họ mẹ theo thỏa thuận). Hai anh em khác họ là lớp che ngoài công ty của [[SEC-001]]                                                                    | họ `locked 13/11` · thỏa thuận lúc cưới hay sau khi Nhi sinh: `proposed` (PROP-002 câu 5)           |
-| nhà ngoại họ Tô    | gia tộc vốn cũ, quyền lực ở lĩnh vực kín (đất đai, vốn, thế lực ở tỉnh), không công khai trong giới công nghệ, để họ Tô không thành manh mối. Chuỗi nhà hàng đứng tên mẹ (K4) là phần nổi                                                                                                                           | liên minh kinh doanh `locked 13/11` · lĩnh vực, có phải đối tác Astrea: `proposed` (PROP-002 câu 3) |
-| mẹ                 | hôn nhân liên minh là nguyên nhân của "một nghề dang dở"; mẹ là người bị giữ trong lâu đài, có thể đồng lõa với lượt 2 mai mối                                                                                                                                                                                      | `proposed` (PROP-002 câu 4; định nghĩa lâu đài ở [[CH.nhi]])                                        |
+| nhà ngoại họ Tô    | gia tộc vốn cũ, quyền lực ở lĩnh vực kín (đất đai, vốn, thế lực ở tỉnh), không công khai trong giới công nghệ, để họ Tô không thành manh mối. **Đối tác của Astrea**, nên kết luận "con nhà đối tác" của Thuyên đúng một nửa (bên ngoại). Chuỗi nhà hàng đứng tên mẹ (K4) là phần nổi | liên minh kinh doanh, đối tác Astrea `locked 13–14/11` · lĩnh vực cụ thể: `proposed` |
+| mẹ                 | hôn nhân liên minh là nguyên nhân của "một nghề dang dở"; mẹ là người bị giữ trong lâu đài. **Mẹ không muốn Nhi thành mẹ thứ hai**, nhưng phải chấp nhận lượt 2 mai mối: bề ngoài theo gia đình (và phản đối lựa chọn của Nhi), bên trong ủng hộ Nhi. Mẹ muốn Nhi được sống, tự chọn người mình yêu, điều mẹ không làm được; mẹ không vui khi gia đình chọn Phong, người Nhi không thích | `locked 14/11` (tác giả) · chi tiết cài cắm: `proposed`, xem dưới |
+
+**Chi tiết cài cắm cho mẹ** `proposed` (người đọc thấy, Nhi chưa đọc ra):
+- câu nửa chừng ở lượt 2 ("…lần sau thì đừng để nó biết", [[SEC-002]]) là phần bề ngoài: mẹ nói theo; nhịp liền sau cho một dấu bên trong (mẹ lặng đi, hoặc một việc nhỏ trái với câu vừa nói);
+- ở bữa có nhà Phong, mẹ là người duy nhất không cười vào câu ghép đôi; mẹ đổi chỗ, đổi món, đổi chủ đề một cách vô tình;
+- mẹ trao cho Nhi những thứ của "nghề dang dở" (cuộn bản vẽ, máy ảnh phim): thứ duy nhất mẹ tự chọn, đưa cho con như một lối ra;
+- phản đối Thuyên bằng lời đúng khuôn gia đình, nhưng hành động thì mở cửa (không ngăn, không báo, để Nhi đi).
 
 ## members
 
@@ -38,7 +44,6 @@ Chủ tịch, danh sách mai mối, prom date do hai nhà xếp, Khải là anh,
 | mẹ       | họ Tô             | người trao con mắt; nghề dang dở                   | —                                     | họ `locked 13/11`                |
 | anh trai | **Lý Quang Khải** | Tổng giám đốc; người kế vị; hơn Nhi khoảng 11 tuổi | **Adrian**                            | `locked 13/11` · tuổi `proposed` |
 | Nhi      | **Tô Mẫn Nhi**    | gói [[CH.nhi]]                                     | **Daphne**                            | `locked 13/11`                   |
-|          |                   |                                                    |                                       |                                  |
 
 Thành viên nào dùng ở từ hai node trở lên, hoặc có hàm riêng, thì tách thành gói `CH.<id>` (Khải là ứng viên đầu tiên).
 
@@ -53,4 +58,4 @@ Từ ma trận `_archive/tuyen/README.md` §4. Dấu `†`: mức tác giả đ�
 ## gaps
 
 - `arc`, `goals`, `relation`, `state`, `style`, `voice`, `laws`, tình tiết: chờ chuyển.
-- Tên bố, mẹ; nhà ngoại làm gì; vai của mẹ ([[PROP-002]] câu 3–5).
+- Tên bố, mẹ; nhà ngoại làm gì cụ thể; quy ước họ là thỏa thuận lúc cưới hay sau khi Nhi sinh ([[PROP-002]] câu 3, 5).

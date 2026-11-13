@@ -3,7 +3,7 @@ id: ROM.VA
 kind: node
 parent: "[[ROM]]"
 status: proposed
-updated: 2026-11-10
+updated: 2026-11-14
 participants: ["[[CH.vu]]"]
 axes: [AX2]
 weight: {P1: D, P2: D, AFTER: D}
@@ -14,9 +14,19 @@ sources:
 ---
 # ROM.VA · Vũ – An Nhiên
 
-Tuyến phụ hài, tùy chọn; giao `SOL.HD` (`de-xuat/cay-tuyen.md`).
+Tuyến phụ hài; giao `SOL.HD` (`de-xuat/cay-tuyen.md`). **Không còn tùy chọn** `locked 14/11` (tác giả): một trong ba tuyến tình cảm riêng của hội đồng Nhi (cùng [[ROM.CD]], [[ROM.NL]]).
 
-**Khung** (T2, 10/11): chỉ có `weight`; mọi mục khác chờ chuyển.
+**Khung** (T2, 10/11): `weight`; từ 14/11 có `identity`, `mirror`. Mục khác chờ chuyển.
+
+## identity
+
+- **Cặp** `locked 14/11`: Vũ (bạn thân Thuyên, "hội đồng một người" của anh) và An Nhiên (lính của hội đồng Nhi, [[SOL.HD]]).
+- **Trong chiến dịch** `proposed`: hai người lính của hai phe yêu nhau trong khi hai bên tướng bày binh; tin đi cả hai chiều. Vũ nói thẳng, không giữ được bí mật, và muốn Thuyên nhận mình thích Nhi, nên vào cuộc vui vẻ.
+- **Khóa** `proposed`: An Nhiên không bao giờ kể với Vũ về nhà Nhi; Vũ biết thì sẽ nói thẳng với Thuyên ([[SEC-001]]).
+
+## mirror `proposed`
+
+Gu của An Nhiên: người thương bằng hành động, không nói hoa mỹ. Cô suýt cảm nắng Thuyên vì thấy sự dịu dàng anh giấu; ở Vũ, sự dịu dàng ấy không giấu: Vũ là Thuyên khi không đeo mặt nạ.
 
 ## weight
 

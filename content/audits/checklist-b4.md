@@ -68,29 +68,46 @@ Cập nhật 13/11/2026. `[x]` đã giải quyết (cách giải quyết, commit
 - [x] **Tách belief và value thành file riêng** (13/11): mỗi niềm tin một file `world/characters/<id>/beliefs/B.<id>-NNN.md` (36 niềm tin: Thuyên 29, Nhi 6, Vũ 1, trừ năm số đã gộp hoặc chuyển), mỗi value một file `values/V.<id>-NNN.md` (12). `CH.<id>.beliefs.md` và `CH.<id>.values.md` giữ làm mục lục (cụm, `members`, system/measure/blind/rank/gaps, các số đã gộp). `cluster`, `axis`, `status`, `from` nằm ở frontmatter. Link `[[CH.x.beliefs#B.x-NNN]]` đổi thành `[[B.x-NNN]]` ở 48 file. Luật mới `LAW.check.entity-file`; `value-from`, `belief-value`, `method-from` đọc theo file. Nhi, Vũ chưa có `axis` (cảnh báo).
 - [x] **Law và style** `locked 13/11` (tác giả): law trả lời *được viết gì, không được viết gì* (giữ tên `law`, `rules/` là thư mục; mục luật của node đổi tên `laws`); style trả lời *viết thế nào*, gộp register, pattern, technique thành một kind (`grain`: bundle, shape, move; `force`: bat-buoc, mac-dinh, tuy-chon). Hai bộ mặc định: [[STY.default]] (cứng: từ phức, thoại tự nhiên, cảnh hiện tại không tóm tắt, luật chuyển chung; mềm: R0 [[REG.default]] và sáu technique mặc định) và [[LAW.default]] (cứng: tám luật theo ART.0.1–0.6, 0.8, 0.9; mềm: gọi tên cảm xúc, người kể không biết hơn POV, chửi ba mức). R0 chỉ cho tình huống ít ảnh hưởng; rơi về R0 thì `LAW.check.default-style` báo theo mức của node (C, D ghi chú; A, B cảnh báo; S trở lên lỗi). Style mặc định theo tuyến: PAST R6, ROM R2, THR R4, SOL R1, FAM R1. R1–R9 có file `REG.*` (chép dòng bảng §1). `registers.md` §0.1 và `storylines/README.md` bước 7 sửa theo.
 
-- [x] **AX9, họ Nhi, trường Vũ** (13/11, tác giả): AX9 nhận đề xuất `thuyen-lang-kinh.md` §7 (kẻ mạnh kéo người từng làm mình đau xuống thành kẻ yếu để đè nén), đã sửa `root`; họ Nhi và Khải là **Tô** (`CH.nhi`, `SEC-001`); Vũ học Đại học Kinh tế, ĐHQGHN (UEB; `CH.vu`).
+- [x] **AX9, họ Nhi, trường Vũ** (13/11, tác giả): AX9 nhận đề xuất `thuyen-lang-kinh.md` §7 (kẻ mạnh kéo người từng làm mình đau xuống thành kẻ yếu để đè nén), đã sửa `root`; họ Nhi và Khải là **Tô** (`CH.nhi`, `SEC-001`; cùng ngày sửa lại: Nhi họ Tô theo mẹ, Khải họ Lý theo bố, xem dòng dưới); Vũ học Đại học Kinh tế, ĐHQGHN (UEB; `CH.vu`).
+- [x] **K10 bỏ câu Thảo** (13/11, tác giả): `q-001` §4 K10 và L3, gaps của `SEC-001`.
+- [x] **Hai lớp che tên Nhi** (13/11, tác giả): ở công ty, tên quốc tế ([[PROP-001]] phương án B: Aurelius, Adrian, Daphne); ngoài công ty, Nhi họ mẹ do bố mẹ cưới theo liên minh kinh doanh ([[PROP-002]] phương án A; Tô Mẫn Nhi, Lý Quang Khải; định nghĩa nhà Nhi ở [[FAM.N]]); Trần Thuyên; IG ribbonhi, aurelthyn; kênh nhắn tin [[SET.nhan-tin]].
+- [x] **Zalo** (13/11, tác giả): mở rộng thành học tập, người nhà, bạn cùng quê, nhóm ngoài giờ ở lab; khớp ch.04 và bible cũ ([[SET.nhan-tin]]).
+- [x] **Hội đồng: motif, vai, cách đối đầu** (14/11, tác giả): nhà mẹ đẻ tự chọn, phòng tác chiến; Minh Châu tham mưu, Bảo Ngọc tình báo và đối đầu trực tiếp, An Nhiên lính; đánh gián tiếp bằng khoảng cách gia thế ([[SOL.HD]]).
+- [x] **Mẹ Nhi, nhà ngoại** (14/11, tác giả): mẹ không muốn Nhi thành mẹ thứ hai nhưng phải chấp nhận lượt 2; bề ngoài theo gia đình, bên trong ủng hộ Nhi; không vui khi gia đình chọn Phong. Nhà ngoại họ Tô là đối tác Astrea ([[FAM.N]], [[SEC-002]]). Chi tiết cài cắm cho mẹ `proposed`.
+- [x] **Tuyến tình cảm riêng của hội đồng** (14/11, tác giả): Minh Châu – Đức ([[ROM.CD]]), Bảo Ngọc – anh Long ([[ROM.NL]]), An Nhiên – Vũ ([[ROM.VA]]); chi tiết, tình tiết `proposed`.
+- [x] **Vũ ở ch.01** (13/11, tác giả): sửa theo ch.04 (ở nhờ nhà bác, bạn từ cấp hai), cả vercel và rookies.vn; Q-052 phần 1.
 
 ## B. Còn mở: cần tác giả quyết
 
 ### Niềm tin
+- [ ] **B.thuyen-036** "Nhi không có lý do gì để thích mình" (`proposed` 14/11): câu khẳng định của tác giả; definition, độc thoại, other-face do Claude soạn. Duyệt là xong.
+- [ ] **B.thuyen-004 độc thoại lớp 4** dựa vào phương trình đã bỏ (`needs-decision`).
 
 ### Nhân vật, bí mật
-- [ ] **Hai lớp che tên Nhi** (13/11 đã chốt: B của [[PROP-001]], A của [[PROP-002]]; Tô Mẫn Nhi, Lý Quang Khải, Trần Thuyên – Aurelius; K10 bỏ câu Thảo). Khải là Adrian, Nhi là Daphne; IG ribbonhi, aurelthyn; kênh nhắn tin ở [[SET.nhan-tin]] (13/11). Còn: nhà ngoại; vai của mẹ; cách Thuyên chọc "Mĩ Nhân".
-- [ ] **Hội đồng**: motif, vai, cách đối đầu chốt 14/11 (SOL.HD); cá tính dựng lại 14/11 và tên vẫn `proposed`; còn: người yêu tham gia chiến dịch (ứng viên Vũ, ROM.VA); B.thuyen-036 "Nhi không có lý do gì để thích mình" `proposed`.
-- [ ] **SEC-001**: dòng K10 về Thảo sau khi bỏ Thảo.
-- [ ] **Mẹ Nhi trong lâu đài**: hướng "mẹ bị giữ" là đề xuất.
+
+Duyệt là xong:
+- [ ] **Hội đồng: tên và cá tính ba người** (`proposed`; cá tính dựng lại 14/11, [[SOL.HD]] `members`); nhịp lẻ của An Nhiên, thứ tự đổi ý.
+- [ ] **Nhà ngoại họ Tô**, lĩnh vực: gia tộc vốn cũ, quyền lực ở lĩnh vực kín, chuỗi nhà hàng đứng tên mẹ là phần nổi ([[FAM.N]], PROP-002 câu 3); chi tiết cài cắm cho mẹ ([[FAM.N]]).
+- [ ] **Cách Thuyên chọc "Mĩ Nhân"**: nhận ý tưởng; câu chọc cụ thể để lúc viết.
+
+Cần chọn đáp án:
+- [ ] **Quy ước họ của con**: thỏa thuận lúc cưới hay quyết định sau khi Nhi sinh? (PROP-002 câu 5)
+
+SEC-001 (Q-001 §7, gaps của [[SEC-001]]):
+- [ ] **Câu 1:** duyệt bản dàn xếp (ba phép thử, bốn lớp, sổ kênh K1–K17).
+- [ ] **Câu 2:** duyệt lớp L4: Khải chủ động giữ rồi chọn đêm lật (Claude khuyến nghị có).
+- [ ] **Câu 3:** gộp đêm 15/7 với tiệc Nhi đạt aim ở nhà Nhi (khuyến nghị có).
+- [ ] **Câu 5:** chuỗi nhà hàng đứng tên mẹ Nhi, K4 (khuyến nghị có).
+- [ ] **Câu 6:** câu cửa miệng ở nhịp P4: "Câu đúng thì để dành. Chỗ nào cần mới nói." (khuyến nghị có).
+- [ ] **Câu 7:** nguyên tắc "Thuyên sai do dàn xếp khách quan, không do lơ đãng" cho mọi lần anh đọc sai trong truyện (thành Q-021).
 
 ### Nhà Thuyên (FAM.T)
 - [ ] Em có bị đánh không; Lâm là bạn cùng lớp hay con nhà quen; "con nhà biết thương người" là Vũ hay đứa riêng; vết nứt của mẹ; Vũ có thăm bố mẹ không.
 
-- [x] **Zalo** (13/11, tác giả): mở rộng thành học tập, người nhà, bạn cùng quê, nhóm ngoài giờ ở lab; khớp ch.04 và bible cũ ([[SET.nhan-tin]]).
-
 ### Sửa trang đã đăng (canon cứng)
-- [ ] **ch.1, bible**: Vũ (Q-051, Q-052). ch.01 đã sửa 13/11 theo ch.04 (ở nhờ nhà bác, bạn từ cấp hai); bản rookies.vn đã đồng bộ (13/11); còn bible và Q-052 phần 2–3.
+- [ ] **Bible**: Vũ (Q-051; Q-052 phần 2–3). Phần ch.01 đã xong (mục A).
 - [ ] **ch.6**: "một tháng ôn không lười" → ôn theo đường ngắn nhất.
 - [ ] **ch.3**: cảnh mẹ khen Nam; câu gối nói ở ch.2–3.
-
-- [ ] **B.thuyen-004 độc thoại lớp 4** dựa vào phương trình đã bỏ (`needs-decision`).
 
 ## C. Còn mở: Claude làm khi tác giả bảo
 

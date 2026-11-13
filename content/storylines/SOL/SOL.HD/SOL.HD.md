@@ -38,7 +38,7 @@ Node này giữ cả định nghĩa của hội đồng (trước là nhóm `GRP
   - **Nhịp lẻ của An Nhiên** `proposed`: một lần tách khỏi Ngọc, cô tình cờ nói chuyện bình thường với Thuyên, được anh giúp giải quyết một việc (gợi ý: máy ảnh phim kẹt, sở thích chung với Nhi; anh có mắt ảnh), thấy anh là người thế nào, suýt cảm nắng (chỉ dừng ở suýt, không thành tình địch), về họp lý nhí đòi ủng hộ Nhi. Anh giúp gọn, thật, không giảng; cô thấy con người anh qua cách làm.
   - **Hai mặt trận:** Nhi cũng chối với hội đồng rằng không thích Thuyên (nấc 4 "thích mà chối" của quan hệ Thuyên – Nhi), nhưng hành vi không giấu được. Hội đồng đánh hai người chối theo hai kiểu ngược nhau: anh chối kín bằng lập luận, cô chối lộ bằng hành vi.
   - **Thứ tự đổi ý** (giữ R4: cả hội cùng chuyển, không có phiếu lệch, nhưng không cùng lúc): An Nhiên thấy trước mà không dám nói to; Bảo Ngọc mềm thứ hai và giấu; Minh Châu cuối cùng, sau khi thua trực diện, sửa biên bản công khai `proposed`.
-  - **Người yêu tham gia chiến dịch** (ý tác giả 14/11, chưa chọn): ứng viên là Vũ, qua tuyến phụ tùy chọn Vũ – An Nhiên (ROM.VA); không phải thành viên, nên không chạm R1. Nếu dùng: An Nhiên không bao giờ kể với Vũ về nhà Nhi (R5, [[SEC-001]]).
+  - **Tuyến tình cảm riêng** (tác giả 14/11: nhân vật phụ cần gu, tình tiết romance riêng, không chỉ làm nền): **Minh Châu – Đức**, phó chủ nhiệm CLB của Thuyên ([[ROM.CD]], `locked 14/11`); **Bảo Ngọc – anh Long**, người ở sân bóng rổ của Thuyên ([[ROM.NL]], `locked 14/11`); **An Nhiên – Vũ** ([[ROM.VA]], `locked 14/11`). Mỗi người yêu là một nguồn tin từ phía Thuyên (CLB, sân bóng, bạn thân), nên tuyến riêng chạy cùng chiến dịch. Không ai trong ba người được biết nhà Nhi (R5, [[SEC-001]]).
 
 ## members
 

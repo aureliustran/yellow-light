@@ -35,7 +35,7 @@ Style mặc định của tuyến: **[[REG.lang-man]]** (R2 Lãng mạn), rút t
 ## children
 
 - [[ROM.TN]] Thuyên – Nhi
-- [[ROM.TD]] Thuyên – Diệp Anh · [[ROM.PN]] Phong → Nhi · [[ROM.LT]] Linh – Tùng · [[ROM.VA]] Vũ – An Nhiên
+- [[ROM.TD]] Thuyên – Diệp Anh · [[ROM.PN]] Phong → Nhi · [[ROM.LT]] Linh – Tùng · [[ROM.VA]] Vũ – An Nhiên · [[ROM.CD]] Minh Châu – Đức · [[ROM.NL]] Bảo Ngọc – anh Long
 
 ## gaps
 

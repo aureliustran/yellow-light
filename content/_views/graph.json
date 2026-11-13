@@ -3067,6 +3067,20 @@
    "effective": ""
   },
   {
+   "id": "ROM.CD",
+   "path": "storylines/ROM/ROM.CD/ROM.CD.md",
+   "title": "ROM.CD · Minh Châu – Đức",
+   "layer": "storylines",
+   "kind": "node",
+   "status": "proposed",
+   "weight": {
+    "P1": "D",
+    "P2": "D",
+    "AFTER": "D"
+   },
+   "effective": ""
+  },
+  {
    "id": "ROM.LT",
    "path": "storylines/ROM/ROM.LT/ROM.LT.md",
    "title": "ROM.LT · Linh – Tùng",
@@ -3094,6 +3108,20 @@
     "P2": "SSS",
     "BREAK": "SS+",
     "AFTER": "S"
+   },
+   "effective": ""
+  },
+  {
+   "id": "ROM.NL",
+   "path": "storylines/ROM/ROM.NL/ROM.NL.md",
+   "title": "ROM.NL · Bảo Ngọc – anh Long",
+   "layer": "storylines",
+   "kind": "node",
+   "status": "proposed",
+   "weight": {
+    "P1": "D",
+    "P2": "D",
+    "AFTER": "D"
    },
    "effective": ""
   },
@@ -4436,7 +4464,42 @@
   },
   {
    "s": "checklist-b4",
+   "t": "FAM.N",
+   "type": "link"
+  },
+  {
+   "s": "checklist-b4",
    "t": "SET.nhan-tin",
+   "type": "link"
+  },
+  {
+   "s": "checklist-b4",
+   "t": "SOL.HD",
+   "type": "link"
+  },
+  {
+   "s": "checklist-b4",
+   "t": "SEC-002",
+   "type": "link"
+  },
+  {
+   "s": "checklist-b4",
+   "t": "ROM.CD",
+   "type": "link"
+  },
+  {
+   "s": "checklist-b4",
+   "t": "ROM.NL",
+   "type": "link"
+  },
+  {
+   "s": "checklist-b4",
+   "t": "ROM.VA",
+   "type": "link"
+  },
+  {
+   "s": "checklist-b4",
+   "t": "SEC-001",
    "type": "link"
   },
   {
@@ -7130,6 +7193,31 @@
    "type": "link"
   },
   {
+   "s": "ROM.CD",
+   "t": "ROM",
+   "type": "parent"
+  },
+  {
+   "s": "ROM.CD",
+   "t": "SOL.HD",
+   "type": "link"
+  },
+  {
+   "s": "ROM.CD",
+   "t": "AX9",
+   "type": "link"
+  },
+  {
+   "s": "ROM.CD",
+   "t": "ROM.VA",
+   "type": "link"
+  },
+  {
+   "s": "ROM.CD",
+   "t": "SEC-001",
+   "type": "link"
+  },
+  {
    "s": "ROM.LT",
    "t": "ROM",
    "type": "parent"
@@ -7186,6 +7274,56 @@
   },
   {
    "s": "ROM",
+   "t": "ROM.VA",
+   "type": "link"
+  },
+  {
+   "s": "ROM",
+   "t": "ROM.CD",
+   "type": "link"
+  },
+  {
+   "s": "ROM",
+   "t": "ROM.NL",
+   "type": "link"
+  },
+  {
+   "s": "ROM.NL",
+   "t": "ROM",
+   "type": "parent"
+  },
+  {
+   "s": "ROM.NL",
+   "t": "SOL.SAN",
+   "type": "sources"
+  },
+  {
+   "s": "ROM.NL",
+   "t": "PAST.T",
+   "type": "sources"
+  },
+  {
+   "s": "ROM.NL",
+   "t": "SOL.HD",
+   "type": "link"
+  },
+  {
+   "s": "ROM.NL",
+   "t": "SOL.SAN",
+   "type": "link"
+  },
+  {
+   "s": "ROM.NL",
+   "t": "PAST.T",
+   "type": "link"
+  },
+  {
+   "s": "ROM.NL",
+   "t": "AX5",
+   "type": "link"
+  },
+  {
+   "s": "ROM.NL",
    "t": "ROM.VA",
    "type": "link"
   },
@@ -7415,6 +7553,26 @@
    "type": "sources"
   },
   {
+   "s": "ROM.VA",
+   "t": "ROM.CD",
+   "type": "link"
+  },
+  {
+   "s": "ROM.VA",
+   "t": "ROM.NL",
+   "type": "link"
+  },
+  {
+   "s": "ROM.VA",
+   "t": "SOL.HD",
+   "type": "link"
+  },
+  {
+   "s": "ROM.VA",
+   "t": "SEC-001",
+   "type": "link"
+  },
+  {
    "s": "SELF",
    "t": "TREE",
    "type": "parent"
@@ -7527,6 +7685,21 @@
   {
    "s": "SOL.HD",
    "t": "B.thuyen-036",
+   "type": "link"
+  },
+  {
+   "s": "SOL.HD",
+   "t": "ROM.CD",
+   "type": "link"
+  },
+  {
+   "s": "SOL.HD",
+   "t": "ROM.NL",
+   "type": "link"
+  },
+  {
+   "s": "SOL.HD",
+   "t": "ROM.VA",
    "type": "link"
   },
   {
@@ -10538,6 +10711,11 @@
    "s": "SEC-002",
    "t": "q-001-thuyen-biet-than-phan-nhi",
    "type": "sources"
+  },
+  {
+   "s": "SEC-002",
+   "t": "FAM.N",
+   "type": "link"
   },
   {
    "s": "SEC-002",
