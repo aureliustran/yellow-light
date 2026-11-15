@@ -2,7 +2,7 @@
 id: FN.nhi.thich
 kind: function
 status: proposed
-updated: 2026-11-13
+updated: 2026-11-15
 parent: "[[CH.nhi.mechanics]]"
 aliases: [fn.nhi.thich, ba gu, chín nấc, gu tự khai]
 sources:
@@ -25,7 +25,7 @@ body      GU MẮT  cao, vai rộng, mặc đẹp không cố, chút "bad"; size
 out       câu tự chối theo nấc; hành vi chủ động kiểu Marin từ nấc 6
 effects   với Thuyên: anh đạt gu mắt, đạt gu lòng ở dạng ngầm, đạt gu ẩn; trượt cái thước gia thế, đạt nhu cầu thật
 uses      [[B.nhi-004]], [[B.nhi-005]], [[FN.nhi.cam]]
-render    khuôn tình tiết A–H của `03-kho` §2 sẽ thành `PAT.*` (B4c)
+render    [[PAT.caught-caring]], [[PAT.permission-flip]]; chất liệu theo gu: [[ROM.TN]] `seed` (chẻ `03-kho` §2, 15/11)
 ```
 
 ## notes

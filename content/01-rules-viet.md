@@ -4,7 +4,11 @@ Oct 5, 2026 · @aureliustran.
 
 Kỹ thuật viết cho toàn truyện. Mạch truyện và nhân vật nằm ở file 02-mach-truyen.md.
 
+> **Đã tách hết 14/11** sang law, style và gói nhân vật của khung; mỗi mục dưới đây có một dòng trỏ tới entity đích. File giữ làm nguồn gốc và mẫu.
+
 ## Nguyên tắc chung
+
+> **Đã chuyển 14/11** → [[LAW.disclosure.purpose]], [[LAW.naming.emotion]], [[TEC.show.default]], [[TEC.setting.concrete]], [[TEC.interiority.purposeful-drift]], [[TEC.prose.human]], [[TEC.lexicon.compound]]. Sửa ở entity đích, không sửa ở đây.
 
 Cho thấy là mặc định: người đọc tự cảm nhận qua chi tiết. Nhưng giấu hay nói đều phải có mục đích (xem dòng đầu dưới đây).
 
@@ -25,6 +29,8 @@ Cho thấy là mặc định: người đọc tự cảm nhận qua chi tiết. 
 
 ### Lời thoại
 
+> **Đã chuyển 14/11** → [[TEC.dialogue.natural]]. Sửa ở entity đích, không sửa ở đây.
+
 - Tự nhiên, có thể lan man, ngắt quãng.
 - Âm đệm: ừm, à, ơ, haha, ơ hay…
 - Thoại nói viết đầy đủ, không viết tắt ("mày", "tao", "không"). Riêng chửi tục được viết tắt: đm, vcl, cc…
@@ -32,24 +38,13 @@ Cho thấy là mặc định: người đọc tự cảm nhận qua chi tiết. 
 
 ### Xưng hô
 
-| Quan hệ | Xưng hô |
-| --- | --- |
-| Con trai chưa thân | tôi – ông |
-| Con trai thân | tao – mày (thoại), t – m (tin nhắn) |
-| Đàn em | anh – em |
-| Người lớn | cháu – bác, lễ phép |
-| Diệp Anh (năm tư, hơn Thuyên một khóa) | Từ chương 12 (sau khi biết anh năm ba): Diệp Anh xưng **chị**, gọi Thuyên là **em**; lúc trêu hoặc lúc yêu gọi **bé**. Thuyên xưng **em**, gọi cô là **chị**; lúc nũng (sau khi yêu, chương 21 trở đi) gọi **chị bé**. Tin nhắn: Diệp Anh viết "Chị", "em" có chữ hoa đầu câu; Thuyên viết "e", "c" hoặc "em", "chị" thường. |
-| Đồng nghiệp ở lab | Thuyên là **người nhỏ tuổi nhất phòng** (sinh viên năm ba, trường hợp đặc biệt: hiếm khi sinh viên được ký hợp đồng chính thức). Gọi mọi người là anh/chị (anh Tuấn, anh Bảo, anh Kiên, chị Quỳnh, chị Hạnh, chị Phương, chị Ngân, chị Trâm, chị My, chị Ly — Ly là thực tập sinh năm cuối, hơn anh một tuổi), xưng em. Mọi người gọi anh là em, đôi khi "em út", "thằng bé". |
-| Thảo (bằng tuổi Thuyên, năm ba Kinh tế Quốc dân) | Thuyên: **tớ – cậu**. Thảo: **mình – cậu** (giữ khoảng cách, ít nói). Không dùng anh – em. |
-| Nhi (năm hai, nhỏ hơn) | anh – em |
+> **Đã chuyển 14/11** → [[LAW.address.relation]] (luật), [[CH.thuyen.voice]] `address` (bảng). Sửa ở entity đích, không sửa ở đây.
 
-**Người kể gọi nhân vật (POV Thuyên, chốt 15/10).** Người kể gọi theo cách Thuyên gọi trong đầu, và đổi khi Thuyên đổi:
-
-- **Tuấn:** "anh Tuấn" từ ch.14 đến hết buổi review tầng 18 ở ch.32. Từ câu *"Lão đứng được là nhờ ai."* (ch.32) trở đi, lời kể gọi **"lão"** (đầu câu "Lão"). Giữ "anh Tuấn" trong thoại của Thuyên và người khác, tên hiển thị trong tin nhắn, tên người gọi đến trên màn hình điện thoại, email. Câu ở ch.35 "Một người trong phòng sếp gọi *anh*. Một người ngồi ở bàn nhựa gọi *lão*." là nhận xét của chính Thuyên về hai giọng, giữ nguyên.
-- **Khải:** **"anh Khải"** (đầu câu "Anh Khải"); lần đầu ở ch.16 là "Người tên Khải". "Anh ta" làm đại từ thay thế để tránh lặp. Chữ ký email giữ "Khải".
-- Interlude POV Nhi: Nhi gọi Khải là "anh trai" / "anh". Interlude POV Khải (*Quân trắng*, *Quân đen*): theo luật riêng khi viết.
+**Đã chuyển hết 14/11** vào [[CH.thuyen.voice]] `address` (bảng theo quan hệ, người kể gọi Tuấn, Khải).
 
 ### Giọng địa phương
+
+> **Đã chuyển 14/11** → [[LAW.dialect.ha-tinh]]. Sửa ở entity đích, không sửa ở đây.
 
 - Bố mẹ Thuyên nói giọng Hà Tĩnh đặc, rồi "phụ đề". Chủ đạo là phụ đề trong truyện: một nhân vật không hiểu, Thuyên dịch (Vũ thăm bố mẹ Thuyên, Nhi ăn Tết). Cảnh trị liệu gia đình: nhà trị liệu không theo kịp, Thuyên phải dịch lời bố, nói ra bằng giọng mình những câu như "bố sợ". Cảnh chỉ có Thuyên với bố mẹ: chú thích cuối trang hoặc cuối chương, chỉ cho câu then chốt. Nhờ người Hà Tĩnh đọc lại các đoạn thoại.
 - Thuyên ở Hà Nội nói giọng chuẩn. Về nhà hoặc lúc mất kiểm soát thì lỡ bật lại giọng quê, chi tiết đắt cho cảnh Tết và cảnh trị liệu gia đình.
@@ -57,12 +52,16 @@ Cho thấy là mặc định: người đọc tự cảm nhận qua chi tiết. 
 
 ### Địa danh và tổ chức
 
+> **Đã chuyển 14/11** → [[LAW.places.real-fiction]]. Sửa ở entity đích, không sửa ở đây.
+
 - **Tên thật** cho trường học, phố phường, quê quán, nơi được miêu tả trung tính hoặc tích cực: Đại học Công nghệ (ĐHQGHN), RMIT Hà Nội, Học viện Ngoại giao, Hà Tĩnh, Cầu Giấy – Xuân Thủy… Trong truyện gọi trường bằng tên tiếng Việt, không viết tắt tiếng Anh (UET, ULIS, UEB, DAV). Trường không phải của nhân vật thì gắn kèm quan hệ để người đọc không nhầm, ví dụ "khuôn viên Đại học Ngoại ngữ, trường hàng xóm".
 - **Tên hư cấu** cho tổ chức làm điều xấu hoặc gây tranh cãi: tập đoàn nhà Nhi, lab R&D, các công ty, startup, summit. Trường phổ thông của Nhi (từ tiểu học đến lớp 12) là hệ thống trường quốc tế song ngữ của chính tập đoàn nhà cô, không gọi tên: "trường của tập đoàn", "trường nhà cô".
 - Nhân vật trong trường thật vẫn là hư cấu. Không dùng tên người thật.
 - Chi tiết về địa điểm thật phải đúng. Kiểm tra lại hoặc hỏi người đang học, sống ở đó.
 
 ## Giọng của Thuyên theo đối tượng
+
+> **Đã chuyển 14/11** → [[CH.thuyen.voice]] `dialogue`. Sửa ở entity đích, không sửa ở đây.
 
 ### Nền chung: tinh ý thì không lạnh
 
@@ -102,6 +101,8 @@ Thuyên đọc từng người và đổi giọng theo họ. Ba lớp giọng t�
 
 ## Lười có chọn lọc, tối ưu trước khi làm (chốt 19/10)
 
+> **Đã chuyển 14/11** → [[FN.thuyen.luoi-co-chon-loc]]. Sửa ở entity đích, không sửa ở đây.
+
 Thuyên tính chi phí – lợi ích trước khi tay động. Gốc của nét này là nghịch có tính toán hồi nhỏ, và nó đi cùng chống đối ngầm (đối phó hiệu quả, học theo barem). Chi tiết ở `claude/sua-doi/M-he-gia-tri.md`, mục 3b.
 
 ### Ba dạng
@@ -123,6 +124,8 @@ Thuyên tính chi phí – lợi ích trước khi tay động. Gốc của nét
 - **Ở đáy:** không còn thành quả nào xứng đáng, nên phép tính về không, và dạng 3 quay lại thành tê liệt.
 
 ## Tự thoại hiện sinh của Thuyên (chốt 18/10)
+
+> **Đã chuyển 14/11** → [[CH.thuyen.voice]] `narration` 1, `existential`; `rules/hien-sinh.md`. Hình thức, thời điểm, ví dụ dưới đây giữ làm mẫu. Sửa ở entity đích, không sửa ở đây.
 
 Tính hiện sinh là **đặc trưng của tự thoại qua lời kể của người kể**. Người kể đi theo Thuyên, kể bằng giọng nghĩ của anh (gián tiếp tự do), và chính lời kể ấy mang chất hiện sinh: chạm vào câu hỏi về giá trị, ý nghĩa, sự tồn tại của chính anh. Ý nghĩ in nghiêng chỉ là chỗ đậm nhất của cùng một giọng, không phải nơi duy nhất.
 
@@ -207,6 +210,8 @@ Gốc của giọng này là hệ giá trị của Thuyên (xem `claude/sua-doi/
 | Một đoạn dài tự phân tích vì sao mình chạy | Anh mở file mới, gõ tiêu đề cho việc của tuần sau, dù tuần này chưa hết |
 
 ## Lời kể biểu cảm có chủ đích (chốt 18/10)
+
+> **Đã chuyển 14/11** → [[CH.thuyen.voice]] `narration` 2, 3 (gồm *Văn phong trần tục*). Sáu thao tác, ví dụ dưới đây giữ làm mẫu. Sửa ở entity đích, không sửa ở đây.
 
 Người kể đi theo giọng nghĩ của Thuyên được phép **ngập ngừng như người nói**: dò, tự sửa, bỏ lửng, rồi nhận ra. Nhưng **mỗi lần ngập ngừng phải dẫn cảm xúc người đọc đi đâu đó**. Người kể dẫn người đọc bằng phương thức biểu cảm (nhịp câu, câu hỏi, chỗ ngắt, chỗ nhận ra), không bằng lời bình. Đây vẫn là giọng của Thuyên (gián tiếp tự do), không phải người kể đứng ngoài thương hại: những câu kiểu "tội nghiệp cậu bé" là cấm.
 
@@ -294,7 +299,9 @@ Dò → tự sửa → dò → bỏ lửng → lật sai. Người đọc thấy
 
 ## Cảm xúc chuyển dạng, không gọi tên (chốt 18/10)
 
-> **Sửa 28/10:** luật gọi tên cảm xúc ở POV Thuyên đã đổi (chốt 26/10). Xem `rules/goi-ten-cam-xuc.md`. Mục này còn hiệu lực cho các ngoại lệ ở §4 của file ấy (R8, R9, lớp quá khứ QK.T).
+> **Đã chuyển 14/11** → [[CH.thuyen.voice]] `narration` 4 (chuỗi, bảng theo tuổi, ranh); [[TEC.narration.color]] (màu lời kể); *Dịu dàng không thừa nhận* → [[ROM.TN]] `voice`. Sửa ở entity đích, không sửa ở đây.
+
+> **Sửa 28/10:** luật gọi tên cảm xúc ở POV Thuyên đã đổi (chốt 26/10). Xem `rules/naming/goi-ten-cam-xuc.md`. Mục này còn hiệu lực cho các ngoại lệ ở §4 của file ấy (R8, R9, lớp quá khứ QK.T).
 
 **Luật:** cảm xúc của Thuyên không bao giờ biến mất khỏi trang, và không bao giờ được người kể gọi tên. Nó **chuyển dạng** theo tuổi: càng lớn càng nhiều lớp, và khoảng cách giữa cái anh cảm thấy với cái anh làm ra càng xa. Đây không phải cơ chế bớt cảm xúc, mà là cảm xúc phức tạp dần theo quá trình trưởng thành của một con người. Áp dụng xuyên suốt truyện, mọi chương và đoạn POV Thuyên, từ mầm non đến Phần 2. POV khác Thuyên dùng kỹ thuật này và được gọi tên thêm (xem *Ranh*).
 
@@ -348,7 +355,7 @@ Lời kể được **nhuộm** bởi trạng thái của anh. Người đọc c
 
 ### Ranh với các luật khác
 
-- *(Thay bởi `rules/goi-ten-cam-xuc.md`, chốt 26/10, trừ các ngoại lệ ở §4 của file ấy.)* **Cấm gọi tên trong lời kể POV Thuyên:** tủi, buồn, vui, ghen, nhục, sợ, cô đơn, hạnh phúc, tự hào… Không thay bằng tính từ màu ("buồn bã", "u ám", "nặng nề"). Ngoại lệ duy nhất: **tiêu đề** interlude của Thuyên là tên một cảm xúc (Chương 0: *Cô tịch*); lời kể bên trong vẫn không gọi tên.
+- *(Thay bởi `rules/naming/goi-ten-cam-xuc.md`, chốt 26/10, trừ các ngoại lệ ở §4 của file ấy.)* **Cấm gọi tên trong lời kể POV Thuyên:** tủi, buồn, vui, ghen, nhục, sợ, cô đơn, hạnh phúc, tự hào… Không thay bằng tính từ màu ("buồn bã", "u ám", "nặng nề"). Ngoại lệ duy nhất: **tiêu đề** interlude của Thuyên là tên một cảm xúc (Chương 0: *Cô tịch*); lời kể bên trong vẫn không gọi tên.
 - **Phủ định của chính anh được giữ:** câu như "Không buồn." là hành vi gạt đi của anh trong giọng gián tiếp tự do, không phải người kể gọi tên.
 - **Thoại được nói tên:** người khác nói về anh; anh nói ở phần hồi phục ("bố sợ").
 - **Với lời kể biểu cảm có chủ đích:** dò và lật dẫn tới chỗ anh đoán nguyên nhân, không dẫn tới tên cảm xúc.
@@ -373,6 +380,8 @@ Kho hành động cụ thể nằm ở `content/brief-tinh-cam-thuyen-nhi.md`, m
 - **Biến chất (giai đoạn 2):** khi anh bắt đầu tính toán, cử chỉ thành có chủ đích, câu đùa thưa dần. Nhi cảm được trước tiên.
 
 ## Nhịp kể
+
+> **Đã chuyển 14/11** → [[TEC.pace.present]], [[TEC.pace.flashback]]. Sửa ở entity đích, không sửa ở đây.
 
 Hồi tưởng và nghĩ về tương lai được phép đi nhanh. Mạch kể hiện tại thì không bao giờ được rush.
 
@@ -405,6 +414,8 @@ Một sự kiện ở hiện tại mà chỉ được kể qua một câu tóm t
 - Khi phải cắt, cắt hồi tưởng trước, cắt hiện tại sau cùng.
 
 ## Tiết lộ thông tin và kể quá khứ
+
+> **Đã chuyển 14/11** → [[TEC.structure.chapter-types]]. Sửa ở entity đích, không sửa ở đây.
 
 **Quy ước tên và mốc:** chương mạch chính đánh số, tên đồ vật hoặc âm thanh. Interlude không đánh số, tên là một màu (POV Nhi), mở bằng một dòng trích ghi chú trong điện thoại cô; interlude POV Diệp Anh mang tên một món trang phục cô mặc trong interlude (Măng tô, Váy cổ thuyền, Áo cử nhân, Áo dài); interlude POV anh trai mang tên một sắc độ trắng – đen (*Màu xám*, *Đen*). Màu sắc có sắc độ (hồng, xanh, vàng…) là của Nhi; trắng, xám, đen là của Khải; tên Nhi không dùng trắng, xám, đen. Không gắn tên nhân vật lên đầu chương. Mỗi chương và interlude có một dòng ngày ở đầu.
 
@@ -443,6 +454,8 @@ Quá khứ của Thuyên được kể trọn một lần ở chương 2–7. C�
 
 ## Viết chuyên môn cho người đọc phổ thông
 
+> **Đã chuyển 14/11** → [[TEC.expertise.layman]]. Sửa ở entity đích, không sửa ở đây.
+
 Người đọc không cần hiểu chuyên môn, họ chỉ cần hiểu ai được, ai mất, ai bị phản bội.
 
 - **Quy về câu hỏi cảm xúc:** mỗi cảnh chuyên môn phải trả lời được: quan hệ giữa ai với ai vừa thay đổi?
@@ -455,6 +468,8 @@ Người đọc không cần hiểu chuyên môn, họ chỉ cần hiểu ai đ�
 - **Tham khảo:** The Social Network, Succession, Start-Up. Nhiều chuyên môn nhưng người xem luôn biết ai đang đau.
 
 ## Đấu trí và trinh thám (từ Phần 1, sau khi Thuyên vào lab)
+
+> **Đã chuyển 14/11** → [[TEC.mystery.fair-play]] (gồm *Kỹ thuật trinh thám áp dụng cho mạch lab*). Sửa ở entity đích, không sửa ở đây.
 
 Không phải kiểu nhân vật tính trước mười bước như anime. Đấu trí ở đây là hai người đọc nhau bằng thông tin không đầy đủ.
 
@@ -469,6 +484,8 @@ Không phải kiểu nhân vật tính trước mười bước như anime. Đ�
 - **Đấu trí một chiều trước khi lật bài:** Thuyên không biết mình đang bị truy. Kịch tính đến từ dramatic irony: người đọc thấy những câu hỏi đặt sai chỗ, Thuyên đọc chúng thành chuyện bình thường. Thuyên chỉ đề phòng người làm việc trực tiếp với mình, vì anh đang thích nghi để sống sót chứ không thao túng để thắng.
 
 ## Cảnh thân mật
+
+> **Đã chuyển 14/11** → bản cũ (viết kín, không gắn nhãn 18+), **đã thay** bởi mục *Cảnh nóng và fan service* bên dưới. Sửa ở entity đích, không sửa ở đây.
 
 - Viết kín, dừng ở ngưỡng cửa. Không mô tả tình dục. Truyện đăng trên nền tảng phổ thông, không gắn nhãn 18+.
 - Giữ lại cảm xúc và chi tiết người: sự vụng về, ngại ngùng của Thuyên, một câu nói, một đồ vật trong phòng. Sáng hôm sau quan trọng hơn đêm hôm trước.
@@ -501,6 +518,8 @@ Tham khảo: Columbo (trinh thám đảo ngược, "howcatchem"), nguyên tắc 
 - **Mỗi lần lật bài trả lời một câu hỏi và mở một câu hỏi mới** (lật bài Phần 1 mở câu hỏi: vì sao anh trai đổ lên Nhi?).
 
 ## Cảnh nóng và fan service
+
+> **Đã chuyển 14/11** → [[LAW.intimacy.limits]] (C1–C5), [[LAW.under-18.base]], [[TEC.intimacy.scene]] (cách viết, fan service), [[TEC.intimacy.gaze]] (ngoại hình gợi cảm). Sửa ở entity đích, không sửa ở đây.
 
 Truyện có cảnh thân mật và fan service, gắn nhãn 18+ khi đăng. Mục tiêu là kích thích người đọc, nhưng cảnh nào cũng phải làm được việc của một cảnh truyện: đổi quan hệ, lộ nhân vật.
 
@@ -545,6 +564,8 @@ Chỉ áp dụng cho nhân vật trưởng thành ở mạch hiện tại. Mục
 - **Không thô, không liệt kê số đo, không biến nhân vật nữ thành đồ vật:** người được nhìn luôn có phản ứng, có ý chí, có thể nhìn lại.
 
 ## Nhân vật xám và trầm cảm
+
+> **Đã chuyển 14/11** → [[TEC.character.grey]] (gồm *Vết răng căm hận*), [[LAW.harm.depression]]. Sửa ở entity đích, không sửa ở đây.
 
 Không ai tốt hoàn toàn, và không ai được chữa lành bằng một cảnh duy nhất.
 

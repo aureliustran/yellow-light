@@ -2,7 +2,7 @@
 id: CH.thuyen
 kind: character
 status: agreed
-updated: 2026-11-13
+updated: 2026-11-14
 aliases:
   - NV.thuyen
   - thuyen
@@ -54,6 +54,7 @@ Nam chính, POV chính. Một chàng trai giỏi đọc người, mù với chí
 | gia đình | con cả, có một em trai là **Khánh** (quậy, "nghịch mà khôn", ích kỉ vô tư); mẹ, bố; bác Hùng và anh họ Nam (đối chứng) | `locked 30/10` · tên Khánh `locked 10/11` |
 | em trai Khánh | sinh 2009, kém Thuyên 5 tuổi (ra đời khi anh học mầm non lớn); 15 tuổi, lớp 10 ở summit; dưới 18 suốt Phần 1 (`LAW.under-18` áp cho mọi cảnh có em) | `proposed 10/11` (theo khoảng 4–5 tuổi đã đề xuất ở `thuyen.md` §6.9) |
 | vẻ ngoài, gu | Casio, Crocs, ảnh aesthetic; tự làm tự ăn, biết trân trọng thứ mình có | `raw` (bible §4.1 "lõi") |
+| cá tính người ngoài thấy (hiện tại, vòng quan hệ rộng: CLB, lab, sân, hội đồng Nhi) | **nonchalant, điềm tĩnh**; bình thường lười, lúc quan trọng thì cày đến điên rồ ([[FN.thuyen.luoi-co-chon-loc]]); hay chọc ngoáy linh tinh ([[CH.thuyen.voice]], lớp người trong mỗi lượt thoại); hề hước ([[FN.thuyen.teu]]); dâm thật, hay đùa tục về sex; năng lực quản trị cực tốt nhưng **không bao giờ xung phong lead**, vì không muốn nhận trách nhiệm khi biết rõ lợi ích không tương xứng (cùng phép tính chi phí – lợi ích của lười có chọn lọc), và kết quả luôn bị dồn làm lead hoặc giải những vấn đề cốt lõi, nan giải của tập thể; supportive nhưng không chủ động. Đây là mặt người ngoài thấy; bên dưới là cỗ máy ([[CH.thuyen.mechanics]]) và cụm C4 · Mặt nạ: người ngoài thấy một người thong dong, người đọc thấy cả hai | `locked 14/11` (tác giả) · ranh viết: xem `rules` 6 |
 | nơi làm ở hiện tại | lab ở Astrea Technology (tầng 17–18), từ T2 28/10/2024 | `proposed` (ngày suy ra) |
 
 ## record
@@ -105,6 +106,8 @@ Ranh cứng của riêng nhân vật. Luật áp cho nhiều người ở `rules
 3. Không bao giờ mách: thứ anh trao đổi là *khả năng* mách, im lặng là tiền (`thuyen.md` §6.9 B) `proposed`.
 4. Không trách mắng em trai khi em làm điều chính anh từng bị răn dạy; lạnh nhạt với em, không dành tình thương cho người nhà dù em không có lỗi `locked 30/10`.
 5. Không khinh người yếu sẵn; thấy phần yếu của mình ở người yếu sẵn thì hồi tưởng và răn, có điểm dừng (`thuyen-lang-kinh.md`, sửa 04/11) `locked 04/11`.
+6. **Câu đùa tục về sex** `proposed 14/11`: chỉ trong thoại, đi theo [[LAW.swearing.levels]] (tối đa một chữ tục mỗi câu thoại) và [[LAW.intimacy.limits]] (không tả hành vi, bộ phận); không bao giờ trong cảnh có người dưới 18 ([[LAW.under-18.base]], em Khánh); hợp nhất với bạn thân con trai (giọng "lầy bựa" của [[CH.thuyen.voice]]), với con gái thì một nấc nhẹ hơn và là chỗ hài, không phải quấy rối.
+7. **Sai do dàn xếp, không do lơ đãng** `locked 14/11` (Q-021, Q-001 §7 câu 7): mọi lần Thuyên đọc sai trong truyện (thân phận Nhi, Morpheus thành *khách*, mặt Phong thành *đang chờ*, Diệp Anh) là vì dữ kiện được dàn xếp khách quan khiến kết luận sai là hợp lý nhất, không bao giờ vì lơ đãng, mệt, hay "đầu đang nghĩ chuyện khác". Lập luận của anh lên trang, và người đọc với đúng dữ kiện ấy cũng kết luận như anh.
 
 ## attributes
 

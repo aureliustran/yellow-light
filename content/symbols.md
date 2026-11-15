@@ -2,7 +2,7 @@
 
 Sinh bởi `npm run canon:check`. Không sửa tay. Mã → file → một câu. Mã viết trong backtick để file này không tạo cạnh trong đồ thị.
 
-Có phần đầu (frontmatter): 287 file. Chưa chuyển sang khuôn mới (legacy): 140 file.
+Có phần đầu (frontmatter): 300 file. Chưa chuyển sang khuôn mới (legacy): 140 file.
 
 | Mã | Loại | Trạng thái | File | Tóm tắt |
 | --- | --- | --- | --- | --- |
@@ -52,7 +52,9 @@ Có phần đầu (frontmatter): 287 file. Chưa chuyển sang khuôn mới (leg
 | `B.thuyen-033` | `belief` | `locked` | `world/characters/thuyen/beliefs/B.thuyen-033.md` | Cụm: [[CH.thuyen.beliefs#C3 · Lời nói/C3 · Lời nói]] |
 | `B.thuyen-034` | `belief` | `locked` | `world/characters/thuyen/beliefs/B.thuyen-034.md` | Cụm: [[CH.thuyen.beliefs#C2 · Cái cân/C2 · Cái cân]] |
 | `B.thuyen-035` | `belief` | `locked` | `world/characters/thuyen/beliefs/B.thuyen-035.md` | Cụm: [[CH.thuyen.beliefs#C2 · Cái cân/C2 · Cái cân]] |
-| `B.thuyen-036` | `belief` | `proposed` | `world/characters/thuyen/beliefs/B.thuyen-036.md` | Cụm: [[CH.thuyen.beliefs#C1 · Công nhận/C1 · Công nhận]] |
+| `B.thuyen-036` | `belief` | `locked` | `world/characters/thuyen/beliefs/B.thuyen-036.md` | Cụm: [[CH.thuyen.beliefs#C1 · Công nhận/C1 · Công nhận]] |
+| `B.thuyen-037` | `belief` | `proposed` | `world/characters/thuyen/beliefs/B.thuyen-037.md` | Cụm: [[CH.thuyen.beliefs#C5 · Sức mạnh/C5 · Sức mạnh]] |
+| `B.thuyen-038` | `belief` | `proposed` | `world/characters/thuyen/beliefs/B.thuyen-038.md` | Cụm: [[CH.thuyen.beliefs#C1 · Công nhận/C1 · Công nhận]] |
 | `B.vu-001` | `belief` | `locked` | `world/characters/vu/beliefs/B.vu-001.md` | Cụm: [[CH.vu.beliefs#C1 · Thương/C1 · Thương]] |
 | `CFG.calendar` | `config` | `proposed` | `config/calendar.md` | Một nguồn duy nhất cho ngày tháng. Luật `LAW.check.weekday` kiểm mọi ngày trong tài liệu theo file này. |
 | `CFG.ids` | `config` | `proposed` | `config/ids.md` | Dùng cho (1) script đổi mã ở B7, (2) `aliases` trong Obsidian để tìm bằng mã cũ vẫn ra, (3) `LAW.check.unique-id`. Chưa đổi mã nào ở B1; … |
@@ -84,6 +86,7 @@ Có phần đầu (frontmatter): 287 file. Chưa chuyển sang khuôn mới (leg
 | `FN.thuyen.cai-goi` | `function` | `agreed` | `world/characters/thuyen/mechanics/FN.thuyen.cai-goi.md` | Bộ phận bị khóa: cái gối, người duy nhất ở lại với con người thật nhất của anh. Cần được ôm, được nghe khóc, được ghi nhận cái cố. |
 | `FN.thuyen.cai-toi` | `function` | `agreed` | `world/characters/thuyen/mechanics/FN.thuyen.cai-toi.md` | Hai cái tôi trên cùng một động cơ áp suất chênh lệch: cái tôi lành (cái cân, cố vì mình) và cái tôi độc (sự công nhận dùng làm tấm khiên … |
 | `FN.thuyen.di-vong` | `function` | `proposed` | `world/characters/thuyen/mechanics/FN.thuyen.di-vong.md` | Không đối đầu với người có quyền; đi đường vòng tới cùng mục tiêu. |
+| `FN.thuyen.diu-dang` | `function` | `proposed` | `world/characters/thuyen/mechanics/FN.thuyen.diu-dang.md` | Quan tâm bằng tay, che bằng miệng. Anh đọc trước nhu cầu của người mình để ý, làm xong trước khi người ấy kịp nói, rồi đậy việc mình làm … |
 | `FN.thuyen.gat-tinh-thuong` | `function` | `proposed` | `world/characters/thuyen/mechanics/FN.thuyen.gat-tinh-thuong.md` | Gán tình thương không gắn với thành tích cho thói quen, sự tiện tay. |
 | `FN.thuyen.hai-to-nhap` | `function` | `proposed` | `world/characters/thuyen/mechanics/FN.thuyen.hai-to-nhap.md` | Làm hai sản phẩm: một bản để nộp, một bản để giữ. |
 | `FN.thuyen.hoi-chon-loc` | `function` | `proposed` | `world/characters/thuyen/mechanics/FN.thuyen.hoi-chon-loc.md` | Cần biết thì tự tìm trước; phần còn lại thì chọn người và soạn trước chuỗi câu hỏi. |
@@ -121,6 +124,7 @@ Có phần đầu (frontmatter): 287 file. Chưa chuyển sang khuôn mới (leg
 | `LAW.dialect.ha-tinh` | `law` | `locked` | `rules/dialect/LAW.dialect.ha-tinh.md` | Thuộc [[LAW.default]], phần **cứng**: không node nào bỏ được; luật riêng chỉ làm cụ thể thêm. |
 | `LAW.disclosure.purpose` | `law` | `locked` | `rules/disclosure/LAW.disclosure.purpose.md` | Thuộc [[LAW.default]], phần **cứng**: không node nào bỏ được; luật riêng chỉ làm cụ thể thêm. |
 | `LAW.display.blocks` | `law` | `locked` | `rules/display/LAW.display.blocks.md` | Thuộc [[LAW.default]], phần **cứng**: không node nào bỏ được; luật riêng chỉ làm cụ thể thêm. |
+| `LAW.harm.depression` | `law` | `agreed` | `rules/harm/LAW.harm.depression.md` | Phần **mềm**: node hoặc luật hẹp hơn thay được bằng `supersedes`, kèm lý do. Basis ART.0.8 đang `proposed`. |
 | `LAW.harm.pain` | `law` | `proposed` | `rules/harm/LAW.harm.pain.md` | Thuộc [[LAW.default]], phần **cứng**: không node nào bỏ được; luật riêng chỉ làm cụ thể thêm. Basis ART.0.8 đang `proposed`, nên luật này… |
 | `LAW.intimacy.limits` | `law` | `proposed` | `rules/intimacy/LAW.intimacy.limits.md` | Thuộc [[LAW.default]], phần **cứng**: không node nào bỏ được; luật riêng chỉ làm cụ thể thêm. Basis ART.0.9 đang `proposed`, nên luật này… |
 | `LAW.naming.emotion` | `law` | `locked` | `rules/naming/LAW.naming.emotion.md` | Thuộc [[LAW.default]], phần **mềm**: node hoặc luật hẹp hơn thay được bằng `supersedes`, kèm lý do. Lời kể POV Thuyên thay luật này bằng … |
@@ -167,6 +171,8 @@ Có phần đầu (frontmatter): 287 file. Chưa chuyển sang khuôn mới (leg
 | `PAST.T-025` | `event` | `page` | `storylines/PAST/PAST.T/PAST.T-025.md` | Đề tài nghiên cứu: nhận cả phần của Đức và Lan, tay bận thì cái đau ngủ; thầy Bình hỏi *Tại sao là em?* chưa trả lời được; đề tài lên cấp… |
 | `PAST.T-026` | `event` | `agreed` | `storylines/PAST/PAST.T/PAST.T-026.md` | Thư mục *sau-nay*, *Congratulations.*, đọc một lần rồi không mở. |
 | `PAST.T-027` | `event` | `page` | `storylines/PAST/PAST.T/PAST.T-027.md` | Sáu tháng thực tập ở tòa nhà kính; hết thực tập tháng 9, "không biết dậy sớm để làm gì"; mail summit đến thì nhẹ. |
+| `PAT.caught-caring` | `style` | `proposed` | `lib/patterns/PAT.caught-caring.md` | Người **giấu** (để ý, quan tâm mà không nhận) bị người **bắt** gọi thẳng tên điều mình làm. Người giấu không nhận, mà chứng minh người bắ… |
+| `PAT.permission-flip` | `style` | `proposed` | `lib/patterns/PAT.permission-flip.md` | Lật thế của [[PAT.caught-caring]]. Người trêu lỡ thừa nhận mình **cố tình** cho nhìn; người bị trêu lấy lời ấy làm giấy phép: tự làm là p… |
 | `PROP-001` | `proposal` | `proposed` | `de-xuat/ten-quoc-te.md` | **Lớp che ở công ty** (hướng tác giả 13/11: dùng cùng [[PROP-002]], lớp che ở mọi nơi khác). Ở công ty, tập đoàn và khi giao thiệp với th… |
 | `PROP-002` | `proposal` | `proposed` | `de-xuat/ho-me-dam-cuoi-chinh-tri.md` | **Lớp che ngoài công ty** (hướng tác giả 13/11: dùng cùng [[PROP-001]], lớp che ở công ty). Bố mẹ Nhi cưới nhau theo liên minh của hai gi… |
 | `REG.dang` | `style` | `locked` | `lib/registers/REG.dang.md` | Mục của R9 trong thư viện (kind `style`, loại `bundle`). Luật đầy đủ, ma trận và luật chuyển vẫn ở `rules/registers.md` (§1, §2.2) cho tớ… |
@@ -241,17 +247,23 @@ Có phần đầu (frontmatter): 287 file. Chưa chuyển sang khuôn mới (leg
 | `SPEC.storylines` | `spec` | `draft` | `docs/framework/storylines.md` | Fields: `content/schemas/node.md`, `goal.md`, `event.md`, `intersection.md`. |
 | `SPEC.tooling` | `spec` | `draft` | `docs/framework/tooling.md` | `npm run canon:check` (`scripts/canon-check.mjs`, no dependencies) is the rule runner. It reads every entity under `content/` and every p… |
 | `STY.default` | `preset` | `locked` | `lib/STY.default.md` | Tầng trên cùng của style `locked 13/11` (tác giả). Style của tuyến và node **kế thừa** bộ này và chỉ ghi đè phần mềm; event kế thừa style… |
+| `TEC.character.grey` | `style` | `agreed` | `lib/character/TEC.character.grey.md` | Không ai tốt hoàn toàn, và không ai được chữa lành bằng một cảnh duy nhất. |
 | `TEC.dialogue.natural` | `style` | `locked` | `lib/dialogue/TEC.dialogue.natural.md` | Lời thoại viết như người nói thật. Thuộc [[STY.default]], luôn bật ở mọi register, kể cả R0; chỉ nới bằng `except` kèm lý do. |
 | `TEC.expertise.layman` | `style` | `locked` | `lib/expertise/TEC.expertise.layman.md` | Người đọc không cần hiểu chuyên môn, chỉ cần hiểu ai được, ai mất, ai bị phản bội. Thuộc [[STY.default]], bật mặc định; register của tuyế… |
 | `TEC.humor.want-clash` | `style` | `proposed` | `lib/humor/TEC.humor.want-clash.md` | Rút ra khi so bản Claude (viết theo `kho/hai-ky-thuat.md`) với bản tác giả sửa, hai cảnh mẫu 05/11: [[ROM.TN-001]] (dòng 1–7) và [[ROM.TN… |
 | `TEC.interiority.ideal-self` | `style` | `proposed` | `lib/interiority/TEC.interiority.ideal-self.md` | Đưa lực kéo ([[B.thuyen-034]]) lên trang qua lời người kể. Phục vụ register R10 ([[REG.noi-tam]], khối nội tâm, `rules/registers.md` §2.6… |
 | `TEC.interiority.purposeful-drift` | `style` | `locked` | `lib/interiority/TEC.interiority.purposeful-drift.md` | Ý lan man phải cài cắm điều gì đó về nhân vật hoặc cốt truyện. Thuộc [[STY.default]], bật mặc định; register của tuyến, node hoặc event đ… |
+| `TEC.intimacy.gaze` | `style` | `agreed` | `lib/intimacy/TEC.intimacy.gaze.md` | Chỉ cho nhân vật trưởng thành ở mạch hiện tại. Người đọc nhìn qua mắt nhân vật đang bị cuốn hút, không phải người kể đứng ngoài liệt kê c… |
+| `TEC.intimacy.scene` | `style` | `agreed` | `lib/intimacy/TEC.intimacy.scene.md` | Truyện có cảnh thân mật và fan service, gắn nhãn 18+ khi đăng. Mục tiêu là kích thích người đọc, nhưng cảnh nào cũng phải làm được việc c… |
 | `TEC.lexicon.compound` | `style` | `locked` | `lib/lexicon/TEC.lexicon.compound.md` | Từ phức (từ ghép Hán Việt, thuần Việt; từ láy) là đa số, từ đơn là thiểu số `locked 10/11`. Thuộc [[STY.default]], luôn bật ở mọi registe… |
+| `TEC.mystery.fair-play` | `style` | `agreed` | `lib/mystery/TEC.mystery.fair-play.md` | Không phải kiểu tính trước mười bước như anime: hai người đọc nhau bằng thông tin không đầy đủ. Tham khảo: Columbo (trinh thám đảo ngược)… |
+| `TEC.narration.color` | `style` | `locked` | `lib/narration/TEC.narration.color.md` | Lời kể được **nhuộm** bởi trạng thái của nhân vật POV; người đọc cảm được cái nhân vật cảm qua màu câu chữ, trước cả khi hiểu ra. Dùng ch… |
 | `TEC.pace.flashback` | `style` | `locked` | `lib/pace/TEC.pace.flashback.md` | Hồi tưởng nhanh hơn hiện tại, nhưng không phải tóm tắt; chuẩn là pace của ch.2–7. Thuộc [[STY.default]], bật mặc định; register của tuyến… |
 | `TEC.pace.present` | `style` | `locked` | `lib/pace/TEC.pace.present.md` | Mạch kể hiện tại không bao giờ được rush. Thuộc [[STY.default]], luôn bật ở mọi register, kể cả R0; chỉ nới bằng `except` kèm lý do. |
 | `TEC.prose.human` | `style` | `locked` | `lib/prose/TEC.prose.human.md` | Viết giống người, không gọn gàng, logic tuyệt đối như máy. Thuộc [[STY.default]], bật mặc định; register của tuyến, node hoặc event được … |
 | `TEC.setting.concrete` | `style` | `locked` | `lib/setting/TEC.setting.concrete.md` | Ngoại cảnh cụ thể, có giác quan. Thuộc [[STY.default]], bật mặc định; register của tuyến, node hoặc event được cấm nó (`forbids`). |
 | `TEC.show.default` | `style` | `locked` | `lib/show/TEC.show.default.md` | Người đọc tự cảm nhận qua chi tiết. Thuộc [[STY.default]], bật mặc định; register của tuyến, node hoặc event được cấm nó (`forbids`). |
+| `TEC.structure.chapter-types` | `style` | `agreed` | `lib/structure/TEC.structure.chapter-types.md` | Quy ước đặt tên, mục đích từng loại chương ngoài mạch chính, và cách kể, gọi lại quá khứ. **Đã đối chiếu trang đăng 14/11.** Còn chờ: nội… |
 | `TEC.transition.common` | `style` | `locked` | `lib/transition/TEC.transition.common.md` | Cách chuyển giữa các register và giữa các cảnh, áp cho mọi register. Cặp chuyển riêng: `rules/registers.md` §4.2. Thuộc [[STY.default]], … |
 | `THR` | `node` | `proposed` | `storylines/THR/THR.md` | Gốc của các node `THR.*`. Khung (T2, 10/11): chỉ có `weight` và `children`; mọi mục khác chờ chuyển. |
 | `THR.DR` | `node` | `proposed` | `storylines/THR/THR.DR/THR.DR.md` | Sinh từ đồ ăn đặt cho Nhi (chốt 23/10), cắm cờ, bị gạt đúng, luận văn Phần Lan, startup Phần 3, Khải nhảy vào Phần 4 (`de-xuat/cay-tuyen.… |
@@ -273,6 +285,7 @@ Có phần đầu (frontmatter): 287 file. Chưa chuyển sang khuôn mới (leg
 | `V.thuyen-010` | `value` | `proposed` | `world/characters/thuyen/values/V.thuyen-010.md` | V.thuyen-010 · Không để ai thấy bên trong |
 | `V.thuyen-011` | `value` | `proposed` | `world/characters/thuyen/values/V.thuyen-011.md` | V.thuyen-011 · Không nợ ai |
 | `V.thuyen-012` | `value` | `proposed` | `world/characters/thuyen/values/V.thuyen-012.md` | V.thuyen-012 · Câu trả lời trên thể diện |
+| `V.thuyen-013` | `value` | `proposed` | `world/characters/thuyen/values/V.thuyen-013.md` | V.thuyen-013 · Hạ kẻ đè người |
 | `X-001` | `intersection` | `proposed` | `storylines/intersections/X-001/X-001.md` | Giao điểm của [[FAM.N]] × [[ROM.TD]] × [[THR.MO]], định nghĩa bằng khóa ngoại `nodes`. |
 | `X-002` | `intersection` | `proposed` | `storylines/intersections/X-002/X-002.md` | Giao điểm của [[PAST.T]] × [[ROM.TN]], định nghĩa bằng khóa ngoại `nodes`. |
 | `X-003` | `intersection` | `proposed` | `storylines/intersections/X-003/X-003.md` | Giao điểm của [[ROM.TN]] × [[SOL.VU]], định nghĩa bằng khóa ngoại `nodes`. |

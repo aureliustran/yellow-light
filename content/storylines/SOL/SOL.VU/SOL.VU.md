@@ -3,10 +3,11 @@ id: SOL.VU
 kind: node
 parent: "[[SOL]]"
 status: proposed
-updated: 2026-11-10
+updated: 2026-11-14
 participants: ["[[CH.thuyen]]", "[[CH.vu]]"]
 axes: [AX2, AX1, AX3, AX7]
 weight: {OPEN: B, P1: A, P2: S, BREAK: C, AFTER: S}
+style: {AFTER: REG.day}
 aliases: [SL.VU, Vũ và khu tập thể]
 sources:
   - "_archive/tuyen/README.md §4"
@@ -19,6 +20,14 @@ sources:
 Cột rổ, "Thích thì nói mẹ nó đi", "Mày đang lùi đấy à?", rạn nứt, sáng sớm làm lành. Thiết kế lại Vũ `locked 30/10` (buổi thảo luận QK); thẻ nhân vật ở gói [[CH.vu]] (ngoại hình, nguồn gốc, lõi *yêu bằng hành động*, cách đối xử với Thuyên, trao đổi), niềm tin ở [[CH.vu.beliefs]], hàm [[FN.vu.thuong-bang-hanh-dong]], [[FN.vu.lat]]. Node không chép lại thẻ.
 
 **Mục:** `weight` · `events` · `lines` · `handoffs` · `gaps`. Chuyển từ `_archive/tuyen/sl/vu.md` (T5, 10/11).
+
+## style
+
+Chuyển 14/11 từ `rules/registers.md` §3 (ma trận node × giai đoạn). Mỗi ô: **mặc định** · *được thêm*; R8, R9 ngoài ô cần tác giả duyệt; ô có R8 hoặc R9 không nhãn là `chốt 28/10 · ủy quyền`, còn lại `đề xuất`. Ô trống: node không có mặt. Kế thừa R1 từ node cha; map `style` ở đầu file chỉ ghi giai đoạn có register mặc định khác cha (lấy register đầu tiên của ô). Va chạm ở giao điểm, luật chuyển, liều: `rules/registers.md` §3–5.
+
+| OPEN | P1 | P2 | BREAK | AFTER |
+| --- | --- | --- | --- | --- |
+| R1 | R1 | R1 chua · *R9* (câu cố tình làm đau, rạn nứt) | *R8* | R7 → R1 |
 
 ## weight
 

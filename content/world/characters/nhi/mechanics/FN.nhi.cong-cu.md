@@ -26,7 +26,7 @@ render    giọng: [[CH.nhi.voice]]
 
 ## notes
 
-- Khải dạy cô sự khéo ("Câu đúng thì để dành. Chỗ nào cần mới nói."); cô chọn đường khác anh: đụng quyền lợi thì nói ngay `locked 30/10`.
+- Khải dạy cô sự khéo ("Lời đúng đắn thì để dành. Thời điểm cần thiết mới nói ra."); cô chọn đường khác anh: đụng quyền lợi thì nói ngay `locked 30/10`.
 - Ranh của đanh đá: không đánh vào cái nghèo, không tục, không lập luận nhiều bước (`CH.nhi` `rules` 1–3).
 - Mẫu nơ ba trăm nghìn là ranh con, chưa phải đanh đá `locked 31/10`.
 - Ở lượt 1 mai mối cô dùng khéo vì không bị lấy gì, còn đang được lợi (N.4 nhịp 5).

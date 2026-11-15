@@ -3,7 +3,7 @@ id: STY.default
 kind: preset
 of: style
 status: locked
-updated: 2026-11-13
+updated: 2026-11-14
 aliases: [style mặc định]
 register: "[[REG.default]]"
 pattern: none
@@ -19,8 +19,10 @@ defaults:
   - "[[TEC.prose.human]]"
   - "[[TEC.pace.flashback]]"
   - "[[TEC.expertise.layman]]"
+  - "[[TEC.narration.color]]"
 sources:
   - "tác giả 13/11 (gộp register, technique, pattern thành style; style mặc định; fallback theo tuyến và node)"
+  - "tác giả 14/11: thêm [[TEC.narration.color]] vào defaults"
 ---
 # STY.default · Style mặc định
 

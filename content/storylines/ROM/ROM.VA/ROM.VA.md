@@ -21,8 +21,9 @@ Tuyến phụ hài; giao `SOL.HD` (`de-xuat/cay-tuyen.md`). **Không còn tùy c
 ## identity
 
 - **Cặp** `locked 14/11`: Vũ (bạn thân Thuyên, "hội đồng một người" của anh) và An Nhiên (lính của hội đồng Nhi, [[SOL.HD]]).
-- **Trong chiến dịch** `proposed`: hai người lính của hai phe yêu nhau trong khi hai bên tướng bày binh; tin đi cả hai chiều. Vũ nói thẳng, không giữ được bí mật, và muốn Thuyên nhận mình thích Nhi, nên vào cuộc vui vẻ.
-- **Khóa** `proposed`: An Nhiên không bao giờ kể với Vũ về nhà Nhi; Vũ biết thì sẽ nói thẳng với Thuyên ([[SEC-001]]).
+- **Không tham gia chiến dịch** `locked 14/11` (tác giả): tuyến này xây cho tương lai; ở hiện tại chỉ nhấp nhả (gợi, cài) trong các tuyến đã hoạch định, không đi vào chiến dịch của hội đồng với Thuyên.
+- **Chưa yêu nhau trong giai đoạn hoạch định** `locked 14/11` (tác giả): suốt phần đang hoạch định, Vũ và An Nhiên không yêu nhau; chỉ có những lần chạm mặt, nhấp nhả. Yêu nhau là chuyện sau đó.
+- **Khóa** `proposed`: những lần chạm mặt, An Nhiên không nói gì về nhà Nhi; Vũ biết thì sẽ nói thẳng với Thuyên ([[SEC-001]]).
 
 ## mirror `proposed`
 

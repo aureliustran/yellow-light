@@ -2,7 +2,7 @@
 id: LAW.address.relation
 kind: law
 status: locked
-updated: 2026-11-13
+updated: 2026-11-14
 aspect: address
 tier: cung
 basis: "[[ART.0#ART.0.3 · Xưng hô]]"
@@ -22,7 +22,7 @@ Thuộc [[LAW.default]], phần **cứng**: không node nào bỏ được; lu�
 
 ### C1
 
-Xưng hô theo quan hệ giữa hai người ở thời điểm của cảnh. Bảng hiện hành ở `01-rules-viet.md` *Xưng hô*; khi chuyển xong, đọc từ mục `relation` của node, luật không chép lại. ^C1
+Xưng hô theo quan hệ giữa hai người ở thời điểm của cảnh. Bảng của từng người ở gói giọng, mục `address` (Thuyên: [[CH.thuyen.voice]], chuyển 14/11); mốc đổi xưng hô ghi ở đó; luật không chép lại. ^C1
 
 ### C2
 

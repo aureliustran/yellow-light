@@ -2,7 +2,7 @@
 id: PROP-002
 kind: proposal
 status: proposed
-updated: 2026-11-13
+updated: 2026-11-14
 by: arch
 aliases: [ho-me-dam-cuoi-chinh-tri, họ mẹ, đám cưới chính trị]
 touches: ["[[SEC-001]]", "[[SEC-002]]", "[[CH.nhi]]", "CH.khai (chưa có file)", "mẹ Nhi (chưa có file)", "nhà ngoại Nhi (chưa có entity)"]
@@ -63,6 +63,6 @@ Pháp lý: Bộ luật Dân sự 2015, Điều 26: họ của con là họ cha �
 
 1. ~~Chọn A hay B?~~ A (13/11).
 2. ~~Họ của bố, Khải?~~ Lý (13/11).
-3. Nhà ngoại làm gì, ở đâu, có người nào lên trang không; ~~có phải đối tác của Astrea không?~~ Có (14/11).
+3. ~~Nhà ngoại làm gì~~ (14/11: vốn cũ, đất đai, thế lực ở tỉnh); ở đâu, có người nào lên trang không: chưa; ~~có phải đối tác của Astrea không?~~ Có (14/11).
 4. ~~Mẹ có đồng lõa với lượt 2 mai mối?~~ (14/11) Bề ngoài theo, bên trong ủng hộ Nhi; mẹ không muốn Nhi thành mẹ thứ hai; ghi ở [[FAM.N]].
 5. Điều khoản họ của con là thỏa thuận lúc cưới (hôn ước) hay quyết định sau khi Nhi sinh?

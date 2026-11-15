@@ -1,7 +1,7 @@
 ---
 id: B.thuyen-036
 kind: belief
-status: proposed
+status: locked
 updated: 2026-11-14
 character: "[[CH.thuyen]]"
 aliases: ["Nhi không có lý do gì để thích mình"]
@@ -20,9 +20,9 @@ Cụm: [[CH.thuyen.beliefs#C1 · Công nhận|C1 · Công nhận]]
 - **deviation:** người tự ti thường né người mình thích; Thuyên không né, anh ở lại và chứng minh bằng lập luận rằng không có gì để né.
 - **seen:** `thay` (câu khẳng định; nhu cầu bên dưới thuộc C7, `khong`)
 - **monologue:**
-  - `dien-giai` · GĐ1: *Người ta thích một người vì một lý do: vẻ ngoài, gia thế, sự hữu ích, hoặc thành tích. Vẻ ngoài thì quanh cô có nhiều lựa chọn tốt hơn. Gia thế thì mình không có. Sự hữu ích thì mình là gia sư, và gia sư được trả tiền. Thành tích thì ở thế giới của cô, thành tích của mình chưa đủ lớn để được nhìn thấy. Bốn lý do, không lý do nào đứng được. Vậy cô không thích mình; những gì trông giống như thích là phép lịch sự của một người được dạy dỗ tốt.* `proposed`
+  - `dien-giai` · GĐ1: *Người ta thích một người vì một lý do: vẻ ngoài, gia thế, sự hữu ích, hoặc thành tích. Vẻ ngoài thì quanh cô có nhiều lựa chọn tốt hơn. Gia thế thì mình không có. Sự hữu ích thì mình là gia sư, và gia sư được trả tiền. Thành tích thì ở thế giới của cô, thành tích của mình chưa đủ lớn để được nhìn thấy. Bốn lý do, không lý do nào đứng được. Vậy cô không thích mình; những gì trông giống như thích là phép lịch sự của một người được dạy dỗ tốt.*
 - **other-face:** lập luận trùng với thước của người ngoài, nên ai đem khoảng cách gia thế ra đánh anh (so anh với Phong, nói chuyện môn đăng hộ đối) chỉ củng cố nó: anh đồng ý, và dùng chính sự đồng ý ấy làm bằng chứng mình không thích cô. Phép tính bỏ sót đúng biến mà 017 nói không phép tính nào giải thích được: được thương vô điều kiện.
 - **age:** GĐ1 đến đêm say ([[X-011]]): nứt ở đêm say; ở GĐ2 anh đã biết mình có tình yêu của Nhi (C7, `locked 11/11`), câu này lùi thành "mình chưa đủ để giữ" (nối [[B.thuyen-034]], `proposed`).
 - **origin:** không có cảnh gốc riêng; ghép từ 017 (lớp 11), 014 (lớp 9 dự đoán, lớp 11 xác nhận), 030, 024. Lần đầu thành câu khi Nhi bắt đầu có dấu hiệu thích anh (GĐ1).
 - **consumed:** ROM.TN `relation` (Thuyên → Nhi, GĐ1); cách anh đỡ đòn của hội đồng Nhi (SOL.HD).
-- **status-note:** câu khẳng định là của tác giả (14/11); phần còn lại Claude soạn, `proposed`.
+- **status-note:** câu khẳng định của tác giả; definition, độc thoại, other-face do Claude soạn; tác giả duyệt `locked 14/11`. Riêng nhánh GĐ2 ở `age` ("mình chưa đủ để giữ") vẫn `proposed`.

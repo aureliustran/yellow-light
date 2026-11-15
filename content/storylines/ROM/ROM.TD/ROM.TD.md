@@ -3,10 +3,11 @@ id: ROM.TD
 kind: node
 parent: "[[ROM]]"
 status: proposed
-updated: 2026-11-10
+updated: 2026-11-14
 participants: ["[[CH.thuyen]]"]
 axes: [AX5, AX6]
 weight: {OPEN: B, P1: S, P2: C, BREAK: B, AFTER: C}
+style: {BREAK: REG.dau-tri, AFTER: REG.day}
 aliases: [RM.TD, Thuyên – Diệp Anh]
 sources:
   - "_archive/tuyen/README.md §4 (chuyển 10/11)"
@@ -17,6 +18,14 @@ sources:
 Fan service tháng 11–12, 31/12, dừng thân mật, đổi phe. Nửa romance; nửa liên minh ở `THR.LM` (`de-xuat/cay-tuyen.md`).
 
 **Khung** (T2, 10/11): chỉ có `weight`; mọi mục khác chờ chuyển.
+
+## style
+
+Chuyển 14/11 từ `rules/registers.md` §3 (ma trận node × giai đoạn). Mỗi ô: **mặc định** · *được thêm*; R8, R9 ngoài ô cần tác giả duyệt; ô có R8 hoặc R9 không nhãn là `chốt 28/10 · ủy quyền`, còn lại `đề xuất`. Ô trống: node không có mặt. Kế thừa R2 từ node cha; map `style` ở đầu file chỉ ghi giai đoạn có register mặc định khác cha (lấy register đầu tiên của ô). Va chạm ở giao điểm, luật chuyển, liều: `rules/registers.md` §3–5.
+
+| OPEN | P1 | P2 | BREAK | AFTER |
+| --- | --- | --- | --- | --- |
+| R2 | R2, R4 | R2, R3, R4 | R4 · *R8* | R7 |
 
 ## weight
 

@@ -1,6 +1,6 @@
 # Mẫu: Thuyên và Vũ chọn đồ (chửi thương)
 
-Nov 1, 2026 · @aureliustran. **[mẫu thử · chưa gắn vào chương nào]** Theo `rules/chui-bay-thiet-ke.md`. Giọng Hà Tĩnh `[[ht]]` theo `rules/tu-dien-ha-tinh.md`.
+Nov 1, 2026 · @aureliustran. **[mẫu thử · chưa gắn vào chương nào]** Theo `rules/swearing/chui-bay-thiet-ke.md`. Giọng Hà Tĩnh `[[ht]]` theo `rules/dialect/tu-dien-ha-tinh.md`.
 
 ---
 

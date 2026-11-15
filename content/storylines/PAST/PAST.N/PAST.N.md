@@ -3,7 +3,7 @@ id: PAST.N
 kind: node
 parent: "[[PAST]]"
 status: agreed
-updated: 2026-11-10
+updated: 2026-11-14
 participants: ["[[CH.nhi]]"]
 axes: [AX7, AX3]
 weight: {OPEN: C, P1: B, P2: B, BREAK: B, AFTER: A}
@@ -47,6 +47,14 @@ Bảng neo của Nhi, độ **mỏng**: chỉ những mảnh sinh niềm tin mà
 - `locked 29/10` Mọi mốc quá khứ của Nhi trên trang cũ (viết theo năm sinh 2007) **lùi 2 năm**. Thứ trong tuần kiểm bằng code khi sửa.
 - **Ranh dưới 18 tuổi** `locked 23/10, bible §4.2`: không có yếu tố gợi dục nào trong mảnh quá khứ. `locked 31/10` Ảnh tự làm mẫu ở quá khứ **có tả cơ thể** (dáng, vóc, tư thế, cách đồ rơi trên người), trong đúng ranh trên: không có yếu tố gợi dục khi cô dưới 18 tuổi.
 - **Register** `locked 31/10`: mảnh PAST.N viết bằng register ấm và sắc (R1, R2, R6 nhẹ), không R8. Điền ô "chờ" của PAST.N ở `rules/registers.md` §3 khi tác giả duyệt.
+
+## style
+
+Chuyển 14/11 từ `rules/registers.md` §3 (ma trận node × giai đoạn). Mỗi ô: **mặc định** · *được thêm*; R8, R9 ngoài ô cần tác giả duyệt; ô có R8 hoặc R9 không nhãn là `chốt 28/10 · ủy quyền`, còn lại `đề xuất`. Ô trống: node không có mặt. Kế thừa R6 từ node cha; map `style` ở đầu file chỉ ghi giai đoạn có register mặc định khác cha (lấy register đầu tiên của ô). Va chạm ở giao điểm, luật chuyển, liều: `rules/registers.md` §3–5.
+
+| OPEN | P1 | P2 | BREAK | AFTER |
+| --- | --- | --- | --- | --- |
+| R6 theo giọng POV | chờ | chờ | chờ | chờ |
 
 ## weight
 
@@ -144,7 +152,7 @@ Lịch v1 (2026) dời về 2024, thứ trong tuần đã kiểm bằng code.
 - Hiện tại: một buổi chụp sáng Chủ nhật cho lô đồ handmade. Cô tự làm mẫu, máy compact và máy chụp lấy ngay, phối với phố, ánh sáng, hệ màu vintage. Concept không phối được hồng, nên hôm ấy không có hồng (§1.5). Ly matcha ở quán (§1.9).
 - **Khéo khi có lợi:** cô xin được góc chụp ở một quán không cho chụp, hoặc xử lý một khách mặc cả, bằng đúng sự khéo Khải dạy. Đây là nét thứ hai bản rà soát PAST.T đòi cho nữ chính (`qk-t-ra-soat-thu-v6.md` §3.7), và là đối chứng với cách cô không khéo với Thuyên ở ch.1.
 - **Hội đồng** (SOL.HD, nhẹ): nhóm chat HĐQT 🎀 nghe chuyện "anh phanh gấp" và trêu cô kén (B.nhi-004 ở dạng bề mặt, không giải thích).
-- **Mảnh *Màu be*** (N.1, một đoạn): concept cần một chiếc váy be; tay cô dừng trên móc. Bảy con tôm, "Váy hồng đẹp hơn", "Câu đúng thì để dành". Cô chọn màu khác. Không kể trọn N.1.
+- **Mảnh *Màu be*** (N.1, một đoạn): concept cần một chiếc váy be; tay cô dừng trên móc. Bảy con tôm, "Váy hồng đẹp hơn", "Lời đúng đắn thì để dành". Cô chọn màu khác. Không kể trọn N.1.
 - Đặt ngay trước ch.3 *Áo sơ mi trắng*: anh sắp nhận cái áo mạ chọn, cô vừa gạt chiếc váy người lớn chọn. Người đọc thấy gương, hai người thì chưa.
 - Gài cho RM: cô đọc danh sách người xem story sau mỗi lần đăng (§1.8, gương story). Hôm ấy không có ai lạ.
 

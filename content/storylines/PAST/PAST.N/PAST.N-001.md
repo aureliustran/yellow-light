@@ -6,7 +6,7 @@ status: page
 updated: 2026-11-10
 span: "8 tuổi, 2013 (cũ 2015)"
 goal: "serves PAST.N.G1"
-event: "*Màu be*: váy hồng đổi sang be; Khải 19 tuổi bóc bảy con tôm, 'Váy hồng đẹp hơn'; bố: 'Thằng lớn thì theo tôi. Còn con bé thì sau này lấy được chồng tử tế là tôi mừng.'; Khải: 'Câu đúng thì để dành. Chỗ nào cần mới nói.'"
+event: "*Màu be*: váy hồng đổi sang be; Khải 19 tuổi bóc bảy con tôm, 'Váy hồng đẹp hơn'; bố: 'Thằng lớn thì theo tôi. Còn con bé thì sau này lấy được chồng tử tế là tôi mừng.'; Khải: 'Lời đúng đắn thì để dành. Thời điểm cần thiết mới nói ra.'"
 participants: ["[[CH.nhi]]"]
 axis: [AX7]
 level: "chờ · H7"
@@ -17,7 +17,7 @@ sources:
 ---
 # PAST.N-001 · Màu be
 
-*Màu be*: váy hồng đổi sang be; Khải 19 tuổi bóc bảy con tôm, 'Váy hồng đẹp hơn'; bố: 'Thằng lớn thì theo tôi. Còn con bé thì sau này lấy được chồng tử tế là tôi mừng.'; Khải: 'Câu đúng thì để dành. Chỗ nào cần mới nói.'
+*Màu be*: váy hồng đổi sang be; Khải 19 tuổi bóc bảy con tôm, 'Váy hồng đẹp hơn'; bố: 'Thằng lớn thì theo tôi. Còn con bé thì sau này lấy được chồng tử tế là tôi mừng.'; Khải: 'Lời đúng đắn thì để dành. Thời điểm cần thiết mới nói ra.'
 
 - **cầu bằng vật:** Váy be; tôm; cuộn bản vẽ của mẹ
 - **móc hiện tại:** Bữa cơm với Khải; nhịp P4 của Q-001; Khải dạy khéo

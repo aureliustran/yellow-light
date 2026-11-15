@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Adds the translation markers from content/ban-dich-de-xuat.md to the chapter
+// Adds the translation markers from content/assets/legacy/ban-dich-de-xuat.md to the chapter
 // files in content/posts/legacy, so English and Hà Tĩnh lines become tappable.
 //
 //   npm run translations -- --dry-run   # show what would change

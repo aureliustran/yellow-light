@@ -3,10 +3,11 @@ id: FAM.T
 kind: node
 parent: "[[FAM]]"
 status: proposed
-updated: 2026-11-10
+updated: 2026-11-14
 participants: ["[[CH.thuyen]]"]
 axes: [AX3, AX8]
 weight: {OPEN: A, P1: C, P2: S, BREAK: B, AFTER: SS}
+style: {OPEN: REG.hoi-tuong, BREAK: REG.so-cai, AFTER: REG.day}
 aliases: [GD.T, Nhà Thuyên]
 sources:
   - "_archive/tuyen/README.md §4 (chuyển 10/11)"
@@ -21,6 +22,14 @@ Cuộc gọi bốn phút mười hai giây, áo sơ mi trắng, giỗ ông và l
 Nhà Thuyên: mẹ, bố, em trai Khánh, và Thuyên là con cả. Thuộc tính tĩnh của từng người ở gói [[CH.thuyen]] (mục *gia đình*, *em trai Khánh*) và các hàm [[FN.thuyen.thieu]] (thước di động), [[FN.thuyen.quan-su]] (thao túng em, nguồn thứ hai). Node này **định nghĩa quan hệ** trong nhà; tình tiết quá khứ của nhà là lá của [[PAST.T]], đọc định nghĩa ở đây qua giao điểm [[X-019]] `proposed 11/11`.
 
 **Mục:** `weight` · `laws` · `relation` · `handoffs` · `gaps`.
+
+## style
+
+Chuyển 14/11 từ `rules/registers.md` §3 (ma trận node × giai đoạn). Mỗi ô: **mặc định** · *được thêm*; R8, R9 ngoài ô cần tác giả duyệt; ô có R8 hoặc R9 không nhãn là `chốt 28/10 · ủy quyền`, còn lại `đề xuất`. Ô trống: node không có mặt. Kế thừa R1 từ node cha; map `style` ở đầu file chỉ ghi giai đoạn có register mặc định khác cha (lấy register đầu tiên của ô). Va chạm ở giao điểm, luật chuyển, liều: `rules/registers.md` §3–5.
+
+| OPEN | P1 | P2 | BREAK | AFTER |
+| --- | --- | --- | --- | --- |
+| R6 · *R8* (qua PAST.T) | R1 (cuộc gọi tám giờ) | R1 chua · *R9* (giỗ ông, khoe 50 triệu) | **R8** `chốt 28/10` | R7 → thoại gọi tên (trị liệu) |
 
 ## weight
 
@@ -44,7 +53,7 @@ Không câu nào của người kể (hoặc của mẹ) nói mẹ thương ai h
 ### FAM.T.R4 · Giáp nói, cần giấu `locked 30/10 đêm`
 - **Giáp** (định kiến, cay đắng, khinh về người nhà) được nói, trong giọng đứa trẻ hoặc cái tôi độc (Ngạo); có logic, có chỗ sai (khái quát quá đà); người kể không xác nhận.
 - **Cái cần** (được ôm, được nhìn): quãng 1 gọi tên bằng chữ trẻ con theo đường mất lời; từ quãng 2 chỉ hành vi. Nói giáp, giấu cái cần.
-- Cạnh giáp có thể đặt một chi tiết người kể thấy mà đứa trẻ không đọc ra (vết nứt) `[tùy chọn, chờ tác giả: mẹ có cái ấm kín không]`.
+- Cạnh giáp đặt được một chi tiết người kể thấy mà đứa trẻ không đọc ra (vết nứt). **Mẹ có cái ấm kín** `locked 14/11` (tác giả): mẹ có làm những việc tử tế cho anh (gỡ xương cá); đứa trẻ thấy việc nhưng nỗi uất hận đè lên, nên không ghi nhận ([[B.thuyen-004]], `seen: khong`). Người kể chỉ đặt việc, không gọi tên cái tử tế, không nói mẹ thương ai hơn (R3).
 - Trước summit không có giáp nói về nhà: chỉ cảm xúc không chủ. Ở hiện tại giáp hiện qua Ngạo, tếu, không qua tuyên bố.
 - Cấm: người kể đồng tình với giáp; câu nói mẹ thương ai hơn (kể cả trong ngoặc kép); gọi tên "thiếu thốn" từ quãng 2.
 

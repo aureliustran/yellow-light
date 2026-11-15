@@ -10,7 +10,7 @@ Oct 25, 2026 · @aureliustran. Sửa Oct 26, 2026 (tác giả chốt theo khuy�
 
 ## Xung đột (chờ tác giả, 25/10)
 
-### Q-001 · đã trả lời (định hướng, 25/10), phương pháp đang đề xuất · Thuyên biết Nhi là em gái Khải từ lúc nào?
+### Q-001 · đã trả lời (định hướng 25/10; phương pháp duyệt 14/11) · Thuyên biết Nhi là em gái Khải từ lúc nào?
 - **[chốt 25/10] Định hướng P1 + P4:** không biết đến sát ngày gãy; đúng một lần đứng ở mép sự thật rồi gạt đi. Bỏ RR 3.5.
 - **[chốt 25/10] Phương pháp là dàn xếp sự kiện khách quan.** Tác giả, nguyên văn: "P1 + p4 => dàn xếp các sự kiện khách quan, độ phức tạp đủ cao để 1 người siêu thông minh như thuyên phải suy luận ra sai đáp án hoặc k có cơ sở hoặc sự tiếp cận để nhận ra. Phương pháp phải là sự dàn xếp đó".
 - Bản dàn xếp [đề xuất]: `content/de-xuat/q-001-thuyen-biet-than-phan-nhi.md` mục 2–6 (ba phép thử, bốn lớp, sổ 16 kênh, nhịp P4, đêm 15/7 do Khải lật). Bỏ lớp "tâm lý" ở GALA §2b. Câu hỏi con: mục 7 của file ấy.
@@ -65,7 +65,7 @@ Lịch sử của câu hỏi:
 | Q-018 | Đêm say, sau câu "Anh dạy Phong à?": anh né, hay nhận việc mà giấu động cơ? | GALA §5 |
 | Q-019 | Tất niên: khách sạn ở Hà Nội hay resort? Giữ chi tiết máy ảnh, cuộn phim chưa tráng của Phong? | GALA §2, §4 |
 | Q-020 | Gói xử lý rủi ro tuyến Thuyên – Nhi: A hay B (sau Q-001, Q-003) | RR §8 |
-| Q-021 | Áp nguyên tắc "Thuyên sai do dàn xếp khách quan, không do lơ đãng" cho mọi lần anh đọc sai trong truyện (Morpheus thành *khách*, mặt Phong thành *đang chờ*, Diệp Anh)? | de-xuat Q-001 §7 |
+| Q-021 | **Đã trả lời 14/11: có** ([[CH.thuyen]] `rules` 7). Áp nguyên tắc "Thuyên sai do dàn xếp khách quan, không do lơ đãng" cho mọi lần anh đọc sai trong truyện (Morpheus thành *khách*, mặt Phong thành *đang chờ*, Diệp Anh)? | de-xuat Q-001 §7 |
 | Q-034 | Ngân sách: hai quỹ (chữ, effort), chia hai tầng có sàn 50% cho node trục, dự phòng 10%, quỹ là trần và sàn. **Còn bốn sửa treo từ 21:25** (quỹ effort thành "100% mỗi giai đoạn, phần trăm là độ sâu đầu tư"; bỏ dự phòng effort; Q-036 đổi; thêm dòng "thứ có hạn là chú ý người đọc và thời gian duyệt") | de-xuat/ngan-sach-tuyen §2; handoff §3 |
 | Q-035 | Ngân sách: thang trọng số D 0 → SSS 10, và ba cờ đảo ngược | de-xuat/ngan-sach-tuyen §2, §4 |
 | Q-036 | Ngân sách: quỹ chữ từng giai đoạn (tác giả đặt hay neo từ node trục; GĐ1 khoảng 275.000–370.000 chữ); độ dài đích một chương v2 | de-xuat/ngan-sach-tuyen §5 |

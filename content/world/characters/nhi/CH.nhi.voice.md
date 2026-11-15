@@ -10,7 +10,7 @@ sources:
   - "_archive/tuyen/qua-khu/nhi.md §0, §1.2, §1.5 (locked 30–31/10)"
   - "[[rules/registers|rules/registers.md (Register theo POV interlude)]]"
   - "[[01-rules-viet|01-rules-viet.md (Xưng hô; gọi tên cảm xúc ở POV khác Thuyên)]]"
-  - "[[rules/goi-ten-cam-xuc|rules/goi-ten-cam-xuc.md]]"
+  - "[[rules/naming/goi-ten-cam-xuc|rules/naming/goi-ten-cam-xuc.md]]"
   - "[[03-kho-nhi-thich-thuyen|03-kho-nhi-thich-thuyen.md §0]]"
   - "[[brief-tinh-cam-thuyen-nhi|brief-tinh-cam-thuyen-nhi.md §3]]"
   - "posts/vercel ch.01 (page)"

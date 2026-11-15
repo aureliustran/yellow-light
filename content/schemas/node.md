@@ -3,7 +3,7 @@ id: SCH.node
 kind: schema
 entity: node
 status: proposed
-updated: 2026-11-13
+updated: 2026-11-15
 required: [id, kind, parent, status, updated, participants, axes]
 aliases: [schema.node]
 sources:
@@ -31,6 +31,7 @@ Header: `parent` (exactly **one**), `style` (optional, inline map like `weight`:
 | `style` | override of [[STY.default]] for every event of the node `locked 13/11`: register per phase, patterns, moves used or forbidden; the header map `style` is the machine-readable part |
 | `voice` | per person × phase: dialogue voice and how a person narrates (not the register, which is `style`) |
 | `laws` | decrees: the node's own laws, inline `<node>.R<n>` (law shape, scope limited to the node), added to [[LAW.default]] for every event of the node; a soft default is replaced with `supersedes` (renamed from `rules`, 13/11) |
+| `seed` | material without a date or a goal yet `proposed 15/11`: gestures, details, lines kept for later events. One row each: the material, the style or function it feeds (`[[PAT.…]]`, `[[FN.…]]`, `[[TEC.…]]`), source, status. An event that uses a row cites it in `sources`; the row is then struck (`~~…~~ → [[<NODE>-NNN]]`). Seed rows are never canon facts about the past: a fact goes to its owner |
 | `events` | **generated** table of the event leaves |
 | `transitions` | generated: which value changes at which event |
 | `gaps` | goals or phases with no event yet |

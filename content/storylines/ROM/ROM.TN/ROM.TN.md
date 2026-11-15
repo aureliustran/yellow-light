@@ -3,20 +3,22 @@ id: ROM.TN
 kind: node
 parent: "[[ROM]]"
 status: proposed
-updated: 2026-11-14
+updated: 2026-11-15
 participants: ["[[CH.thuyen]]", "[[CH.nhi]]"]
 axes: [AX3, AX7, AX1, AX8]
 weight: {OPEN: B, P1: SS+, P2: SSS, BREAK: SS+, AFTER: S}
+style: {OPEN: REG.doi-thuong, P1: REG.doi-thuong, BREAK: REG.so-cai, AFTER: REG.day}
 aliases: [RM.TN, tuyến Thuyên – Nhi]
 sources:
   - "hội thoại 10/11 (cái cân, lâu đài, hai cái vạch, cú giao nhau)"
   - "_archive/tuyen/romance/thuyen-nhi.md (chuyển T4, 10/11)"
+  - "[[03-kho-nhi-thich-thuyen|03-kho-nhi-thich-thuyen.md]] (chẻ 15/11: luật, giọng, đối chiếu, seed; khuôn E2, E3 sang lib/patterns)"
 ---
 # ROM.TN · Thuyên – Nhi
 
 **Khung, dựng dở** (T4, 10/11). Đã chuyển hết `_archive/tuyen/romance/thuyen-nhi.md`: lõi gương (`mirror`), register mặc định (`style`), hai lá tình tiết mẫu 05/11 (`events`). Cung, mục tiêu, quan hệ, trạng thái chờ chuyển từ BRIEF, KHO, RR (`gaps`).
 
-**Mục:** `mirror` · `nac-thich` · `relation` (một dòng) · `weight` · `style` · `events` · `gaps` (khi chuyển đủ thêm: `arc` · `goals` · `state` · `laws`).
+**Mục:** `mirror` · `nac-thich` · `relation` (một dòng) · `voice` · `weight` · `style` · `laws` · `seed` · `events` · `gaps` (khi chuyển đủ thêm: `arc` · `goals` · `state`).
 
 ## mirror
 
@@ -51,6 +53,18 @@ Phiên bản lý tưởng của Thuyên nằm **bên trong lâu đài** của Nh
 ### breaks
 
 Ở điểm gãy cả hai quay về đo nhau bằng cây thước cũ mình tưởng đã bỏ: anh đo cô bằng lâu đài ("em giấu anh chín tháng", đêm 15/7), cô đo anh bằng hình bóng bố và Khải. Cái cân của Thuyên vẫn đúng mà hết nhiên liệu; cái cân của Nhi lần đầu bị thử khi không có ai dọn.
+
+### contrasts `proposed` · chuyển 15/11
+
+Nhi đặt Thuyên cạnh ba người đàn ông cô biết (`03-kho` §0, §2 F). Câu khóa: **Phong quan tâm bằng câu hỏi, Thuyên quan tâm bằng đáp án** (đã ở [[FN.nhi.thich]]). Gu lòng của cô không sai; cô chỉ hình dung sai hình dạng của nó. Thuyên mang vỏ đúng gu mắt (và đúng thứ hội đồng sợ), bên trong là gu lòng ở hình dạng cô không nhận ra ngay, cộng gu ẩn cô chưa biết mình có. Người được đối chiếu chưa có thẻ; khi có thẻ thì cột trái thành link `CH.<id>` (node không đọc node khác: đối chiếu đi qua thẻ, không qua [[ROM.PN]]).
+
+| Người | Tia lửa (cãi, witty) | Quan tâm | Đầu óc dùng cho cô | Khi đặt cạnh Thuyên |
+| --- | --- | --- | --- | --- |
+| người yêu cũ | có | không | không | Thuyên trông giống, làm khác; mỗi lần giống ở bề ngoài là cơ hội cho chỗ khác lộ ra |
+| Phong | không: dịu dàng nhưng phẳng | có, nói thành lời | bình thường | cùng một tình huống, Phong hỏi "Cậu muốn gì?", Thuyên đã làm xong; cô thích câu trả lời hơn câu hỏi |
+| Khải | không | có, kiểu dọn hộ | có, nhưng làm thay cô, rồi chống cô | cả hai giúp bằng đầu óc; Khải làm thay, Thuyên chỉ cách |
+| **Thuyên** | có | có, giấu sau câu đùa | có: chỉ mấu chốt, để cô tự làm | — |
+| Diệp Anh (đối chiếu phía Thuyên) | | | | Diệp Anh biết anh ủ rũ vì ván nào; Nhi không biết gì, chỉ kéo anh đi |
 
 ### past `locked 31/10`
 
@@ -88,7 +102,7 @@ Nhi thích Thuyên tới đâu: tiến trình của quan hệ, nên ở node qua
 | 7 | hiểu sai |
 | 8 | biết anh cũng có gì đó |
 
-**Luật nấc** `proposed`: không tự thừa nhận (nấc 5) trước khi có ít nhất một khoảnh khắc nấc 3; được lùi nấc, không nhảy cóc. Khuếch đại chạy song song từ nấc 4.
+**Luật nấc:** `ROM.TN.R1` (mục `laws`). Khuếch đại chạy song song từ nấc 4: profile và ngoại hình được lãng mạn hóa ("Người này làm cái gì cũng thấy đẹp trai", canon).
 
 - Nấc 2 (phục) là chỗ cái thước của cô bắt đầu lung lay: lối nhận ra đi từ cái thước (gia thế) tới cái lõi (thực lực) `locked 31/10`.
 - Nấc 6 trở đi: hành vi chủ động kiểu Marin (đầu ra của [[FN.nhi.thich]]).
@@ -100,7 +114,43 @@ Mới có một dòng (14/11); phần còn lại chờ B4c.
 
 | Chiều | Giai đoạn | Là gì với nhau | Niềm tin, hàm đang chạy | Trạng thái |
 | --- | --- | --- | --- | --- |
-| Thuyên → Nhi | GĐ1, tới đêm say | thích mà chối bằng lập luận: mọi dấu hiệu cô thích anh được giải thích lại (lịch sự, thói quen, gia sư, đối thủ); ai đem khoảng cách gia thế ra đánh anh (so với Phong, môn đăng hộ đối) thì anh đồng ý, và lấy chính sự đồng ý làm bằng chứng mình không thích. Lời kể không gọi tên "anh thích cô" (`rules/goi-ten-cam-xuc.md` §2) | [[B.thuyen-036]], [[B.thuyen-017]], [[B.thuyen-014]]; khóa 1 của [[FN.thuyen.cai-goi]]; câu đùa, câu mỉa của [[FN.thuyen.teu]] (giọng đùa cho chỗ chối) | `proposed 14/11` |
+| Thuyên → Nhi | GĐ1, tới đêm say | thích mà chối bằng lập luận: mọi dấu hiệu cô thích anh được giải thích lại (lịch sự, thói quen, gia sư, đối thủ); ai đem khoảng cách gia thế ra đánh anh (so với Phong, môn đăng hộ đối) thì anh đồng ý, và lấy chính sự đồng ý làm bằng chứng mình không thích. Lời kể không gọi tên "anh thích cô" (`rules/naming/goi-ten-cam-xuc.md` §2) | [[B.thuyen-036]], [[B.thuyen-017]], [[B.thuyen-014]]; khóa 1 của [[FN.thuyen.cai-goi]]; câu đùa, câu mỉa của [[FN.thuyen.teu]] (giọng đùa cho chỗ chối) | `proposed 14/11` |
+
+## voice
+
+**Thuyên → Nhi: dịu dàng không thừa nhận** `locked 19/10` (chuyển 14/11 từ `01-rules-viet.md`; kho hành động cụ thể: `brief-tinh-cam-thuyen-nhi.md` §5d):
+
+- Độc miệng là mặc định, dịu dàng là hành động: anh chê, cợt nhả, nói móc; sự chăm sóc nằm ở việc tay anh làm, không ở lời.
+- Không bao giờ gọi tên việc mình làm: mỗi cử chỉ đi kèm một câu che ("tiện tay", "tiện đường", "thừa", "đặt nhầm") hoặc một câu độc miệng ("Ăn đi rồi chữa. Đói thì viết như người say.").
+- Giọng chỉ đổi khi cô dỗi hoặc buồn: câu ngắn lại, chữ "kid" mềm đi, không đùa; hết dỗi là độc miệng lại ngay.
+- Đọc trước nhu cầu: kỹ năng đọc người theo chiều ngược với ở lab; anh làm trước khi cô kịp nói, nên phần lớn cô không thấy.
+- Ai thấy: phần lớn là hội đồng, Vũ, Linh và người đọc; Nhi thấy ít hơn họ. Lời kể POV Thuyên chỉ tả hành động, không giải thích động cơ (phần cần giấu).
+- Tỉ lệ: khoảng bốn phần độc miệng, một phần dịu dàng.
+- Anh chê cô được, người khác thì không; trước người lạ, anh che chở cô bằng hành động, không bằng lời.
+- Gương với Diệp Anh: với Diệp Anh, sự chu đáo đúng chuẩn, hợp lý (đặt xe vì an toàn, đúng giờ); với Nhi, nó là đọc trước rồi giấu đi.
+- Biến chất (GĐ2): khi anh bắt đầu tính toán, cử chỉ thành có chủ đích, câu đùa thưa dần; Nhi cảm được trước tiên.
+- Cơ chế của mục này: [[FN.thuyen.diu-dang]] (15/11). Kho cử chỉ: mục `seed`.
+
+**Thuyên → Nhi: tật và câu né** `proposed` (chuyển 15/11 từ `03-kho` §2 A, E2, H):
+
+- Hai giây khi bị bắt: nuốt khan, hoặc **gõ tay hai lần**; Nhi đã phát hiện anh gõ tay hai lần mỗi lần né (*ch.13 cũ*).
+- Luật "quay đi trước là thua" (lời anh dặn Hưng, *ch.13 cũ*): với mọi người anh thắng các cuộc nhìn nhau; với Nhi lần nào anh cũng thua bằng cách quay đi.
+- Câu né mẫu: "Tiện tay." · "Khuyến mãi." · "Đang test." · "Kid." · "Quán bật điều hòa mười tám độ." (*ch.13 cũ*) · "Trí nhớ người làm dữ liệu." · "Crocs không chạy được." · "Chuyện nhảm thôi."
+- Câu chọc mẫu (canon): "Kid nhảy cóc. Người lớn đi đường thẳng." · "Nói chuyện như mười hai." Câu của cô: "Cuộc đời anh chưa bao giờ thiếu bình phong."
+
+**Nhi → Thuyên: câu tự chối theo nấc** `proposed` (chuyển 15/11 từ `03-kho` §1, §2 G; gán sai nguyên nhân, [[FN.nhi.cam]]). Hội đồng là khán giả của các câu này; biên bản của Minh Châu đếm số lần.
+
+| Nấc | Câu mẫu |
+| --- | --- |
+| 0 | "Thấy đẹp trai chứ không thích." (canon) · "Thuê vì 8.0. Thế thôi." |
+| 1 | "Lạ thôi." |
+| 2 | "Mình ghét anh ta. Nhưng anh ta đúng." · "Mình chỉ phục năng lực." |
+| 3 | câu tự chối bật ra chậm, hoặc không bật ra |
+| 4 | "Mình chỉ đói." · "Tại trời lạnh." · "Mình quen rồi thôi." · "Tại anh ta dạy giỏi." · "Mình thích giọng lúc anh ta không đổi giọng. Giọng thôi." · "Đồ khuyến mãi thôi mà." |
+| 5 | "Mình thích anh ấy." (nguyên liệu 31b cũ) |
+| 7 | "Thế thì thôi." (rồi không thôi) |
+
+**Nhi → Thuyên: nói thẳng, rồi ngượng trong interlude** `proposed`: cô khen hoặc chê ngoại hình anh ngay trước mặt, nửa câu còn lại để ở interlude. Mẫu bản cũ: *"Tay anh dài nhỉ… Anh chơi đàn à?" / "Chơi bóng."* · *"Anh ngoài đời đẹp trai hơn trên sân khấu. Trên sân khấu trông giả."* · *"Anh đeo kính trông như đang chán đời."* (nửa câu giữ lại: đẹp trai đến mức đáng ghét).
 
 ## weight
 
@@ -112,13 +162,62 @@ Từ ma trận `_archive/tuyen/README.md` §4. Dấu `†`: mức tác giả đ�
 
 ## style
 
-Kế thừa [[ROM]] (R2). Register theo giai đoạn (bảng cũ `rules/registers.md` §3; nguồn `_archive/tuyen/romance/thuyen-nhi.md` đầu file):
+Chuyển 14/11 từ `rules/registers.md` §3 (ma trận node × giai đoạn). Mỗi ô: **mặc định** · *được thêm*; R8, R9 ngoài ô cần tác giả duyệt; ô có R8 hoặc R9 không nhãn là `chốt 28/10 · ủy quyền`, còn lại `đề xuất`. Ô trống: node không có mặt. Kế thừa R2 từ node cha; map `style` ở đầu file chỉ ghi giai đoạn có register mặc định khác cha (lấy register đầu tiên của ô). Va chạm ở giao điểm, luật chuyển, liều: `rules/registers.md` §3–5.
 
 | OPEN | P1 | P2 | BREAK | AFTER |
 | --- | --- | --- | --- | --- |
-|  | R1, R2 (ngôn tình, rom-com) | R2, R3, nốt lạnh | R8, R9 | R7 → R2 |
+| R1, R2 | **R1, R2** (ngôn tình, rom-com) | **R2, R3** · nốt lạnh | **R8** (anh định nghĩa Nhi là nguồn tin) · *R9* (đêm buộc tội) `chốt 28/10` | R7 → R2 |
 
-Kỹ thuật hài rút từ hai cảnh mẫu: [[TEC.humor.want-clash]]. Muốn thử một kỹ thuật hài thì chọn tình tiết ít liên kết cốt truyện; tình tiết nối nhiều tuyến sẽ kéo cảnh ra khỏi phạm vi bài thử (tác giả, 05/11).
+Kỹ thuật hài rút từ hai cảnh mẫu: [[TEC.humor.want-clash]]. Khuôn cảnh (15/11, từ `03-kho` §2 E2, E3): [[PAT.caught-caring]] (Nhi bắt quả tang sự quan tâm, Thuyên phủ nhận và chứng minh), [[PAT.permission-flip]] (giấy phép). Muốn thử một kỹ thuật hài thì chọn tình tiết ít liên kết cốt truyện; tình tiết nối nhiều tuyến sẽ kéo cảnh ra khỏi phạm vi bài thử (tác giả, 05/11).
+
+## laws
+
+Chuyển 15/11 từ `03-kho` (cả file `đề xuất` trừ dòng ghi chốt). Cộng thêm vào [[LAW.default]] cho mọi lá của node.
+
+### ROM.TN.R1
+Nấc đi tuần tự: được lùi (một lần anh vô tâm thật, cô tụt về nấc 4 với một cái cớ mới), không nhảy cóc; không tự thừa nhận (nấc 5) trước khi có ít nhất một khoảnh khắc nấc 3 `proposed`.
+
+### ROM.TN.R2
+Việc thuộc về Nhi (IELTS, chuyện du học, chuyện gia đình) thì Thuyên không làm hộ: một câu chỉ mấu chốt, rồi đổi chuyện, cô tự làm, anh không nhận công ("Em làm mà."). Việc kỹ thuật vặt thì anh làm phát một, cũng không nhận công. Làm hộ là thành bố và Khải `proposed`.
+
+### ROM.TN.R3
+Mỗi câu chọc của Thuyên với Nhi chứa **một quan sát đúng về cô**: người ngoài nghe ra cái mỉa, Nhi (nhờ thấu cảm) nghe ra cái anh đã nhìn thấy. Cô thắng một phần các trận cãi, và không trận nào giống trận nào `proposed`.
+
+### ROM.TN.R4
+Thuyên không bao giờ tự thừa nhận sự quan tâm: mỗi cử chỉ có một câu né đi kèm ([[FN.thuyen.diu-dang]]); bị hỏi thẳng thì phủ nhận rồi chứng minh cô sai, không nhận rồi đưa lý do (nhận là cô đắc ý, và anh đọc ra điều đó) ([[PAT.caught-caring]]). Ý gốc `chốt 23/10`; phần còn lại `proposed`.
+
+### ROM.TN.R5
+Khuôn bắt quả tang theo nấc: nấc 0–3 cô hỏi vì thật sự khó chịu hoặc tò mò, anh thắng phần lớn; nấc 6 cô hỏi có chủ đích, cô thắng phần lớn, và [[PAT.permission-flip]] chỉ xuất hiện từ nấc này; nấc 7 cô thôi hỏi (sự im lặng là dấu hiệu cô đang hiểu sai) `proposed`.
+
+### ROM.TN.R6
+Tuyến mập mờ, **không quan hệ tình dục** `chốt 23/10`. Trước mập mờ: chỉ ánh nhìn và trêu; khi mập mờ: đụng chạm nhẹ. Nhi cố tình cho nhìn là một dạng chủ động kiểu Marin: cô dùng việc anh ngượng làm trò chơi, và thắng.
+
+## seed
+
+Chất liệu chưa có ngày, chưa có mục tiêu (`schemas/node.md` `seed`, 15/11). Lá nào dùng một dòng thì ghi dòng đó vào `sources` của lá và gạch dòng ở đây. Nguồn: `03-kho` §2 (chữ nghiêng: nguyên liệu bản cũ). Kho hành động `brief-tinh-cam-thuyen-nhi.md` §5d chưa chép (B4c).
+
+| # | Chất liệu | Dùng cho | Nguồn · trạng thái |
+| --- | --- | --- | --- |
+| S1 | Thuyên im lặng ngắm cơ thể cô; cô **cố tình cho nhìn** (không che, không quay đi, có khi đổi tư thế); anh ngắm thêm một lúc rồi ngượng quay đi. Biến thể: cô nghiêng sang xem bài, gần thêm một chút; anh đọc tiếp đúng một dòng rồi đứng dậy rót nước. Hỏi thẳng thì sang [[PAT.caught-caring]], cô thừa nhận thì sang [[PAT.permission-flip]] | [[TEC.intimacy.gaze]] | A · `chốt 23/10` (tác giả đưa) |
+| S2 | Chi tiết cơ thể cô qua mắt anh: má phồng khi uống; môi lúc tập âm *th*; gáy dưới nơ nhung khi cúi nhặt bút; đầu gối co lên ghế; đùi trên ghế nhung (*ch.13 cũ*); cardigan trượt một bên vai; tóc ướt dính má dưới mưa phùn; mắt to sau kính gọng tròn | [[TEC.intimacy.gaze]] | A · *kho cũ* |
+| S3 | Chi tiết anh qua mắt cô: áo combat lộ eo khi anh vươn người; áo ướt mồ hôi buổi sáng ở cột rổ; yết hầu khi ngửa cổ uống nước; cẳng tay xắn áo với cái Casio; giọng trầm khi nói nhỏ; trùm hoodie "tỏa bá khí" ("trông như trộm xe đạp") | [[TEC.intimacy.gaze]] (female gaze) | A · `proposed` |
+| S4 | Một câu chẩn đoán: anh nói đúng gốc vấn đề bằng một câu khó nghe (*"Em nói chuyện như bị đao"*); ghét rồi phục | nấc 2 | B · `proposed` |
+| S5 | Làm phát một việc kỹ thuật vặt: Excel, đồ thị cung cầu trên khăn giấy, sửa máy, một ô công thức cả nhóm kẹt hai ngày; "Giáo trình của em viết đấy." | `ROM.TN.R2` | B · `proposed` |
+| S6 | Đọc ra điều cô chưa nói; nói về vũ trụ, bản đồ mái nhà, thứ năm năm sau: cô không mê đầu óc, cô mê **cái anh mơ** | gu ẩn ([[FN.nhi.thich]]) | B · `proposed` |
+| S7 | Ô nghiêng, ướt nửa người: "Áo này thấm nước tốt, đang test." | [[FN.thuyen.diu-dang]] | C · `proposed` |
+| S8 | Đói thì đặt đồ ăn, đúng món cô nhắc **một lần**: "Anh đói, đặt thừa một suất." | [[FN.thuyen.diu-dang]] | C · `proposed` |
+| S9 | Dỗi thì dỗ, không xin lỗi bằng lời, làm một việc: "Tiện đường." | [[FN.thuyen.diu-dang]] | C · `proposed` |
+| S10 | Mua đúng loại cô hay dùng (kẹp tóc, bút mực tím): "Khuyến mãi, mua một tặng một." | [[FN.thuyen.diu-dang]] | C · `proposed` |
+| S11 | Buồn thì thủ thỉ, không hỏi vì sao, nói khẽ về Sao Hôm, tinh vân: "Chuyện nhảm thôi." | [[FN.thuyen.diu-dang]] | C · `proposed` |
+| S12 | Nhớ chi tiết một lần (món, màu, giờ, bài nhạc): "Trí nhớ người làm dữ liệu." | [[FN.thuyen.diu-dang]] | C · `proposed` |
+| S13 | Đi chậm lại, khớp bước cô (giày đế cao): "Crocs không chạy được." | [[FN.thuyen.diu-dang]] | C · `proposed` |
+| S14 | Cầm hộ rồi chê, xách túi chê nặng: "Mang cả cái tủ à." | [[FN.thuyen.diu-dang]] | C · `proposed` |
+| S15 | Che khỏi người khác, đứng chắn khi có ai nhìn cô quá lâu: "Đứng đây thoáng." | [[FN.thuyen.diu-dang]] | C · `proposed` |
+| S16 | Đưa về, dắt Vespa chết máy trong mưa phùn (*A7 cũ*): "Tập thể lực." | [[FN.thuyen.diu-dang]] | C · `proposed` |
+| S17 | **Ý tưởng drone, bản đồ mái nhà ra đời từ S8**: anh đặt đồ ăn cho cô, nhìn chấm xanh của tài xế lạc trong ngõ, lần đầu nghĩ đến tấm bản đồ nhận diện từng mái nhà (thay bản cũ: đặt matcha cho Diệp Anh, *ch.28–29 cũ*). Hệ quả `proposed`: cái cờ drone, và sản phẩm giao nhận chặng cuối phe Thuyên – Diệp Anh dựa vào, có gốc từ một lần chăm sóc Nhi; Diệp Anh không biết. Mốc cần đặt lại (sản phẩm phải có trước để liên minh có việc thật) | [[FN.thuyen.diu-dang]]; nối [[THR.DR]] | C · ý gốc `chốt 23/10` |
+| S18 | Kéo anh đi chơi khi anh ủ rũ, không hỏi vì sao (khung "hiệp phụ") | nấc 6, [[FN.nhi.thich]] (Marin) | E · `proposed` |
+| S19 | Trân trọng đúng thứ bố anh từng vứt: vũ trụ, mắt chụp ảnh | nấc 6; [[B.thuyen-002]] | E · `proposed` |
+| S20 | Cài Locket vào máy anh, dạy anh chụp ảnh daily (*ch.23 cũ*) | nấc 6 | E · `proposed` |
 
 ## events
 
@@ -131,7 +230,8 @@ Bảng sinh tay tạm, cho tới khi `canon:check` sinh từ các lá. Mã `TN-?
 
 ## gaps
 
-- Chờ B4c (từ BRIEF, KHO, RR): `arc`, `goals`, `relation`, `state` (gồm giá trị `nac-thich` của Nhi theo giai đoạn; tập giá trị đã ở mục `nac-thich`, 13/11), `rules`, phần còn lại của `voice`, các lá `ROM.TN-NNN` khác, khuôn A–H, E2, E3 (thành `PAT.*`), các dòng "cách anh cư xử trong quan hệ" đang chờ ở `CH.thuyen` (`moved`).
+- Chờ B4c (từ BRIEF, RR): `arc`, `goals`, `relation`, `state` (gồm giá trị `nac-thich` của Nhi theo giai đoạn; tập giá trị đã ở mục `nac-thich`, 13/11), các lá `ROM.TN-NNN` khác, kho hành động BRIEF §5d (vào `seed`), các dòng "cách anh cư xử trong quan hệ" đang chờ ở `CH.thuyen` (`moved`). KHO đã chẻ xong 15/11 (`laws`, `voice`, `mirror` `contrasts`, `seed`, [[PAT.caught-caring]], [[PAT.permission-flip]], [[FN.thuyen.diu-dang]]).
+- Cột trái của `contrasts` chờ thẻ Phong, Khải (mọi nhân vật đều có thẻ, `locked 15/11`).
 - Lời hứa đêm say ("…anh sẽ đường hoàng nâng niu bờ môi xinh đẹp này"): ứng viên tình tiết đẩy tuyến, thuộc giao điểm [[X-011]], không thuộc node.
 - Từ `_archive/tuyen/romance/thuyen-nhi.md` §5: Toàn bộ phần chuyển từ BRIEF, KHO, RR (`rm-handoff.md` §1 bước 1); tách tình tiết của Phong sang `ROM.PN`, của Diệp Anh sang `ROM.TD`.
 - Hai lá mẫu chưa có `goal` nối vào mục tiêu của node; đánh lại số theo ngày khi chuyển BRIEF.

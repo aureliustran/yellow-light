@@ -64,7 +64,7 @@ Cái váy be nằm dưới đáy túi vải.
 
 Cô mang nó theo vì concept có ghi một dòng *thu, be?* từ tuần trước, khi cô còn chưa chốt màu. Váy sơ mi màu be, cổ đức, cài khuy gỗ, của shop nhập về từ một xưởng ở Quảng Châu, cô chưa mặc thử lần nào. Lúc sắp thay bộ thứ hai, tay cô lôi nó ra, rồi dừng trên cái cổ áo.
 
-Năm tám tuổi, có một cái váy hồng cô tự chọn, nhún bèo, có nơ to sau lưng. Tối hôm ấy nhà có khách, và cái váy hồng bị đổi sang một cái váy be trước khi cô kịp ra khỏi phòng. Cô nhớ cái lạnh của vải be trên vai, nhớ mâm cơm dài, nhớ anh trai mười chín tuổi ngồi cạnh bóc tôm cho cô, bảy con, xếp thẳng hàng trên mép bát. Anh nói khẽ, chỉ đủ cho cô nghe: "Váy hồng đẹp hơn." Rồi bố nói với ông khách ở đầu bàn, giọng vui: "Thằng lớn thì theo tôi. Còn con bé thì sau này lấy được chồng tử tế là tôi mừng." Khách cười. Cô quay sang nhìn anh, chờ anh nói lại câu vừa nói với cô, lần này nói to. Anh không nói. Anh bóc con tôm thứ bảy. Đêm ấy anh bảo cô: "Câu đúng thì để dành. Chỗ nào cần mới nói."
+Năm tám tuổi, có một cái váy hồng cô tự chọn, nhún bèo, có nơ to sau lưng. Tối hôm ấy nhà có khách, và cái váy hồng bị đổi sang một cái váy be trước khi cô kịp ra khỏi phòng. Cô nhớ cái lạnh của vải be trên vai, nhớ mâm cơm dài, nhớ anh trai mười chín tuổi ngồi cạnh bóc tôm cho cô, bảy con, xếp thẳng hàng trên mép bát. Anh nói khẽ, chỉ đủ cho cô nghe: "Váy hồng đẹp hơn." Rồi bố nói với ông khách ở đầu bàn, giọng vui: "Thằng lớn thì theo tôi. Còn con bé thì sau này lấy được chồng tử tế là tôi mừng." Khách cười. Cô quay sang nhìn anh, chờ anh nói lại câu vừa nói với cô, lần này nói to. Anh không nói. Anh bóc con tôm thứ bảy. Đêm ấy anh bảo cô: "Lời đúng đắn thì để dành. Thời điểm cần thiết mới nói ra."
 
 Nhi gấp cái váy be lại, nhét xuống đáy túi.
 

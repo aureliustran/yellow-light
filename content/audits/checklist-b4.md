@@ -1,6 +1,6 @@
 # Checklist B4: chuyển tuyến sang khung mới
 
-Cập nhật 13/11/2026. `[x]` đã giải quyết (cách giải quyết, commit); `[ ]` còn mở (ai quyết). Commit ghi 7 ký tự đầu; chưa push.
+Cập nhật 14/11/2026. `[x]` đã giải quyết (cách giải quyết, commit); `[ ]` còn mở (ai quyết). Commit ghi 7 ký tự đầu; chưa push.
 
 ## A. Đã giải quyết
 
@@ -24,7 +24,7 @@ Cập nhật 13/11/2026. `[x]` đã giải quyết (cách giải quyết, commit
 - [x] **X-011-001 (lời hứa)** duyệt 11/11, gồm các niềm tin khuếch đại B.thuyen-024, 034, 030; thêm B.thuyen-029 (vạch đã nâng lên: ghế 50 triệu).
 - [x] **Mã niềm tin** (tác giả 11/11): `B.<id nhân vật>-<số>`, đếm riêng từng nhân vật; cũ BL-001…035 → `B.thuyen-001…035` (giữ số), BL-040…045 → `B.nhi-001…006`, BL-050 → `B.vu-001`; PAST.N.HD không có dải riêng.
 - [x] **B.thuyen-034** (11/11): vạch dời theo mục tiêu của anh; phiên bản lý tưởng là ảo tưởng về mình lúc đạt mục tiêu; ref Markus và Nurius (possible selves), Higgins (self-discrepancy); expression theo mục tiêu từng chặng; behavior từ nghiên cứu chủ nghĩa hoàn hảo.
-- [x] **Bỏ "giỏi thì được thương"** (tác giả 11/11, cách a): gỡ khỏi B.thuyen-024 (tầng không thấy, alias), B.thuyen-004, C7, B.thuyen-030, FN.thuyen.phuong-trinh (bộ chuyển đổi còn "thiếu = khuyết chưa sửa"), sơ đồ cỗ máy, CH.thuyen, CH.vu, rules/goi-ten-cam-xuc §8, PAST.T.G1, AX7 (on-page, components).
+- [x] **Bỏ "giỏi thì được thương"** (tác giả 11/11, cách a): gỡ khỏi B.thuyen-024 (tầng không thấy, alias), B.thuyen-004, C7, B.thuyen-030, FN.thuyen.phuong-trinh (bộ chuyển đổi còn "thiếu = khuyết chưa sửa"), sơ đồ cỗ máy, CH.thuyen, CH.vu, rules/naming/goi-ten-cam-xuc §8, PAST.T.G1, AX7 (on-page, components).
 - [x] **AX7 câu gốc** dựng lại (sự công nhận làm tấm khiên, không gọi tên vòng tay mình thiếu) và **PAST.T.G1** câu chữ mới: duyệt 11/11.
 - [x] **B.thuyen-034** (11/11): bắt đầu từ lúc anh nhận ra mình có năng lực; `seen: khong`; độc thoại theo khuôn giả định "Nếu tao …, thì tao …" (không ghi ví dụ); gốc ở PAST.T-008 (lớp 6).
 - [x] **B.thuyen-026 viết lại** (11/11): không ngại hỏi, không ngại bị mắng, chỉ cần câu trả lời; tự tìm là ưu tiên (năng lực tự phát); bộ lọc chọn người giữ câu trả lời và định hình trước chuỗi câu hỏi, không hạn chế hỏi. Bản đầu của diễn giải trong PAST.T là lời tác giả ("Họ chửi mình, vì họ không có câu trả lời…"), có thể đổi. Dạng diễn giải áp dụng toàn bộ truyện.
@@ -74,35 +74,35 @@ Cập nhật 13/11/2026. `[x]` đã giải quyết (cách giải quyết, commit
 - [x] **Zalo** (13/11, tác giả): mở rộng thành học tập, người nhà, bạn cùng quê, nhóm ngoài giờ ở lab; khớp ch.04 và bible cũ ([[SET.nhan-tin]]).
 - [x] **Hội đồng: motif, vai, cách đối đầu** (14/11, tác giả): nhà mẹ đẻ tự chọn, phòng tác chiến; Minh Châu tham mưu, Bảo Ngọc tình báo và đối đầu trực tiếp, An Nhiên lính; đánh gián tiếp bằng khoảng cách gia thế ([[SOL.HD]]).
 - [x] **Mẹ Nhi, nhà ngoại** (14/11, tác giả): mẹ không muốn Nhi thành mẹ thứ hai nhưng phải chấp nhận lượt 2; bề ngoài theo gia đình, bên trong ủng hộ Nhi; không vui khi gia đình chọn Phong. Nhà ngoại họ Tô là đối tác Astrea ([[FAM.N]], [[SEC-002]]). Chi tiết cài cắm cho mẹ `proposed`.
-- [x] **Tuyến tình cảm riêng của hội đồng** (14/11, tác giả): Minh Châu – Đức ([[ROM.CD]]), Bảo Ngọc – anh Long ([[ROM.NL]]), An Nhiên – Vũ ([[ROM.VA]]); chi tiết, tình tiết `proposed`.
+- [x] **Tuyến tình cảm riêng của hội đồng** (14/11, tác giả): Minh Châu – Đức ([[ROM.CD]]), Bảo Ngọc – anh Long ([[ROM.NL]]), An Nhiên – Vũ ([[ROM.VA]]); xây cho tương lai, chưa yêu nhau trong phần hoạch định, chỉ nhấp nhả, người yêu không tham gia chiến dịch; chi tiết, tình tiết `proposed`.
+- [x] **B.thuyen-036** duyệt (14/11, tác giả); **B.thuyen-004** `seen: khong` (14/11): thấy việc mẹ làm, cái tử tế bị nỗi uất hận đè nén; bỏ độc thoại lớp 4 cũ; [[FN.thuyen.gat-tinh-thuong]] là dạng lớn của cùng sự mù.
 - [x] **Vũ ở ch.01** (13/11, tác giả): sửa theo ch.04 (ở nhờ nhà bác, bạn từ cấp hai), cả vercel và rookies.vn; Q-052 phần 1.
+- [x] **Hướng viết lại PAST.T** `locked 15/11` (tác giả): lore phản anh hùng tới lớp 11; bị bắt nạt trước lớp 6 kể trực tiếp; từ lớp 6 quyền lực mềm và cứng, đánh vào danh dự, không cần bạo lực; người đọc nể, không phán xét đạo đức; motif bất bại; cú trượt quốc gia là lần gãy, anh đổi định nghĩa kẻ mạnh; bố mẹ bị đàn áp rồi lấy lại thế trên, không trách; PAST thao túng dưới quyền lực đã có, LAB thao túng để có quyền lực. Ghi ở [[PAST.T]] `direction`; đề xuất của Claude kèm theo còn `proposed`. Việc kế: bảng khung ba quãng (niềm tin × chặng × lá từ PAST.T-028).
 
 ## B. Còn mở: cần tác giả quyết
 
 ### Niềm tin
-- [ ] **B.thuyen-036** "Nhi không có lý do gì để thích mình" (`proposed` 14/11): câu khẳng định của tác giả; definition, độc thoại, other-face do Claude soạn. Duyệt là xong.
-- [ ] **B.thuyen-004 độc thoại lớp 4** dựa vào phương trình đã bỏ (`needs-decision`).
 
 ### Nhân vật, bí mật
 
 Duyệt là xong:
-- [ ] **Hội đồng: tên và cá tính ba người** (`proposed`; cá tính dựng lại 14/11, [[SOL.HD]] `members`); nhịp lẻ của An Nhiên, thứ tự đổi ý.
-- [ ] **Nhà ngoại họ Tô**, lĩnh vực: gia tộc vốn cũ, quyền lực ở lĩnh vực kín, chuỗi nhà hàng đứng tên mẹ là phần nổi ([[FAM.N]], PROP-002 câu 3); chi tiết cài cắm cho mẹ ([[FAM.N]]).
-- [ ] **Cách Thuyên chọc "Mĩ Nhân"**: nhận ý tưởng; câu chọc cụ thể để lúc viết.
+- [x] **Hội đồng: tên và cá tính ba người** (`proposed`; cá tính dựng lại 14/11, [[SOL.HD]] `members`); nhịp lẻ của An Nhiên, thứ tự đổi ý.
+- [x] **Nhà ngoại họ Tô**, lĩnh vực: gia tộc vốn cũ, quyền lực ở lĩnh vực kín, chuỗi nhà hàng đứng tên mẹ là phần nổi ([[FAM.N]], PROP-002 câu 3); chi tiết cài cắm cho mẹ ([[FAM.N]]).
+- [x] **Cách Thuyên chọc "Mĩ Nhân"**: nhận ý tưởng; câu chọc cụ thể để lúc viết.
 
 Cần chọn đáp án:
-- [ ] **Quy ước họ của con**: thỏa thuận lúc cưới hay quyết định sau khi Nhi sinh? (PROP-002 câu 5)
+- [x] **Quy ước họ của con**: thỏa thuận lúc cưới hay quyết định sau khi Nhi sinh? (PROP-002 câu 5: lúc cưới)
 
 SEC-001 (Q-001 §7, gaps của [[SEC-001]]):
-- [ ] **Câu 1:** duyệt bản dàn xếp (ba phép thử, bốn lớp, sổ kênh K1–K17).
-- [ ] **Câu 2:** duyệt lớp L4: Khải chủ động giữ rồi chọn đêm lật (Claude khuyến nghị có).
-- [ ] **Câu 3:** gộp đêm 15/7 với tiệc Nhi đạt aim ở nhà Nhi (khuyến nghị có).
-- [ ] **Câu 5:** chuỗi nhà hàng đứng tên mẹ Nhi, K4 (khuyến nghị có).
-- [ ] **Câu 6:** câu cửa miệng ở nhịp P4: "Câu đúng thì để dành. Chỗ nào cần mới nói." (khuyến nghị có).
-- [ ] **Câu 7:** nguyên tắc "Thuyên sai do dàn xếp khách quan, không do lơ đãng" cho mọi lần anh đọc sai trong truyện (thành Q-021).
+- [x] **Câu 1:** duyệt bản dàn xếp (ba phép thử, bốn lớp, sổ kênh K1–K17). Duyệt 14/11.
+- [x] **Câu 2:** duyệt lớp L4: Khải chủ động giữ rồi chọn đêm lật (Claude khuyến nghị có). Duyệt 14/11.
+- [x] **Câu 3:** gộp đêm 15/7 với tiệc Nhi đạt aim ở nhà Nhi (khuyến nghị có). Duyệt 14/11.
+- [x] **Câu 5:** chuỗi nhà hàng đứng tên mẹ Nhi, K4 (khuyến nghị có). Duyệt 14/11.
+- [x] **Câu 6:** câu cửa miệng ở nhịp P4 (khuyến nghị có). Duyệt 14/11, đổi thành "Lời đúng đắn thì để dành. Thời điểm cần thiết mới nói ra.", sửa cả 02b.
+- [x] **Câu 7:** nguyên tắc "Thuyên sai do dàn xếp khách quan, không do lơ đãng" cho mọi lần anh đọc sai trong truyện (thành Q-021). Duyệt 14/11.
 
 ### Nhà Thuyên (FAM.T)
-- [ ] Em có bị đánh không; Lâm là bạn cùng lớp hay con nhà quen; "con nhà biết thương người" là Vũ hay đứa riêng; vết nứt của mẹ; Vũ có thăm bố mẹ không.
+- [ ] Em có bị đánh không; Lâm là bạn cùng lớp hay con nhà quen; "con nhà biết thương người" là Vũ hay đứa riêng; vết nứt của mẹ (đã có một phần: mẹ có cái ấm kín, `locked 14/11`, FAM.T.R4; còn: vết nứt là gì); Vũ có thăm bố mẹ không.
 
 ### Sửa trang đã đăng (canon cứng)
 - [ ] **Bible**: Vũ (Q-051; Q-052 phần 2–3). Phần ch.01 đã xong (mục A).
@@ -111,13 +111,46 @@ SEC-001 (Q-001 §7, gaps của [[SEC-001]]):
 
 ## C. Còn mở: Claude làm khi tác giả bảo
 
-- [ ] **Law và style, việc còn lại** (13/11): tác giả duyệt câu chữ ART.0.7, 0.8, 0.9 (Claude soạn; LAW.harm.pain, LAW.intimacy.limits, LAW.pov.narrator-knowledge, LAW.swearing.levels `proposed` theo); style mặc định của SELF; chuyển ma trận `registers.md` §3 vào mục `style` của từng node (map `style` ở đầu node); tách luật POV Thuyên ở `goi-ten-cam-xuc.md` thành luật `mem` có `supersedes` [[LAW.naming.emotion]]; tách phần còn lại của `registers.md`, `01-rules-viet.md` thành law và style; PAST.N.R2 (register ấm, không R8) là style, chuyển sang mục `style` của PAST.N; `LAW.check.reg-conflict`.
+- [ ] **Law và style, việc còn lại** (13/11): tác giả duyệt câu chữ ART.0.7, 0.8, 0.9 (Claude soạn; LAW.harm.pain, LAW.intimacy.limits, LAW.pov.narrator-knowledge, LAW.swearing.levels `proposed` theo); style mặc định của SELF; ~~chuyển ma trận `registers.md` §3 vào mục `style` của từng node~~ (xong 14/11); tách luật POV Thuyên ở `goi-ten-cam-xuc.md` thành luật `mem` có `supersedes` [[LAW.naming.emotion]]; tách phần còn lại của `registers.md` thành law và style (`01-rules-viet.md` xong 14/11); PAST.N.R2 (register ấm, không R8) là style, chuyển sang mục `style` của PAST.N; `LAW.check.reg-conflict`.
 - [ ] **Register còn lại**: ô R10 cho tuyến ngoài QK.T (§2.6.2) chờ duyệt; soát *Sợ*, *Tiếc nuối* theo §2.6.3; hai chỗ `01-rules-viet.md` (*Nguyên tắc chung*, *Nhịp kể*) mà bản 04/11 nói đã trỏ về R10 nhưng repo chưa có câu chữ.
 - [ ] **Value system, việc còn lại**: `rank` của Thuyên; duyệt V.thuyen-008…012 và thân năm hàm method mới (`proposed`); xếp kiểu cho thieu, phuong-trinh, cai-toi, nhien-lieu; tách tên lửa, khí thải, răn khỏi lang-kinh; xếp kiểu hàm của Nhi, Vũ; phần khẳng định riêng của B.thuyen-020; điền `design` và `formed` cho từng niềm tin (làm cùng lúc viết lại PAST); gói value cho Nhi, Vũ; view `axis-trace` (trục → niềm tin → value → node tiêu thụ).
 - [ ] **Viết lại PAST** (13/11: bỏ PAST hiện tại, viết lại theo mục tiêu "PAST dựng niềm tin để nhân vật dùng ở hiện tại"). Ghi chú cũ cho PAST.T: rà TB-16 / DV-016, DV-009, PAST.T-006 theo việc bỏ phương trình; (tác giả sẽ viết lại): thêm lá theo bảng `handoffs` của FAM.T; gọn 987 dòng văn bản chuyển nguyên.
 - [ ] **FAM.T**: tạo hai lá hiện tại (cuộc gọi bốn phút mười hai giây, áo sơ mi trắng); P1 → AFTER (giỗ ông và lời khoe 50 triệu, chiến tranh lạnh, trị liệu gia đình) chưa có nguồn.
-- [ ] **ROM.TN B4c**: chuyển BRIEF, KHO, RR; tách Phong sang ROM.PN, Diệp Anh sang ROM.TD; đánh lại số lá theo ngày; nối `goal`.
+- [ ] **ROM.TN B4c**: chuyển BRIEF, RR (KHO xong 15/11); tách Phong sang ROM.PN, Diệp Anh sang ROM.TD; đánh lại số lá theo ngày; nối `goal`.
 - [ ] **Node khung**: THR.*, SOL.SAN, SOL.DT, FAM.N, PAST.DA, PAST.K.
+- [ ] **Thẻ cho mọi nhân vật** (`locked 15/11`, tác giả): hiện chỉ có CH.thuyen, CH.nhi, CH.vu. Thiếu ít nhất: bố, mẹ Thuyên; Phong; Diệp Anh; Khải; bố, mẹ Nhi; Minh Châu, Bảo Ngọc, An Nhiên; Đức; anh Long; lão Tuấn; chị Hạnh; Ngọc Anh; Thảo; Morpheus. Tối thiểu file chính có `identity`, `purpose` ([[schemas/character]] luật 5). Gỡ tắc cho `M-cai-nhau-bo-me` (giọng bố mẹ vào `CH.<id>.voice`).
 - [ ] **Giao điểm**: đặt mục tiêu riêng cho các giao điểm có `seed`, rồi tạo lá.
 - [ ] **canon-check**: không hai giao điểm cùng tập node; `goal` của lá giao điểm phục vụ mục tiêu riêng của giao điểm; node chỉ đọc node khác qua `share`.
 - [ ] **Quét từ phức lần hai** cho văn bản chuyển sau 10/11 sáng (PAST.T `story`/`pages`, PAST.N, SOL.HD, FAM.T).
+
+## D. Migration còn lại (quét 14/11)
+
+Quét `content/` đối chiếu `de-xuat/kien-truc-framework.md` §13–14 (B0–B8) và đếm entity mới trích mỗi file cũ trong `sources`. Mức "một phần" là ước lượng. Theo bước: B0–B3 xong; B4 làm dở (ROM.TN B4c, X-09); B5 (hiến pháp đủ chín chương: mới ART.0, ART.AX3), B6, B7, B8 chưa bắt đầu.
+
+### Một phần
+- [x] **`01-rules-viet.md`** (14/11): tách xong; mỗi mục có dòng trỏ tới entity đích, file giữ làm nguồn và mẫu. Mới: [[TEC.narration.color]], [[TEC.mystery.fair-play]], [[TEC.intimacy.scene]], [[TEC.intimacy.gaze]], [[TEC.character.grey]], [[TEC.structure.chapter-types]], [[LAW.harm.depression]]; thêm `narration` 4 (cảm xúc chuyển dạng) ở [[CH.thuyen.voice]], mục `voice` (dịu dàng không thừa nhận) ở [[ROM.TN]], C5 (đồng thuận, tỉnh táo) ở [[LAW.intimacy.limits]]. Bảng *Xưng hô* vào [[CH.thuyen.voice]] `address` (14/11, tác giả).
+- [ ] **Style mới từ `01-rules-viet`**: [[TEC.narration.color]] đã vào [[STY.default]] `defaults` (14/11, tác giả); các TEC mới khác để `force: tuy-chon`. Còn: `TEC.structure.chapter-types` đã đối chiếu trang đăng (14/11): chỗ kể quá khứ, summit ch.5, tên interlude Thuyên; còn nội dung từng interlude chờ viết lại PAST.
+- [x] **`rules/registers.md` §3** (14/11): ma trận vào mục `style` và map `style` ở đầu 19 node; §3 giữ con trỏ và luật va chạm.
+- [x] **File luật cũ song song `LAW.*`** (14/11): dời vào thư mục khía cạnh, giữ làm phần chi tiết của luật: `rules/naming/goi-ten-cam-xuc.md`, `rules/swearing/chui-bay-thiet-ke.md`, `rules/dialect/tu-dien-ha-tinh.md`; sửa đường dẫn ở 17 file. `rules/hien-sinh.md` (ba luật) và `registers.md` để ở gốc `rules/`: chưa có khía cạnh riêng.
+- [x] **`03-kho-nhi-thich-thuyen.md`** (15/11): chẻ hết, mỗi mục có dòng trỏ. Mới: [[PAT.caught-caring]] (E2), [[PAT.permission-flip]] (E3), [[FN.thuyen.diu-dang]] (C, method từ [[V.thuyen-010]]); [[ROM.TN]] thêm `laws` R1–R6, `seed` S1–S20, `mirror` › `contrasts`, câu né, câu tự chối theo nấc ở `voice`; luật gọi tên bộ phận cơ thể vào [[TEC.intimacy.gaze]]. Schema node thêm mục `seed` (`proposed 15/11`). Kho chất liệu không cần kiểu entity riêng.
+- [ ] **`brief-tinh-cam-thuyen-nhi.md`**: §5d kho hành động vào `seed` của ROM.TN; §7 lịch buổi học thành lá `ROM.TN-NNN` (trùng mục C *ROM.TN B4c*).
+- [ ] **`canon/bible-v2.md`, `01-mach-truyen-v2.md`**: tách vào entity, sinh lại `bible.md`.
+- [x] **`02-hoi-dong-nhi.md` §5–6** (14/11): vào mục `relation` của SOL.HD (bảng theo giai đoạn, "bàn cào móng", câu sau 16/7, đòn mẫu; đòn cũ của An Nhiên thay bằng nhịp lẻ).
+- [ ] **`de-xuat/q-001-…`**: X-13, mẫu `lib/patterns/`. Q-001 §7 đã duyệt 14/11: làm được rồi.
+
+### Chưa migrate (không entity nào trích)
+- [ ] **`00-quyet-dinh-v2.md`** → `canon/decisions.md`, đánh số `D-` (chưa có sổ `D-`).
+- [ ] **`05-gala-va-quan-su-bi-mat.md`** → X-09, X-06.
+- [ ] **`M-cai-nhau-bo-me.md`** → FAM.T.
+- [ ] **`M-cam-xuc-giac-quan.md`, `M-tu-suy-dien.md`** → `lib/senses`, `lib/self-inference`.
+- [ ] **`M-dien-bien-cam-xuc.md`** → `core/` (phần thang; xem lại vì loại `scale` bỏ 13/11).
+- [ ] **`canon/cau-hoi.md`** → `canon/questions.md`.
+- [ ] **`ghi-chu-nhan-vat-theo-chuong.md`** → view sinh tự động.
+- [x] **Sang `assets/` (chỉ dời, 14/11):** `assets/kho/` (kho bối cảnh romance, `hai.md`), `assets/samples/` (`mau-*.md`), `assets/legacy/` (`M-moi-tinh-vy` và `02-mach-truyen`, `11-dan-y-phan-1`, `handoff`, `lich-su-hoi-thoai`, `brief-giai-doan-2`, `brief-nhi-truong-quoc-te`, `chuc-nang-ban-le`, `tinh-tiet-moi-ban-le`, `phac-thao-cap-3`, `ban-dich-de-xuat`.
+
+### Đề xuất, node, thư mục
+- [ ] **`de-xuat/` → `proposals/`**: `cay-tuyen`, `hop-nhat-*`, `handoff-kien-truc-*` sang `_merged/`; `th-*` vào node THR; `rm-*`, `qk-t-*` là nguồn B4c và viết lại PAST.
+- [ ] **15 node chỉ có khung**: FAM.N (một phần), PAST.DA, PAST.K, ROM.LT, ROM.PN, ROM.TD, ROM.VA (một phần), SOL.DT, SOL.SAN, THR.DR, THR.LAB, THR.LM, THR.MO, THR.MODEL, THR.T18 (trùng mục C *Node khung*).
+- [ ] **Thư mục chưa có**: `plans/`, `proposals/`, `canon/decisions.md`, `canon/questions.md`, `world/objects/`, `rules/dose/` (`lib/patterns/` có từ 15/11); `world/settings/` mới có SET.nhan-tin (bối cảnh bible §5, §7 chưa sang).
+
+**Thứ tự đề xuất:** (1) ~~nhóm legacy sang `assets/`~~ xong 14/11; (2) `00-quyet-dinh-v2` thành sổ `D-`; (3) `05-gala` vào X-09, X-06.

@@ -45,6 +45,7 @@ Bản đầy đủ: `_archive/tuyen/qua-khu/thuyen-co-may.md` §2 (nguồn cho t
 | [[FN.thuyen.cai-toi]] | cái tôi lành, cái tôi độc, cái cân | `thuyen-hai-cai-toi` §2 |
 | [[FN.thuyen.phong-kin]] | phòng kín: ba lớp, bốn cò K1–K4, cổng ra, giọng, giáo lý kẻ mạnh | `thuyen-cai-toi-doc-co-che` §4.1–4.4, §4.6, §6 |
 | [[FN.thuyen.teu]] | van xả: Ngạo, Trào, Song | `thuyen-da-nhan-cach` §3–5, §8 |
+| [[FN.thuyen.diu-dang]] | quan tâm bằng tay, che bằng miệng; bị hỏi thì phủ nhận và chứng minh | `03-kho` §2 C (15/11) |
 | [[FN.thuyen.nhien-lieu]] | công nhận là thuốc giảm đau; nhờn; tăng liều | `thuyen-hai-cai-toi` §7 |
 | [[FN.thuyen.cai-goi]] | bộ phận bị khóa, ba khóa | `co-may` §2; `thuyen.md` §6.3 |
 | [[FN.thuyen.adhd]] | hệ thần kinh chạy bằng hứng thú; dạng kết hợp theo tuổi; luật viết | `thuyen-adhd` §4, §5, §5b |

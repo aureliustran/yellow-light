@@ -132,7 +132,7 @@ Kết nhịp bằng hành động, âm thanh, hoặc một người bỏ đi. Kh
 | Tình cảm | Thuyên (tự lừa mình) | Vũ (người duy nhất nói thẳng) | Vũ thắng lý, Thuyên vẫn không làm |
 
 **Máy chạy:**
-1. Vũ hạ Thuyên bằng một hình ảnh lệch từ đời sống của Vũ ("Mặt mày như tờ A4 đi ký hợp đồng"). Leo theo ba mức của `rules/chui-bay-thiet-ke.md`.
+1. Vũ hạ Thuyên bằng một hình ảnh lệch từ đời sống của Vũ ("Mặt mày như tờ A4 đi ký hợp đồng"). Leo theo ba mức của `rules/swearing/chui-bay-thiet-ke.md`.
 2. Thuyên đáp lạnh, chính xác, kèm mỉa. Không đáp bằng độ dày của chữ tục.
 3. **Hành động đi ngược lời chửi:** gật đầu duyệt, mua áo, bao bữa. Đây là chỗ lành của vi phạm.
 
@@ -245,7 +245,7 @@ Người đọc biết điều nhân vật không biết, nên mỗi câu của 
 - **Chữ lật nằm cuối câu.**
 - **Lặp nguyên văn làm nhịp** ("Khung là khung." ×3).
 - **Bỏ thẻ thoại, dùng cử chỉ;** bỏ tên gọi trong thoại, người thật ít gọi tên nhau.
-- **Khẩu ngữ đúng người:** giọng Hà Tĩnh giữa Thuyên và Vũ (`rules/tu-dien-ha-tinh.md`); tiếng Anh chen trong meme; chữ tục theo `rules/chui-bay-thiet-ke.md`.
+- **Khẩu ngữ đúng người:** giọng Hà Tĩnh giữa Thuyên và Vũ (`rules/dialect/tu-dien-ha-tinh.md`); tiếng Anh chen trong meme; chữ tục theo `rules/swearing/chui-bay-thiet-ke.md`.
 - **Không:** giải thích câu đùa; nhân vật cười câu của mình; người kể bình; dồn chữ tục; hài chạm cái đau.
 
 ---

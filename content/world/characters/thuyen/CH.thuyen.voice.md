@@ -2,12 +2,12 @@
 id: CH.thuyen.voice
 kind: character
 status: locked
-updated: 2026-11-13
+updated: 2026-11-14
 aliases: [giọng Thuyên, giọng nền Thuyên, SCALE.exl, EXL, Nấc-HS, thang hiện sinh]
 exports: []
 parent: "[[CH.thuyen]]"
 sources:
-  - "[[01-rules-viet|01-rules-viet.md (Giọng của Thuyên theo đối tượng; Tự thoại hiện sinh, chốt 18/10; Lời kể biểu cảm có chủ đích, chốt 18/10; Văn phong trần tục, chốt 19/10)]]"
+  - "[[01-rules-viet|01-rules-viet.md (Giọng của Thuyên theo đối tượng; Tự thoại hiện sinh, chốt 18/10; Lời kể biểu cảm có chủ đích, chốt 18/10; Văn phong trần tục, chốt 19/10; Cảm xúc chuyển dạng, chốt 18/10, chuyển 14/11)]]"
   - "_archive/tuyen/qua-khu/thuyen-cai-toi-doc-co-che.md §4.6"
   - "[[rules/registers|rules/registers.md]]"
   - "_archive/core/SCALE.exl.md (chuyển 13/11)"
@@ -16,7 +16,7 @@ sources:
 
 Tầng thấp nhất của chuỗi giọng: tình tiết > node × giai đoạn > `SELF.thuyen` × giai đoạn > **giọng nền (file này)**. Giọng với từng người cụ thể (Nhi, Vũ, Diệp Anh, lab) là của node quan hệ, không ở đây. Kỹ thuật viết chi tiết sẽ thành `TEC.*` ở `lib/` (B4–B7); file này chỉ tả giọng.
 
-**Mục:** `dialogue` · `narration` · `existential` · `lexicon` · `forbidden`.
+**Mục:** `dialogue` · `address` · `narration` · `existential` · `lexicon` · `forbidden`.
 
 ## dialogue
 
@@ -45,6 +45,27 @@ Tầng thấp nhất của chuỗi giọng: tình tiết > node × giai đoạn 
 
 **Giọng trong đầu của cái tôi độc** (thằng bé ở cột lớp một, gọi nó là *mày*): thuộc [[FN.thuyen.phong-kin]], không phải giọng nền.
 
+## address `locked 15/10` · chuyển 14/11
+
+Xưng hô của Thuyên theo quan hệ, và cách người kể POV Thuyên gọi nhân vật ([[LAW.address.relation]]). Chuyển nguyên từ `01-rules-viet.md` *Xưng hô* (tác giả 14/11: vào gói giọng).
+
+| Quan hệ | Xưng hô |
+| --- | --- |
+| Con trai chưa thân | tôi – ông |
+| Con trai thân | tao – mày (thoại), t – m (tin nhắn) |
+| Đàn em | anh – em |
+| Người lớn | cháu – bác, lễ phép |
+| Diệp Anh (năm tư, hơn Thuyên một khóa) | Từ chương 12 (sau khi biết anh năm ba): Diệp Anh xưng **chị**, gọi Thuyên là **em**; lúc trêu hoặc lúc yêu gọi **bé**. Thuyên xưng **em**, gọi cô là **chị**; lúc nũng (sau khi yêu, chương 21 trở đi) gọi **chị bé**. Tin nhắn: Diệp Anh viết "Chị", "em" có chữ hoa đầu câu; Thuyên viết "e", "c" hoặc "em", "chị" thường. |
+| Đồng nghiệp ở lab | Thuyên là **người nhỏ tuổi nhất phòng** (sinh viên năm ba, trường hợp đặc biệt: hiếm khi sinh viên được ký hợp đồng chính thức). Gọi mọi người là anh/chị (anh Tuấn, anh Bảo, anh Kiên, chị Quỳnh, chị Hạnh, chị Phương, chị Ngân, chị Trâm, chị My, chị Ly — Ly là thực tập sinh năm cuối, hơn anh một tuổi), xưng em. Mọi người gọi anh là em, đôi khi "em út", "thằng bé". |
+| Thảo (bằng tuổi Thuyên, năm ba Kinh tế Quốc dân) | Thuyên: **tớ – cậu**. Thảo: **mình – cậu** (giữ khoảng cách, ít nói). Không dùng anh – em. |
+| Nhi (năm hai, nhỏ hơn) | anh – em |
+
+**Người kể gọi nhân vật (POV Thuyên, chốt 15/10).** Người kể gọi theo cách Thuyên gọi trong đầu, và đổi khi Thuyên đổi:
+
+- **Tuấn:** "anh Tuấn" từ ch.14 đến hết buổi review tầng 18 ở ch.32. Từ câu *"Lão đứng được là nhờ ai."* (ch.32) trở đi, lời kể gọi **"lão"** (đầu câu "Lão"). Giữ "anh Tuấn" trong thoại của Thuyên và người khác, tên hiển thị trong tin nhắn, tên người gọi đến trên màn hình điện thoại, email. Câu ở ch.35 "Một người trong phòng sếp gọi *anh*. Một người ngồi ở bàn nhựa gọi *lão*." là nhận xét của chính Thuyên về hai giọng, giữ nguyên.
+- **Khải:** **"anh Khải"** (đầu câu "Anh Khải"); lần đầu ở ch.16 là "Người tên Khải". "Anh ta" làm đại từ thay thế để tránh lặp. Chữ ký email giữ "Khải".
+- Interlude POV Nhi: Nhi gọi Khải là "anh trai" / "anh". Interlude POV Khải (*Quân trắng*, *Quân đen*): theo luật riêng khi viết.
+
 ## narration
 
 Người kể đi theo Thuyên bằng gián tiếp tự do. Ba lớp:
@@ -52,6 +73,18 @@ Người kể đi theo Thuyên bằng gián tiếp tự do. Ba lớp:
 1. **Tự thoại hiện sinh** `locked 18/10`, chỉ của Thuyên. Một đến ba câu; câu hỏi không có trả lời hoặc mệnh đề trần; ngầm trả lời *mình đáng giá bao nhiêu khi…*; trục: đủ · thước · chạy · rỗng · vô hình · thời gian. Đứng trên một chi tiết cụ thể vừa xảy ra. Vênh với lời kể: lời kể khô, tự thoại lộ chỗ đau, không bao giờ ngược lại. Tới gần chỗ thương thân thì "chắc ai cũng thế" cắt ngang. Đặt ở cảnh rảnh, ngay sau thắng, đêm muộn, lúc vừa rời đám đông; không giữa cảnh đấu trí, hài, thân mật. Mật độ: mạch hiện tại tối đa một đến hai câu một chương; chương quá khứ ba đến năm câu.
 2. **Lời kể biểu cảm có chủ đích** `locked 18/10`: được ngập ngừng như người nói, nhưng mỗi lần phải dẫn cảm xúc người đọc đi đâu đó. Sáu thao tác: *dò* · *lật* (cú lật đắt nhất là cú lật sai) · *tự sửa* · *bỏ lửng* · *dồn* · *rơi*. Không quá hai dấu chấm lửng một đoạn.
 3. **Văn phong trần tục** `locked 19/10`, gốc từ bài văn *Ước mơ của em* (lớp 9): câu khẳng định, không rào, không than; từ nhà trường phẳng (*công nhận, kết quả, hiệu quả*); chuỗi tiền đề chung → trường hợp của mình → hệ quả; tự đặt mình vào như một dữ kiện; kết bằng *Vì vậy* + một quyết định ngược với điều mình muốn; nỗi đau nằm trong logic.
+4. **Cảm xúc chuyển dạng, không gọi tên** `locked 18/10` (còn hiệu lực ở các ngoại lệ §4 của `rules/naming/goi-ten-cam-xuc.md`: R8, R9, lớp quá khứ PAST.T; ngoài đó, luật gọi tên 26/10 thay): cảm xúc của anh không bao giờ biến mất khỏi trang và không bao giờ được người kể gọi tên; nó chuyển dạng theo tuổi, càng lớn càng nhiều lớp. Chuỗi thay cho tên gọi: hành vi hoặc cơ thể → anh **đoán nguyên nhân** bằng giọng mình, có thể lệch (người kể không xác nhận) → anh **xử lý** (gạt đi, gọi bằng tên khác, chuyển việc) → dấu vết. Ví dụ: *Anh khóc. Chắc là vì không ai đứng về phía mình, anh đoán thế, rồi thấy cái đoán ấy nghe như một đứa trẻ đi mách, nên thôi không đoán nữa. Anh lật gối sang mặt khô.* Màu của câu chữ: [[TEC.narration.color]].
+
+| Tuổi | Cảm xúc đi ra bằng | Anh xử lý bằng | Độ phức tạp |
+| --- | --- | --- | --- |
+| mầm non – lớp 5 | tràn thẳng ra cơ thể: khóc, chạy, nắm chặt, trốn | đoán nguyên nhân kiểu trẻ con, rồi ngủ thiếp đi | một lớp |
+| lớp 6–9 | cơ thể và lời cãi | lý luận hóa: biến thành bài toán để gạt đi | hai lớp cùng lúc (vừa cay vừa sướng) |
+| lớp 10–12 | khinh, học, thi, chữ "khuyết" | gọi bằng tên khác: buồn thành "mệt", ghen thành "chưa đủ", nhục thành "một khuyết" | nhiều lớp, lẫn vào nhau |
+| đại học → lab | vai trò, kiểm soát, nhịp làm việc | không chạm tới; chỉ lộ qua cơ thể và quyết định | lớp chồng lớp, xa hành vi nhất |
+| đổ vỡ | các lớp bong ra; cái thô quay lại | không còn cách xử lý nào chạy | thô như hồi bé, không còn ngây thơ |
+| hồi phục | học nói ra bằng thoại (bác sĩ, Vũ, bố) | — | anh tự nói tên trong **thoại**; lời kể vẫn không gọi tên |
+
+   Ranh: không thay tên cảm xúc bằng tính từ màu ("buồn bã", "u ám"); phủ định của chính anh ("Không buồn.") được giữ, vì là hành vi gạt đi trong gián tiếp tự do; thoại được nói tên; lời kể biểu cảm (dò, lật) dẫn tới chỗ anh đoán nguyên nhân, không tới tên cảm xúc; ngoại lệ là tiêu đề interlude của Thuyên.
 
 **Theo giai đoạn** (giá trị theo giai đoạn thuộc `SELF.thuyen`, B3c): tự thoại từ hỏi ngây thơ về vũ trụ (lớp 3–7) → lần đầu hỏi về cây thước (lớp 11) → lời thề lạnh (lớp 12) → vô hình giữa đám đông (đại học) → tự đẻ việc (P1) → thưa dần, thay bằng danh sách (P2) → quay lại dồn dập (đổ vỡ). Dò/lật: nhiều và ngây thơ (mầm non – lớp 5) → lý luận (lớp 6–9) → ít dò, *À.* (lớp 10–12) → cú lật biến mất (đại học → lab) → dò quay lại mà không có *Hóa ra* nào đến (đổ vỡ).
 

@@ -2,7 +2,7 @@
 id: FN.thuyen.gat-tinh-thuong
 kind: function
 status: proposed
-updated: 2026-11-13
+updated: 2026-11-14
 parent: "[[CH.thuyen.mechanics]]"
 type: method
 from:
@@ -29,3 +29,4 @@ render    none
 ## notes
 
 - Migrate 13/11 từ B.thuyen-004 (toàn bộ): tư duy đối phó, không phải niềm tin (tác giả).
+- **Hai tầng theo tuổi** `proposed 14/11`: ở tuổi nhỏ (lớp 3–5) chưa có lập luận; cái tử tế của mẹ bị nỗi uất hận đè nén, không được ghi nhận ([[B.thuyen-004]], `seen: khong`). Hàm này là dạng lớn của cùng sự mù ấy: khi anh biết lập luận, cái tử tế được đổi tên thành thói quen, sự tiện tay.

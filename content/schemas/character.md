@@ -53,3 +53,4 @@ Every file in the package opens with a head of about 20 lines: header, one-sente
 2. Each dynamic attribute has **exactly one owner node** (`LAW.check.owner`), named in the attribute's `owner`.
 3. Every character package has the **same** file names and section order.
 4. No dated events except the dates of credentials in `record`. Scenes and changes over time belong to their node.
+5. **Every named character has a card** `locked 15/11`: at least the main file `CH.<id>.md` with `identity` and `purpose`; the rest of the package is added when the character needs it. Text that mentions a character links `[[CH.<id>]]`.

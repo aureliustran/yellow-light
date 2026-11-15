@@ -2,7 +2,7 @@
 id: CH.thuyen.values
 kind: character
 status: agreed
-updated: 2026-11-13
+updated: 2026-11-15
 aliases: [hệ giá trị Thuyên, value system Thuyên, giá trị Thuyên]
 exports:
   - "[[V.thuyen-001]]"
@@ -17,6 +17,7 @@ exports:
   - "[[V.thuyen-010]]"
   - "[[V.thuyen-011]]"
   - "[[V.thuyen-012]]"
+  - "[[V.thuyen-013]]"
 parent: "[[CH.thuyen]]"
 sources:
   - "tác giả 13/11 (trục → niềm tin → value system; vòng vận hành; ranh giới; tách 035, 020, 016)"
@@ -27,7 +28,7 @@ sources:
 
 Hệ giá trị là thế giới quan hình thành từ niềm tin: với Thuyên, cái gì có giá trị và giá trị đến mức nào. Anh dùng nó khi quay ra ngoài: giải quyết vấn đề, ra quyết định, đối xử với người khác. Niềm tin thì dùng để độc thoại và tự soi ([[CH.thuyen.beliefs]]). Khuôn: `schemas/value.md`. Mỗi value trỏ về niềm tin sinh ra nó; niềm tin không trỏ ngược lại.
 
-**Mục:** `system` · `measure` · `blind` · `values` · `rank` · `gaps`. Value `agreed`: 001–007 (tác giả duyệt 13/11). Value `proposed`: 008, 009 (Claude rút từ `M-he-gia-tri.md`) và 010–012 (Claude dựng 13/11 để các method có value trỏ về), chờ tác giả. `tactics` của value tạo ra method: hàm kiểu `method` ở `mechanics/`, mỗi hàm trỏ ngược về value (`schemas/function.md`).
+**Mục:** `system` · `measure` · `blind` · `values` · `rank` · `gaps`. Value `agreed`: 001–007 (tác giả duyệt 13/11). Value `proposed`: 008, 009 (Claude rút từ `M-he-gia-tri.md`) và 010–012 (Claude dựng 13/11 để các method có value trỏ về) và 013 (Claude dựng 15/11 theo hướng viết lại PAST.T), chờ tác giả. `tactics` của value tạo ra method: hàm kiểu `method` ở `mechanics/`, mỗi hàm trỏ ngược về value (`schemas/function.md`).
 
 ## system
 
@@ -46,7 +47,7 @@ Giới hạn của việc tự soi; công cụ tự soi là [[FN.thuyen.lang-kin
 - Nhu cầu được thương (cụm C7) vẫn nuôi lựa chọn của anh, nhưng anh nêu sai lý do, vì anh không nhìn thấy nó.
 
 ## values
-- **members:** [[V.thuyen-001]], [[V.thuyen-002]], [[V.thuyen-003]], [[V.thuyen-004]], [[V.thuyen-005]], [[V.thuyen-006]], [[V.thuyen-007]], [[V.thuyen-008]], [[V.thuyen-009]], [[V.thuyen-010]], [[V.thuyen-011]], [[V.thuyen-012]]
+- **members:** [[V.thuyen-001]], [[V.thuyen-002]], [[V.thuyen-003]], [[V.thuyen-004]], [[V.thuyen-005]], [[V.thuyen-006]], [[V.thuyen-007]], [[V.thuyen-008]], [[V.thuyen-009]], [[V.thuyen-010]], [[V.thuyen-011]], [[V.thuyen-012]], [[V.thuyen-013]]
 
 ## rank
 

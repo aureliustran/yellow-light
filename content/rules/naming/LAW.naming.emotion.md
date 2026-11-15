@@ -18,7 +18,7 @@ sources:
 ---
 # LAW.naming.emotion · Gọi tên cảm xúc ngoài phần cần giấu
 
-Thuộc [[LAW.default]], phần **mềm**: node hoặc luật hẹp hơn thay được bằng `supersedes`, kèm lý do. Lời kể POV Thuyên thay luật này bằng `rules/goi-ten-cam-xuc.md` §1 (gọi tên là mặc định) và §4a (QK.T quãng 1); hai chỗ ấy sẽ thành luật riêng có `supersedes` trỏ về đây.
+Thuộc [[LAW.default]], phần **mềm**: node hoặc luật hẹp hơn thay được bằng `supersedes`, kèm lý do. Lời kể POV Thuyên thay luật này bằng `rules/naming/goi-ten-cam-xuc.md` §1 (gọi tên là mặc định) và §4a (QK.T quãng 1); hai chỗ ấy sẽ thành luật riêng có `supersedes` trỏ về đây.
 
 ### C1
 

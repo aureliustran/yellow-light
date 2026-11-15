@@ -15,7 +15,7 @@ check: human
 severity: error
 sources:
   - "[[01-rules-viet|01-rules-viet.md, Giọng địa phương]]"
-  - "[[rules/tu-dien-ha-tinh|rules/tu-dien-ha-tinh.md §3 (chốt 01/11)]]"
+  - "[[rules/dialect/tu-dien-ha-tinh|rules/dialect/tu-dien-ha-tinh.md §3 (chốt 01/11)]]"
 ---
 # LAW.dialect.ha-tinh · Giọng Hà Tĩnh
 
@@ -23,7 +23,7 @@ Thuộc [[LAW.default]], phần **cứng**: không node nào bỏ được; lu�
 
 ### C1
 
-Giọng Hà Tĩnh của bố mẹ Thuyên giữ nguyên trên trang, kèm phụ đề bằng khối `[[ht: gốc || chuẩn]]`; chữ lấy theo `rules/tu-dien-ha-tinh.md`. ^C1
+Giọng Hà Tĩnh của bố mẹ Thuyên giữ nguyên trên trang, kèm phụ đề bằng khối `[[ht: gốc || chuẩn]]`; chữ lấy theo `rules/dialect/tu-dien-ha-tinh.md`. ^C1
 
 ### C2
 

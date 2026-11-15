@@ -65,10 +65,10 @@ content/
 | Project `claude/v2/04-rui-ro-tuyen-thuyen-nhi.md` | `_archive/tuyen/thuyen-nhi/rui-ro.md` |
 | Project `claude/v2/05-gala-va-quan-su-bi-mat.md` | `_archive/tuyen/su-kien/tat-nien-gala.md` |
 | `content/brief-tinh-cam-thuyen-nhi.md` | `_archive/tuyen/thuyen-nhi/brief.md` |
-| `content/Kho bối cảnh và hoàn cảnh romance cho Đèn vàng v2.md` | `kho/boi-canh-romance.md` |
+| `content/assets/kho/Kho bối cảnh và hoàn cảnh romance cho Đèn vàng v2.md` | `kho/boi-canh-romance.md` |
 | `content/01-rules-viet.md`, `01c-rules-thanh-phan.md`; Project `den-vang/01d-rules-thoai-than-mat.md` | `rules/` |
 | `content/danh-sach-chuong-mo-dau.md` | `ke-hoach/khung-chuong-mo-dau.md` |
-| `content/02-mach-truyen.md`, `11-dan-y-phan-1.md`, `M-*.md`, `brief-giai-doan-2.md`, `handoff.md`, `lich-su-hoi-thoai.md`, … | `kho/legacy/` |
+| `content/assets/legacy/` (02-mach-truyen, 11-dan-y-phan-1, brief-giai-doan-2, handoff, lich-su-hoi-thoai, …; dời 14/11), `M-*.md`, … | `kho/legacy/` |
 | Project `claude/ban-nhap/*` | đã có ở `content/posts/vercel/`; bỏ khỏi Project |
 
 ## 3. Repo và Project

@@ -1,9 +1,9 @@
 # Đèn vàng – Register (văn phong)
 
-Oct 28, 2026 · @aureliustran. Sửa 13/11 (chuyển vào repo R10 Nội tâm và các sửa 01/11, 04/11 từ bản Project, tác giả chấp nhận; mục thư viện [[REG.noi-tam]]). Sửa 04/11 (thêm **R10 Nội tâm**, §2.6: người kể nói thẳng cảm xúc, suy nghĩ của nhân vật POV; hành động ít, nhanh, dứt khoát; QK.T interlude quãng 2 lấy R10 làm nền; 13:52: nhịp tiêu cực của interlude quãng 1 cũng dùng R10, ghép với bộ kỹ thuật tiêu cực đã có, §2.6.3). Sửa 01/11 (ba interlude đại học trước ch.5 được R8, R9; luật chữ tục; theo `_archive/tuyen/qua-khu/thuyen-cai-toi-doc-co-che.md`). Sửa 28/10 (thêm §2.4 thiết bị của cỗ máy, §2.5 hệ giác quan và cảm xúc; 13:22: QK.T quãng 1 gọi tên mãnh liệt, R8 lùi thành dư chấn, theo `rules/goi-ten-cam-xuc.md` §4a). Nguồn sự thật cho register, đúng chỗ `kien-truc.md` §2 đã chừa (Q-042: "Register về `rules/registers.md`"). Gộp bản đồ R1–R7 của skill `den-vang-van-phong`, thêm **R8 Sổ cái**, **R9 Đắng** và **R10 Nội tâm**, và đặt register vào cây tuyến.
+Oct 28, 2026 · @aureliustran. Sửa 13/11 (chuyển vào repo R10 Nội tâm và các sửa 01/11, 04/11 từ bản Project, tác giả chấp nhận; mục thư viện [[REG.noi-tam]]). Sửa 04/11 (thêm **R10 Nội tâm**, §2.6: người kể nói thẳng cảm xúc, suy nghĩ của nhân vật POV; hành động ít, nhanh, dứt khoát; QK.T interlude quãng 2 lấy R10 làm nền; 13:52: nhịp tiêu cực của interlude quãng 1 cũng dùng R10, ghép với bộ kỹ thuật tiêu cực đã có, §2.6.3). Sửa 01/11 (ba interlude đại học trước ch.5 được R8, R9; luật chữ tục; theo `_archive/tuyen/qua-khu/thuyen-cai-toi-doc-co-che.md`). Sửa 28/10 (thêm §2.4 thiết bị của cỗ máy, §2.5 hệ giác quan và cảm xúc; 13:22: QK.T quãng 1 gọi tên mãnh liệt, R8 lùi thành dư chấn, theo `rules/naming/goi-ten-cam-xuc.md` §4a). Nguồn sự thật cho register, đúng chỗ `kien-truc.md` §2 đã chừa (Q-042: "Register về `rules/registers.md`"). Gộp bản đồ R1–R7 của skill `den-vang-van-phong`, thêm **R8 Sổ cái**, **R9 Đắng** và **R10 Nội tâm**, và đặt register vào cây tuyến.
 
 Phân việc với các file khác:
-- `den-vang/01-rules-viet.md` (sau khi chuyển: `content/rules/01-rules-viet.md`) giữ luật câu chữ: chuyển dạng theo tuổi, màu lời kể, tự thoại. Luật gọi tên cảm xúc ở POV Thuyên: `rules/goi-ten-cam-xuc.md` (thay luật "không gọi tên" cũ).
+- `den-vang/01-rules-viet.md` (sau khi chuyển: `content/rules/01-rules-viet.md`) giữ luật câu chữ: chuyển dạng theo tuổi, màu lời kể, tự thoại. Luật gọi tên cảm xúc ở POV Thuyên: `rules/naming/goi-ten-cam-xuc.md` (thay luật "không gọi tên" cũ).
 - File này giữ: có những register nào, register nào ở node nào trong giai đoạn nào, chuyển giữa chúng ra sao, liều bao nhiêu.
 - Skill `den-vang-van-phong` đọc file này. Chỗ nào skill lệch file này thì file này thắng.
 
@@ -82,7 +82,7 @@ Tên tác giả và tác phẩm chỉ ở tài liệu, không lên trang.
 3. **Điệp khúc là chữ của người khác:** *sướng, đủ, ngoan, giỏi, lì, sướng thế mà còn*. Lặp đến khi chữ ấy thành độc.
 4. **Vẫn không gọi tên cảm xúc của chính anh.** Anh gọi tên chữ của người lớn, rồi xoay nó.
 5. **Hằn học, không thương thân.** Hướng ra (người lớn, cả một thế hệ, "người ta") và hướng vào (tự xỉ vả, nhận đau như một thứ đáng được). Không cầu xin, không than. Luật "tới gần chỗ thương thân thì lý lẽ cắt ngang" vẫn giữ: R9 là chỗ lý lẽ ấy thành dao.
-6. **Chữ tục** `[chốt 01/11]`: trên site viết đủ chữ; trong tin nhắn (`:::chat`) viết tắt (đm, vcl); bản crosspost cân nhắc viết tắt. Tối đa một chữ tục trong một câu thoại, không đứng sát nhau; trong một khối R9 tối đa hai, ba chữ. Cách thiết kế câu chửi (hình ảnh trước, chữ tục sau; ba mức; áp cho SL.Vũ, SL sân bóng, QK.T sân bóng): `rules/chui-bay-thiet-ke.md` `[chốt hướng 01/11]`. (Trước 01/11: "Tục viết tắt (đm, vcl) như luật thoại.")
+6. **Chữ tục** `[chốt 01/11]`: trên site viết đủ chữ; trong tin nhắn (`:::chat`) viết tắt (đm, vcl); bản crosspost cân nhắc viết tắt. Tối đa một chữ tục trong một câu thoại, không đứng sát nhau; trong một khối R9 tối đa hai, ba chữ. Cách thiết kế câu chửi (hình ảnh trước, chữ tục sau; ba mức; áp cho SL.Vũ, SL sân bóng, QK.T sân bóng): `rules/swearing/chui-bay-thiet-ke.md` `[chốt hướng 01/11]`. (Trước 01/11: "Tục viết tắt (đm, vcl) như luật thoại.")
 7. **Kết:** lõi của khối là lời phủ nhận (chốt 28/10): cơn hằn với bố mẹ là vỏ, câu cuối trước khi rơi là "mình không thiếu" bằng bộ kết quả (TB-1). Rồi rơi về một câu lễ phép ("Cảm ơn bác.") hoặc một hành động (bôi đen, xóa, đóng máy). Không kết bằng câu đúc kết.
 8. **Vẫn cấm thuật ngữ tâm lý, triết học,** tên hình mẫu tham chiếu.
 
@@ -306,23 +306,7 @@ Cố ý:
 
 Mỗi ô: **mặc định** · *được thêm*. Register ngoài ô dùng được nếu ghi ở cột `Register` của tình tiết; **R8, R9 ngoài ô cần tác giả duyệt**. Ô trống: node không có mặt. Ô "chờ" là node của session khác, do session ấy đề xuất.
 
-| Node | MĐ | GĐ1 | GĐ2 | GÃY | HP |
-| --- | --- | --- | --- | --- | --- |
-| `QK.T` | `[sửa 28/10, 14:15]` Chỉ phần né: mảnh vụn, cảm xúc không chủ (`goi-ten-cam-xuc.md` §1a), một câu R9 xóa. `[chốt 01/11]` **Ba interlude đại học trước ch.5:** R6 nền · **R9** (khối giọng cái tôi độc) · **R8** (hủy diệt, hệ quả) | **Interlude quãng 1** `[sửa 04/11]`: nhịp bình dị **R6**; nhịp tiêu cực **R10** gọi tên mãnh liệt + nhân sinh quan (§2.6.3, §4a) · *R8* dư chấn · *R9* (cuối *Nhục nhã*). **Interlude quãng 2** `[sửa 04/11]`: **R10** (§2.6.1) · *R6* (mảnh quả ngọt) · *R9 bị cắt* | **R6** một dòng · *R8* (vang khuôn câu quãng 1) | **R6** · *R8* `[chốt 28/10]` | **R6** |
-| `QK.N`, `QK.DA`, `QK.K` | R6 theo giọng POV | chờ | chờ | chờ | chờ |
-| `RM.TN` | R1, R2 | **R1, R2** (ngôn tình, rom-com) | **R2, R3** · nốt lạnh | **R8** (anh định nghĩa Nhi là nguồn tin) · *R9* (đêm buộc tội) `[chốt 28/10]` | R7 → R2 |
-| `RM.TD` | R2 | R2, R4 | R2, R3, R4 | R4 · *R8* | R7 |
-| `RM.PN` | | R1, R2 (POV Phong) | R1, R2 | R2 | R1 |
-| `TH.MO` | R4 mầm, R1 | R4 | | | |
-| `TH.LAB` | | **R4**, R1 | **R4** · **R8** (áp chế: Thuyên gây đau) · *R9* (độc thoại cái tôi độc) `[chốt 28/10]` | **R4 nhanh, R8** `[chốt 28/10]` | R7 |
-| `TH.MD`, `TH.T18` | | R4 | R4 | **R8** (blacklist, bảng giá người) `[chốt 28/10]` · R5 cho interlude Khải | R4 |
-| `TH.LM` | | R4 | R4 | R4 · *R8* | R4 |
-| `TH.DR` | | R4, R1 | R4 | R4 | R4 |
-| `SL.VU` | R1 | R1 | R1 chua · *R9* (câu cố tình làm đau, rạn nứt) | *R8* | R7 → R1 |
-| `SL.DT` | R1, R6 | R1 | R1 thưa dần | **R7, R8** `[chốt 28/10]` | **R7** (§2.3 ở đáy) → R1 |
-| `SL.SAN`, `SL.HD` | | R1 | R1 | R1 | R1 |
-| `GD.T` | R6 · *R8* (qua QK.T) | R1 (cuộc gọi tám giờ) | R1 chua · *R9* (giỗ ông, khoe 50 triệu) | **R8** `[chốt 28/10]` | R7 → thoại gọi tên (trị liệu) |
-| `GD.N` | chờ | chờ | chờ | chờ | chờ |
+**Đã chuyển 14/11** vào mục `style` của từng node (bảng một dòng OPEN–AFTER, kèm nhãn của ô) và map `style` ở đầu node: PAST.T, PAST.N, PAST.DA, PAST.K, ROM.TN, ROM.TD, ROM.PN, THR.MO, THR.LAB, THR.MODEL, THR.T18, THR.LM, THR.DR, SOL.VU, SOL.DT, SOL.SAN, SOL.HD, FAM.T, FAM.N. Sửa register của một node ở node ấy, không sửa ở đây. Mã cũ của ma trận: QK = PAST, RM = ROM, TH = THR (TH.MD = THR.MODEL), SL = SOL, GD = FAM; MĐ = OPEN, GĐ1 = P1, GĐ2 = P2, GÃY = BREAK, HP = AFTER.
 
 Ô không ghi nhãn là `[chốt 28/10 · ủy quyền]` nếu có R8 hoặc R9, còn lại `[đề xuất]` (gom từ skill và bản đồ văn phong ch.8–38). Ô R10 cho các node khác: §2.6.2.
 

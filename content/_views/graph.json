@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-13",
+ "generated": "2026-11-15",
  "phases": [
   "OPEN",
   "P1",
@@ -70,16 +70,6 @@
    "effective": ""
   },
   {
-   "id": "02-mach-truyen",
-   "path": "02-mach-truyen.md",
-   "title": "Đèn vàng – Mạch truyện",
-   "layer": "legacy",
-   "kind": "",
-   "status": "",
-   "weight": {},
-   "effective": ""
-  },
-  {
    "id": "03-kho-nhi-thich-thuyen",
    "path": "03-kho-nhi-thich-thuyen.md",
    "title": "Đèn vàng v2 – Nhi thích Thuyên: flow và kho chất liệu",
@@ -110,10 +100,150 @@
    "effective": ""
   },
   {
+   "id": "hai",
+   "path": "assets/kho/hai.md",
+   "title": "Kho hài",
+   "layer": "assets",
+   "kind": "",
+   "status": "",
+   "weight": {},
+   "effective": ""
+  },
+  {
+   "id": "Kho bối cảnh và hoàn cảnh romance cho Đèn vàng v2",
+   "path": "assets/kho/Kho bối cảnh và hoàn cảnh romance cho Đèn vàng v2.md",
+   "title": "Kho bối cảnh và hoàn cảnh romance cho Đèn vàng v2",
+   "layer": "assets",
+   "kind": "",
+   "status": "",
+   "weight": {},
+   "effective": ""
+  },
+  {
+   "id": "02-mach-truyen",
+   "path": "assets/legacy/02-mach-truyen.md",
+   "title": "Đèn vàng – Mạch truyện",
+   "layer": "assets",
+   "kind": "",
+   "status": "",
+   "weight": {},
+   "effective": ""
+  },
+  {
    "id": "11-dan-y-phan-1",
-   "path": "11-dan-y-phan-1.md",
+   "path": "assets/legacy/11-dan-y-phan-1.md",
    "title": "Đèn vàng – Dàn ý Phần 1: từ sau summit đến đổ vỡ",
-   "layer": "legacy",
+   "layer": "assets",
+   "kind": "",
+   "status": "",
+   "weight": {},
+   "effective": ""
+  },
+  {
+   "id": "ban-dich-de-xuat",
+   "path": "assets/legacy/ban-dich-de-xuat.md",
+   "title": "Đèn Vàng – Bản dịch đề xuất (chương 1–13, 28–29 và các interlude)",
+   "layer": "assets",
+   "kind": "",
+   "status": "",
+   "weight": {},
+   "effective": ""
+  },
+  {
+   "id": "brief-giai-doan-2",
+   "path": "assets/legacy/brief-giai-doan-2.md",
+   "title": "Brief: Lab giai đoạn 2 – Tranh công và biến chất (chương 25–42)",
+   "layer": "assets",
+   "kind": "",
+   "status": "",
+   "weight": {},
+   "effective": ""
+  },
+  {
+   "id": "brief-nhi-truong-quoc-te",
+   "path": "assets/legacy/brief-nhi-truong-quoc-te.md",
+   "title": "Brief: Nhi học trường quốc tế của tập đoàn, chuyện du học và danh sách mai mối",
+   "layer": "assets",
+   "kind": "",
+   "status": "",
+   "weight": {},
+   "effective": ""
+  },
+  {
+   "id": "chuc-nang-ban-le",
+   "path": "assets/legacy/chuc-nang-ban-le.md",
+   "title": "Chức năng tình tiết: phần bản lề (mầm non → hết lớp 9)",
+   "layer": "assets",
+   "kind": "",
+   "status": "",
+   "weight": {},
+   "effective": ""
+  },
+  {
+   "id": "handoff",
+   "path": "assets/legacy/handoff.md",
+   "title": "Đèn vàng – Bàn giao cho session mới",
+   "layer": "assets",
+   "kind": "",
+   "status": "",
+   "weight": {},
+   "effective": ""
+  },
+  {
+   "id": "lich-su-hoi-thoai",
+   "path": "assets/legacy/lich-su-hoi-thoai.md",
+   "title": "Đèn vàng – Lịch sử hội thoại (session 66fc65cb)",
+   "layer": "assets",
+   "kind": "",
+   "status": "",
+   "weight": {},
+   "effective": ""
+  },
+  {
+   "id": "M-moi-tinh-vy",
+   "path": "assets/legacy/M-moi-tinh-vy.md",
+   "title": "Module: Mối tình Thuyên – Vy (hè lớp 10 → tháng hai lớp 11)",
+   "layer": "assets",
+   "kind": "",
+   "status": "",
+   "weight": {},
+   "effective": ""
+  },
+  {
+   "id": "phac-thao-cap-3",
+   "path": "assets/legacy/phac-thao-cap-3.md",
+   "title": "Phác thảo phần cấp 3 (lớp 10 → 12, 2021–2024)",
+   "layer": "assets",
+   "kind": "",
+   "status": "",
+   "weight": {},
+   "effective": ""
+  },
+  {
+   "id": "tinh-tiet-moi-ban-le",
+   "path": "assets/legacy/tinh-tiet-moi-ban-le.md",
+   "title": "Tình tiết mới cho phần bản lề (đề xuất 1)",
+   "layer": "assets",
+   "kind": "",
+   "status": "",
+   "weight": {},
+   "effective": ""
+  },
+  {
+   "id": "mau-cuon-sach-tinh-van",
+   "path": "assets/samples/mau-cuon-sach-tinh-van.md",
+   "title": "Mẫu: cuốn sách, tinh vân trong xe rác",
+   "layer": "assets",
+   "kind": "",
+   "status": "",
+   "weight": {},
+   "effective": ""
+  },
+  {
+   "id": "mau-lop7-cai-den-cung",
+   "path": "assets/samples/mau-lop7-cai-den-cung.md",
+   "title": "Mẫu: trận cãi đến cùng, cuối lớp 7",
+   "layer": "assets",
    "kind": "",
    "status": "",
    "weight": {},
@@ -124,36 +254,6 @@
    "path": "audits/checklist-b4.md",
    "title": "Checklist B4: chuyển tuyến sang khung mới",
    "layer": "audits",
-   "kind": "",
-   "status": "",
-   "weight": {},
-   "effective": ""
-  },
-  {
-   "id": "ban-dich-de-xuat",
-   "path": "ban-dich-de-xuat.md",
-   "title": "Đèn Vàng – Bản dịch đề xuất (chương 1–13, 28–29 và các interlude)",
-   "layer": "legacy",
-   "kind": "",
-   "status": "",
-   "weight": {},
-   "effective": ""
-  },
-  {
-   "id": "brief-giai-doan-2",
-   "path": "brief-giai-doan-2.md",
-   "title": "Brief: Lab giai đoạn 2 – Tranh công và biến chất (chương 25–42)",
-   "layer": "legacy",
-   "kind": "",
-   "status": "",
-   "weight": {},
-   "effective": ""
-  },
-  {
-   "id": "brief-nhi-truong-quoc-te",
-   "path": "brief-nhi-truong-quoc-te.md",
-   "title": "Brief: Nhi học trường quốc tế của tập đoàn, chuyện du học và danh sách mai mối",
-   "layer": "legacy",
    "kind": "",
    "status": "",
    "weight": {},
@@ -184,16 +284,6 @@
    "path": "canon/cau-hoi.md",
    "title": "Đèn vàng v2 – Sổ câu hỏi",
    "layer": "canon",
-   "kind": "",
-   "status": "",
-   "weight": {},
-   "effective": ""
-  },
-  {
-   "id": "chuc-nang-ban-le",
-   "path": "chuc-nang-ban-le.md",
-   "title": "Chức năng tình tiết: phần bản lề (mầm non → hết lớp 9)",
-   "layer": "legacy",
    "kind": "",
    "status": "",
    "weight": {},
@@ -780,40 +870,10 @@
    "effective": ""
   },
   {
-   "id": "handoff",
-   "path": "handoff.md",
-   "title": "Đèn vàng – Bàn giao cho session mới",
-   "layer": "legacy",
-   "kind": "",
-   "status": "",
-   "weight": {},
-   "effective": ""
-  },
-  {
    "id": "hai-ky-thuat",
    "path": "kho/hai-ky-thuat.md",
    "title": "Kho hài · Kỹ thuật (tầng 2–3)",
    "layer": "assets",
-   "kind": "",
-   "status": "",
-   "weight": {},
-   "effective": ""
-  },
-  {
-   "id": "hai",
-   "path": "kho/hai.md",
-   "title": "Kho hài",
-   "layer": "assets",
-   "kind": "",
-   "status": "",
-   "weight": {},
-   "effective": ""
-  },
-  {
-   "id": "Kho bối cảnh và hoàn cảnh romance cho Đèn vàng v2",
-   "path": "Kho bối cảnh và hoàn cảnh romance cho Đèn vàng v2.md",
-   "title": "Kho bối cảnh và hoàn cảnh romance cho Đèn vàng v2",
-   "layer": "legacy",
    "kind": "",
    "status": "",
    "weight": {},
@@ -828,6 +888,16 @@
    "status": "superseded",
    "weight": {},
    "effective": ""
+  },
+  {
+   "id": "TEC.character.grey",
+   "path": "lib/character/TEC.character.grey.md",
+   "title": "TEC.character.grey · Nhân vật xám",
+   "layer": "lib",
+   "kind": "style",
+   "status": "agreed",
+   "weight": {},
+   "effective": "\"OPEN → POST\""
   },
   {
    "id": "TEC.dialogue.natural",
@@ -880,9 +950,49 @@
    "effective": "\"OPEN → POST\""
   },
   {
+   "id": "TEC.intimacy.gaze",
+   "path": "lib/intimacy/TEC.intimacy.gaze.md",
+   "title": "TEC.intimacy.gaze · Ngoại hình gợi cảm qua ánh nhìn",
+   "layer": "lib",
+   "kind": "style",
+   "status": "agreed",
+   "weight": {},
+   "effective": "\"OPEN → POST\""
+  },
+  {
+   "id": "TEC.intimacy.scene",
+   "path": "lib/intimacy/TEC.intimacy.scene.md",
+   "title": "TEC.intimacy.scene · Cảnh thân mật và fan service",
+   "layer": "lib",
+   "kind": "style",
+   "status": "agreed",
+   "weight": {},
+   "effective": "\"OPEN → POST\""
+  },
+  {
    "id": "TEC.lexicon.compound",
    "path": "lib/lexicon/TEC.lexicon.compound.md",
    "title": "TEC.lexicon.compound · Từ phức là đa số",
+   "layer": "lib",
+   "kind": "style",
+   "status": "locked",
+   "weight": {},
+   "effective": "\"OPEN → POST\""
+  },
+  {
+   "id": "TEC.mystery.fair-play",
+   "path": "lib/mystery/TEC.mystery.fair-play.md",
+   "title": "TEC.mystery.fair-play · Đấu trí bằng thông tin không đầy đủ",
+   "layer": "lib",
+   "kind": "style",
+   "status": "agreed",
+   "weight": {},
+   "effective": "\"OPEN → POST\""
+  },
+  {
+   "id": "TEC.narration.color",
+   "path": "lib/narration/TEC.narration.color.md",
+   "title": "TEC.narration.color · Màu của lời kể",
    "layer": "lib",
    "kind": "style",
    "status": "locked",
@@ -908,6 +1018,26 @@
    "status": "locked",
    "weight": {},
    "effective": "\"OPEN → POST\""
+  },
+  {
+   "id": "PAT.caught-caring",
+   "path": "lib/patterns/PAT.caught-caring.md",
+   "title": "PAT.caught-caring · Bắt quả tang sự quan tâm",
+   "layer": "lib",
+   "kind": "style",
+   "status": "proposed",
+   "weight": {},
+   "effective": "\"P1 → P2\""
+  },
+  {
+   "id": "PAT.permission-flip",
+   "path": "lib/patterns/PAT.permission-flip.md",
+   "title": "PAT.permission-flip · Giấy phép",
+   "layer": "lib",
+   "kind": "style",
+   "status": "proposed",
+   "weight": {},
+   "effective": "\"P1 → P2\""
   },
   {
    "id": "TEC.prose.human",
@@ -1050,6 +1180,16 @@
    "effective": "\"OPEN → POST\""
   },
   {
+   "id": "TEC.structure.chapter-types",
+   "path": "lib/structure/TEC.structure.chapter-types.md",
+   "title": "TEC.structure.chapter-types · Loại chương, tên chương, kể quá khứ",
+   "layer": "lib",
+   "kind": "style",
+   "status": "agreed",
+   "weight": {},
+   "effective": "\"OPEN → POST\""
+  },
+  {
    "id": "STY.default",
    "path": "lib/STY.default.md",
    "title": "STY.default · Style mặc định",
@@ -1068,16 +1208,6 @@
    "status": "locked",
    "weight": {},
    "effective": "\"OPEN → POST\""
-  },
-  {
-   "id": "lich-su-hoi-thoai",
-   "path": "lich-su-hoi-thoai.md",
-   "title": "Đèn vàng – Lịch sử hội thoại (session 66fc65cb)",
-   "layer": "legacy",
-   "kind": "",
-   "status": "",
-   "weight": {},
-   "effective": ""
   },
   {
    "id": "M-cai-nhau-bo-me",
@@ -1120,49 +1250,9 @@
    "effective": ""
   },
   {
-   "id": "M-moi-tinh-vy",
-   "path": "M-moi-tinh-vy.md",
-   "title": "Module: Mối tình Thuyên – Vy (hè lớp 10 → tháng hai lớp 11)",
-   "layer": "legacy",
-   "kind": "",
-   "status": "",
-   "weight": {},
-   "effective": ""
-  },
-  {
    "id": "M-tu-suy-dien",
    "path": "M-tu-suy-dien.md",
    "title": "Module: Tự suy diễn để tạo kịch tính",
-   "layer": "legacy",
-   "kind": "",
-   "status": "",
-   "weight": {},
-   "effective": ""
-  },
-  {
-   "id": "mau-cuon-sach-tinh-van",
-   "path": "mau-cuon-sach-tinh-van.md",
-   "title": "Mẫu: cuốn sách, tinh vân trong xe rác",
-   "layer": "legacy",
-   "kind": "",
-   "status": "",
-   "weight": {},
-   "effective": ""
-  },
-  {
-   "id": "mau-lop7-cai-den-cung",
-   "path": "mau-lop7-cai-den-cung.md",
-   "title": "Mẫu: trận cãi đến cùng, cuối lớp 7",
-   "layer": "legacy",
-   "kind": "",
-   "status": "",
-   "weight": {},
-   "effective": ""
-  },
-  {
-   "id": "phac-thao-cap-3",
-   "path": "phac-thao-cap-3.md",
-   "title": "Phác thảo phần cấp 3 (lớp 10 → 12, 2021–2024)",
    "layer": "legacy",
    "kind": "",
    "status": "",
@@ -1970,16 +2060,6 @@
    "effective": "\"OPEN → POST\""
   },
   {
-   "id": "chui-bay-thiet-ke",
-   "path": "rules/chui-bay-thiet-ke.md",
-   "title": "Đèn vàng – thiết kế chửi bậy (SL.Vũ, SL sân bóng, QK.T sân bóng)",
-   "layer": "rules",
-   "kind": "",
-   "status": "",
-   "weight": {},
-   "effective": ""
-  },
-  {
    "id": "LAW.dialect.ha-tinh",
    "path": "rules/dialect/LAW.dialect.ha-tinh.md",
    "title": "LAW.dialect.ha-tinh · Giọng Hà Tĩnh",
@@ -1988,6 +2068,16 @@
    "status": "locked",
    "weight": {},
    "effective": "\"OPEN → POST\""
+  },
+  {
+   "id": "tu-dien-ha-tinh",
+   "path": "rules/dialect/tu-dien-ha-tinh.md",
+   "title": "Đèn vàng – từ điển giọng Hà Tĩnh (`[[ht: gốc || chuẩn]]`)",
+   "layer": "rules",
+   "kind": "",
+   "status": "",
+   "weight": {},
+   "effective": ""
   },
   {
    "id": "LAW.disclosure.purpose",
@@ -2010,14 +2100,14 @@
    "effective": "\"OPEN → POST\""
   },
   {
-   "id": "goi-ten-cam-xuc",
-   "path": "rules/goi-ten-cam-xuc.md",
-   "title": "Đèn vàng – Gọi tên cảm xúc ở POV Thuyên",
+   "id": "LAW.harm.depression",
+   "path": "rules/harm/LAW.harm.depression.md",
+   "title": "LAW.harm.depression · Khắc họa trầm cảm",
    "layer": "rules",
-   "kind": "",
-   "status": "",
+   "kind": "law",
+   "status": "agreed",
    "weight": {},
-   "effective": ""
+   "effective": "\"BREAK → POST\""
   },
   {
    "id": "LAW.harm.pain",
@@ -2056,6 +2146,16 @@
    "layer": "rules",
    "kind": "preset",
    "status": "locked",
+   "weight": {},
+   "effective": ""
+  },
+  {
+   "id": "goi-ten-cam-xuc",
+   "path": "rules/naming/goi-ten-cam-xuc.md",
+   "title": "Đèn vàng – Gọi tên cảm xúc ở POV Thuyên",
+   "layer": "rules",
+   "kind": "",
+   "status": "",
    "weight": {},
    "effective": ""
   },
@@ -2100,6 +2200,16 @@
    "effective": ""
   },
   {
+   "id": "chui-bay-thiet-ke",
+   "path": "rules/swearing/chui-bay-thiet-ke.md",
+   "title": "Đèn vàng – thiết kế chửi bậy (SL.Vũ, SL sân bóng, QK.T sân bóng)",
+   "layer": "rules",
+   "kind": "",
+   "status": "",
+   "weight": {},
+   "effective": ""
+  },
+  {
    "id": "LAW.swearing.levels",
    "path": "rules/swearing/LAW.swearing.levels.md",
    "title": "LAW.swearing.levels · Chửi theo ba mức",
@@ -2108,16 +2218,6 @@
    "status": "proposed",
    "weight": {},
    "effective": "\"OPEN → POST\""
-  },
-  {
-   "id": "tu-dien-ha-tinh",
-   "path": "rules/tu-dien-ha-tinh.md",
-   "title": "Đèn vàng – từ điển giọng Hà Tĩnh (`[[ht: gốc || chuẩn]]`)",
-   "layer": "rules",
-   "kind": "",
-   "status": "",
-   "weight": {},
-   "effective": ""
   },
   {
    "id": "LAW.under-18.base",
@@ -3411,16 +3511,6 @@
    "effective": ""
   },
   {
-   "id": "tinh-tiet-moi-ban-le",
-   "path": "tinh-tiet-moi-ban-le.md",
-   "title": "Tình tiết mới cho phần bản lề (đề xuất 1)",
-   "layer": "legacy",
-   "kind": "",
-   "status": "",
-   "weight": {},
-   "effective": ""
-  },
-  {
    "id": "B.nhi-001",
    "path": "world/characters/nhi/beliefs/B.nhi-001.md",
    "title": "B.nhi-001",
@@ -3856,6 +3946,26 @@
    "title": "B.thuyen-036",
    "layer": "world",
    "kind": "belief",
+   "status": "locked",
+   "weight": {},
+   "effective": ""
+  },
+  {
+   "id": "B.thuyen-037",
+   "path": "world/characters/thuyen/beliefs/B.thuyen-037.md",
+   "title": "B.thuyen-037",
+   "layer": "world",
+   "kind": "belief",
+   "status": "proposed",
+   "weight": {},
+   "effective": ""
+  },
+  {
+   "id": "B.thuyen-038",
+   "path": "world/characters/thuyen/beliefs/B.thuyen-038.md",
+   "title": "B.thuyen-038",
+   "layer": "world",
+   "kind": "belief",
    "status": "proposed",
    "weight": {},
    "effective": ""
@@ -3944,6 +4054,16 @@
    "id": "FN.thuyen.di-vong",
    "path": "world/characters/thuyen/mechanics/FN.thuyen.di-vong.md",
    "title": "FN.thuyen.di-vong",
+   "layer": "world",
+   "kind": "function",
+   "status": "proposed",
+   "weight": {},
+   "effective": ""
+  },
+  {
+   "id": "FN.thuyen.diu-dang",
+   "path": "world/characters/thuyen/mechanics/FN.thuyen.diu-dang.md",
+   "title": "FN.thuyen.diu-dang",
    "layer": "world",
    "kind": "function",
    "status": "proposed",
@@ -4201,6 +4321,16 @@
    "effective": ""
   },
   {
+   "id": "V.thuyen-013",
+   "path": "world/characters/thuyen/values/V.thuyen-013.md",
+   "title": "V.thuyen-013 · Hạ kẻ đè người",
+   "layer": "world",
+   "kind": "value",
+   "status": "proposed",
+   "weight": {},
+   "effective": ""
+  },
+  {
    "id": "B.vu-001",
    "path": "world/characters/vu/beliefs/B.vu-001.md",
    "title": "B.vu-001",
@@ -4433,6 +4563,176 @@
  ],
  "edges": [
   {
+   "s": "01-rules-viet",
+   "t": "LAW.disclosure.purpose",
+   "type": "link"
+  },
+  {
+   "s": "01-rules-viet",
+   "t": "LAW.naming.emotion",
+   "type": "link"
+  },
+  {
+   "s": "01-rules-viet",
+   "t": "TEC.show.default",
+   "type": "link"
+  },
+  {
+   "s": "01-rules-viet",
+   "t": "TEC.setting.concrete",
+   "type": "link"
+  },
+  {
+   "s": "01-rules-viet",
+   "t": "TEC.interiority.purposeful-drift",
+   "type": "link"
+  },
+  {
+   "s": "01-rules-viet",
+   "t": "TEC.prose.human",
+   "type": "link"
+  },
+  {
+   "s": "01-rules-viet",
+   "t": "TEC.lexicon.compound",
+   "type": "link"
+  },
+  {
+   "s": "01-rules-viet",
+   "t": "TEC.dialogue.natural",
+   "type": "link"
+  },
+  {
+   "s": "01-rules-viet",
+   "t": "LAW.address.relation",
+   "type": "link"
+  },
+  {
+   "s": "01-rules-viet",
+   "t": "CH.thuyen.voice",
+   "type": "link"
+  },
+  {
+   "s": "01-rules-viet",
+   "t": "LAW.dialect.ha-tinh",
+   "type": "link"
+  },
+  {
+   "s": "01-rules-viet",
+   "t": "LAW.places.real-fiction",
+   "type": "link"
+  },
+  {
+   "s": "01-rules-viet",
+   "t": "FN.thuyen.luoi-co-chon-loc",
+   "type": "link"
+  },
+  {
+   "s": "01-rules-viet",
+   "t": "TEC.narration.color",
+   "type": "link"
+  },
+  {
+   "s": "01-rules-viet",
+   "t": "ROM.TN",
+   "type": "link"
+  },
+  {
+   "s": "01-rules-viet",
+   "t": "TEC.pace.present",
+   "type": "link"
+  },
+  {
+   "s": "01-rules-viet",
+   "t": "TEC.pace.flashback",
+   "type": "link"
+  },
+  {
+   "s": "01-rules-viet",
+   "t": "TEC.structure.chapter-types",
+   "type": "link"
+  },
+  {
+   "s": "01-rules-viet",
+   "t": "TEC.expertise.layman",
+   "type": "link"
+  },
+  {
+   "s": "01-rules-viet",
+   "t": "TEC.mystery.fair-play",
+   "type": "link"
+  },
+  {
+   "s": "01-rules-viet",
+   "t": "LAW.intimacy.limits",
+   "type": "link"
+  },
+  {
+   "s": "01-rules-viet",
+   "t": "LAW.under-18.base",
+   "type": "link"
+  },
+  {
+   "s": "01-rules-viet",
+   "t": "TEC.intimacy.scene",
+   "type": "link"
+  },
+  {
+   "s": "01-rules-viet",
+   "t": "TEC.intimacy.gaze",
+   "type": "link"
+  },
+  {
+   "s": "01-rules-viet",
+   "t": "TEC.character.grey",
+   "type": "link"
+  },
+  {
+   "s": "01-rules-viet",
+   "t": "LAW.harm.depression",
+   "type": "link"
+  },
+  {
+   "s": "03-kho-nhi-thich-thuyen",
+   "t": "FN.nhi.thich",
+   "type": "link"
+  },
+  {
+   "s": "03-kho-nhi-thich-thuyen",
+   "t": "ROM.TN",
+   "type": "link"
+  },
+  {
+   "s": "03-kho-nhi-thich-thuyen",
+   "t": "CH.nhi.voice",
+   "type": "link"
+  },
+  {
+   "s": "03-kho-nhi-thich-thuyen",
+   "t": "FN.nhi.cam",
+   "type": "link"
+  },
+  {
+   "s": "03-kho-nhi-thich-thuyen",
+   "t": "TEC.intimacy.gaze",
+   "type": "link"
+  },
+  {
+   "s": "03-kho-nhi-thich-thuyen",
+   "t": "FN.thuyen.diu-dang",
+   "type": "link"
+  },
+  {
+   "s": "03-kho-nhi-thich-thuyen",
+   "t": "PAT.caught-caring",
+   "type": "link"
+  },
+  {
+   "s": "03-kho-nhi-thich-thuyen",
+   "t": "PAT.permission-flip",
+   "type": "link"
+  },
+  {
    "s": "checklist-b4",
    "t": "CH.thuyen.beliefs",
    "type": "link"
@@ -4499,12 +4799,102 @@
   },
   {
    "s": "checklist-b4",
+   "t": "FN.thuyen.gat-tinh-thuong",
+   "type": "link"
+  },
+  {
+   "s": "checklist-b4",
+   "t": "PAST.T",
+   "type": "link"
+  },
+  {
+   "s": "checklist-b4",
    "t": "SEC-001",
    "type": "link"
   },
   {
    "s": "checklist-b4",
    "t": "LAW.naming.emotion",
+   "type": "link"
+  },
+  {
+   "s": "checklist-b4",
+   "t": "SCH.character",
+   "type": "link"
+  },
+  {
+   "s": "checklist-b4",
+   "t": "TEC.narration.color",
+   "type": "link"
+  },
+  {
+   "s": "checklist-b4",
+   "t": "TEC.mystery.fair-play",
+   "type": "link"
+  },
+  {
+   "s": "checklist-b4",
+   "t": "TEC.intimacy.scene",
+   "type": "link"
+  },
+  {
+   "s": "checklist-b4",
+   "t": "TEC.intimacy.gaze",
+   "type": "link"
+  },
+  {
+   "s": "checklist-b4",
+   "t": "TEC.character.grey",
+   "type": "link"
+  },
+  {
+   "s": "checklist-b4",
+   "t": "TEC.structure.chapter-types",
+   "type": "link"
+  },
+  {
+   "s": "checklist-b4",
+   "t": "LAW.harm.depression",
+   "type": "link"
+  },
+  {
+   "s": "checklist-b4",
+   "t": "CH.thuyen.voice",
+   "type": "link"
+  },
+  {
+   "s": "checklist-b4",
+   "t": "ROM.TN",
+   "type": "link"
+  },
+  {
+   "s": "checklist-b4",
+   "t": "LAW.intimacy.limits",
+   "type": "link"
+  },
+  {
+   "s": "checklist-b4",
+   "t": "PAT.caught-caring",
+   "type": "link"
+  },
+  {
+   "s": "checklist-b4",
+   "t": "PAT.permission-flip",
+   "type": "link"
+  },
+  {
+   "s": "checklist-b4",
+   "t": "FN.thuyen.diu-dang",
+   "type": "link"
+  },
+  {
+   "s": "checklist-b4",
+   "t": "V.thuyen-010",
+   "type": "link"
+  },
+  {
+   "s": "cau-hoi",
+   "t": "CH.thuyen",
    "type": "link"
   },
   {
@@ -4610,6 +5000,16 @@
   {
    "s": "PROP-002",
    "t": "SEC-002",
+   "type": "link"
+  },
+  {
+   "s": "q-001-thuyen-biet-than-phan-nhi",
+   "t": "FAM.N",
+   "type": "link"
+  },
+  {
+   "s": "q-001-thuyen-biet-than-phan-nhi",
+   "t": "CH.thuyen",
    "type": "link"
   },
   {
@@ -4788,6 +5188,16 @@
    "type": "sources"
   },
   {
+   "s": "TEC.character.grey",
+   "t": "01-rules-viet",
+   "type": "sources"
+  },
+  {
+   "s": "TEC.character.grey",
+   "t": "PAST.T",
+   "type": "link"
+  },
+  {
    "s": "TEC.dialogue.natural",
    "t": "01-rules-viet",
    "type": "sources"
@@ -4853,6 +5263,36 @@
    "type": "link"
   },
   {
+   "s": "TEC.intimacy.gaze",
+   "t": "01-rules-viet",
+   "type": "sources"
+  },
+  {
+   "s": "TEC.intimacy.gaze",
+   "t": "LAW.intimacy.limits",
+   "type": "link"
+  },
+  {
+   "s": "TEC.intimacy.scene",
+   "t": "01-rules-viet",
+   "type": "sources"
+  },
+  {
+   "s": "TEC.intimacy.scene",
+   "t": "LAW.intimacy.limits",
+   "type": "link"
+  },
+  {
+   "s": "TEC.intimacy.scene",
+   "t": "LAW.under-18.base",
+   "type": "link"
+  },
+  {
+   "s": "TEC.intimacy.scene",
+   "t": "REG.than-mat",
+   "type": "link"
+  },
+  {
    "s": "TEC.lexicon.compound",
    "t": "01-rules-viet",
    "type": "sources"
@@ -4868,6 +5308,36 @@
    "type": "link"
   },
   {
+   "s": "TEC.mystery.fair-play",
+   "t": "01-rules-viet",
+   "type": "sources"
+  },
+  {
+   "s": "TEC.mystery.fair-play",
+   "t": "REG.dau-tri",
+   "type": "link"
+  },
+  {
+   "s": "TEC.narration.color",
+   "t": "01-rules-viet",
+   "type": "sources"
+  },
+  {
+   "s": "TEC.narration.color",
+   "t": "CH.thuyen.voice",
+   "type": "link"
+  },
+  {
+   "s": "TEC.narration.color",
+   "t": "LAW.naming.emotion",
+   "type": "link"
+  },
+  {
+   "s": "TEC.narration.color",
+   "t": "STY.default",
+   "type": "link"
+  },
+  {
    "s": "TEC.pace.flashback",
    "t": "01-rules-viet",
    "type": "sources"
@@ -4885,6 +5355,96 @@
   {
    "s": "TEC.pace.present",
    "t": "STY.default",
+   "type": "link"
+  },
+  {
+   "s": "PAT.caught-caring",
+   "t": "TEC.intimacy.gaze",
+   "type": "uses"
+  },
+  {
+   "s": "PAT.caught-caring",
+   "t": "TEC.humor.want-clash",
+   "type": "uses"
+  },
+  {
+   "s": "PAT.caught-caring",
+   "t": "03-kho-nhi-thich-thuyen",
+   "type": "sources"
+  },
+  {
+   "s": "PAT.caught-caring",
+   "t": "ROM.TN",
+   "type": "link"
+  },
+  {
+   "s": "PAT.caught-caring",
+   "t": "PAT.permission-flip",
+   "type": "link"
+  },
+  {
+   "s": "PAT.caught-caring",
+   "t": "REG.doi-thuong",
+   "type": "link"
+  },
+  {
+   "s": "PAT.caught-caring",
+   "t": "TEC.humor.want-clash",
+   "type": "link"
+  },
+  {
+   "s": "PAT.caught-caring",
+   "t": "TEC.intimacy.gaze",
+   "type": "link"
+  },
+  {
+   "s": "PAT.caught-caring",
+   "t": "REG.lang-man",
+   "type": "link"
+  },
+  {
+   "s": "PAT.caught-caring",
+   "t": "LAW.intimacy.limits",
+   "type": "link"
+  },
+  {
+   "s": "PAT.permission-flip",
+   "t": "TEC.intimacy.gaze",
+   "type": "uses"
+  },
+  {
+   "s": "PAT.permission-flip",
+   "t": "03-kho-nhi-thich-thuyen",
+   "type": "sources"
+  },
+  {
+   "s": "PAT.permission-flip",
+   "t": "PAT.caught-caring",
+   "type": "link"
+  },
+  {
+   "s": "PAT.permission-flip",
+   "t": "ROM.TN",
+   "type": "link"
+  },
+  {
+   "s": "PAT.permission-flip",
+   "t": "REG.doi-thuong",
+   "type": "link"
+  },
+  {
+   "s": "PAT.permission-flip",
+   "t": "REG.lang-man",
+   "type": "link"
+  },
+  {
+   "s": "PAT.permission-flip",
+   "t": "TEC.intimacy.gaze",
+   "type": "link"
+  },
+  {
+   "s": "PAT.permission-flip",
+   "t": "LAW.intimacy.limits",
    "type": "link"
   },
   {
@@ -4998,6 +5558,11 @@
    "type": "link"
   },
   {
+   "s": "TEC.structure.chapter-types",
+   "t": "01-rules-viet",
+   "type": "sources"
+  },
+  {
    "s": "STY.default",
    "t": "REG.default",
    "type": "register"
@@ -5054,6 +5619,16 @@
   },
   {
    "s": "STY.default",
+   "t": "TEC.narration.color",
+   "type": "defaults"
+  },
+  {
+   "s": "STY.default",
+   "t": "TEC.narration.color",
+   "type": "sources"
+  },
+  {
+   "s": "STY.default",
    "t": "SPEC.library",
    "type": "link"
   },
@@ -5105,6 +5680,11 @@
   {
    "s": "LAW.address.relation",
    "t": "LAW.default",
+   "type": "link"
+  },
+  {
+   "s": "LAW.address.relation",
+   "t": "CH.thuyen.voice",
    "type": "link"
   },
   {
@@ -5163,14 +5743,14 @@
    "type": "link"
   },
   {
-   "s": "goi-ten-cam-xuc",
-   "t": "REG.noi-tam",
-   "type": "link"
+   "s": "LAW.harm.depression",
+   "t": "ART.0",
+   "type": "basis"
   },
   {
-   "s": "goi-ten-cam-xuc",
-   "t": "CH.thuyen.beliefs",
-   "type": "link"
+   "s": "LAW.harm.depression",
+   "t": "01-rules-viet",
+   "type": "sources"
   },
   {
    "s": "LAW.harm.pain",
@@ -5275,6 +5855,16 @@
   {
    "s": "LAW.default",
    "t": "SPEC.rules-engine",
+   "type": "link"
+  },
+  {
+   "s": "goi-ten-cam-xuc",
+   "t": "REG.noi-tam",
+   "type": "link"
+  },
+  {
+   "s": "goi-ten-cam-xuc",
+   "t": "CH.thuyen.beliefs",
    "type": "link"
   },
   {
@@ -5730,6 +6320,11 @@
   {
    "s": "FAM.T",
    "t": "X-019",
+   "type": "link"
+  },
+  {
+   "s": "FAM.T",
+   "t": "B.thuyen-004",
    "type": "link"
   },
   {
@@ -6949,17 +7544,92 @@
   },
   {
    "s": "PAST.T",
+   "t": "PAST.T-020",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T",
+   "t": "PAST.T-021",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T",
+   "t": "PAST.T-026",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T",
+   "t": "B.thuyen-006",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T",
+   "t": "B.thuyen-037",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T",
+   "t": "B.thuyen-038",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T",
+   "t": "V.thuyen-013",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T",
+   "t": "B.thuyen-021",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T",
+   "t": "B.thuyen-024",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T",
+   "t": "B.thuyen-023",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T",
+   "t": "PAST.T-019",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T",
+   "t": "CH.thuyen",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T",
+   "t": "FAM.T",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T",
+   "t": "B.thuyen-022",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T",
+   "t": "B.thuyen-027",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T",
+   "t": "B.thuyen-029",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T",
    "t": "PAST",
    "type": "link"
   },
   {
    "s": "PAST.T",
    "t": "CH.thuyen.voice",
-   "type": "link"
-  },
-  {
-   "s": "PAST.T",
-   "t": "FAM.T",
    "type": "link"
   },
   {
@@ -7059,21 +7729,6 @@
   },
   {
    "s": "PAST.T",
-   "t": "PAST.T-019",
-   "type": "link"
-  },
-  {
-   "s": "PAST.T",
-   "t": "PAST.T-020",
-   "type": "link"
-  },
-  {
-   "s": "PAST.T",
-   "t": "PAST.T-021",
-   "type": "link"
-  },
-  {
-   "s": "PAST.T",
    "t": "PAST.T-022",
    "type": "link"
   },
@@ -7090,11 +7745,6 @@
   {
    "s": "PAST.T",
    "t": "PAST.T-025",
-   "type": "link"
-  },
-  {
-   "s": "PAST.T",
-   "t": "PAST.T-026",
    "type": "link"
   },
   {
@@ -7409,6 +8059,11 @@
   },
   {
    "s": "ROM.TN",
+   "t": "03-kho-nhi-thich-thuyen",
+   "type": "sources"
+  },
+  {
+   "s": "ROM.TN",
    "t": "ART.AX3",
    "type": "link"
   },
@@ -7474,12 +8129,17 @@
   },
   {
    "s": "ROM.TN",
-   "t": "PAST.N",
+   "t": "FN.nhi.thich",
    "type": "link"
   },
   {
    "s": "ROM.TN",
-   "t": "FN.nhi.thich",
+   "t": "ROM.PN",
+   "type": "link"
+  },
+  {
+   "s": "ROM.TN",
+   "t": "PAST.N",
    "type": "link"
   },
   {
@@ -7509,12 +8169,47 @@
   },
   {
    "s": "ROM.TN",
-   "t": "ROM",
+   "t": "FN.thuyen.diu-dang",
+   "type": "link"
+  },
+  {
+   "s": "ROM.TN",
+   "t": "FN.nhi.cam",
    "type": "link"
   },
   {
    "s": "ROM.TN",
    "t": "TEC.humor.want-clash",
+   "type": "link"
+  },
+  {
+   "s": "ROM.TN",
+   "t": "PAT.caught-caring",
+   "type": "link"
+  },
+  {
+   "s": "ROM.TN",
+   "t": "PAT.permission-flip",
+   "type": "link"
+  },
+  {
+   "s": "ROM.TN",
+   "t": "LAW.default",
+   "type": "link"
+  },
+  {
+   "s": "ROM.TN",
+   "t": "TEC.intimacy.gaze",
+   "type": "link"
+  },
+  {
+   "s": "ROM.TN",
+   "t": "THR.DR",
+   "type": "link"
+  },
+  {
+   "s": "ROM.TN",
+   "t": "B.thuyen-002",
    "type": "link"
   },
   {
@@ -7705,6 +8400,11 @@
   {
    "s": "SOL.HD",
    "t": "SEC-001",
+   "type": "link"
+  },
+  {
+   "s": "SOL.HD",
+   "t": "PAST.N",
    "type": "link"
   },
   {
@@ -9163,6 +9863,71 @@
    "type": "link"
   },
   {
+   "s": "B.thuyen-037",
+   "t": "CH.thuyen",
+   "type": "character"
+  },
+  {
+   "s": "B.thuyen-037",
+   "t": "CH.thuyen.beliefs",
+   "type": "index"
+  },
+  {
+   "s": "B.thuyen-037",
+   "t": "CH.thuyen.beliefs",
+   "type": "link"
+  },
+  {
+   "s": "B.thuyen-037",
+   "t": "FN.thuyen.nhien-lieu",
+   "type": "link"
+  },
+  {
+   "s": "B.thuyen-037",
+   "t": "AX9",
+   "type": "link"
+  },
+  {
+   "s": "B.thuyen-037",
+   "t": "PAST.T",
+   "type": "link"
+  },
+  {
+   "s": "B.thuyen-038",
+   "t": "CH.thuyen",
+   "type": "character"
+  },
+  {
+   "s": "B.thuyen-038",
+   "t": "CH.thuyen.beliefs",
+   "type": "index"
+  },
+  {
+   "s": "B.thuyen-038",
+   "t": "CH.thuyen.beliefs",
+   "type": "link"
+  },
+  {
+   "s": "B.thuyen-038",
+   "t": "CH.vu",
+   "type": "link"
+  },
+  {
+   "s": "B.thuyen-038",
+   "t": "B.thuyen-014",
+   "type": "link"
+  },
+  {
+   "s": "B.thuyen-038",
+   "t": "B.thuyen-036",
+   "type": "link"
+  },
+  {
+   "s": "B.thuyen-038",
+   "t": "PAST.T",
+   "type": "link"
+  },
+  {
    "s": "CH.thuyen.beliefs",
    "t": "B.thuyen-001",
    "type": "exports"
@@ -9314,6 +10079,16 @@
   },
   {
    "s": "CH.thuyen.beliefs",
+   "t": "B.thuyen-037",
+   "type": "exports"
+  },
+  {
+   "s": "CH.thuyen.beliefs",
+   "t": "B.thuyen-038",
+   "type": "exports"
+  },
+  {
+   "s": "CH.thuyen.beliefs",
    "t": "CH.thuyen",
    "type": "parent"
   },
@@ -9345,6 +10120,11 @@
   {
    "s": "CH.thuyen.beliefs",
    "t": "B.thuyen-036",
+   "type": "link"
+  },
+  {
+   "s": "CH.thuyen.beliefs",
+   "t": "B.thuyen-038",
    "type": "link"
   },
   {
@@ -9479,6 +10259,11 @@
   },
   {
    "s": "CH.thuyen.beliefs",
+   "t": "B.thuyen-037",
+   "type": "link"
+  },
+  {
+   "s": "CH.thuyen.beliefs",
    "t": "B.thuyen-002",
    "type": "link"
   },
@@ -9568,6 +10353,31 @@
    "type": "link"
   },
   {
+   "s": "CH.thuyen",
+   "t": "FN.thuyen.luoi-co-chon-loc",
+   "type": "link"
+  },
+  {
+   "s": "CH.thuyen",
+   "t": "FN.thuyen.teu",
+   "type": "link"
+  },
+  {
+   "s": "CH.thuyen",
+   "t": "LAW.swearing.levels",
+   "type": "link"
+  },
+  {
+   "s": "CH.thuyen",
+   "t": "LAW.intimacy.limits",
+   "type": "link"
+  },
+  {
+   "s": "CH.thuyen",
+   "t": "LAW.under-18.base",
+   "type": "link"
+  },
+  {
    "s": "CH.thuyen.values",
    "t": "V.thuyen-001",
    "type": "exports"
@@ -9625,6 +10435,11 @@
   {
    "s": "CH.thuyen.values",
    "t": "V.thuyen-012",
+   "type": "exports"
+  },
+  {
+   "s": "CH.thuyen.values",
+   "t": "V.thuyen-013",
    "type": "exports"
   },
   {
@@ -9733,6 +10548,11 @@
    "type": "link"
   },
   {
+   "s": "CH.thuyen.values",
+   "t": "V.thuyen-013",
+   "type": "link"
+  },
+  {
    "s": "CH.thuyen.voice",
    "t": "CH.thuyen",
    "type": "parent"
@@ -9750,6 +10570,16 @@
   {
    "s": "CH.thuyen.voice",
    "t": "FN.thuyen.phong-kin",
+   "type": "link"
+  },
+  {
+   "s": "CH.thuyen.voice",
+   "t": "LAW.address.relation",
+   "type": "link"
+  },
+  {
+   "s": "CH.thuyen.voice",
+   "t": "TEC.narration.color",
    "type": "link"
   },
   {
@@ -9885,6 +10715,11 @@
   {
    "s": "CH.thuyen.mechanics",
    "t": "FN.thuyen.teu",
+   "type": "link"
+  },
+  {
+   "s": "CH.thuyen.mechanics",
+   "t": "FN.thuyen.diu-dang",
    "type": "link"
   },
   {
@@ -10028,6 +10863,31 @@
    "type": "sources"
   },
   {
+   "s": "FN.thuyen.diu-dang",
+   "t": "CH.thuyen.mechanics",
+   "type": "parent"
+  },
+  {
+   "s": "FN.thuyen.diu-dang",
+   "t": "V.thuyen-010",
+   "type": "from"
+  },
+  {
+   "s": "FN.thuyen.diu-dang",
+   "t": "03-kho-nhi-thich-thuyen",
+   "type": "sources"
+  },
+  {
+   "s": "FN.thuyen.diu-dang",
+   "t": "brief-tinh-cam-thuyen-nhi",
+   "type": "sources"
+  },
+  {
+   "s": "FN.thuyen.diu-dang",
+   "t": "ROM.TN",
+   "type": "link"
+  },
+  {
    "s": "FN.thuyen.gat-tinh-thuong",
    "t": "CH.thuyen.mechanics",
    "type": "parent"
@@ -10041,6 +10901,11 @@
    "s": "FN.thuyen.gat-tinh-thuong",
    "t": "CH.thuyen.beliefs",
    "type": "sources"
+  },
+  {
+   "s": "FN.thuyen.gat-tinh-thuong",
+   "t": "B.thuyen-004",
+   "type": "link"
   },
   {
    "s": "FN.thuyen.hai-to-nhap",
@@ -10473,6 +11338,11 @@
    "type": "link"
   },
   {
+   "s": "V.thuyen-010",
+   "t": "FN.thuyen.diu-dang",
+   "type": "link"
+  },
+  {
    "s": "V.thuyen-011",
    "t": "CH.thuyen",
    "type": "character"
@@ -10520,6 +11390,41 @@
   {
    "s": "V.thuyen-012",
    "t": "FN.thuyen.hoi-chon-loc",
+   "type": "link"
+  },
+  {
+   "s": "V.thuyen-013",
+   "t": "CH.thuyen",
+   "type": "character"
+  },
+  {
+   "s": "V.thuyen-013",
+   "t": "B.thuyen-037",
+   "type": "from"
+  },
+  {
+   "s": "V.thuyen-013",
+   "t": "B.thuyen-029",
+   "type": "from"
+  },
+  {
+   "s": "V.thuyen-013",
+   "t": "CH.thuyen.values",
+   "type": "index"
+  },
+  {
+   "s": "V.thuyen-013",
+   "t": "V.thuyen-007",
+   "type": "link"
+  },
+  {
+   "s": "V.thuyen-013",
+   "t": "V.thuyen-004",
+   "type": "link"
+  },
+  {
+   "s": "V.thuyen-013",
+   "t": "V.thuyen-003",
    "type": "link"
   },
   {
@@ -10869,6 +11774,11 @@
   },
   {
    "s": "01-rules-viet",
+   "t": "hien-sinh",
+   "type": "ref"
+  },
+  {
+   "s": "01-rules-viet",
    "t": "registers",
    "type": "ref"
   },
@@ -10893,6 +11803,11 @@
    "type": "ref"
   },
   {
+   "s": "03-kho-nhi-thich-thuyen",
+   "t": "SCH.event",
+   "type": "ref"
+  },
+  {
    "s": "05-gala-va-quan-su-bi-mat",
    "t": "brief-tinh-cam-thuyen-nhi",
    "type": "ref"
@@ -10900,6 +11815,171 @@
   {
    "s": "05-gala-va-quan-su-bi-mat",
    "t": "04-rui-ro-tuyen-thuyen-nhi",
+   "type": "ref"
+  },
+  {
+   "s": "hai",
+   "t": "SPEC.old-architecture",
+   "type": "ref"
+  },
+  {
+   "s": "hai",
+   "t": "registers",
+   "type": "ref"
+  },
+  {
+   "s": "hai",
+   "t": "hai-ky-thuat",
+   "type": "ref"
+  },
+  {
+   "s": "hai",
+   "t": "rm-handoff",
+   "type": "ref"
+  },
+  {
+   "s": "hai",
+   "t": "01-rules-viet",
+   "type": "ref"
+  },
+  {
+   "s": "hai",
+   "t": "posts/legacy/12-chuong-09-den-san-khong-tat",
+   "type": "ref"
+  },
+  {
+   "s": "hai",
+   "t": "posts/legacy/23-chuong-20-san-bong",
+   "type": "ref"
+  },
+  {
+   "s": "hai",
+   "t": "posts/legacy/26-chuong-23-san-sang",
+   "type": "ref"
+  },
+  {
+   "s": "hai",
+   "t": "posts/legacy/35b-chuong-34-guong-chieu-hau",
+   "type": "ref"
+  },
+  {
+   "s": "hai",
+   "t": "posts/legacy/16-chuong-13-buoi-hoc-dau",
+   "type": "ref"
+  },
+  {
+   "s": "hai",
+   "t": "posts/legacy/03-chuong-01-den-vang",
+   "type": "ref"
+  },
+  {
+   "s": "hai",
+   "t": "posts/legacy/06-chuong-04-san-tro",
+   "type": "ref"
+  },
+  {
+   "s": "brief-giai-doan-2",
+   "t": "posts/legacy/28-chuong-25-hai-phien-ban",
+   "type": "ref"
+  },
+  {
+   "s": "brief-nhi-truong-quoc-te",
+   "t": "posts/legacy/24b-do-sam",
+   "type": "ref"
+  },
+  {
+   "s": "brief-nhi-truong-quoc-te",
+   "t": "posts/legacy/21c-mau-be",
+   "type": "ref"
+  },
+  {
+   "s": "brief-nhi-truong-quoc-te",
+   "t": "posts/legacy/26b-vang-kim",
+   "type": "ref"
+  },
+  {
+   "s": "brief-nhi-truong-quoc-te",
+   "t": "posts/legacy/27b-hong",
+   "type": "ref"
+  },
+  {
+   "s": "brief-nhi-truong-quoc-te",
+   "t": "02-mach-truyen",
+   "type": "ref"
+  },
+  {
+   "s": "brief-nhi-truong-quoc-te",
+   "t": "11-dan-y-phan-1",
+   "type": "ref"
+  },
+  {
+   "s": "brief-nhi-truong-quoc-te",
+   "t": "01-rules-viet",
+   "type": "ref"
+  },
+  {
+   "s": "brief-nhi-truong-quoc-te",
+   "t": "posts/legacy/16-chuong-13-buoi-hoc-dau",
+   "type": "ref"
+  },
+  {
+   "s": "handoff",
+   "t": "posts/legacy/28-chuong-25-hai-phien-ban",
+   "type": "ref"
+  },
+  {
+   "s": "handoff",
+   "t": "posts/legacy/27c-nau-ca-phe",
+   "type": "ref"
+  },
+  {
+   "s": "lich-su-hoi-thoai",
+   "t": "01c-rules-thanh-phan",
+   "type": "ref"
+  },
+  {
+   "s": "lich-su-hoi-thoai",
+   "t": "posts/legacy/17b-hong-canh-sen",
+   "type": "ref"
+  },
+  {
+   "s": "lich-su-hoi-thoai",
+   "t": "posts/legacy/20b-xanh-co-vit",
+   "type": "ref"
+  },
+  {
+   "s": "lich-su-hoi-thoai",
+   "t": "posts/legacy/21b-anh-xanh-man-hinh",
+   "type": "ref"
+  },
+  {
+   "s": "lich-su-hoi-thoai",
+   "t": "posts/legacy/21c-mau-be",
+   "type": "ref"
+  },
+  {
+   "s": "lich-su-hoi-thoai",
+   "t": "posts/legacy/24b-do-sam",
+   "type": "ref"
+  },
+  {
+   "s": "lich-su-hoi-thoai",
+   "t": "posts/legacy/26b-vang-kim",
+   "type": "ref"
+  },
+  {
+   "s": "lich-su-hoi-thoai",
+   "t": "posts/legacy/27b-hong",
+   "type": "ref"
+  },
+  {
+   "s": "lich-su-hoi-thoai",
+   "t": "posts/legacy/27c-nau-ca-phe",
+   "type": "ref"
+  },
+  {
+   "s": "M-moi-tinh-vy",
+   "t": "M-cai-nhau-bo-me",
    "type": "ref"
   },
   {
@@ -10958,48 +12038,88 @@
    "type": "ref"
   },
   {
-   "s": "brief-giai-doan-2",
-   "t": "posts/legacy/28-chuong-25-hai-phien-ban",
+   "s": "checklist-b4",
+   "t": "kien-truc-framework",
    "type": "ref"
   },
   {
-   "s": "brief-nhi-truong-quoc-te",
-   "t": "posts/legacy/24b-do-sam",
+   "s": "checklist-b4",
+   "t": "chui-bay-thiet-ke",
    "type": "ref"
   },
   {
-   "s": "brief-nhi-truong-quoc-te",
-   "t": "posts/legacy/21c-mau-be",
+   "s": "checklist-b4",
+   "t": "tu-dien-ha-tinh",
    "type": "ref"
   },
   {
-   "s": "brief-nhi-truong-quoc-te",
-   "t": "posts/legacy/26b-vang-kim",
+   "s": "checklist-b4",
+   "t": "03-kho-nhi-thich-thuyen",
    "type": "ref"
   },
   {
-   "s": "brief-nhi-truong-quoc-te",
-   "t": "posts/legacy/27b-hong",
+   "s": "checklist-b4",
+   "t": "brief-tinh-cam-thuyen-nhi",
    "type": "ref"
   },
   {
-   "s": "brief-nhi-truong-quoc-te",
-   "t": "02-mach-truyen",
+   "s": "checklist-b4",
+   "t": "bible-v2",
    "type": "ref"
   },
   {
-   "s": "brief-nhi-truong-quoc-te",
-   "t": "11-dan-y-phan-1",
+   "s": "checklist-b4",
+   "t": "01-mach-truyen-v2",
    "type": "ref"
   },
   {
-   "s": "brief-nhi-truong-quoc-te",
-   "t": "01-rules-viet",
+   "s": "checklist-b4",
+   "t": "02-hoi-dong-nhi",
    "type": "ref"
   },
   {
-   "s": "brief-nhi-truong-quoc-te",
-   "t": "posts/legacy/16-chuong-13-buoi-hoc-dau",
+   "s": "checklist-b4",
+   "t": "00-quyet-dinh-v2",
+   "type": "ref"
+  },
+  {
+   "s": "checklist-b4",
+   "t": "05-gala-va-quan-su-bi-mat",
+   "type": "ref"
+  },
+  {
+   "s": "checklist-b4",
+   "t": "M-cai-nhau-bo-me",
+   "type": "ref"
+  },
+  {
+   "s": "checklist-b4",
+   "t": "M-cam-xuc-giac-quan",
+   "type": "ref"
+  },
+  {
+   "s": "checklist-b4",
+   "t": "M-tu-suy-dien",
+   "type": "ref"
+  },
+  {
+   "s": "checklist-b4",
+   "t": "M-dien-bien-cam-xuc",
+   "type": "ref"
+  },
+  {
+   "s": "checklist-b4",
+   "t": "cau-hoi",
+   "type": "ref"
+  },
+  {
+   "s": "checklist-b4",
+   "t": "ghi-chu-nhan-vat-theo-chuong",
+   "type": "ref"
+  },
+  {
+   "s": "checklist-b4",
+   "t": "hai",
    "type": "ref"
   },
   {
@@ -12393,21 +13513,6 @@
    "type": "ref"
   },
   {
-   "s": "handoff",
-   "t": "posts/legacy/28-chuong-25-hai-phien-ban",
-   "type": "ref"
-  },
-  {
-   "s": "handoff",
-   "t": "posts/legacy/27c-nau-ca-phe",
-   "type": "ref"
-  },
-  {
-   "s": "hai-ky-thuat",
-   "t": "hai",
-   "type": "ref"
-  },
-  {
    "s": "hai-ky-thuat",
    "t": "registers",
    "type": "ref"
@@ -12430,61 +13535,6 @@
   {
    "s": "hai-ky-thuat",
    "t": "tu-dien-ha-tinh",
-   "type": "ref"
-  },
-  {
-   "s": "hai",
-   "t": "SPEC.old-architecture",
-   "type": "ref"
-  },
-  {
-   "s": "hai",
-   "t": "registers",
-   "type": "ref"
-  },
-  {
-   "s": "hai",
-   "t": "rm-handoff",
-   "type": "ref"
-  },
-  {
-   "s": "hai",
-   "t": "01-rules-viet",
-   "type": "ref"
-  },
-  {
-   "s": "hai",
-   "t": "posts/legacy/12-chuong-09-den-san-khong-tat",
-   "type": "ref"
-  },
-  {
-   "s": "hai",
-   "t": "posts/legacy/23-chuong-20-san-bong",
-   "type": "ref"
-  },
-  {
-   "s": "hai",
-   "t": "posts/legacy/26-chuong-23-san-sang",
-   "type": "ref"
-  },
-  {
-   "s": "hai",
-   "t": "posts/legacy/35b-chuong-34-guong-chieu-hau",
-   "type": "ref"
-  },
-  {
-   "s": "hai",
-   "t": "posts/legacy/16-chuong-13-buoi-hoc-dau",
-   "type": "ref"
-  },
-  {
-   "s": "hai",
-   "t": "posts/legacy/03-chuong-01-den-vang",
-   "type": "ref"
-  },
-  {
-   "s": "hai",
-   "t": "posts/legacy/06-chuong-04-san-tro",
    "type": "ref"
   },
   {
@@ -12535,31 +13585,6 @@
   {
    "s": "SPEC.old-architecture",
    "t": "danh-sach-chuong-mo-dau",
-   "type": "ref"
-  },
-  {
-   "s": "SPEC.old-architecture",
-   "t": "02-mach-truyen",
-   "type": "ref"
-  },
-  {
-   "s": "SPEC.old-architecture",
-   "t": "11-dan-y-phan-1",
-   "type": "ref"
-  },
-  {
-   "s": "SPEC.old-architecture",
-   "t": "brief-giai-doan-2",
-   "type": "ref"
-  },
-  {
-   "s": "SPEC.old-architecture",
-   "t": "handoff",
-   "type": "ref"
-  },
-  {
-   "s": "SPEC.old-architecture",
-   "t": "lich-su-hoi-thoai",
    "type": "ref"
   },
   {
@@ -12653,53 +13678,18 @@
    "type": "ref"
   },
   {
+   "s": "TEC.structure.chapter-types",
+   "t": "qk-t-plan-viet-lai-quang-1-v3",
+   "type": "ref"
+  },
+  {
+   "s": "TEC.structure.chapter-types",
+   "t": "goi-ten-cam-xuc",
+   "type": "ref"
+  },
+  {
    "s": "TEC.transition.common",
    "t": "registers",
-   "type": "ref"
-  },
-  {
-   "s": "lich-su-hoi-thoai",
-   "t": "01c-rules-thanh-phan",
-   "type": "ref"
-  },
-  {
-   "s": "lich-su-hoi-thoai",
-   "t": "posts/legacy/17b-hong-canh-sen",
-   "type": "ref"
-  },
-  {
-   "s": "lich-su-hoi-thoai",
-   "t": "posts/legacy/20b-xanh-co-vit",
-   "type": "ref"
-  },
-  {
-   "s": "lich-su-hoi-thoai",
-   "t": "posts/legacy/21b-anh-xanh-man-hinh",
-   "type": "ref"
-  },
-  {
-   "s": "lich-su-hoi-thoai",
-   "t": "posts/legacy/21c-mau-be",
-   "type": "ref"
-  },
-  {
-   "s": "lich-su-hoi-thoai",
-   "t": "posts/legacy/24b-do-sam",
-   "type": "ref"
-  },
-  {
-   "s": "lich-su-hoi-thoai",
-   "t": "posts/legacy/26b-vang-kim",
-   "type": "ref"
-  },
-  {
-   "s": "lich-su-hoi-thoai",
-   "t": "posts/legacy/27b-hong",
-   "type": "ref"
-  },
-  {
-   "s": "lich-su-hoi-thoai",
-   "t": "posts/legacy/27c-nau-ca-phe",
    "type": "ref"
   },
   {
@@ -12710,11 +13700,6 @@
   {
    "s": "M-he-gia-tri",
    "t": "SCH.value",
-   "type": "ref"
-  },
-  {
-   "s": "M-moi-tinh-vy",
-   "t": "M-cai-nhau-bo-me",
    "type": "ref"
   },
   {
@@ -12768,16 +13753,6 @@
    "type": "ref"
   },
   {
-   "s": "LAW.address.relation",
-   "t": "01-rules-viet",
-   "type": "ref"
-  },
-  {
-   "s": "chui-bay-thiet-ke",
-   "t": "registers",
-   "type": "ref"
-  },
-  {
    "s": "LAW.dialect.ha-tinh",
    "t": "tu-dien-ha-tinh",
    "type": "ref"
@@ -12790,6 +13765,11 @@
   {
    "s": "LAW.display.blocks",
    "t": "01c-rules-thanh-phan",
+   "type": "ref"
+  },
+  {
+   "s": "LAW.intimacy.limits",
+   "t": "01-rules-viet",
    "type": "ref"
   },
   {
@@ -12835,6 +13815,11 @@
   {
    "s": "registers",
    "t": "GUIDE.task.compound-words-sweep",
+   "type": "ref"
+  },
+  {
+   "s": "registers",
+   "t": "chui-bay-thiet-ke",
    "type": "ref"
   },
   {
@@ -12948,6 +13933,11 @@
    "type": "ref"
   },
   {
+   "s": "SCH.intersection",
+   "t": "SCH.node",
+   "type": "ref"
+  },
+  {
    "s": "SCH.law",
    "t": "SCH.style",
    "type": "ref"
@@ -12985,11 +13975,6 @@
   {
    "s": "SCH.node",
    "t": "SPEC.storylines",
-   "type": "ref"
-  },
-  {
-   "s": "SCH.node",
-   "t": "SCH.intersection",
    "type": "ref"
   },
   {
@@ -13038,8 +14023,18 @@
    "type": "ref"
   },
   {
+   "s": "FAM.N",
+   "t": "registers",
+   "type": "ref"
+  },
+  {
    "s": "FAM.T",
    "t": "cay-tuyen",
+   "type": "ref"
+  },
+  {
+   "s": "FAM.T",
+   "t": "registers",
    "type": "ref"
   },
   {
@@ -13050,6 +14045,16 @@
   {
    "s": "X-011",
    "t": "rm-x11-dem-say",
+   "type": "ref"
+  },
+  {
+   "s": "PAST.DA",
+   "t": "registers",
+   "type": "ref"
+  },
+  {
+   "s": "PAST.K",
+   "t": "registers",
    "type": "ref"
   },
   {
@@ -13179,6 +14184,11 @@
   },
   {
    "s": "PAST.T",
+   "t": "registers",
+   "type": "ref"
+  },
+  {
+   "s": "PAST.T",
    "t": "goi-ten-cam-xuc",
    "type": "ref"
   },
@@ -13195,11 +14205,6 @@
   {
    "s": "PAST.T",
    "t": "01-rules-viet",
-   "type": "ref"
-  },
-  {
-   "s": "PAST.T",
-   "t": "registers",
    "type": "ref"
   },
   {
@@ -13273,8 +14278,18 @@
    "type": "ref"
   },
   {
+   "s": "ROM.PN",
+   "t": "registers",
+   "type": "ref"
+  },
+  {
    "s": "ROM.TD",
    "t": "cay-tuyen",
+   "type": "ref"
+  },
+  {
+   "s": "ROM.TD",
+   "t": "registers",
    "type": "ref"
   },
   {
@@ -13309,6 +14324,11 @@
   },
   {
    "s": "ROM.TN",
+   "t": "brief-tinh-cam-thuyen-nhi",
+   "type": "ref"
+  },
+  {
+   "s": "ROM.TN",
    "t": "registers",
    "type": "ref"
   },
@@ -13338,8 +14358,23 @@
    "type": "ref"
   },
   {
+   "s": "SOL.DT",
+   "t": "registers",
+   "type": "ref"
+  },
+  {
    "s": "SOL.HD",
    "t": "02-hoi-dong-nhi",
+   "type": "ref"
+  },
+  {
+   "s": "SOL.HD",
+   "t": "00-quyet-dinh-v2",
+   "type": "ref"
+  },
+  {
+   "s": "SOL.HD",
+   "t": "registers",
    "type": "ref"
   },
   {
@@ -13355,6 +14390,16 @@
   {
    "s": "SOL.SAN",
    "t": "cay-tuyen",
+   "type": "ref"
+  },
+  {
+   "s": "SOL.SAN",
+   "t": "registers",
+   "type": "ref"
+  },
+  {
+   "s": "SOL.VU",
+   "t": "registers",
    "type": "ref"
   },
   {
@@ -13383,13 +14428,28 @@
    "type": "ref"
   },
   {
+   "s": "THR.DR",
+   "t": "registers",
+   "type": "ref"
+  },
+  {
    "s": "THR.LAB",
    "t": "cay-tuyen",
    "type": "ref"
   },
   {
+   "s": "THR.LAB",
+   "t": "registers",
+   "type": "ref"
+  },
+  {
    "s": "THR.LM",
    "t": "cay-tuyen",
+   "type": "ref"
+  },
+  {
+   "s": "THR.LM",
+   "t": "registers",
    "type": "ref"
   },
   {
@@ -13403,13 +14463,28 @@
    "type": "ref"
   },
   {
+   "s": "THR.MO",
+   "t": "registers",
+   "type": "ref"
+  },
+  {
    "s": "THR.MODEL",
    "t": "cay-tuyen",
    "type": "ref"
   },
   {
+   "s": "THR.MODEL",
+   "t": "registers",
+   "type": "ref"
+  },
+  {
    "s": "THR.T18",
    "t": "cay-tuyen",
+   "type": "ref"
+  },
+  {
+   "s": "THR.T18",
+   "t": "registers",
    "type": "ref"
   },
   {
@@ -13475,6 +14550,16 @@
   {
    "s": "CH.thuyen.values",
    "t": "SCH.function",
+   "type": "ref"
+  },
+  {
+   "s": "CH.thuyen.voice",
+   "t": "01-rules-viet",
+   "type": "ref"
+  },
+  {
+   "s": "CH.thuyen.voice",
+   "t": "goi-ten-cam-xuc",
    "type": "ref"
   },
   {

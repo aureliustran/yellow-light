@@ -1,10 +1,12 @@
 # Đèn vàng v2 – Nhi thích Thuyên: flow và kho chất liệu
 
-Oct 23, 2026 · @aureliustran. **Trạng thái: [đề xuất]**, chờ duyệt, trừ các dòng ghi [chốt]. Không phải chuỗi sự kiện; đây là cơ chế và kho để sinh tình tiết. Nguồn: các trao đổi ngày 23/10, sổ quyết định `00-quyet-dinh-v2.md`, nguyên liệu bản cũ (ghi nguồn).
+Oct 23, 2026 · @aureliustran. **Trạng thái: [đề xuất]**, chờ duyệt, trừ các dòng ghi [chốt]. **Đã chẻ hết vào framework 15/11**: mỗi mục có dòng trỏ tới entity đích; file giữ làm nguồn. Không phải chuỗi sự kiện; đây là cơ chế và kho để sinh tình tiết. Nguồn: các trao đổi ngày 23/10, sổ quyết định `00-quyet-dinh-v2.md`, nguyên liệu bản cũ (ghi nguồn).
 
 ## 0. Nền
 
 ### Ba gu của Nhi
+
+> **Đã chuyển 15/11** → [[FN.nhi.thich]] `body` (đã có trước, 13/11).
 
 | Gu | Là gì | Nguồn gốc | Cô có biết không |
 | --- | --- | --- | --- |
@@ -13,6 +15,8 @@ Oct 23, 2026 · @aureliustran. **Trạng thái: [đề xuất]**, chờ duyệt,
 | **Gu ẩn** (đầu óc) | Người thông minh, tầm nhìn dài, giải quyết vấn đề ở mức khủng, dùng đầu óc **cho** cô | Khủng hoảng của cô (Thảo, du học, gia đình, danh sách mai mối) cần một bộ óc can thiệp; hai người thông minh nhất cô biết (bố, Khải) không dùng đầu óc cho cô theo cách ấy | **Không biết**, cho đến khi gặp |
 
 ### Bảng ba người đàn ông
+
+> **Đã chuyển 15/11** → [[ROM.TN]] `mirror` › `contrasts`; câu khóa ở [[FN.nhi.thich]].
 
 | | Tia lửa (cãi, witty) | Quan tâm | Đầu óc dùng cho cô |
 | --- | --- | --- | --- |
@@ -25,12 +29,16 @@ Câu khóa: **Phong quan tâm bằng câu hỏi, Thuyên quan tâm bằng đáp 
 
 ### Luật cảm xúc của Nhi (từ thẻ Nhi)
 
+> **Đã chuyển 15/11** → [[CH.nhi.voice]], [[FN.nhi.cam]] (đã có trước).
+
 - Gọi tên được cảm xúc, nhưng **gán sai nguyên nhân** hoặc làm ngược lại.
 - Thấu cảm là tri giác chính: cô **cảm được** điều anh giấu (quan tâm, ngượng, buồn), nhưng hiểu sai *vì sao*.
 - Tư duy đường thẳng; không tính phương án trong POV của mình.
 - Mỗi lần thấu cảm phải có một ý muốn của cô đi kèm (phản mẫu Tohru).
 
 ## 1. Flow: các nấc Nhi đi qua
+
+> **Đã chuyển 15/11** → tập nấc: [[ROM.TN]] `nac-thich` (13/11); luật nấc: `ROM.TN.R1`; câu tự chối theo nấc: [[ROM.TN]] `voice`.
 
 Mỗi nấc có: điều kiện vào, trạng thái bên trong, câu tự chối mẫu, và điều đẩy cô sang nấc sau. Nấc là trạng thái, không phải chương; một nấc có thể kéo dài nhiều cảnh.
 
@@ -58,6 +66,8 @@ Mỗi mục là một khuôn tình tiết, không phải cảnh đã định. Ch
 
 ### A. Gu mắt: ánh nhìn và cơ thể
 
+> **Đã chuyển 15/11** → khuôn gốc, chi tiết cơ thể: [[ROM.TN]] `seed` S1–S3; câu Nhi nói thẳng: [[ROM.TN]] `voice`; luật gọi tên bộ phận: [[TEC.intimacy.gaze]] `dials`; không quan hệ tình dục, mập mờ: `ROM.TN.R6`.
+
 **Ánh nhìn của Thuyên lên cô (cô bắt được):**
 - **Khuôn gốc [chốt, tác giả đưa]:** Thuyên nhiều lúc im lặng ngắm cơ thể cô. Cô chọc lại bằng cách **cố tình cho nhìn**: không che, không quay đi, có khi đổi tư thế cho rõ hơn. Anh ngắm thêm một lúc, rồi ngượng mà quay đi.
   - Nối canon: lời dặn Hưng "quay đi trước là thua" (*ch.13 cũ*). Với mọi người anh thắng các cuộc nhìn nhau; với Nhi lần nào anh cũng thua bằng cách quay đi.
@@ -82,6 +92,8 @@ Mỗi mục là một khuôn tình tiết, không phải cảnh đã định. Ch
 
 ### B. Gu ẩn: đầu óc
 
+> **Đã chuyển 15/11** → [[ROM.TN]] `seed` S4–S6; luật không làm hộ: `ROM.TN.R2`.
+
 - **Một câu chẩn đoán:** anh nói đúng gốc vấn đề bằng một câu khó nghe (*"Em nói chuyện như bị đao"*). Ghét rồi phục.
 - **Làm phát một (việc kỹ thuật vặt):** Excel, đồ thị cung cầu trên khăn giấy, sửa máy, một ô công thức cả nhóm kẹt hai ngày. Không nhận công: "Giáo trình của em viết đấy."
 - **Chỉ mấu chốt (việc thuộc về cô):** IELTS, chuyện Thảo, ý định du học. Một câu, rồi đổi chuyện. Cô tự làm. Anh không nhận công: "Em làm mà."
@@ -90,6 +102,8 @@ Mỗi mục là một khuôn tình tiết, không phải cảnh đã định. Ch
 - **Luật:** việc thuộc về cô thì không làm hộ (nếu làm hộ, anh thành bố và Khải).
 
 ### C. Gu lòng: quan tâm giấu (tsundere)
+
+> **Đã chuyển 15/11** → cơ chế: [[FN.thuyen.diu-dang]]; bảng khuôn và ý tưởng drone: [[ROM.TN]] `seed` S7–S17; luật câu né: `ROM.TN.R4`.
 
 Mỗi khuôn có một câu né đi kèm. Thiếu câu né thì không còn là Thuyên. Khi cô hỏi thẳng, câu né chuyển thành phủ nhận và chứng minh ở mục E2.
 
@@ -113,11 +127,15 @@ Mỗi khuôn có một câu né đi kèm. Thiếu câu né thì không còn là 
 
 ### D. Tia lửa: witty và sarcastic
 
+> **Đã chuyển 15/11** → `ROM.TN.R3`; câu mẫu: [[ROM.TN]] `voice`.
+
 - **Luật:** mỗi câu chọc của Thuyên với Nhi phải chứa **một quan sát đúng về cô**. Người ngoài nghe ra cái mỉa; Nhi, nhờ thấu cảm, nghe ra cái anh đã nhìn thấy.
 - Mẫu canon: *"Kid nhảy cóc. Người lớn đi đường thẳng."* / *"Nói chuyện như mười hai."* / *"Cuộc đời anh chưa bao giờ thiếu bình phong"* (câu của cô).
 - Cô thắng một phần các trận cãi. Cô không chán vì không trận nào giống trận nào (đối lập: Phong, "mai t gửi slide").
 
 ### E. Chủ động kiểu Marin
+
+> **Đã chuyển 15/11** → [[ROM.TN]] `seed` S18–S20; phần còn lại trỏ sang A, E2.
 
 - Kéo anh đi chơi khi anh ủ rũ, không hỏi vì sao (khung "hiệp phụ").
 - Trân trọng đúng thứ bố anh từng vứt: vũ trụ, mắt chụp ảnh.
@@ -127,6 +145,8 @@ Mỗi khuôn có một câu né đi kèm. Thiếu câu né thì không còn là 
 - Khen thẳng rồi ngượng trong interlude.
 
 ### E2. Chọc anh bằng chính sự để ý và quan tâm của anh
+
+> **Đã chuyển 15/11** → [[PAT.caught-caring]] (nhịp, kết, fails, câu mẫu); theo nấc: `ROM.TN.R5`; không tự thừa nhận, tật hai giây: `ROM.TN.R4`, [[ROM.TN]] `voice`.
 
 **[chốt 23/10]**
 - Nhi chọc Thuyên bằng chính sự để ý và quan tâm anh dành cho cô. Ví dụ, cô hỏi thẳng: *"Sao anh nhìn đùi em lâu vậy?"* Anh chối cực chill, **mất khoảng hai giây để lấy lại bình tĩnh**, bằng một **lập luận logic**.
@@ -191,6 +211,8 @@ Mỗi khuôn có một câu né đi kèm. Thiếu câu né thì không còn là 
 
 ### E3. Phản đòn của Thuyên: giấy phép
 
+> **Đã chuyển 15/11** → [[PAT.permission-flip]]; chỉ từ nấc 6: `ROM.TN.R5`.
+
 **[chốt 23/10]** Thuyên có thể dùng "Nhi cho anh nhìn" làm **cơ sở để nhìn thật**, một khi Nhi thừa nhận.
 
 **[đề xuất] Cơ chế:**
@@ -219,6 +241,8 @@ Mỗi khuôn có một câu né đi kèm. Thiếu câu né thì không còn là 
 
 ### F. Đối chiếu
 
+> **Đã chuyển 15/11** → [[ROM.TN]] `mirror` › `contrasts`.
+
 - **Với Phong:** cùng một tình huống, Phong hỏi "Cậu muốn gì?", Thuyên đã làm xong. Cô thấy mình thích câu trả lời hơn câu hỏi.
 - **Với người yêu cũ:** Thuyên trông giống, làm khác. Mỗi lần giống ở bề ngoài là một cơ hội cho chỗ khác lộ ra.
 - **Với Khải:** cả hai giúp cô bằng đầu óc; Khải làm thay, Thuyên chỉ cách.
@@ -226,15 +250,21 @@ Mỗi khuôn có một câu né đi kèm. Thiếu câu né thì không còn là 
 
 ### G. Kho câu tự chối của Nhi (gán sai nguyên nhân)
 
+> **Đã chuyển 15/11** → [[ROM.TN]] `voice` (bảng theo nấc).
+
 "Thấy đẹp chứ không thích." · "Mình chỉ phục năng lực." · "Mình chỉ đói." · "Tại trời lạnh." · "Mình quen rồi thôi." · "Tại anh ta dạy giỏi." · "Mình thích giọng lúc anh ta không đổi giọng. Giọng thôi." · "Đồ khuyến mãi thôi mà."
 
 Hội đồng là khán giả của các câu này. Biên bản của Minh Châu đếm số lần.
 
 ### H. Kho câu né của Thuyên
 
+> **Đã chuyển 15/11** → [[ROM.TN]] `voice`.
+
 "Tiện tay." · "Khuyến mãi." · "Đang test." · "Kid." · "Quán bật điều hòa mười tám độ." (*ch.13 cũ*) · "Trí nhớ người làm dữ liệu." · "Crocs không chạy được." · "Chuyện nhảm thôi." · Các chứng cứ ngoại phạm ở mục E2 (cái đồng hồ, xác suất, ăn trộm suất, gió xoáy). · Khi có giấy phép (E3): "Em cho phép rồi." / "Giấy phép không có điều khoản rút."
 
 ## 3. Công thức sinh tình tiết
+
+> **Đã chuyển 15/11** → không chép: bảy bước là các trường của lá (`schemas/event.md`): nấc → `state`/`relation` của ROM.TN; gu và chủ động → `calls` [[FN.nhi.thich]]; Thuyên làm gì, né gì → `calls` [[FN.thuyen.diu-dang]], `uses` PAT; ai chứng kiến → `participants`; đối chiếu → `mirror`. Phép kiểm → `fails` của hai PAT và `ROM.TN.R1`–`R5`.
 
 1. **Nấc:** Nhi đang ở nấc nào (mục 1)?
 2. **Động cơ:** cảnh chạm gu nào: mắt (A), ẩn (B), lòng (C), tia lửa (D)? Nếu cô chủ động thì là E, E2; nếu anh phản đòn thì là E3.

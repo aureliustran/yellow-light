@@ -50,7 +50,7 @@ A lower tier only makes a higher tier concrete; it never contradicts it. To go a
 | Part | Laws | Override |
 | --- | --- | --- |
 | hard (`tier: cung`) | laws that make an article concrete: disclosure with a purpose (ART.0.1), display blocks (ART.0.2), address (ART.0.3), dialect (ART.0.4), under 18 (ART.0.5), real and fictional names (ART.0.6), pain and coarse speech (ART.0.8), intimacy limits (ART.0.9) | never; storylines and nodes only add |
-| soft (`tier: mem`) | safe defaults: naming emotions outside the hidden part, narrator knows no more than the POV, three levels of swearing | a narrower law with `supersedes` and a reason (e.g. POV Thuyên names emotions by default, `rules/goi-ten-cam-xuc.md`) |
+| soft (`tier: mem`) | safe defaults: naming emotions outside the hidden part, narrator knows no more than the POV, three levels of swearing | a narrower law with `supersedes` and a reason (e.g. POV Thuyên names emotions by default, `rules/naming/goi-ten-cam-xuc.md`) |
 
 Storylines and nodes add their own laws in their `laws` section (decrees `<node>.R<n>`); every event of the node is under them. Unlike style, falling back to the default laws raises no alert: they hold everywhere.
 

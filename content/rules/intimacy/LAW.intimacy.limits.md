@@ -2,7 +2,7 @@
 id: LAW.intimacy.limits
 kind: law
 status: proposed
-updated: 2026-11-13
+updated: 2026-11-14
 aspect: intimacy
 tier: cung
 basis: "[[ART.0#ART.0.9 · Cảnh thân mật]]"
@@ -36,3 +36,7 @@ Không từ thô tục khi tả cơ thể, không tả bộ phận sinh dục. ^
 ### C4
 
 Chỉ giữa người trưởng thành. ^C4
+
+### C5
+
+Đồng thuận rõ ràng, tỉnh táo: không có cảnh thân mật khi một bên say (đêm say của Diệp Anh là đêm chia tay, không phải đêm ân ái). `proposed 14/11`, chuyển từ `01-rules-viet.md` *Giới hạn cứng*. ^C5

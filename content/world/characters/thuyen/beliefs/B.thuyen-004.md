@@ -2,7 +2,7 @@
 id: B.thuyen-004
 kind: belief
 status: locked
-updated: 2026-11-13
+updated: 2026-11-14
 character: "[[CH.thuyen]]"
 aliases: ["NT-04"]
 cluster: C1
@@ -14,10 +14,10 @@ index: "[[CH.thuyen.beliefs]]"
 
 Cụm: [[CH.thuyen.beliefs#C1 · Công nhận|C1 · Công nhận]]
 
-- **definition:** Xếp lại 13/11 (tác giả): tư duy đối phó này là method [[FN.thuyen.gat-tinh-thuong]], không phải niềm tin; giữ số này làm mốc cho liên kết cũ. Bản trước: Khi nhận được tình thương không gắn với thành tích, anh gán nó cho thói quen, sự tiện tay. Nhận nó là thấy nó, mà nhu cầu được thương là thứ anh không nhìn (C7, mù). Mẹo gạt phản chứng, con của 024. Sửa 11/11: bỏ "để phương trình của B.thuyen-024 đứng vững".
-- **seen:** `thay`
+- **definition:** `locked 14/11` (tác giả): anh không nghĩ về những việc tử tế mẹ làm cho mình. Anh có thấy việc (mẹ gỡ xương cá), nhưng nỗi uất hận đè nén lại, nên cái tử tế không được ghi nhận. Một đứa trẻ trong tình cảnh ấy khó lòng nhìn thấy cái tử tế đến từ người luôn mang lại vấn đề cho mình. Đây là tầng gốc, cảm xúc, ở tuổi nhỏ; về sau, khi anh lớn và biết lập luận, cùng sự mù ấy được khoác một lời giải thích (thói quen, sự tiện tay): method [[FN.thuyen.gat-tinh-thuong]]. Bản 13/11: chỉ giữ số làm mốc, toàn bộ chuyển sang method. Bản trước nữa: gán tình thương không gắn với thành tích cho thói quen; con của 024.
+- **seen:** `khong` (`locked 14/11`: thấy việc, không thấy cái tử tế)
 - **monologue:**
-  - `ngo-nhan` · lớp 4: `needs-decision` (bản cũ dựa vào phương trình đã bỏ 11/11): *Mẹ làm một việc tử tế cho mình, nhưng không nói gì. Nếu đó là tình thương thì phương trình của mình sai, vì hôm ấy mình không làm được gì đáng được công nhận. Vậy có lẽ đó chỉ là thói quen, là sự tiện tay. Giải thích như vậy hợp lý hơn.*
+  - none: `seen: khong`, nên không có độc thoại nhận thức. Bản cũ lớp 4 (dựa vào phương trình đã bỏ 11/11) bỏ 14/11. Trên trang chỉ được: việc mẹ làm, và cảm xúc không chủ của đứa trẻ (uất, khó chịu) đè lên nó; người kể không gọi tên cái tử tế, không xác nhận cái uất.
 - **parent:** B.thuyen-024
 - **other-face:** none
 - **age:** lớp 3 đến 5 (chặng hiện sinh 2, bảng `existential` của [[CH.thuyen.voice]]; trước 13/11: `EXL 2`)

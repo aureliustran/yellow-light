@@ -20,7 +20,9 @@ Tuyến phụ của hội đồng Nhi: Minh Châu (tham mưu, [[SOL.HD]]) và Đ
 
 ## identity
 
-- **Gặp nhau** `proposed`: Minh Châu cần tin về Thuyên, Đức là người quản Thuyên hằng ngày ở CLB; cô tìm đến anh như tìm một nguồn tin.
+- **Gặp nhau**: chưa đặt; nhấp nhả qua các cảnh đã hoạch định có cả hai (ví dụ cảnh CLB, cảnh hội đồng).
+- **Không tham gia chiến dịch** `locked 14/11` (tác giả): tuyến này xây cho tương lai; ở hiện tại chỉ nhấp nhả (gợi, cài) trong các tuyến đã hoạch định, không đi vào chiến dịch của hội đồng với Thuyên.
+- **Chưa yêu nhau trong giai đoạn hoạch định** `locked 14/11` (tác giả): suốt phần đang hoạch định, hai người không yêu nhau; chỉ có những lần chạm mặt, nhấp nhả. Yêu nhau là chuyện sau đó.
 - **Vì sao cô thích** `locked 14/11`: khả năng quản lý con người không gượng ép. Đức quản được Thuyên, người không ai ép được, mà Thuyên không mất lòng.
 - **Cảnh nền đã có trên trang** `page`: ch.02, Đức nhờ Thuyên sửa format "giọng không gắt, như người đẩy một thùng đồ sang cạnh", Thuyên làm, Đức gửi sticker ngón tay cái. Hai cách đọc cùng một cảnh: qua mắt Thuyên là bị đẩy việc; qua mắt Minh Châu là một người biết chính xác Thuyên nhận gì và nhờ đúng cách.
 

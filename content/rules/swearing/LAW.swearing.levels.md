@@ -14,7 +14,7 @@ technique: none
 check: human
 severity: error
 sources:
-  - "[[rules/chui-bay-thiet-ke|rules/chui-bay-thiet-ke.md §1, §2 (chốt hướng 01/11)]]"
+  - "[[rules/swearing/chui-bay-thiet-ke|rules/swearing/chui-bay-thiet-ke.md §1, §2 (chốt hướng 01/11)]]"
 ---
 # LAW.swearing.levels · Chửi theo ba mức
 

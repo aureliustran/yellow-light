@@ -134,7 +134,7 @@ Mạ hỏi: "[[ht: Học hành răng rồi? || Học hành thế nào rồi?]]"
 
 **Rule for new chapters:** whenever the story shows a document in full, use its block instead of italics or plain paragraphs: a text conversation → `:::chat`, an email with its full content → `:::email`, an IDE, terminal or text editor → `:::ide` / `:::editor`, a spreadsheet → `:::sheet`, a handwritten note or list → `:::note`, a note typed in a phone's notes app → `:::phone`. Only a short quoted line inside a sentence stays inline.
 
-**`content/ban-dich-de-xuat.md`** lists every English and Hà Tĩnh line in chapters 1–13 and 28–29 with the marker ready to paste. Hà Tĩnh translations come from your own footnotes; English ones are suggestions to check.
+**`content/assets/legacy/ban-dich-de-xuat.md`** lists every English and Hà Tĩnh line in chapters 1–13 and 28–29 with the marker ready to paste. Hà Tĩnh translations come from your own footnotes; English ones are suggestions to check.
 
 **Publishing:**
 
@@ -159,7 +159,7 @@ scripts/import-chapters.mjs         one-time import
 scripts/export-chapters.mjs         backup (used by the GitHub Action)
 scripts/apply-blocks.mjs            turns spreadsheet / note / editor / terminal passages in new chapters into blocks
 content/posts/legacy/                     your chapters as of 7/10/2026
-content/ban-dich-de-xuat.md            translation list to review
+content/assets/legacy/ban-dich-de-xuat.md            translation list to review
 tests/                              npm test
 crosspost/                          cross-posting: core, worker, CLI (never deployed to Vercel)
 content/posts/rookies.vn/convert.md  conversion rules Claude follows  ← edit to change conversions

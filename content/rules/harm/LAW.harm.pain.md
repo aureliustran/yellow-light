@@ -15,7 +15,7 @@ check: human
 severity: error
 sources:
   - "[[rules/registers|rules/registers.md §4.1 luật 8]]"
-  - "[[rules/chui-bay-thiet-ke|rules/chui-bay-thiet-ke.md §3]]"
+  - "[[rules/swearing/chui-bay-thiet-ke|rules/swearing/chui-bay-thiet-ke.md §3]]"
 ---
 # LAW.harm.pain · Lời thô và cảnh đau
 

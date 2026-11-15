@@ -78,7 +78,7 @@ Căn cứ cho các luật không sinh từ một trục: hình thức, khối hi
 ### ART.0.8 · Lời thô và cảnh đau
 
 - **statement:** Lời thô, chửi và cảnh đau phục vụ nhân vật; người kể không lấy nỗi đau, thân thể hay nhóm bản thể của ai làm trò cười.
-- **source:** `rules/registers.md` §4.1 luật 8; `rules/chui-bay-thiet-ke.md` §1, §3 (chốt hướng 01/11)
+- **source:** `rules/registers.md` §4.1 luật 8; `rules/swearing/chui-bay-thiet-ke.md` §1, §3 (chốt hướng 01/11)
 - **forbids:** biến cảnh đau thành trò đùa; body shaming từ phía người kể; nhắm vào giới tính, dân tộc, bệnh tật, khuyết tật
 - **applies-to:** mọi tình tiết
 - **status:** `proposed 13/11` (câu chữ do Claude soạn, chờ tác giả)

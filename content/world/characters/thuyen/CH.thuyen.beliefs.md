@@ -2,7 +2,7 @@
 id: CH.thuyen.beliefs
 kind: character
 status: agreed
-updated: 2026-11-13
+updated: 2026-11-15
 aliases:
   - niềm tin Thuyên
   - NT Thuyên
@@ -42,6 +42,8 @@ exports:
   - "[[B.thuyen-034]]"
   - "[[B.thuyen-035]]"
   - "[[B.thuyen-036]]"
+  - "[[B.thuyen-037]]"
+  - "[[B.thuyen-038]]"
 parent: "[[CH.thuyen]]"
 sources:
   - "_archive/tuyen/qua-khu/README.md §4"
@@ -57,7 +59,7 @@ sources:
 
 Mỗi niềm tin là một mục `### BL-NNN`. Mã cũ `NT-nn` là alias (`NT-24` = `B.thuyen-024`). `consumed-by` sẽ sinh từ trường `beliefs` của tình tiết; cột *Tiêu thụ* dưới đây chép từ nguồn cũ, giữ tới khi tình tiết chuyển xong.
 
-**Mã** `locked 11/11` (tác giả): `B.<id nhân vật>-<số>`; số đếm riêng trong từng nhân vật, nên thêm niềm tin cho một người không đẩy số của người khác. Mã cũ: `BL-001…035` → `B.thuyen-001…035` (giữ số); `BL-040…045` → `B.nhi-001…006`; `BL-050` → `B.vu-001`. Số `028`, `036`, `037` của Thuyên không dùng.
+**Mã** `locked 11/11` (tác giả): `B.<id nhân vật>-<số>`; số đếm riêng trong từng nhân vật, nên thêm niềm tin cho một người không đẩy số của người khác. Mã cũ: `BL-001…035` → `B.thuyen-001…035` (giữ số); `BL-040…045` → `B.nhi-001…006`; `BL-050` → `B.vu-001`. Số `028` của Thuyên không dùng (`036` dùng từ 14/11; `037`, `038` dùng từ 15/11).
 
 Trạng thái: `agreed` cho NT-01 … NT-10 (đã lên trang ở bản v2 cũ, nay ở `_archive/`, sẽ kể lại ở interlude quãng 1); còn lại theo nguồn. Mặt kia (`other-face`) chưa có trong nguồn cho phần lớn niềm tin: ghi `none`, điền khi chuyển PAST.T.
 
@@ -71,7 +73,7 @@ Trạng thái: `agreed` cho NT-01 … NT-10 (đã lên trang ở bản v2 cũ, n
 - **root:** B.thuyen-024
 - **axes:** AX7, AX5
 - **definition:** Giá trị con người được cấp từ bên ngoài, qua sự công nhận; người cấp là người cầm thước. Anh dịch nhu cầu được thương thành nhu cầu được công nhận, và từ cấp 2 giành sự công nhận bằng cái cân của mình. Đây là chỗ của AX5 (định giá): ai có quyền đặt giá cho anh.
-- **members:** [[B.thuyen-024]], [[B.thuyen-004]], [[B.thuyen-017]], [[B.thuyen-023]], [[B.thuyen-036]] (`proposed` 14/11: "Nhi không có lý do gì để thích mình", con của 017)
+- **members:** [[B.thuyen-024]], [[B.thuyen-004]], [[B.thuyen-017]], [[B.thuyen-023]], [[B.thuyen-036]] (`locked 14/11`: "Nhi không có lý do gì để thích mình", con của 017), [[B.thuyen-038]] (`proposed 15/11`: người ta đối xử với cái vỏ, con của 024)
 
 ## C2 · Cái cân
 
@@ -104,7 +106,7 @@ Trạng thái: `agreed` cho NT-01 … NT-10 (đã lên trang ở bản v2 cũ, n
 - **axes:** AX9
 - **definition:** Không ai được chọn có đau hay không, chỉ được chọn đau cái nào; sức mạnh là cách chọn. Bản độc là đè người khác; bản lành là nâng người khác lên.
 - **chặng thuốc giảm đau** `locked 10/11`: không cần niềm tin riêng; cặp lực đẩy (B.thuyen-029) và lực kéo (B.thuyen-034) gánh chặng này. Mỗi lần mạnh lên, nỗi sợ thành người đau cho lợi ích kẻ khác lắng xuống một lúc (cái bớt đau); phiên bản lý tưởng đổi hình theo mục đích, nên đạt được thứ này thì vạch đích mới hiện ra ngay. Hai lực cùng mạnh khi anh tính toán hoặc tham vọng (`luc-keo`, `luc-day` của [[SELF.thuyen]]): đẩy lắng rồi quay lại, kéo dời vạch; hai nhịp ấy là tăng liều. Ở P2 anh không thấy mình nhờn thuốc, vì anh tưởng mọi thứ là lực kéo (G3). **Ở lại nơi mình là kẻ mạnh:** khi đẩy lấn át, anh chọn chỗ ít rủi ro đau nhất; ở P2 mọi vạch đích của lực kéo nằm trong cùng một đấu trường (tập đoàn), nên kéo không đưa anh đi chỗ khác. Cơ chế: [[FN.thuyen.nhien-lieu]].
-- **members:** [[B.thuyen-029]], [[B.thuyen-027]], [[B.thuyen-031]], [[B.thuyen-016]]
+- **members:** [[B.thuyen-029]], [[B.thuyen-027]], [[B.thuyen-031]], [[B.thuyen-016]], [[B.thuyen-037]] (`proposed 15/11`: kẻ đè người chỉ dừng khi bị hạ, con của 029)
 
 ## C6 · Thứ mình yêu
 

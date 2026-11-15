@@ -74,7 +74,7 @@ Theo luật interlude Thuyên: tên là một cảm xúc lý trí đè xuống; 
 Trạng thái gốc của bản 3: **[đề xuất].** Thay `qk-t-plan-viet-lai-quang-1-v2.md` (giữ để đối chiếu). Bản thử `claude/ban-nhap/thu-v4/02`–`05` viết theo bản 2, nay là kho cảnh.
 
 **Vì sao có bản 3:** bản thử v4 bị hai reviewer độc lập và tác giả cùng chấm là **nhẹ, còn tự sự** (28/10). Có hai nguyên nhân, và bản 3 sửa cả hai:
-1. **Văn phong:** roi vọt phổ biến và bị bình thường hóa trong khung "dạy con"; kể bằng giọng sổ cái lạnh thì người đọc tự lấp bằng khung ấy. Đã sửa ở luật: `rules/goi-ten-cam-xuc.md` §4a `[chốt 28/10, 13:22]`. Quãng 1 gọi tên mãnh liệt bằng chữ đứa trẻ, kèm kết luận nhân sinh; cảnh đỉnh dựng, không tóm; R8 lùi thành dư chấn.
+1. **Văn phong:** roi vọt phổ biến và bị bình thường hóa trong khung "dạy con"; kể bằng giọng sổ cái lạnh thì người đọc tự lấp bằng khung ấy. Đã sửa ở luật: `rules/naming/goi-ten-cam-xuc.md` §4a `[chốt 28/10, 13:22]`. Quãng 1 gọi tên mãnh liệt bằng chữ đứa trẻ, kèm kết luận nhân sinh; cảnh đỉnh dựng, không tóm; R8 lùi thành dư chấn.
 2. **Tình tiết:** sự việc người đọc đã có sẵn khung để xếp vào ("dạy con") thì sửa văn không đủ; phải cho thấy cái giá mà khung ấy che đi. Bản 3 nâng ở tình tiết, theo trục **Mang về nhà** (§1.2): độ nặng đến từ sự loại trừ, sự đồng lõa bị ép, sự phản bội sự thật và sự phá hủy cái của riêng anh, không từ đánh mạnh hơn.
 
 **Quyền tác giả (28/10):** đổi số chương, tên chương; viết lại toàn bộ tình tiết.

@@ -23,4 +23,4 @@ export const SITE_DOMAINS = { rookies: 'rookies.vn', truyennhaong: 'truyennhaong
 export const siteDir = (site) => `${POSTS}/${SITE_DOMAINS[site] ?? site}`;
 
 // Other files the scripts read.
-export const TRANSLATION_LIST = `${CONTENT}/ban-dich-de-xuat.md`;
+export const TRANSLATION_LIST = `${CONTENT}/assets/legacy/ban-dich-de-xuat.md`;
