@@ -4,7 +4,7 @@ kind: spec
 status: draft
 updated: 2026-11-10
 sources:
-  - "[[de-xuat/kien-truc-framework|content/de-xuat/kien-truc-framework.md §4, §9; scripts/paths.mjs; commit 1c15ec8 (B2.5)]]"
+  - "[[proposals/kien-truc-framework|content/proposals/kien-truc-framework.md §4, §9; scripts/paths.mjs; commit 1c15ec8 (B2.5)]]"
 ---
 # Layout
 
@@ -48,7 +48,7 @@ content/
 └── _archive/              dropped or fully migrated material, read-only, out of the graph (`_archive/tuyen/`: old thread modules, migrated into `storylines/` 10/11)
 ```
 
-Folders not yet created are built during migration (B3–B7). Until then, flat files at the top of `content/` and `de-xuat/`, `kho/` are the old sources (`_archive/tuyen/` is fully migrated, kept read-only for tracing) (`content/README.md`).
+Folders not yet created are built during migration (B3–B7). Until then, flat files at the top of `content/` and `kho/` are the old sources; proposals live in `proposals/` (was `de-xuat/`, moved 19/11) (`_archive/tuyen/` is fully migrated, kept read-only for tracing) (`content/README.md`).
 
 **File name = id**, unique across the vault (see [ids.md](ids.md)). Chapter files in `posts/` keep their names because the import parser and the site depend on them; their ids are mapped in the edition file.
 

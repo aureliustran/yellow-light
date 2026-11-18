@@ -1,3 +1,11 @@
+---
+id: PROP-020
+kind: proposal
+status: proposed
+updated: 2026-11-19
+touches: []
+aliases: ["th-mach-he-phan-tan-v2", "proposals/th-mach-he-phan-tan-v2"]
+---
 # Đèn vàng – TH: mạch hệ phân tán, Java → Go, chỉnh cho v2
 
 Oct 25, 2026 · @aureliustran. **[đề xuất]** Chưa duyệt. Tác giả (25/10, 22:42): việc đưa mạch này vào là rất cần thiết; nếu hợp lý thì tinh chỉnh cho hợp mạch mới. Nguyên liệu bản cũ: `th-nguyen-lieu-trien-khai-production.md`. Các ý v2 đã có: `th-tai-cau-truc-lab.md` mục 4b.

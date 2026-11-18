@@ -1,3 +1,11 @@
+---
+id: PROP-005
+kind: proposal
+status: proposed
+updated: 2026-11-19
+touches: []
+aliases: ["handoff-kien-truc-cay-tuyen", "proposals/handoff-kien-truc-cay-tuyen"]
+---
 # Handoff – Kiến trúc cây tuyến
 
 Oct 25, 2026 · @aureliustran. Bàn giao từ session 25/10 (16:32 → 21:32) sang một session mới chuyên làm kiến trúc. Session cũ chuyển sang tái cấu trúc tuyến thriller (lab); xem mục 6 để không giẫm chân nhau.
@@ -15,9 +23,9 @@ Oct 25, 2026 · @aureliustran. Bàn giao từ session 25/10 (16:32 → 21:32) sa
 | # | File | Để biết |
 | --- | --- | --- |
 | 1 | `content/README.md`, `content/kien-truc.md`, `content/quy-trinh.md` | Kiến trúc hiện hành (repo là kho gốc; tác giả chốt, Claude ghi sổ) |
-| 2 | `content/de-xuat/cay-tuyen.md` | Cây tuyến: gốc, năm tuyến cấp 1, node, giao điểm, thang D → SSS theo năm giai đoạn, ma trận mức |
-| 3 | `content/de-xuat/hop-nhat-cay-tuyen.md` | Đối chiếu với kiến trúc cũ; cây quyết định (lối vào A, B); ba chỗ không khớp và phương án hợp nhất M1, M2, M3 |
-| 4 | `content/de-xuat/ngan-sach-tuyen.md` | Ngân sách theo tuyến: hai quỹ, chia hai tầng có sàn, cờ đảo ngược, neo quỹ từ node trục |
+| 2 | `content/proposals/cay-tuyen.md` | Cây tuyến: gốc, năm tuyến cấp 1, node, giao điểm, thang D → SSS theo năm giai đoạn, ma trận mức |
+| 3 | `content/proposals/hop-nhat-cay-tuyen.md` | Đối chiếu với kiến trúc cũ; cây quyết định (lối vào A, B); ba chỗ không khớp và phương án hợp nhất M1, M2, M3 |
+| 4 | `content/proposals/ngan-sach-tuyen.md` | Ngân sách theo tuyến: hai quỹ, chia hai tầng có sàn, cờ đảo ngược, neo quỹ từ node trục |
 | 5 | `content/canon/cau-hoi.md` | Q-022 → Q-036 là của cây tuyến |
 
 Cả bốn file `de-xuat` và `cau-hoi.md` có bản sao cùng đường dẫn trên Project "Đèn Vàng".
@@ -70,9 +78,9 @@ Kèm theo: mỗi giai đoạn 100% thì không so được giữa các giai đo�
 
 | | Session kiến trúc (này) | Session TH |
 | --- | --- | --- |
-| Được ghi | `kien-truc.md`, `quy-trinh.md`, `README.md`, `content/canon/*` (thêm Q- được, không sửa Q- của TH), `content/_archive/tuyen/` **trừ** `content/_archive/tuyen/thriller/`, `content/de-xuat/cay-tuyen.md`, `hop-nhat-cay-tuyen.md`, `ngan-sach-tuyen.md`, skill | `content/_archive/tuyen/thriller/*`, `content/de-xuat/th-*.md`, Q- mới về lab |
-| Không ghi | `content/_archive/tuyen/thriller/`, `content/de-xuat/th-*.md` | các file của cột trái |
-| Mức của node TH | Không tự đổi; session TH có thể đề xuất đổi mức hoặc thêm, bớt node TH. Khi tác giả duyệt, session kiến trúc cập nhật ma trận ở `cay-tuyen.md` | Đề xuất trong `de-xuat/th-*.md` |
+| Được ghi | `kien-truc.md`, `quy-trinh.md`, `README.md`, `content/canon/*` (thêm Q- được, không sửa Q- của TH), `content/_archive/tuyen/` **trừ** `content/_archive/tuyen/thriller/`, `content/proposals/cay-tuyen.md`, `hop-nhat-cay-tuyen.md`, `ngan-sach-tuyen.md`, skill | `content/_archive/tuyen/thriller/*`, `content/proposals/th-*.md`, Q- mới về lab |
+| Không ghi | `content/_archive/tuyen/thriller/`, `content/proposals/th-*.md` | các file của cột trái |
+| Mức của node TH | Không tự đổi; session TH có thể đề xuất đổi mức hoặc thêm, bớt node TH. Khi tác giả duyệt, session kiến trúc cập nhật ma trận ở `cay-tuyen.md` | Đề xuất trong `proposals/th-*.md` |
 
 Cả hai session cùng ghi `content/canon/cau-hoi.md` thì đọc lại file ngay trước khi ghi, và chỉ thêm dòng, không viết lại cả file từ bản cũ.
 
@@ -81,7 +89,7 @@ Cả hai session cùng ghi `content/canon/cau-hoi.md` thì đọc lại file nga
 Việc thuộc `goc.md` (session kiến trúc ghi), nguồn ở `th-tai-cau-truc-lab.md` mục 4b:
 - **25/10, 22:27, câu của tác giả, đưa vào quan niệm hiện sinh của Thuyên ở GĐ2:** *"Một nửa sự thật không biến một lời nói dối thành sự thật, nhưng nó biến một lời nói dối thành một lời nói dối đáng tin."* Đề xuất đặt ở bảng cung hiện sinh theo giai đoạn: dòng GĐ2, nấc 8, trục H5 và H4.
 - **26/10, 14:42, đề xuất của Claude tác giả chốt cùng các nhân vật ở ngày gãy:** bốn người đứng dậy (anh Kiên, Diệp Anh, chị Quỳnh, Thảo) nhờ phần tốt của Thuyên ở GĐ1; phần tốt sống sót, người làm ra nó thì không. Ứng viên cho cung hiện sinh ở GÃY.
-- **26/10, 15:35, X-11 Đêm say:** tác giả đặt ở bản lề GĐ1 → GĐ2, thêm TH.LAB, sau giao điểm cả RM và TH ở SSS. Đề xuất cập nhật X-11 ở `content/de-xuat/th-handoff-x11-dem-say.md` mục 6.
+- **26/10, 15:35, X-11 Đêm say:** tác giả đặt ở bản lề GĐ1 → GĐ2, thêm TH.LAB, sau giao điểm cả RM và TH ở SSS. Đề xuất cập nhật X-11 ở `content/proposals/th-handoff-x11-dem-say.md` mục 6.
 
 ## 7. Quy ước giữ nguyên
 

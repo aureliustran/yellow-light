@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// canon:check v1 — bộ chạy luật cho content/ (xem content/de-xuat/kien-truc-framework.md §12).
+// canon:check v1 — bộ chạy luật cho content/ (xem content/proposals/kien-truc-framework.md §12).
 // Không phụ thuộc gói ngoài. Quét content/**/*.md, chạy luật, sinh view.
 //
 //   node scripts/canon-check.mjs                    chạy mọi luật + sinh view

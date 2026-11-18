@@ -7,7 +7,7 @@ updated: 2026-11-10
 required: [id, kind, status, updated, aliases]
 aliases: [schema.secret]
 sources:
-  - "[[de-xuat/kien-truc-framework|kien-truc-framework.md §8.3]]"
+  - "[[proposals/kien-truc-framework|kien-truc-framework.md §8.3]]"
 ---
 # schema · secret
 

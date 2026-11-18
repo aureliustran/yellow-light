@@ -11,7 +11,7 @@ exports:
 sources:
   - "_archive/tuyen/sl/vu.md §1–2 (locked 30/10)"
   - "[[canon/bible-v2|canon/bible-v2.md §4.5]]"
-  - "[[de-xuat/qk-t-plan-ch1-het-cap-2|de-xuat/qk-t-plan-ch1-het-cap-2.md §4]]"
+  - "[[proposals/qk-t-plan-ch1-het-cap-2|proposals/qk-t-plan-ch1-het-cap-2.md §4]]"
   - "characters.yaml (v1)"
   - "posts/vercel ch.01"
   - "ch.05 (page)"

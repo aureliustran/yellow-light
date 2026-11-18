@@ -7,7 +7,7 @@ updated: 2026-11-13
 required: [id, character, cluster, status]
 aliases: [schema.belief]
 sources:
-  - "[[de-xuat/kien-truc-framework|kien-truc-framework.md §5]]"
+  - "[[proposals/kien-truc-framework|kien-truc-framework.md §5]]"
   - "hội thoại 10/11 (hai lớp, tham chiếu, ngộ nhận và diễn giải)"
 ---
 # schema · belief

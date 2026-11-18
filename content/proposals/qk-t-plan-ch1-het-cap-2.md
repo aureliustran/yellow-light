@@ -1,3 +1,11 @@
+---
+id: PROP-012
+kind: proposal
+status: proposed
+updated: 2026-11-19
+touches: []
+aliases: ["qk-t-plan-ch1-het-cap-2", "proposals/qk-t-plan-ch1-het-cap-2"]
+---
 # Plan phần mở đầu: từ ch.1 đến hết chuỗi hồi tưởng (cấp 2 → hết cấp 3)
 
 Oct 30, 2026 · @aureliustran. Viết lại cùng ngày (bản tối 30/10) sau chuỗi thảo luận 19:46 → 21:06. Dựng trên `qk-t-plan-viet-lai-quang-1-v3.md` (tình tiết quãng 1) và `qua-khu/thuyen-hai-cai-toi.md` (quãng 2). Node QK.T × MĐ mức SSS: cần phản biện độc lập trước khi viết.

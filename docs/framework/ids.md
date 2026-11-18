@@ -5,7 +5,7 @@ status: draft
 updated: 2026-11-10
 sources:
   - "[[config/ids|content/config/ids.md §0 (10/11)]]"
-  - "[[de-xuat/kien-truc-framework|content/de-xuat/kien-truc-framework.md §3]]"
+  - "[[proposals/kien-truc-framework|content/proposals/kien-truc-framework.md §3]]"
 ---
 # Ids `proposed 10/11`
 

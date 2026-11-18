@@ -1,3 +1,11 @@
+---
+id: PROP-015
+kind: proposal
+status: proposed
+updated: 2026-11-19
+touches: []
+aliases: ["qk-t-ra-soat-thu-v6", "proposals/qk-t-ra-soat-thu-v6"]
+---
 # Rà soát bản nháp thu-v6 (ch.0–5) và quyết định 31/10
 
 Nguồn: 5 agent rà độc lập (luật né và gọi tên cảm xúc; văn phong; canon và liên tục; độc giả lạnh; an toàn và làn tuyến). Tác giả duyệt mục A, B; quyết mục C lúc 00:31, 31/10.

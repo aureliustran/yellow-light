@@ -5,7 +5,7 @@ kind: config
 status: proposed
 updated: 2026-11-10
 sources:
-  - "[[de-xuat/kien-truc-framework|kien-truc-framework.md §3]]"
+  - "[[proposals/kien-truc-framework|kien-truc-framework.md §3]]"
   - "_archive/tuyen/README.md"
   - "_archive/tuyen/goc.md"
   - "_archive/tuyen/qua-khu/README.md"

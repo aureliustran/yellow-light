@@ -4,7 +4,7 @@ kind: spec
 status: draft
 updated: 2026-11-10
 sources:
-  - "[[de-xuat/kien-truc-framework|content/de-xuat/kien-truc-framework.md §8.1–§8.3; decisions 10/11]]"
+  - "[[proposals/kien-truc-framework|content/proposals/kien-truc-framework.md §8.1–§8.3; decisions 10/11]]"
 ---
 # Storylines
 

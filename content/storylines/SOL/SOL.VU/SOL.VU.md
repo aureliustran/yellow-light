@@ -12,8 +12,8 @@ aliases: [SL.VU, Vũ và khu tập thể]
 sources:
   - "_archive/tuyen/README.md §4"
   - "_archive/tuyen/sl/vu.md (chuyển T5, 10/11)"
-  - "[[de-xuat/cay-tuyen|de-xuat/cay-tuyen.md]]"
-  - "[[de-xuat/qk-t-plan-ch1-het-cap-2|de-xuat/qk-t-plan-ch1-het-cap-2.md §4]]"
+  - "[[proposals/cay-tuyen|proposals/cay-tuyen.md]]"
+  - "[[proposals/qk-t-plan-ch1-het-cap-2|proposals/qk-t-plan-ch1-het-cap-2.md §4]]"
 ---
 # SOL.VU · Vũ và khu tập thể
 
@@ -55,7 +55,7 @@ Dòng của Vũ ở GĐ1 (cơ chế: [[FN.vu.lat]]):
 - Lật tim đen: *"Mày thấy mày không đủ với chính mày, hay mày sợ mày không đủ với người ta?"* Ứng viên câu trên trang của AX3.
 - AFTER: ứng viên mạnh nhất cho người ôm anh (người đã thấy van xả, TB-8).
 
-**Cách tiếp cận con gái của Thuyên (nguồn: Vũ):** Thuyên làm quân sư giỏi cho người khác, mù cho chính mình, vì ba lẽ: (1) hòa khí; (2) anh thuộc hình dạng cái thiếu của mình dù không thừa nhận nên thấy người khác thiếu ở đâu (áp cho mình là thừa nhận, B.thuyen-025); (3) cách hỏi han, tiếp cận do Vũ dạy. Cơ chế: [[FN.thuyen.quan-su]]; chi tiết: `de-xuat/qk-t-plan-ch1-het-cap-2.md` §4.
+**Cách tiếp cận con gái của Thuyên (nguồn: Vũ):** Thuyên làm quân sư giỏi cho người khác, mù cho chính mình, vì ba lẽ: (1) hòa khí; (2) anh thuộc hình dạng cái thiếu của mình dù không thừa nhận nên thấy người khác thiếu ở đâu (áp cho mình là thừa nhận, B.thuyen-025); (3) cách hỏi han, tiếp cận do Vũ dạy. Cơ chế: [[FN.thuyen.quan-su]]; chi tiết: `proposals/qk-t-plan-ch1-het-cap-2.md` §4.
 
 ## handoffs
 

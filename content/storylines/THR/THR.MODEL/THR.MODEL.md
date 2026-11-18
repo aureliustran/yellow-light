@@ -11,11 +11,11 @@ style: {BREAK: REG.so-cai}
 aliases: [THR.MD, TH.MD, Model và hàng đợi]
 sources:
   - "_archive/tuyen/README.md §4 (chuyển 10/11)"
-  - "[[de-xuat/cay-tuyen|de-xuat/cay-tuyen.md]]"
+  - "[[proposals/cay-tuyen|proposals/cay-tuyen.md]]"
 ---
 # THR.MD · Model và hàng đợi
 
-Có pipeline không có model; quyền xếp hàng đợi; kim bài miễn tử; khảo sát → production → ghế 50 triệu (`de-xuat/cay-tuyen.md`).
+Có pipeline không có model; quyền xếp hàng đợi; kim bài miễn tử; khảo sát → production → ghế 50 triệu (`proposals/cay-tuyen.md`).
 
 **Khung** (T2, 10/11): chỉ có `weight`; mọi mục khác chờ chuyển.
 

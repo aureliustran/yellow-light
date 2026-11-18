@@ -7,7 +7,7 @@ updated: 2026-11-08
 sources:
   - "README.md \"Nhãn\""
   - "[[kien-truc|kien-truc.md §5]]"
-  - "[[de-xuat/kien-truc-framework|kien-truc-framework.md §3]]"
+  - "[[proposals/kien-truc-framework|kien-truc-framework.md §3]]"
 ---
 # statuses · Trạng thái
 
@@ -28,7 +28,7 @@ Mỗi dòng, mỗi file mang một trạng thái. Trạng thái là mức ổn �
 | `conflict` | `[XUNG ĐỘT Q-xxx]` | Hai nguồn nói khác nhau, chờ tác giả | n/a |
 | `needs-decision` | `[[CẦN CHỐT: …]]` | Writer gặp chỗ thiếu canon, đánh dấu trong bản nháp | n/a |
 
-Thêm `assumed` chỉ dùng **trong tài liệu đề xuất** (`proposals/`, `de-xuat/`): đã viết theo khuyến nghị của Claude, tác giả chưa trả lời riêng. Không dùng cho canon.
+Thêm `assumed` chỉ dùng **trong tài liệu đề xuất** (`proposals/`, `proposals/`): đã viết theo khuyến nghị của Claude, tác giả chưa trả lời riêng. Không dùng cho canon.
 
 ## Luật trạng thái
 

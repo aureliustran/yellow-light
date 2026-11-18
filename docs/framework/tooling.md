@@ -4,7 +4,7 @@ kind: spec
 status: draft
 updated: 2026-11-10
 sources:
-  - "[[de-xuat/kien-truc-framework|content/de-xuat/kien-truc-framework.md §9–§12; scripts/canon-check.mjs (B2, F3)]]"
+  - "[[proposals/kien-truc-framework|content/proposals/kien-truc-framework.md §9–§12; scripts/canon-check.mjs (B2, F3)]]"
 ---
 # Tooling
 

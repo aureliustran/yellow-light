@@ -1,3 +1,11 @@
+---
+id: PROP-019
+kind: proposal
+status: proposed
+updated: 2026-11-19
+touches: []
+aliases: ["th-handoff-x11-dem-say", "proposals/th-handoff-x11-dem-say"]
+---
 # Handoff – X-11 Đêm say, giao điểm RM.TN × TH.LAB
 
 Oct 26, 2026 · @aureliustran. Session TH gửi session RM (viết cảnh) và session kiến trúc (cập nhật X-11). **Nhãn:** **[chốt]** tác giả đã duyệt · **[đề xuất]** chưa duyệt.
@@ -28,7 +36,7 @@ Oct 26, 2026 · @aureliustran. Session TH gửi session RM (viết cảnh) và s
 | Hội đồng che: "Nó say là nó thích cả cái cột điện", vô tình khóa cái đọc sai của Thuyên | [đề xuất] `bible-v2.md` §4.6 |
 | Sáng hôm sau Nhi không nhớ đã nói gì; Thuyên nhớ | BRIEF; GALA §5 |
 | GĐ1: Thuyên tin Nhi không thích mình, nên lùi. GĐ2: anh xác nhận Nhi thích mình (đọc lại lời "Em thích anh" ở đêm say), rồi vẫn chờ "đủ" (ghế 50 triệu) mới tỏ tình | [chốt 19–20/10] `bible-v2.md` §8.3 |
-| Thuyên chỉ biết Nhi là em gái Khải sát ngày gãy | [chốt 25/10] `bible-v2.md` §8.4; `content/de-xuat/q-001-thuyen-biet-than-phan-nhi.md` |
+| Thuyên chỉ biết Nhi là em gái Khải sát ngày gãy | [chốt 25/10] `bible-v2.md` §8.4; `content/proposals/q-001-thuyen-biet-than-phan-nhi.md` |
 
 ## 4. Ràng buộc từ tuyến TH khi viết cảnh
 

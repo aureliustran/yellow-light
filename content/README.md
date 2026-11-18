@@ -26,7 +26,7 @@ Từ 10/11, cửa vào là [`GUIDELINES.md`](GUIDELINES.md) (cách làm việc, 
 | `rules/` | Luật viết, khối hiển thị, thoại thân mật, register | chưa chuyển (đang ở `content/01-rules-viet.md`, `01c`) |
 | `ke-hoach/` | Khung chương, đầu ra tổng hợp, pipeline | chưa có |
 | `ra-soat/` | Sổ rà soát theo khoảng chương | chưa có |
-| `de-xuat/` | Đề xuất chưa duyệt | chưa có |
+| `proposals/` | Đề xuất chưa duyệt | chưa có |
 | `kho/` | Nguyên liệu, legacy | chưa chuyển |
 | `posts/vercel/` | Chương v2 (web chính) | có |
 | `posts/legacy/` | Chương legacy | có |

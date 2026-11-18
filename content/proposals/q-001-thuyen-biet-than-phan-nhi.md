@@ -1,3 +1,11 @@
+---
+id: PROP-010
+kind: proposal
+status: proposed
+updated: 2026-11-19
+touches: []
+aliases: ["q-001-thuyen-biet-than-phan-nhi", "proposals/q-001-thuyen-biet-than-phan-nhi"]
+---
 # Q-001 – Thuyên biết Nhi là em gái Khải từ lúc nào
 
 Oct 25, 2026 · @aureliustran. Cập nhật 25/10 chiều; 29/10 thêm K17 (session QK.N).

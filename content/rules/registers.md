@@ -198,7 +198,7 @@ Cố ý:
 
 #### 2.6.1 Áp dụng: QK.T interlude quãng 2 `[chốt 04/11]`
 
-R10 là register nền của tám interlude cấp 3 (*Hoan hỉ* → *Phẫn uất*). R6 chỉ còn ở mảnh quả ngọt (một chi tiết giác quan) và chi tiết lóe. R9 bị cắt (§2.2) xuất hiện ở nhịp đi xuống. Nội dung cấp 3: `de-xuat/qk-t-cap-3-motif-lop-10.md`.
+R10 là register nền của tám interlude cấp 3 (*Hoan hỉ* → *Phẫn uất*). R6 chỉ còn ở mảnh quả ngọt (một chi tiết giác quan) và chi tiết lóe. R9 bị cắt (§2.2) xuất hiện ở nhịp đi xuống. Nội dung cấp 3: `proposals/qk-t-cap-3-motif-lop-10.md`.
 
 **Cung năm nhịp** (hướng tác giả 04/11, 13:16):
 

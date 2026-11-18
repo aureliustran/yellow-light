@@ -8,7 +8,7 @@ required: [id, kind, status, updated, aspect, tier, basis, effective, applies-to
 aliases: [schema.law]
 sources:
   - "[[docs/framework/rules-engine|docs/framework/rules-engine.md]]"
-  - "[[de-xuat/kien-truc-framework|kien-truc-framework.md §7]]"
+  - "[[proposals/kien-truc-framework|kien-truc-framework.md §7]]"
 ---
 # schema · law
 

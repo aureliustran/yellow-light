@@ -1,3 +1,11 @@
+---
+id: PROP-009
+kind: proposal
+status: proposed
+updated: 2026-11-19
+touches: []
+aliases: ["ngan-sach-tuyen", "proposals/ngan-sach-tuyen"]
+---
 # Đèn vàng – Ngân sách theo tuyến
 
 Oct 25, 2026 · @aureliustran. **[đề xuất]** Chưa duyệt. Ý tác giả (25/10, nguyên văn ý): romance và thriller là thứ giữ người đọc ở lại, nên quỹ thời gian cho các mạch chạy ở hiện tại có thể dồn vào hai mạch này; từ ma trận mức có thể kiểm kê số chương, effort, số chữ cho vừa một quỹ cho trước ở từng giai đoạn; ma trận giống nghiệp vụ kế toán: biết độ quan trọng của từng hạng mục để chia ngân sách; chữ và token bây giờ như quỹ của công ty.

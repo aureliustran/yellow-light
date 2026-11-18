@@ -1,14 +1,22 @@
+---
+id: PROP-007
+kind: proposal
+status: proposed
+updated: 2026-11-19
+touches: []
+aliases: ["hop-nhat-loi-cu", "proposals/hop-nhat-loi-cu"]
+---
 # Đèn vàng – Hợp nhất lõi cũ vào cây tuyến
 
 Oct 26, 2026 · @aureliustran. **[chốt 26/10]** Tác giả chốt theo khuyến nghị (Q-037 đến Q-046); đáp án nằm ở `canon/cau-hoi.md`, mục "Đã đóng". Câu gốc của H1, H3 vẫn là `[đề xuất]` (mục 4). Đã áp vào `_archive/tuyen/goc.md`, `_archive/tuyen/README.md`, `_archive/tuyen/qua-khu/README.md`, `kien-truc.md`, `quy-trinh.md`, `README.md`. Phần chưa làm ghi ở mục 6.
 
 Yêu cầu của tác giả (26/10): đọc lõi của skill và tài liệu cũ (canon, bible, thẻ nhân vật), tìm chỗ cây tuyến còn lệch với lõi cũ, đề xuất hợp nhất lõi cũ vào cây.
 
-Viết bởi session kiến trúc. Không đụng `content/_archive/tuyen/thriller/`, `content/_archive/tuyen/romance/`, `content/de-xuat/th-*.md`, `content/de-xuat/rm-*.md`. Phần thuộc TH hoặc RM chỉ được nêu để chuyển cho phiên ấy.
+Viết bởi session kiến trúc. Không đụng `content/_archive/tuyen/thriller/`, `content/_archive/tuyen/romance/`, `content/proposals/th-*.md`, `content/proposals/rm-*.md`. Phần thuộc TH hoặc RM chỉ được nêu để chuyển cho phiên ấy.
 
-Đã đọc: `content/kien-truc.md`, `quy-trinh.md`, `README.md`, `de-xuat/cay-tuyen.md`, `hop-nhat-cay-tuyen.md`, `ngan-sach-tuyen.md`, `rm-handoff.md`, `canon/cau-hoi.md`, `claude/v2/bible-v2.md`, sáu skill `den-vang-*`, thẻ Nhi, `M-he-gia-tri`, `M-dien-bien-cam-xuc`, `plan-giai-doan-2-hop-nhat.md`, `brief-kieu-ngao-tang-dan.md`, `th-tai-cau-truc-lab.md`, `th-nguyen-lieu-tu-canon.md`.
+Đã đọc: `content/kien-truc.md`, `quy-trinh.md`, `README.md`, `proposals/cay-tuyen.md`, `hop-nhat-cay-tuyen.md`, `ngan-sach-tuyen.md`, `rm-handoff.md`, `canon/cau-hoi.md`, `claude/v2/bible-v2.md`, sáu skill `den-vang-*`, thẻ Nhi, `M-he-gia-tri`, `M-dien-bien-cam-xuc`, `plan-giai-doan-2-hop-nhat.md`, `brief-kieu-ngao-tang-dan.md`, `th-tai-cau-truc-lab.md`, `th-nguyen-lieu-tu-canon.md`.
 
-**Chưa đọc:** `de-xuat/q-001-…`, `den-vang/characters.yaml`, `02-mach-truyen.md` legacy, `01-rules-viet.md`, `01c`, `01d`, các chương. Chỗ nào phụ thuộc vào đó thì ghi rõ ở dưới.
+**Chưa đọc:** `proposals/q-001-…`, `den-vang/characters.yaml`, `02-mach-truyen.md` legacy, `01-rules-viet.md`, `01c`, `01d`, các chương. Chỗ nào phụ thuộc vào đó thì ghi rõ ở dưới.
 
 ---
 

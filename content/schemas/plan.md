@@ -7,7 +7,7 @@ updated: 2026-11-10
 required: [id, kind, status, updated, range, phase]
 aliases: [schema.plan]
 sources:
-  - "[[de-xuat/kien-truc-framework|kien-truc-framework.md §13.6]]"
+  - "[[proposals/kien-truc-framework|kien-truc-framework.md §13.6]]"
 ---
 # schema · plan (range plan)
 

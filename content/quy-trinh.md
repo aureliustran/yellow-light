@@ -25,7 +25,7 @@ Oct 25, 2026 · @aureliustran. Cách tác giả và Claude làm việc với nha
 ## 2. Vòng đời một quyết định
 
 ```
-câu hỏi (Q-) ──▶ đề xuất (de-xuat/ hoặc module) ──▶ tác giả chốt ──▶ D- trong sổ
+câu hỏi (Q-) ──▶ đề xuất (proposals/ hoặc module) ──▶ tác giả chốt ──▶ D- trong sổ
                                                                    ├─▶ sửa bible.md
                                                                    ├─▶ sửa module trích chốt cũ
                                                                    ├─▶ đóng Q- liên quan
@@ -64,7 +64,7 @@ Một chốt chỉ được coi là xong khi cả năm việc ở nhánh phải 
 ### 4.2 Nghĩ phương án
 **Tác giả nói:** "nghĩ cách xử lý …", "có những hướng nào cho …".
 **Skill:** `den-vang-characters`, `den-vang-registers`; thêm `den-vang-plot-synthesis` nếu đổi nhân quả của nhiều chương.
-**Claude làm:** ghi `de-xuat/<chủ-đề>.md` theo khuôn đã dùng tốt ở `rui-ro`:
+**Claude làm:** ghi `proposals/<chủ-đề>.md` theo khuôn đã dùng tốt ở `rui-ro`:
 - vấn đề;
 - các phương án xếp theo mức can thiệp (nhẹ, vừa, mạnh, rất mạnh), mỗi phương án có được và mất;
 - phương án nào đụng chốt nào;

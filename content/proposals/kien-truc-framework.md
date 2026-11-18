@@ -1,3 +1,11 @@
+---
+id: PROP-008
+kind: proposal
+status: proposed
+updated: 2026-11-19
+touches: []
+aliases: ["kien-truc-framework", "proposals/kien-truc-framework"]
+---
 # Đèn vàng – Framework: docs và content như một codebase
 
 Nov 6, 2026 · @aureliustran. **Bản 3** (06/11), cập nhật 10/11: phần đặc tả (§0–§12, §15) đã chuyển sang spec tiếng Anh ở `docs/framework/`; file này là **đề xuất chuyển đổi**: kế hoạch gộp (§13), thứ tự làm (§14), câu hỏi còn mở (§16).
@@ -97,7 +105,7 @@ File này giờ chỉ giữ phần **chuyển đổi**: kế hoạch gộp (§13
 | `ROM.TN.md` | `brief-tinh-cam-thuyen-nhi` (tình tiết → ROM.TN-…; §5d → voice; §5e → relation); `03-kho` §2 (A–H, E2, E3 → khuôn của node); `thuyen-nhi.md` §1–2, §4–5 |
 | `claude/drafts/rom-tn/` | cảnh mẫu `thuyen-nhi.md` §3, §3b |
 | `X-09.md`, `X-06.md` | Project `05-gala-va-quan-su-bi-mat.md` |
-| `X-13.md`, `lib/patterns/`, `world/secrets/` | `de-xuat/q-001-…` |
+| `X-13.md`, `lib/patterns/`, `world/secrets/` | `proposals/q-001-…` |
 | `intersections/*` còn lại | `_archive/tuyen/README.md` §8; X-12 → cột `causes` |
 | `proposals/_merged/` | Project `04-rui-ro-tuyen-thuyen-nhi.md` |
 

@@ -4,7 +4,7 @@ kind: spec
 status: agreed
 updated: 2026-11-10
 sources:
-  - "[[de-xuat/kien-truc-framework|content/de-xuat/kien-truc-framework.md §1, §15]]"
+  - "[[proposals/kien-truc-framework|content/proposals/kien-truc-framework.md §1, §15]]"
   - "versions 1–3 (05–06/11)"
   - "decisions 08/11 and 10/11"
 ---
@@ -64,4 +64,4 @@ Before the framework (state of early November 2026):
 | `goi-ten-cam-xuc.md` replacing a line of `01-rules-viet.md` | becomes `supersedes` |
 | codes H, NT, TB, QK, RM, TH, SL, GD, MĐ, GĐ, GÃY, HP | renamed by script; old codes become aliases |
 
-Migration and open questions: `content/de-xuat/kien-truc-framework.md`.
+Migration and open questions: `content/proposals/kien-truc-framework.md`.

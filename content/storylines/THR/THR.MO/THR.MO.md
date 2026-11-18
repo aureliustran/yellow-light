@@ -10,11 +10,11 @@ weight: {OPEN: A, P1: C}
 aliases: [TH.MO, Mở màn]
 sources:
   - "_archive/tuyen/README.md §4 (chuyển 10/11)"
-  - "[[de-xuat/cay-tuyen|de-xuat/cay-tuyen.md]]"
+  - "[[proposals/cay-tuyen|proposals/cay-tuyen.md]]"
 ---
 # THR.MO · Mở màn
 
-Summit (Chủ tịch bảo Khải "để ý nó"), nhận lab, MUN, "dự thính" (`de-xuat/cay-tuyen.md`).
+Summit (Chủ tịch bảo Khải "để ý nó"), nhận lab, MUN, "dự thính" (`proposals/cay-tuyen.md`).
 
 **Khung** (T2, 10/11): chỉ có `weight`; mọi mục khác chờ chuyển.
 

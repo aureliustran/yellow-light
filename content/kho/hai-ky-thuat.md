@@ -155,7 +155,7 @@ Kết nhịp bằng hành động, âm thanh, hoặc một người bỏ đi. Kh
 **Luật:**
 - **Phải có thiện ý bên dưới.** Câu chọc chỉ thành đối đáp duyên khi hai người, ở một mức nào đó, thích nhau. Thiếu cái đó thì câu chọc thành xúc phạm, hoặc thành bất cân quyền lực.
 - **Tự giễu để được chọc người:** người chỉ biết chọc người khác thì khó mến. Thuyên phải được thua, và thua bằng chính logic của mình.
-- **Leo theo quan hệ:** giai đoạn đầu chơi chữ trong sáng; khi quan hệ chín thì sang câu nước đôi, và dùng câu nước đôi để thăm dò phản ứng của người kia. Khớp chốt 26/10: fan service GĐ2 bạo hơn, Thuyên chọc để thách Nhi skinship (`de-xuat/rm-x11-dem-say.md` §1).
+- **Leo theo quan hệ:** giai đoạn đầu chơi chữ trong sáng; khi quan hệ chín thì sang câu nước đôi, và dùng câu nước đôi để thăm dò phản ứng của người kia. Khớp chốt 26/10: fan service GĐ2 bạo hơn, Thuyên chọc để thách Nhi skinship (`proposals/rm-x11-dem-say.md` §1).
 - **Thành thật bất ngờ** là bản lề tiến quan hệ: một câu thật giữa trận cãi.
 
 ---

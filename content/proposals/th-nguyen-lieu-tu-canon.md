@@ -1,3 +1,11 @@
+---
+id: PROP-023
+kind: proposal
+status: proposed
+updated: 2026-11-19
+touches: []
+aliases: ["th-nguyen-lieu-tu-canon", "proposals/th-nguyen-lieu-tu-canon"]
+---
 # Đèn vàng – Nguyên liệu TH: những gì canon v2 lấy từ bản cũ
 
 Oct 25, 2026 · @aureliustran. **[nguyên liệu]** Tác giả (25/10, 22:51): trong bible và canon, những gì lấy được từ truyện cũ, liên quan đến tuyến TH, chép sang đây.

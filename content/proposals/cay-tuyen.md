@@ -1,3 +1,11 @@
+---
+id: PROP-004
+kind: proposal
+status: proposed
+updated: 2026-11-19
+touches: []
+aliases: ["cay-tuyen", "proposals/cay-tuyen"]
+---
 # Đèn vàng – Cây tuyến: nguồn sự thật cho tình tiết
 
 Oct 25, 2026 · @aureliustran. **[đề xuất]** Chưa duyệt. Ý tác giả (25/10, nguyên văn ý): chia việc dựng tình tiết thành các tuyến, làm nguồn sự thật cho tình tiết; gốc là truyện và các quan niệm hiện sinh của truyện, thứ sinh ra các tuyến; tuyến cấp 1 đã có romance (rất chính: Thuyên – Nhi) và thriller (thực tập, summit, lab…); các tuyến tự do tạo giao điểm (ví dụ romance giao thriller ở Thuyên – Diệp Anh); thêm tuyến **Quá khứ** làm tuyến cấp 1, là tuyến phát triển nhân vật qua hồi tưởng, dùng để tạo ra quan niệm hiện sinh, thế giới quan, tư duy của nhân vật trong mạch hiện tại.
@@ -289,14 +297,14 @@ Lý do tách khỏi QK: QK là quá khứ; GD là gia đình **ở trục hiện
 | X-10 | *Mixue* | GĐ1 | sự kiện | RM.TN · RM.PN | chốt | **SS** |
 | X-11 | Đêm say | GĐ1 | sự kiện | RM.TN · SL.HD · RM.PN | BRIEF | **SS** |
 | X-12 | Drone sinh từ đồ ăn cho Nhi | GĐ1 | sự kiện | RM.TN · TH.DR | chốt 23/10 | **A** |
-| X-13 | Thân phận Nhi (Q-001) | GĐ1 → GÃY | **quãng** | RM.TN · GD.N · TH.T18 | `de-xuat/q-001` | **SS** |
+| X-13 | Thân phận Nhi (Q-001) | GĐ1 → GÃY | **quãng** | RM.TN · GD.N · TH.T18 | `proposals/q-001` | **SS** |
 | X-14 | Liên minh Thuyên – Diệp Anh | GĐ1 → GÃY | **quãng** | RM.TD · TH.LM | bible §4.3 | **S** |
 | X-15 | Rạn nứt với Vũ | GĐ2 | sự kiện | SL.VU · RM.TN · SL.DT | bible §4.5 | **S** |
 | X-16 | Tiệc R&D, giỗ ông | GĐ2 | sự kiện | TH.MD · GD.T · SL.DT | bible §8.3 | **A** |
 | X-17 | Tiệc Nhi đạt aim | GĐ2 | sự kiện | RM.PN · RM.TN · SL.HD | GALA §6 | **B** |
 | X-18 | Điểm gãy | GÃY | sự kiện | mọi tuyến cấp 1 | bible §8.4 | **SSS** |
 
-X-13 cho thấy một loại giao điểm đặc biệt: **giao điểm thông tin**, chạy bằng "ai biết gì lúc nào" (sổ 16 kênh của `de-xuat/q-001`). Đề xuất giữ khuôn ấy cho mọi giao điểm quãng.
+X-13 cho thấy một loại giao điểm đặc biệt: **giao điểm thông tin**, chạy bằng "ai biết gì lúc nào" (sổ 16 kênh của `proposals/q-001`). Đề xuất giữ khuôn ấy cho mọi giao điểm quãng.
 
 ## 6. Khuôn file
 
@@ -365,7 +373,7 @@ content/_archive/tuyen/
 | bible §5, §6; `brief-van-phong-dau-tri.md` | `thriller/` |
 | bible §7 | `slice-of-life/vu.md`, `hoi-san.md` |
 | M-he-gia-tri §8 | `goc.md` (cung hiện sinh, GÃY); tình tiết bảng giá người về `thriller/lab.md` |
-| `de-xuat/q-001-…` | `giao-diem/x-13` khi duyệt xong |
+| `proposals/q-001-…` | `giao-diem/x-13` khi duyệt xong |
 | bible §8 (dòng thời gian) | tách thành tình tiết của từng node; bible giữ bảng lịch (mục 9) |
 
 ## 9. Bible sau khi có cây

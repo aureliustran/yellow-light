@@ -10,7 +10,7 @@ weight: {OPEN: B, P1: SS+, P2: SSS, BREAK: SS+, AFTER: S}
 style: {default: REG.lang-man}
 aliases: [RM, tuyến tình cảm]
 sources:
-  - "[[de-xuat/kien-truc-framework|de-xuat/kien-truc-framework.md §8.1, §13.4]]"
+  - "[[proposals/kien-truc-framework|proposals/kien-truc-framework.md §8.1, §13.4]]"
 ---
 # ROM · Tuyến tình cảm
 

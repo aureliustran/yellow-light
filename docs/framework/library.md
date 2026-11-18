@@ -4,7 +4,7 @@ kind: spec
 status: agreed
 updated: 2026-11-13
 sources:
-  - "[[de-xuat/kien-truc-framework|content/de-xuat/kien-truc-framework.md §7b (10/11)]]"
+  - "[[proposals/kien-truc-framework|content/proposals/kien-truc-framework.md §7b (10/11)]]"
   - "tác giả 13/11 (gộp register, technique, pattern thành style; style mặc định R0; fallback theo tuyến, node; cảnh báo theo mức)"
 ---
 # Library: style `locked 13/11`

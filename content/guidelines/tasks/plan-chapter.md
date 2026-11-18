@@ -32,4 +32,4 @@ Every `shows` event is `locked` or `agreed`; registers and patterns allowed by t
 The author approves the blueprint before writing starts, unless they said to go on.
 
 ## Transitional
-Before `content/plans/` exists, write the blueprint at `content/de-xuat/BP.<edition>.<nn>.md` (transitional table in `content/GUIDELINES.md`).
+Before `content/plans/` exists, write the blueprint at `content/proposals/BP.<edition>.<nn>.md` (transitional table in `content/GUIDELINES.md`).

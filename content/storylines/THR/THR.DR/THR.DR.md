@@ -10,11 +10,11 @@ weight: {P1: B, P2: A, BREAK: B, AFTER: B, POST: pending}
 aliases: [TH.DR, Drone]
 sources:
   - "_archive/tuyen/README.md §4 (chuyển 10/11)"
-  - "[[de-xuat/cay-tuyen|de-xuat/cay-tuyen.md]]"
+  - "[[proposals/cay-tuyen|proposals/cay-tuyen.md]]"
 ---
 # THR.DR · Drone
 
-Sinh từ đồ ăn đặt cho Nhi (chốt 23/10), cắm cờ, bị gạt đúng, luận văn Phần Lan, startup Phần 3, Khải nhảy vào Phần 4 (`de-xuat/cay-tuyen.md`).
+Sinh từ đồ ăn đặt cho Nhi (chốt 23/10), cắm cờ, bị gạt đúng, luận văn Phần Lan, startup Phần 3, Khải nhảy vào Phần 4 (`proposals/cay-tuyen.md`).
 
 **Khung** (T2, 10/11): chỉ có `weight`; mọi mục khác chờ chuyển.
 

@@ -47,7 +47,7 @@ content/
 │   ├── tong-hop/<khoảng>/    đầu ra den-vang-plot-synthesis, den-vang-writing-synthesis
 │   └── pipeline/<đợt>/       plan, brief, review, log của den-vang-writing-pipeline
 ├── ra-soat/<khoảng>/         sổ của den-vang-audit
-├── de-xuat/                  đề xuất chưa duyệt
+├── proposals/                  đề xuất chưa duyệt
 └── kho/                      nguyên liệu, legacy
 content/
 ├── v2/                       chương v2
@@ -112,7 +112,7 @@ content/
 | Tầng | Thư mục | Ai quyết | Claude làm | Skill |
 | --- | --- | --- | --- | --- |
 | T0 Canon | `canon/`, `nhan-vat/` | Tác giả | Ghi sổ, hợp nhất, phát hiện xung đột | `den-vang-canon`, `den-vang-characters` |
-| T1 Thiết kế | `_archive/tuyen/`, `de-xuat/`, `kho/` | Tác giả chọn phương án | Phương án theo mức can thiệp, kho chất liệu | `den-vang-characters`, `den-vang-registers` |
+| T1 Thiết kế | `_archive/tuyen/`, `proposals/`, `kho/` | Tác giả chọn phương án | Phương án theo mức can thiệp, kho chất liệu | `den-vang-characters`, `den-vang-registers` |
 | T2 Kế hoạch | `ke-hoach/` | Tác giả duyệt cốt truyện | Pattern, phương án, sắp cảnh, style sheet, brief | `den-vang-plot-synthesis`, `den-vang-writing-synthesis` |
 | T3 Văn bản | `content/posts/vercel/`, `ke-hoach/pipeline/` | Tác giả duyệt chương | Writer song song, reviewer độc lập | `den-vang-writing-pipeline` |
 | T4 Rà soát | `ra-soat/` | — | Đọc trang, lập sổ, đề xuất D- từ canon cứng | `den-vang-audit` |

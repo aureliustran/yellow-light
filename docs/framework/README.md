@@ -4,7 +4,7 @@ kind: spec
 status: draft
 updated: 2026-11-10
 sources:
-  - "[[de-xuat/kien-truc-framework|content/de-xuat/kien-truc-framework.md §0–§12]]"
+  - "[[proposals/kien-truc-framework|content/proposals/kien-truc-framework.md §0–§12]]"
   - "[[config/ids|content/config/ids.md §0]]"
 ---
 # Đèn Vàng story framework: specification
@@ -42,7 +42,7 @@ Entity definitions (fields, types, per-kind rules) live in [`content/schemas/`](
 | Build plan | chapter blueprints | `content/plans/` |
 | Release artifacts | published chapters, cross-posts | `content/posts/` |
 | CHANGELOG, issues | decisions `D-`, questions `Q-` | `content/canon/` |
-| Branches, PRs | proposals | `content/proposals/` (now `de-xuat/`) |
+| Branches, PRs | proposals | `content/proposals/` (was `de-xuat/`, moved 19/11) |
 | Tests | audits | `content/audits/` |
 | Vendor | research, samples, legacy material | `content/assets/` |
 | CI | `canon:check` | `scripts/canon-check.mjs` |
@@ -63,7 +63,7 @@ Entity definitions (fields, types, per-kind rules) live in [`content/schemas/`](
 | [skills.md](skills.md) | which skill works on which layer, rules for skills, gaps, migration of the old skills | draft |
 | [adr/ADR-001-story-framework.md](adr/ADR-001-story-framework.md) | why, rejected options, effect on earlier decisions | draft |
 
-Migration (moving old files into this structure, steps B0–B8, open questions) is not spec. It is tracked in `content/de-xuat/kien-truc-framework.md`.
+Migration (moving old files into this structure, steps B0–B8, open questions) is not spec. It is tracked in `content/proposals/kien-truc-framework.md`.
 
 ## Status vocabulary
 

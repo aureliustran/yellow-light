@@ -1,3 +1,11 @@
+---
+id: PROP-014
+kind: proposal
+status: proposed
+updated: 2026-11-19
+touches: []
+aliases: ["qk-t-plan-viet-lai-quang-1-v3", "proposals/qk-t-plan-viet-lai-quang-1-v3"]
+---
 # Plan viết lại QK.T quãng 1 (mầm non → hết cấp 2) và ch.0 · bản 3 (cấu trúc bản 4)
 
 Oct 28, 2026 · @aureliustran. **Trạng thái:** cấu trúc §0 `[chốt 28/10, 14:15]`; tình tiết §1–3 `[đề xuất]`. Sửa tại chỗ (không tạo file bản 4) vì Project gần hết dung lượng.
@@ -53,7 +61,7 @@ Quãng 1: cái cổng, cuốn sách tự tay vứt, xin lỗi thằng Bo, anh Na
 
 ### 0.4 Năm interlude quãng 1
 
-Theo luật interlude Thuyên: tên là một cảm xúc lý trí đè xuống; mở bằng một câu anh viết dở, lần này anh không xóa. Thứ tự theo năm học. `[sửa 30/10]` Năm interlude là **một chuỗi hồi tưởng** (luật 4 của `qua-khu/README.md`, chốt 30/10): chèn liền nhau ngay sau đêm sân sau summit, năm đêm liên tiếp, không xen chương hiện tại. Thứ tự đọc chi tiết: `de-xuat/qk-t-plan-ch1-het-cap-2.md` §1. Kể xong cả quãng 1 và quãng 2 trước GĐ2 (nếu quá dày, rút quãng 2: chờ tác giả). Tên interlude `[đề xuất]`.
+Theo luật interlude Thuyên: tên là một cảm xúc lý trí đè xuống; mở bằng một câu anh viết dở, lần này anh không xóa. Thứ tự theo năm học. `[sửa 30/10]` Năm interlude là **một chuỗi hồi tưởng** (luật 4 của `qua-khu/README.md`, chốt 30/10): chèn liền nhau ngay sau đêm sân sau summit, năm đêm liên tiếp, không xen chương hiện tại. Thứ tự đọc chi tiết: `proposals/qk-t-plan-ch1-het-cap-2.md` §1. Kể xong cả quãng 1 và quãng 2 trước GĐ2 (nếu quá dày, rút quãng 2: chờ tác giả). Tên interlude `[đề xuất]`.
 
 | Interlude | Lớp | Nội dung (lấy từ §2: QT của ch.cũ) | Mang về nhà | Khoảng chữ |
 | --- | --- | --- | --- | --- |

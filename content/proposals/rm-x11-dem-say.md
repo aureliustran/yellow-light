@@ -1,8 +1,16 @@
+---
+id: PROP-017
+kind: proposal
+status: proposed
+updated: 2026-11-19
+touches: []
+aliases: ["rm-x11-dem-say", "proposals/rm-x11-dem-say"]
+---
 # X-11 Đêm say: chốt và bản cảnh
 
 Oct 27, 2026 · @aureliustran. Session RM ghi lại các chốt của tác giả trong lượt 26/10 (23:16) → 27/10 (00:04) về X-11, giao điểm RM.TN × TH.LAB, và bản cảnh đã chốt. **Nhãn:** **[chốt]** tác giả đã duyệt · **[đề xuất]** chưa duyệt.
 
-Nguồn trước đó: `content/de-xuat/th-handoff-x11-dem-say.md`, `content/brief-tinh-cam-thuyen-nhi.md` §7 (Cuối giai đoạn 1 – Đêm say), Project `claude/v2/05-gala-va-quan-su-bi-mat.md` §4–5.
+Nguồn trước đó: `content/proposals/th-handoff-x11-dem-say.md`, `content/brief-tinh-cam-thuyen-nhi.md` §7 (Cuối giai đoạn 1 – Đêm say), Project `claude/v2/05-gala-va-quan-su-bi-mat.md` §4–5.
 
 ## 1. Chốt
 
@@ -161,8 +169,8 @@ Thay dòng "Lời kể POV Thuyên không gọi tên cảm xúc" trong `01-rules
 | `content/brief-tinh-cam-thuyen-nhi.md` §7 đêm say | "Anh không cãi. Anh cũng muốn tin như thế"; sáng hôm sau; "Sang giai đoạn 2… xác nhận"; thoại chỉ có "Em thích anh" | Thuyên biết từ đêm say; thêm "yêu", lời hứa, phần thưởng |
 | BRIEF §9, §10 bước 1, §5e | "Anh không tin… xác nhận ở GĐ2"; thang gợi GĐ2 | Chốt 23:19, 23:25 |
 | `content/00-quyet-dinh-v2.md` §4; bible-v2 §8.2, §8.3 | "Thuyên tin Nhi không thích mình" | Chỉ đúng đến hết đêm say |
-| `content/de-xuat/th-handoff-x11-dem-say.md` §4 | Ràng buộc 3 (nghe sai một chữ), 4 (hòa với chốt "anh không tin") | Chốt 23:19, 23:23. Báo session TH |
+| `content/proposals/th-handoff-x11-dem-say.md` §4 | Ràng buộc 3 (nghe sai một chữ), 4 (hòa với chốt "anh không tin") | Chốt 23:19, 23:23. Báo session TH |
 | `content/01-rules-viet.md` | Luật không gọi tên cảm xúc ở POV Thuyên | Mục 3. Session kiến trúc ghi |
-| `content/de-xuat/rm-handoff.md` §5 | Đề xuất 1, 2; câu B | Mục 3 trả lời |
+| `content/proposals/rm-handoff.md` §5 | Đề xuất 1, 2; câu B | Mục 3 trả lời |
 | `content/02-hoi-dong-nhi.md` §1 | "Hè sau lớp 11 (2024)" | Năm chưa dời theo trục mới; Nhi 19 tuổi ở trục hiện tại |
-| `content/de-xuat/cay-tuyen.md` §5 | X-11: giai đoạn, node, mức | Thêm TH.LAB, bản lề GĐ1 → GĐ2, SSS. Session kiến trúc ghi |
+| `content/proposals/cay-tuyen.md` §5 | X-11: giai đoạn, node, mức | Thêm TH.LAB, bản lề GĐ1 → GĐ2, SSS. Session kiến trúc ghi |

@@ -234,7 +234,7 @@ Lab [đề xuất, nguyên liệu domino]: thích nghi → thao túng → thủ 
 - **[đề xuất]** Buổi review và lật bài: Khải cố ý nói sai phần lõi, Thuyên sửa trong một giây. Thứ lên bàn chỉ là thứ ai cũng mở được và thứ chỉ Nhi có. [01]
 - **[đề xuất]** Tối hôm ấy: Nhi đến chỗ hẹn, Thuyên đến với câu buộc tội. Lời tỏ tình để dành cho Phần Lan. Người ở lại với Nhi là Phong. [01]
 - **[đề xuất]** Lá bài úp của Nhi lật ở đâu: tối hôm ấy ("Anh giấu em chuyện Phong cả mùa đông, em có buộc tội anh không?") hoặc không lật, chờ anh tự khai ở Phần Lan. [GALA §6]
-- **[chốt 25/10]** Thuyên chỉ biết Nhi là em gái Khải sát ngày gãy (P1 + P4); mọi lần anh không nhận ra phải do sự kiện khách quan dàn xếp. **[đề xuất]** Khải chọn đêm 15/7 để lật; lời buộc tội có ba tầng: bằng chứng chỉ Nhi có, thân phận bị giấu, phóng chiếu. Chi tiết: repo `content/de-xuat/q-001-thuyen-biet-than-phan-nhi.md`.
+- **[chốt 25/10]** Thuyên chỉ biết Nhi là em gái Khải sát ngày gãy (P1 + P4); mọi lần anh không nhận ra phải do sự kiện khách quan dàn xếp. **[đề xuất]** Khải chọn đêm 15/7 để lật; lời buộc tội có ba tầng: bằng chứng chỉ Nhi có, thân phận bị giấu, phóng chiếu. Chi tiết: repo `content/proposals/q-001-thuyen-biet-than-phan-nhi.md`.
 
 ### 8.5 Hậu quả và hồi phục
 Giữ khung bản cũ [nguyên liệu]: đuổi việc, blacklist; làm lành với Vũ; chẩn đoán trầm cảm; giải NUC; trị liệu gia đình; lớp essay; sân bay. Điều chỉnh [đề xuất]: bỏ đêm say chia tay với Diệp Anh, thay bằng cảnh ngắn cô đổi phe; Nhi – Thảo ba lần xin lỗi. [01]
@@ -276,7 +276,7 @@ Giữ khung bản cũ [nguyên liệu]: đuổi việc, blacklist; làm lành v�
 
 ### Xung đột cần chốt
 
-- **[ĐÃ CHỐT 25/10, X1 = Q-001]** Định hướng P1 + P4: Thuyên không biết Nhi là em gái Khải cho đến sát ngày gãy; đúng một lần đứng ở mép rồi gạt đi. Phương pháp là dàn xếp sự kiện khách quan (bản dàn xếp đề xuất ở repo `content/de-xuat/q-001-thuyen-biet-than-phan-nhi.md`). Bỏ RR 3.5. Phần dưới giữ để lần ngược.
+- **[ĐÃ CHỐT 25/10, X1 = Q-001]** Định hướng P1 + P4: Thuyên không biết Nhi là em gái Khải cho đến sát ngày gãy; đúng một lần đứng ở mép rồi gạt đi. Phương pháp là dàn xếp sự kiện khách quan (bản dàn xếp đề xuất ở repo `content/proposals/q-001-thuyen-biet-than-phan-nhi.md`). Bỏ RR 3.5. Phần dưới giữ để lần ngược.
 - **[cũ] X1 Thuyên biết Nhi là em gái Khải từ lúc nào?**
   - RR khuyến nghị gói 2.2 + 2.3: anh biết **từ giai đoạn 1**, dùng thông tin Nhi kể để đi nước, nên ngày gãy là phóng chiếu.
   - GALA §2b đề xuất anh **không nhận ra** ở gala, và chỉ biết khi "ba mảnh khớp lại" ngày 15/7 (mảnh thứ tư là cái gật đầu của Khải). Thẻ nhân vật cũ cũng ghi "Nhi biết Thuyên không biết cô là ai và chọn không sửa".

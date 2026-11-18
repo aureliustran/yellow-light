@@ -11,7 +11,7 @@ aliases: [QK.N, Quá khứ Nhi]
 sources:
   - "_archive/tuyen/README.md §4"
   - "_archive/tuyen/qua-khu/nhi.md (chuyển T3, 10/11)"
-  - "[[de-xuat/cay-tuyen|de-xuat/cay-tuyen.md]]"
+  - "[[proposals/cay-tuyen|proposals/cay-tuyen.md]]"
 ---
 # PAST.N · Quá khứ Nhi
 
@@ -82,7 +82,7 @@ Mỗi mảnh là một lần cô chọn công cụ: khéo hay đanh đá ([[FN.n
 Ở phần mở đầu chỉ có mảnh vụn trong các interlude 1b–5b; không kể trọn neo nào. Quá khứ thật của Nhi, từ N.4, để sang GĐ1, sau giao điểm đề "boyfriend" 8/12 (cũ X-05) `locked 31/10` (Q-050).
 
 ### PAST.N.R6
-Kênh K17 (Q-001) `locked 29/10`: Tài khoản và shop không bao giờ có gia đình, nhà riêng, sự kiện của Astrea; handle không dùng "Sóc". Thuyên thấy: giàu, hot mạng, khớp K3. Dòng đầy đủ: `de-xuat/q-001-thuyen-biet-than-phan-nhi.md` §4.
+Kênh K17 (Q-001) `locked 29/10`: Tài khoản và shop không bao giờ có gia đình, nhà riêng, sự kiện của Astrea; handle không dùng "Sóc". Thuyên thấy: giàu, hot mạng, khớp K3. Dòng đầy đủ: `proposals/q-001-thuyen-biet-than-phan-nhi.md` §4.
 
 ## events
 
@@ -117,7 +117,7 @@ Bản chính ở [[CH.nhi.beliefs]] (khuôn hai lớp). Bảng dưới giữ ngu
 
 Phần PAST.N cần có trong từng interlude Nhi ở phần mở đầu. Interlude Nhi là việc của ROM; mục này chỉ ghi phần quá khứ. Không phải blueprint.
 
-Nguồn: bốn interlude Nhi v1 (`content/posts/legacy/05b-hong-phan.md`, `06b-mau-giay-can.md`, `09b-kem-vien-nhu-vang.md`, `10b-hong-dat.md`) đối chiếu với thu-v6 ch.1–5 và plan `de-xuat/qk-t-plan-ch1-het-cap-2.md`. Interlude Nhi là việc của RM (`[giao RM]` ở plan PAST.T §1); mục này chỉ ghi phần PAST.N cần có trong từng interlude. Luật đặt tên: một màu có sắc độ, mở bằng một dòng ghi chú trong điện thoại cô (`01-rules-viet.md`). Register ấm và sắc (§0).
+Nguồn: bốn interlude Nhi v1 (`content/posts/legacy/05b-hong-phan.md`, `06b-mau-giay-can.md`, `09b-kem-vien-nhu-vang.md`, `10b-hong-dat.md`) đối chiếu với thu-v6 ch.1–5 và plan `proposals/qk-t-plan-ch1-het-cap-2.md`. Interlude Nhi là việc của RM (`[giao RM]` ở plan PAST.T §1); mục này chỉ ghi phần PAST.N cần có trong từng interlude. Luật đặt tên: một màu có sắc độ, mở bằng một dòng ghi chú trong điện thoại cô (`01-rules-viet.md`). Register ấm và sắc (§0).
 
 **Bản nháp** `[31/10]`: đã viết đủ năm interlude theo mục này, ở `claude/ban-nhap/thu-v6/01b-hong-phan.md`, `02b-xanh-matcha.md`, `03b-mau-giay-can.md`, `04b-kem-vien-nhu-vang.md`, `05b-hong-dat.md`. Chờ tác giả đọc.
 
@@ -235,12 +235,12 @@ Tác giả, 30/10: tác động của Thảo lên cốt truyện và bài học 
 
 ## handoffs
 
-- **RM:** `de-xuat/rm-handoff.md` §9 trỏ về file này; session RM đọc thẳng `_archive/tuyen/qua-khu/nhi.md` cho mọi chất liệu về Nhi. §9 chỉ giữ việc riêng của RM: lớp nghi ngờ, hợp tác shop, tuyến Phong, gương ở hiện tại.
+- **RM:** `proposals/rm-handoff.md` §9 trỏ về file này; session RM đọc thẳng `_archive/tuyen/qua-khu/nhi.md` cho mọi chất liệu về Nhi. §9 chỉ giữ việc riêng của RM: lớp nghi ngờ, hợp tác shop, tuyến Phong, gương ở hiện tại.
 - **Q-001:** dòng K17 `locked 29/10`; §3 thêm dòng Khải biết kế hoạch lượt 2 nên càng đề phòng Thuyên (cho session TH).
 - **Kiến trúc, Q-049:** đã đóng 31/10 (lịch 2024–2025). Ch.1 thu-v6 đã ghi T7 5/10/2024, *Summit 2024*; trang phục ch.1 (cardigan hồng nhạt, váy trắng, Vespa hồng) khớp §1.5. Interlude Nhi v1 còn ghi năm 2026: lịch mới ở §8.
 - **Plan phần mở đầu PAST.T, Q-050** `locked 31/10`: ở phần mở đầu PAST.N chỉ có mảnh vụn trong các interlude 1b–5b (§8). Phần quá khứ thật của Nhi, từ N.4, để sang GĐ1, sau X-05. Vì vậy mức S của PAST.N nên đặt ở GĐ1, không ở phần mở đầu.
 
-- **Lớp nghi ngờ của Thuyên** (thuộc ROM.TN, ghi để lần ngược) `locked 29/10, hướng`: Tiểu thư nhà giàu, hot Instagram, TikTok mà thích mình thì quá vô lý: thêm một lớp lý do hợp lý để anh tin Nhi không thích anh. Cô đanh đá với anh, nên anh càng tin. Triển khai: `de-xuat/rm-handoff.md` §9.2.
+- **Lớp nghi ngờ của Thuyên** (thuộc ROM.TN, ghi để lần ngược) `locked 29/10, hướng`: Tiểu thư nhà giàu, hot Instagram, TikTok mà thích mình thì quá vô lý: thêm một lớp lý do hợp lý để anh tin Nhi không thích anh. Cô đanh đá với anh, nên anh càng tin. Triển khai: `proposals/rm-handoff.md` §9.2.
 
 ## gaps
 
@@ -254,5 +254,5 @@ Tác giả chốt toàn bộ đề xuất ngày 31/10. Còn lại:
 6. Sửa canon theo §1.2, §1.5, §5 (không sửa hộ; "tone hồng" trong lõi giữ nguyên): thẻ Nhi (§1 chiến lược sống, §5 giọng, nấc 0, §8, thang nấc quanh Thảo); BRIEF §3 "cãi là mặc định" thành "đanh đá khi giành quyền lợi hoặc bị chọc cay quá"; `02-hoi-dong-nhi.md` theo §5.2; bible và mạch về Đăng; khi viết lại chương cũ sang v2, giảm "hồng" ở đồ mặc, không gian cô chọn và tên interlude.
 7. Mức đỉnh của PAST.N có nên nâng khỏi A (session kiến trúc); PAST.N đề nghị mức S ở GĐ1 (§6).
 8. Lấy dần các neo `page · chờ duyệt`: đọc lại nguyên văn, chốt nấc.
-9. Bảng chỗ đọc của plan PAST.T phần mở đầu (`de-xuat/qk-t-plan-ch1-het-cap-2.md` §1) mới có 1b và 2b; thêm 3b, 4b, 5b là việc của session PAST.T hoặc kiến trúc.
+9. Bảng chỗ đọc của plan PAST.T phần mở đầu (`proposals/qk-t-plan-ch1-het-cap-2.md` §1) mới có 1b và 2b; thêm 3b, 4b, 5b là việc của session PAST.T hoặc kiến trúc.
 10. Năm interlude 1b–5b: đã có bản nháp 31/10 (§8), chờ tác giả đọc.

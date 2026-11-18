@@ -109,7 +109,7 @@ Công thức mỗi nấc: **nhiên liệu → phản ứng của anh → nấc m
 
 ### Lối vào B: một yêu cầu, một ý mới, một thay đổi (từ dưới lên)
 
-1. **Node chủ là ai?** Không có thì: phục vụ trục nào? Có thì đề xuất node mới (`de-xuat/`); không thì hạ thành chất liệu (`kho/`).
+1. **Node chủ là ai?** Không có thì: phục vụ trục nào? Có thì đề xuất node mới (`proposals/`); không thì hạ thành chất liệu (`kho/`).
 2. **Giai đoạn và mức** của node chủ quyết định độ nặng quy trình (`config/levels.md`, *Mức quyết định độ nặng quy trình*).
 3. **Lan truyền:** giao điểm chứa tình tiết → node khác mức ≥ S phải kiểm; niềm tin mà tình tiết tiêu thụ còn khớp không; dải hiện sinh có lùi nấc không; sổ "ai biết gì" có rò không; register của nhịp còn trong ô cho phép không.
 4. **Đầu ra:** danh sách node bị ảnh hưởng; `Q-` mới cho mọi chỗ chưa có đáp án.

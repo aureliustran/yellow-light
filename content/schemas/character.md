@@ -7,7 +7,7 @@ updated: 2026-11-13
 required: [id, kind, status, updated, aliases, exports]
 aliases: [schema.character]
 sources:
-  - "[[de-xuat/kien-truc-framework|kien-truc-framework.md §5]]"
+  - "[[proposals/kien-truc-framework|kien-truc-framework.md §5]]"
 ---
 # schema · character
 

@@ -1,3 +1,11 @@
+---
+id: PROP-024
+kind: proposal
+status: proposed
+updated: 2026-11-19
+touches: []
+aliases: ["th-tai-cau-truc-lab", "proposals/th-tai-cau-truc-lab"]
+---
 # Đèn vàng – Tái cấu trúc tuyến Thriller: kế hoạch
 
 Oct 25, 2026 · @aureliustran. **[đề xuất]** Kế hoạch cho session tập trung vào TH. Ý tác giả (25/10, 21:32, nguyên văn ý): TH thật sự rất quan trọng, vì nó là điểm trưởng thành cực lớn về tâm thức, bàn đạp cho các arc sau trên con đường chinh phục thành công để thành CTO; lab là nơi đầu tiên Thuyên khám phá và thể hiện năng lực trên thương trường và trong tech. Cần tái cấu trúc lab thành một nơi giành quyền lực thật: khác v1 ("môi trường toàn rắn độc, nói xấu"), đây là nơi có những người thực sự có năng lực, hiểu rõ quyền lợi của bản thân, và sẵn sàng giành nó từ người khác.

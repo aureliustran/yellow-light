@@ -26,7 +26,7 @@ No `bp-anchor`, `bp-drift`, `bp-coverage` findings for this chapter.
 Never edit the chapter to match the blueprint. New canon on the page goes to the author.
 
 ## First sync of already written chapters
-Build the blueprint backwards from the text (scenes, events, anchors), then sync as above. If an older plan exists for the chapter (`content/de-xuat/*plan*`), read its part for this chapter and record every difference between plan and text in `gaps`; the text wins.
+Build the blueprint backwards from the text (scenes, events, anchors), then sync as above. If an older plan exists for the chapter (`content/proposals/*plan*`), read its part for this chapter and record every difference between plan and text in `gaps`; the text wins.
 
 ## Transitional
-Until `content/plans/` exists, the blueprint is `content/de-xuat/BP.<edition>.<nn>.md` (see the transitional table in `content/GUIDELINES.md`).
+Until `content/plans/` exists, the blueprint is `content/proposals/BP.<edition>.<nn>.md` (see the transitional table in `content/GUIDELINES.md`).

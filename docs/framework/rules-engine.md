@@ -4,7 +4,7 @@ kind: spec
 status: draft
 updated: 2026-11-13
 sources:
-  - "[[de-xuat/kien-truc-framework|content/de-xuat/kien-truc-framework.md §6, §7, §8.2 (10/11)]]"
+  - "[[proposals/kien-truc-framework|content/proposals/kien-truc-framework.md §6, §7, §8.2 (10/11)]]"
 ---
 # Rules engine
 

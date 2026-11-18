@@ -1,3 +1,11 @@
+---
+id: PROP-021
+kind: proposal
+status: proposed
+updated: 2026-11-19
+touches: []
+aliases: ["th-mang-luoi-loi-ich", "proposals/th-mang-luoi-loi-ich"]
+---
 # Đèn vàng – TH: mạng lưới lợi ích, phe phái như mắt xích, thiết kế nhân sự lab
 
 Oct 25, 2026 · @aureliustran. **[đề xuất]** Chưa duyệt. Yêu cầu của tác giả (25/10, 23:09 và 23:13): lập bản thiết kế đề xuất về mạng lưới lợi ích và các phe phái như mắt xích, từ đó thiết kế nhân sự lab; được chỉnh ở mức cao nhất, làm lại từ đầu, được xóa nhân vật và phe phái cũ; Diệp Anh và anh Tuấn đã thống nhất.

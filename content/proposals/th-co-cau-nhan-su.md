@@ -1,3 +1,11 @@
+---
+id: PROP-018
+kind: proposal
+status: proposed
+updated: 2026-11-19
+touches: []
+aliases: ["th-co-cau-nhan-su", "proposals/th-co-cau-nhan-su"]
+---
 # Đèn vàng – TH: tái cơ cấu nhân sự lab Thiên Nhãn
 
 Oct 25, 2026 · @aureliustran. **[đề xuất]** Chưa duyệt. Tác giả (25/10, 23:21, 23:23): ở v1, các nhân vật nữ bên kinh doanh có mặt ở lab vì anh Tuấn làm việc bừa bãi, muốn tuyển nhân viên nữ để quấy rối; một anh Tuấn có năng lực, biết mình có thể bị loại nếu kết quả không tốt bị ghi lại làm bằng chứng, sẽ không làm thế; ở v2 rất khó có đủ lý do để giữ các nhân viên ấy. Cần tái cơ cấu nhân sự, có thể dựa theo cơ cấu một R&D trong thực tế, ở mức đề xuất.

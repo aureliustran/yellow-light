@@ -1,3 +1,11 @@
+---
+id: PROP-022
+kind: proposal
+status: proposed
+updated: 2026-11-19
+touches: []
+aliases: ["th-nguyen-lieu-trien-khai-production", "proposals/th-nguyen-lieu-trien-khai-production"]
+---
 # Đèn vàng – Nguyên liệu TH: thiết kế hệ phân tán đưa model lên production (bản cũ)
 
 Oct 25, 2026 · @aureliustran. **[nguyên liệu: bản cũ]** Tác giả (25/10, 22:35): phần bản thiết kế hệ thống phân tán để đưa model lên production của Thuyên ở bản cũ cần giữ; đưa mạch ấy về đây, chưa sửa gì.

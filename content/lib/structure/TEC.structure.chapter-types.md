@@ -18,7 +18,7 @@ Quy ước đặt tên, mục đích từng loại chương ngoài mạch chính
 
 ## steps
 
-1. **Tên chương:** chương mạch chính đánh số, tên đồ vật hoặc âm thanh. Interlude không đánh số; **POV Thuyên: tên là một cảm xúc lý trí đè xuống, mở bằng một câu anh viết dở, lần này anh không xóa** (`de-xuat/qk-t-plan-viet-lai-quang-1-v3.md` §0.4; trang: *Cô độc*, *Mỏi mệt*, *Hoang mang*, *Sợ*, *Tiếc nuối*); POV Nhi: tên là một màu, mở bằng một dòng trích ghi chú trong điện thoại cô; POV Diệp Anh: tên một món trang phục cô mặc trong interlude (*Măng tô*…); POV Phong: tên một loại phim chụp ảnh (*Portra 400*) `chốt 15/10`. Interlude nhiều góc nhìn: gộp quy ước của từng người thành một tên, đọc lên vẫn tự nhiên `chốt 15/10`.
+1. **Tên chương:** chương mạch chính đánh số, tên đồ vật hoặc âm thanh. Interlude không đánh số; **POV Thuyên: tên là một cảm xúc lý trí đè xuống, mở bằng một câu anh viết dở, lần này anh không xóa** (`proposals/qk-t-plan-viet-lai-quang-1-v3.md` §0.4; trang: *Cô độc*, *Mỏi mệt*, *Hoang mang*, *Sợ*, *Tiếc nuối*); POV Nhi: tên là một màu, mở bằng một dòng trích ghi chú trong điện thoại cô; POV Diệp Anh: tên một món trang phục cô mặc trong interlude (*Măng tô*…); POV Phong: tên một loại phim chụp ảnh (*Portra 400*) `chốt 15/10`. Interlude nhiều góc nhìn: gộp quy ước của từng người thành một tên, đọc lên vẫn tự nhiên `chốt 15/10`.
 2. **Mục đích từng loại chương ngoài mạch chính:**
 
 | Loại | Mục đích |

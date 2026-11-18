@@ -8,7 +8,7 @@ required: [id, kind, status, updated, statement, source]
 aliases: [schema.article]
 sources:
   - "[[docs/framework/rules-engine|docs/framework/rules-engine.md]]"
-  - "[[de-xuat/kien-truc-framework|kien-truc-framework.md §6]]"
+  - "[[proposals/kien-truc-framework|kien-truc-framework.md §6]]"
 ---
 # schema · article
 

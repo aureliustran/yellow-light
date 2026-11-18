@@ -12,12 +12,12 @@ aliases: [GD.T, Nhà Thuyên]
 sources:
   - "_archive/tuyen/README.md §4 (chuyển 10/11)"
   - "_archive/tuyen/qua-khu/thuyen.md §6.9 (chuyển 11/11)"
-  - "[[de-xuat/cay-tuyen|de-xuat/cay-tuyen.md]]"
+  - "[[proposals/cay-tuyen|proposals/cay-tuyen.md]]"
   - "tác giả 11/11 (FAM.T định nghĩa, nối PAST.T qua giao điểm)"
 ---
 # FAM.T · Nhà Thuyên
 
-Cuộc gọi bốn phút mười hai giây, áo sơ mi trắng, giỗ ông và lời khoe 50 triệu, chiến tranh lạnh, trị liệu gia đình (`de-xuat/cay-tuyen.md`).
+Cuộc gọi bốn phút mười hai giây, áo sơ mi trắng, giỗ ông và lời khoe 50 triệu, chiến tranh lạnh, trị liệu gia đình (`proposals/cay-tuyen.md`).
 
 Nhà Thuyên: mẹ, bố, em trai Khánh, và Thuyên là con cả. Thuộc tính tĩnh của từng người ở gói [[CH.thuyen]] (mục *gia đình*, *em trai Khánh*) và các hàm [[FN.thuyen.thieu]] (thước di động), [[FN.thuyen.quan-su]] (thao túng em, nguồn thứ hai). Node này **định nghĩa quan hệ** trong nhà; tình tiết quá khứ của nhà là lá của [[PAST.T]], đọc định nghĩa ở đây qua giao điểm [[X-019]] `proposed 11/11`.
 

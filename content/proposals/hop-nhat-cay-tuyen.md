@@ -1,6 +1,14 @@
+---
+id: PROP-006
+kind: proposal
+status: proposed
+updated: 2026-11-19
+touches: []
+aliases: ["hop-nhat-cay-tuyen", "proposals/hop-nhat-cay-tuyen"]
+---
 # Đèn vàng – Cây tuyến làm cây quyết định, hợp nhất với kiến trúc hiện hành
 
-Oct 25, 2026 · @aureliustran. **[đề xuất]** Chưa duyệt. Yêu cầu của tác giả (25/10): dùng cây tuyến (`de-xuat/cay-tuyen.md`) làm cây quyết định để AI biết tập trung vào tuyến nào khi lập plan; đọc lại kiến trúc và quy trình cũ; chọn cây tuyến làm kiến trúc chính nếu nó khớp với cái đã có, nếu không thì đề xuất các phương án hợp nhất.
+Oct 25, 2026 · @aureliustran. **[đề xuất]** Chưa duyệt. Yêu cầu của tác giả (25/10): dùng cây tuyến (`proposals/cay-tuyen.md`) làm cây quyết định để AI biết tập trung vào tuyến nào khi lập plan; đọc lại kiến trúc và quy trình cũ; chọn cây tuyến làm kiến trúc chính nếu nó khớp với cái đã có, nếu không thì đề xuất các phương án hợp nhất.
 
 Đã đọc: `kien-truc.md`, `quy-trinh.md`, `README.md`, `canon/cau-hoi.md`, Project `claude/v2/de-xuat-kien-truc.md` (đã thay), skill `den-vang-tong-hop-cot-truyen`, `den-vang-pipeline`.
 
@@ -92,7 +100,7 @@ yêu cầu / ý mới / chốt mới
   └─ 1. Node chủ là ai?
        ├─ có → sang 2
        └─ không → luật sinh tuyến: phục vụ trục H nào?
-            ├─ có → đề xuất node mới (ghi vào de-xuat/), chọn cha
+            ├─ có → đề xuất node mới (ghi vào proposals/), chọn cha
             └─ không → hạ thành chất liệu (kho/)
   └─ 2. Tình tiết rơi vào giai đoạn nào, node mang mức gì ở đó → chọn độ nặng quy trình (4.3)
   └─ 3. Lan truyền
@@ -112,7 +120,7 @@ Bổ sung cho `quy-trinh.md` §4:
 | Mức của node chủ ở giai đoạn của việc | Quy trình | Phản biện độc lập |
 | --- | --- | --- |
 | SSS, SS+ | `plot-synthesis` đầy đủ (pattern, tìm kiếm, phương án, phản biện) trước khi viết | Bắt buộc |
-| SS, S | `de-xuat/` theo khuôn 4.2 (phương án theo mức can thiệp) | Bắt buộc nếu đổi nhân quả của nhiều chương |
+| SS, S | `proposals/` theo khuôn 4.2 (phương án theo mức can thiệp) | Bắt buộc nếu đổi nhân quả của nhiều chương |
 | A, B | Ghi thẳng vào node, đánh dấu `[đề xuất]`, báo tác giả | Không |
 | C, D | Ghi thẳng vào node | Không |
 

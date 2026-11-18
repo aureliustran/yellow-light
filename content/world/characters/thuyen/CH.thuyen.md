@@ -24,7 +24,7 @@ sources:
   - "04c"
   - "ch.05 (page)"
   - "characters.yaml (v1)"
-  - "[[de-xuat/qk-t-cap-3-motif-lop-10|de-xuat/qk-t-cap-3-motif-lop-10.md §1]]"
+  - "[[proposals/qk-t-cap-3-motif-lop-10|proposals/qk-t-cap-3-motif-lop-10.md §1]]"
   - "_archive/tuyen/qua-khu/thuyen.md (mốc, §1–3, §6.9)"
   - "_archive/tuyen/qua-khu/thuyen-co-may.md §2–4"
   - "_archive/tuyen/qua-khu/thuyen-adhd.md §4, §7"

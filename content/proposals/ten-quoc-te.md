@@ -9,7 +9,7 @@ touches: ["[[SEC-001]]", "[[CH.thuyen]]", "[[CH.nhi]]", "CH.khai (chưa có file
 sources:
   - "Ý tưởng của tác giả 13/11 (chat): nhiều nhân vật dùng tên quốc tế ở môi trường công việc, giao thiệp quốc tế; Thuyên thực tập dùng Aurelius; Nhi, Khải dùng tên quốc tế ở công ty và tập đoàn nên Thuyên không có manh mối."
   - "Tác giả 13/11 (chat): dùng cả hai lớp che; Thuyên thấy tên quốc tế của Nhi và không nghi ngờ, vì Nhi vẫn có lên công ty; PROP-001 che danh tính Nhi ở công ty, PROP-002 che ở các nơi khác."
-  - "[[de-xuat/q-001-thuyen-biet-than-phan-nhi|q-001-thuyen-biet-than-phan-nhi.md §2–§5]]"
+  - "[[proposals/q-001-thuyen-biet-than-phan-nhi|q-001-thuyen-biet-than-phan-nhi.md §2–§5]]"
 ---
 # PROP-001 · Tên quốc tế ở công sở
 

@@ -398,7 +398,7 @@ Phần quá khứ phải lên trang: ba quãng, chuỗi interlude, thiết bị 
 | Quãng | Phạm vi | Kể ở đâu | Bài phát biểu summit |
 | --- | --- | --- | --- |
 | **1. Áp suất không** | Mầm non → lớp 9 | ~~Ch.2–6, trước summit~~ **`locked 28/10, 14:15`** Trước summit chỉ có phần né (điểm né, cảm xúc không chủ, mật mã ch.0); kể ở **năm interlude sau summit** (*Sợ*, *Tiếc nuối*, *Nhục nhã*, *Hả hê*, *Trống rỗng*), mở sau đêm kiểm kê "kẻ cực mạnh mà không ai sợ". Plan v3 §0 | Nói được bản đẹp: *"Năm lớp chín, em đỗ vào lớp chuyên Toán của tỉnh."* |
-| **2. Cái tôi** | Lớp 10 → hết lớp 12 | **Sau summit, tám interlude Thuyên** (tên là một cảm xúc, mở bằng một câu anh viết dở). **`locked 30/10`** Kể liền sau năm interlude quãng 1, cùng một chuỗi mười ba đêm (README luật 4; `de-xuat/qk-t-plan-ch1-het-cap-2.md` §3) | Không muốn liên tưởng tới. Chỉ một dòng: giải tỉnh, đội tuyển quốc gia |
+| **2. Cái tôi** | Lớp 10 → hết lớp 12 | **Sau summit, tám interlude Thuyên** (tên là một cảm xúc, mở bằng một câu anh viết dở). **`locked 30/10`** Kể liền sau năm interlude quãng 1, cùng một chuỗi mười ba đêm (README luật 4; `proposals/qk-t-plan-ch1-het-cap-2.md` §3) | Không muốn liên tưởng tới. Chỉ một dòng: giải tỉnh, đội tuyển quốc gia |
 | **3. Hòa khí** | Đại học → hết thực tập | Ch.7, trước summit, khung tổng duyệt | Nói được: hackathon, CLB, đề tài |
 
 **Luật riêng của PAST.T** (bổ sung cho bốn luật ở README §3):
@@ -869,7 +869,7 @@ Không dùng "rejection sensitive dysphoria" như thuật ngữ chính thức (c
 
 - **B.thuyen-022, chặng đổ vỡ** `locked 11/11`: sự kiện là thất bại HSG quốc gia lớp 11 và quá trình vực dậy (quãng 2, từ 4/2021); lá chưa định nghĩa. Viết khi PAST.T viết lại.
 
-- Chuyển cảnh chi tiết còn nằm ở nguồn cũ: thang bằng chứng cấp 2, đối kháng với bố mẹ, ám ảnh luyện tập, cô bạn mập mờ, lộ trình sau trượt quốc gia, du học (`thuyen-hai-cai-toi.md` §3–9, §14); cụm cấp 3 (`de-xuat/qk-t-cap-3-motif-lop-10.md`); cảnh QT- của plan quãng 1 (`de-xuat/qk-t-plan-viet-lai-quang-1-v3.md`); gia đình và em trai Khánh (`thuyen.md` §6.9). Mỗi cảnh thành lá khi viết interlude tương ứng.
+- Chuyển cảnh chi tiết còn nằm ở nguồn cũ: thang bằng chứng cấp 2, đối kháng với bố mẹ, ám ảnh luyện tập, cô bạn mập mờ, lộ trình sau trượt quốc gia, du học (`thuyen-hai-cai-toi.md` §3–9, §14); cụm cấp 3 (`proposals/qk-t-cap-3-motif-lop-10.md`); cảnh QT- của plan quãng 1 (`proposals/qk-t-plan-viet-lai-quang-1-v3.md`); gia đình và em trai Khánh (`thuyen.md` §6.9). Mỗi cảnh thành lá khi viết interlude tương ứng.
 - Mặt kia (`other-face`) của phần lớn niềm tin.
 - Năm của 3.2 và 3.4.
 
@@ -950,7 +950,7 @@ Danh sách đầy đủ ở `thuyen-hai-cai-toi.md` §13. Ảnh hưởng trực 
 | File | Sửa |
 | --- | --- |
 | `qua-khu/thuyen.md` (thẻ Thuyên) | **Đã thêm** dòng *Thân thể, thần kinh* (1m83, ADHD) (01/11) |
-| `de-xuat/qk-t-plan-viet-lai-quang-1-v3.md` | **Đã thêm** §0.5 Gieo ADHD (01/11) |
+| `proposals/qk-t-plan-viet-lai-quang-1-v3.md` | **Đã thêm** §0.5 Gieo ADHD (01/11) |
 | `qua-khu/thuyen-cai-toi-doc-co-che.md` §4.2 K3, §4.6 | Ghi tầng ADHD dưới cò *cần lực* và dưới thằng bé ở cột lớp một |
 | `qua-khu/thuyen-hai-cai-toi.md` §7 thuốc giảm đau | Ghi ranh: ADHD không phải "thuốc", không trộn ẩn dụ |
 
@@ -965,12 +965,12 @@ Danh sách đầy đủ ở `thuyen-hai-cai-toi.md` §13. Ảnh hưởng trực 
 | như trên, §7 bảng mốc | Dòng *Đại học* | Thêm: "Giọng gọi theo cò; anh mạnh, anh bớt đau, đặt cạnh nhau" |
 | như trên, §11 bảng NT | — | Thêm NT-mới *Trong đầu thì vô hại* |
 | như trên, §6 C6b | Nhịp *Thuốc* | Thêm hệ quả: luật ngầm "giọng được sống, miễn đừng ra miệng" |
-| `de-xuat/qk-t-plan-ch1-het-cap-2.md` §3 dòng 14–16 | Nội dung từng interlude | Thêm cột cò, giọng, bộ dịch theo §5 |
+| `proposals/qk-t-plan-ch1-het-cap-2.md` §3 dòng 14–16 | Nội dung từng interlude | Thêm cột cò, giọng, bộ dịch theo §5 |
 | Bản nháp ba interlude | Toàn văn | Viết lại theo §5–6 khi tác giả chốt |
 | `rules/registers.md` §3, ô `PAST.T` × MĐ | "Chỉ phần né… một câu R9 xóa" | Thêm: ba interlude đại học trước ch.5 được R9 (khối giọng) và R8 (hủy diệt, hệ quả) |
 | `qua-khu/thuyen.md` (thẻ Thuyên) | Chưa ghi chiều cao | **1m83** `locked 31/10, tác giả` |
 | Mẫu ch.6 sổ hai cột (`claude/ban-nhap/thu-v5/mau-ch06-hai-nua.md`) | "Ngã xe mười một lần" | Đổi theo *Sợ* (đã đăng): lần thứ mười hai xe đổ vào bờ tường |
-| Plan quãng 1 (`de-xuat/qk-t-plan-viet-lai-quang-1-v3.md`) | Cột điện chỉ là một dòng trong sổ hai cột | Dựng cảnh đá bóng "đứng như cột điện" ở interlude quãng 1 tương ứng, để khối R9 ở *Hoang mang* có chỗ dựa |
+| Plan quãng 1 (`proposals/qk-t-plan-viet-lai-quang-1-v3.md`) | Cột điện chỉ là một dòng trong sổ hai cột | Dựng cảnh đá bóng "đứng như cột điện" ở interlude quãng 1 tương ứng, để khối R9 ở *Hoang mang* có chỗ dựa |
 
 #### cai-toi-doc-co-che §8 · Câu hỏi còn treo
 
@@ -1007,4 +1007,4 @@ Dựng `qua-khu/thuyen.md` (bảng neo theo khuôn 5 trường), đặt tếu v�
 2. Số và lời của NT mới *Đúng chỉ thắng khi đứng trên cao*.
 3. Điểm dừng cụ thể của răn (§3.3 đề xuất).
 4. Vang khớp chính xác giữa C6b và 16/7: câu hay vật nào.
-5. **Cho session TH:** mỗi nấc áp chế ở GĐ2 phải gắn với một chế độ: tên lửa trúng (kéo xuống rồi đè), khí thải (sau một lần trượt), hoặc răn (người yếu sẵn, có điểm dừng). Người nghe câu "Sướng thế mà còn sai à?" (`registers.md` §6.2) chọn từ `de-xuat/th-mang-luoi-loi-ich.md` theo chế độ ấy.
+5. **Cho session TH:** mỗi nấc áp chế ở GĐ2 phải gắn với một chế độ: tên lửa trúng (kéo xuống rồi đè), khí thải (sau một lần trượt), hoặc răn (người yếu sẵn, có điểm dừng). Người nghe câu "Sướng thế mà còn sai à?" (`registers.md` §6.2) chọn từ `proposals/th-mang-luoi-loi-ich.md` theo chế độ ấy.
