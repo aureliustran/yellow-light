@@ -29,6 +29,30 @@ Chuyển 14/11 từ `rules/registers.md` §3 (ma trận node × giai đoạn). M
 | --- | --- | --- | --- | --- |
 | R1 | R1 | R1 chua · *R9* (câu cố tình làm đau, rạn nứt) | *R8* | R7 → R1 |
 
+
+### Hài: Thuyên – Vũ (chửi thương, song tấu đổi vai) `proposed`
+
+**Quan hệ ẩn dụ:** hai ông già cãi nhau ở quán nước, hoặc vợ chồng già. Mỗi người nhìn người kia qua lăng kính ấy.
+
+**Đổi vai theo chiến trường:**
+
+| Chiến trường | Người gây chuyện | Người nhìn | Ai thắng |
+| --- | --- | --- | --- |
+| Sân bóng | Thuyên (meme, khiêu khích) | Vũ (chửi bằng hình ảnh, tố với khán giả) | Thuyên thắng bóng, Vũ thắng câu chửi |
+| Quần áo, cái tôi bề ngoài | Vũ (áo hoa) rồi Thuyên (cổ áo) | Đổi lượt | Mỗi người thắng một lượt |
+| Tình cảm | Thuyên (tự lừa mình) | Vũ (người duy nhất nói thẳng) | Vũ thắng lý, Thuyên vẫn không làm |
+
+**Máy chạy:**
+1. Vũ hạ Thuyên bằng một hình ảnh lệch từ đời sống của Vũ ("Mặt mày như tờ A4 đi ký hợp đồng"). Leo theo ba mức của `rules/swearing/chui-bay-thiet-ke.md`.
+2. Thuyên đáp lạnh, chính xác, kèm mỉa. Không đáp bằng độ dày của chữ tục.
+3. **Hành động đi ngược lời chửi:** gật đầu duyệt, mua áo, bao bữa. Đây là chỗ lành của vi phạm.
+
+**Trò chạy dài đã có:** "Biết hết mà vẫn thua" (ch.9, ch.23); "idol" (ch.1 → ch.34); "bàn là của mẹ tao".
+
+**Ranh:** Vũ không lấy thân hình làm trò cười trên trang (thẻ Vũ). Vũ biết sự việc, không biết bên trong. Câu chửi không chạm cái gối, những đêm khóc (TB-1, TB-7).
+
+Nguồn: `assets/kho/hai-ky-thuat.md` §3.1 (nghiên cứu 05/11, chuyển 19/11). Kỹ thuật chung: `lib/humor/`.
+
 ## weight
 
 | OPEN | P1 | P2 | BREAK | AFTER | POST |

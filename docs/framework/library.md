@@ -38,6 +38,8 @@ lib/<aspect>/TEC.<aspect>.*.md   moves
 assets/samples/SMP-NNN.md        samples; raw humor material → assets/humor/
 ```
 
+Real-world information a humor scene may use (memes, slang) is not style: it lives in `info/` ([[INFO.humor]]), chosen per scene. Lookup tables the text must follow (the Hà Tĩnh dictionary, the display-block table) live in `storage/`.
+
 Registers: R0 default, R1 everyday and humor, R2 romance, R3 intimacy, R4 duel of wits, R5 cold enumeration, R6 recollection, R7 rock bottom, R8 ledger, R9 bitter, R10 interior (Vietnamese names in each file).
 
 ## The default style `locked 13/11`

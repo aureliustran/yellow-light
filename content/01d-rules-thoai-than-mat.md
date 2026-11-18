@@ -52,6 +52,8 @@ Ký hiệu: `…` hụt hơi, bỏ lửng; `~` kéo dài, lên giọng; `—` b�
 
 ## 3. Cảnh thân mật
 
+> **Đã chuyển 19/11** → [[TEC.intimacy.scene]] (bước 8–15); giới hạn: [[LAW.intimacy.limits]], [[LAW.under-18.base]]. Sửa ở entity đích, không sửa ở đây.
+
 Bỏ dòng "viết kín, dừng ở ngưỡng cửa" trong `01-rules-viet.md`. Giới hạn cứng vẫn như mục "Cảnh nóng và fan service": không mô tả hành vi quan hệ, không tả bộ phận sinh dục, chỉ giữa người trưởng thành, tỉnh táo, đồng thuận rõ ràng. Không bao giờ có yếu tố gợi dục với nhân vật dưới 18 tuổi.
 
 1. **Đổi văn phong đúng lúc hết tính toán.** Phần trước vẫn tả cảnh. Đến lúc chạm thì chuyển sang diễn biến cảm xúc: ngoại cảnh gần như biến mất, chỉ còn da, hơi thở, giọng, nhịp tim. Mỗi cảm giác dẫn tới một điều nhân vật hiểu ra. Hết khoảnh khắc thì văn về lại tả cảnh.

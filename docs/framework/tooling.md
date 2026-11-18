@@ -38,6 +38,7 @@ sources:
 | `LAW.check.table-pipe` | a wikilink alias `[[a\|b]]` inside a table row | all | built |
 | `LAW.check.weekday` | a weekday does not match its date | all | built |
 | `LAW.check.level-parent` | a child node outweighs its parent in a phase | nodes | built |
+| `LAW.check.info-valid` | an event uses an info item before its `valid-from` (warning; the item waits for the timeline) | events, `info/` | built |
 | `LAW.check.id-grammar` | an id breaks the grammar or its parent part disagrees with `parent` | all | planned |
 | `LAW.check.id-immutable` | an id changed since the previous commit without an alias | all | planned |
 | `LAW.check.layer` | a reference goes against the layer direction | `world/`, `storylines/`, `rules/`, `core/` | planned |

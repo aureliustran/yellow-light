@@ -334,6 +334,36 @@ law('LAW.check.default-style', () => {
   }
 });
 
+law('LAW.check.info-valid', () => {
+  // tình tiết dùng một mục info mà ngày của tình tiết chưa tới valid-from của mục: cảnh báo (mục không bị xóa, chờ timeline)
+  const sections = new Map(); // 'INFO.x#heading' → valid-from
+  for (const it of items) {
+    if (it.props.kind !== 'info') continue;
+    let cur = null;
+    for (const line of it.body.split(/\r?\n/)) {
+      const h = line.match(/^##\s+(.+?)\s*$/);
+      if (h) { cur = h[1]; continue; }
+      const v = line.match(/^- \*\*valid-from:\*\*\s*(\d{4}(?:-\d{2})?)/);
+      if (v && cur) sections.set(`${it.id}#${cur}`, v[1]);
+    }
+  }
+  for (const ev of items) {
+    if (ev.props.kind !== 'event' || !ev.props.info) continue;
+    const d = (ev.props.date || '').replace(/^"|"$/g, '').match(/^(\d{4})(?:-(\d{2}))?/);
+    for (const m of ev.props.info.matchAll(LINK_RE)) {
+      const p = parseLinkTarget(m[1]);
+      if (!p) continue;
+      const target = resolve(p.target)[0];
+      if (!target || target.props.kind !== 'info') { add('LAW.check.info-valid', 'error', ev, 1, `info trỏ tới thứ không phải info: [[${m[1]}]]`); continue; }
+      if (!p.heading || !d) continue;
+      const vf = sections.get(`${target.id}#${p.heading}`);
+      if (!vf) continue;
+      const evKey = `${d[1]}-${d[2] || '12'}`;
+      if (evKey < (vf.length === 4 ? `${vf}-01` : vf)) add('LAW.check.info-valid', 'warn', ev, 1, `"${p.heading}" (${target.id}) chỉ có từ ${vf}, tình tiết ở ${ev.props.date}: chưa dùng được, chờ timeline`);
+    }
+  }
+});
+
 law('LAW.check.md-link', () => {
   const re = /\]\(([^)\s]+)\)/g;
   for (const it of items) {

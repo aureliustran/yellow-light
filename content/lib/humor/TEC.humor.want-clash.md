@@ -15,11 +15,11 @@ sources:
 ---
 # TEC.humor.want-clash · Hài dựng từ hai mong muốn va nhau
 
-Rút ra khi so bản Claude (viết theo `kho/hai-ky-thuat.md`) với bản tác giả sửa, hai cảnh mẫu 05/11: [[ROM.TN-001]] (dòng 1–7) và [[ROM.TN-002]] (dòng 8–10). Bản nháp ở `claude/ban-nhap/rom-tn/`.
+Rút ra khi so bản Claude (viết theo `assets/kho/hai-ky-thuat.md`) với bản tác giả sửa, hai cảnh mẫu 05/11: [[ROM.TN-001]] (dòng 1–7) và [[ROM.TN-002]] (dòng 8–10). Bản nháp ở `claude/ban-nhap/rom-tn/`.
 
 ## steps
 
-So bản Claude (viết theo `kho/hai-ky-thuat.md`) với bản tác giả sửa. Dòng 1–7: cảnh §3, ví dụ đối chiếu ở §3.4; dòng 8–10: cảnh §3b.
+So bản Claude (viết theo `assets/kho/hai-ky-thuat.md`) với bản tác giả sửa. Dòng 1–7: cảnh §3, ví dụ đối chiếu ở §3.4; dòng 8–10: cảnh §3b.
 
 | # | Bản Claude | Bản tác giả | Luật rút ra |
 | --- | --- | --- | --- |

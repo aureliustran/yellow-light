@@ -1,4 +1,14 @@
-# Đèn vàng – từ điển giọng Hà Tĩnh (`[[ht: gốc || chuẩn]]`)
+---
+id: STO.ha-tinh
+kind: store
+status: locked
+updated: 2026-11-19
+aliases: [tu-dien-ha-tinh, "rules/dialect/tu-dien-ha-tinh", từ điển Hà Tĩnh]
+sources:
+  - "tác giả 01/11 (từ bổ sung); chữ đã có trên trang ch.2–5, interlude"
+  - "tác giả 13/11 (storage là kho thuần túy; từ điển Hà Tĩnh là điển hình; chuyển từ rules/ 19/11)"
+---
+# STO.ha-tinh · Từ điển giọng Hà Tĩnh (`[[ht: gốc || chuẩn]]`)
 
 Nov 1, 2026 · @aureliustran. Nguồn: tác giả bổ sung 01/11 `[stated]`; các mục ở §2 rút từ chữ đã có trên trang (ch.2–5, interlude). Khi viết `[[ht: …]]`, ô thứ hai giữ nguyên chữ phổ thông của bản gốc.
 
@@ -45,11 +55,9 @@ Nov 1, 2026 · @aureliustran. Nguồn: tác giả bổ sung 01/11 `[stated]`; c�
 | chơ | chứ | thay "chớ" (chốt 01/11) |
 | vô | vào |
 
-## 3. Luật dùng
+## 3. Ghi chú tra chữ
 
-- **Bố, mẹ không đổi sang bọ, mạ** (chốt 01/11). Toàn bộ "bọ", "mạ" đã có trên trang được đưa về "bố", "mẹ" (01/11).
-- Thuyên và Vũ nói với nhau bằng giọng Hà Tĩnh (ch.2, ch.5); Thuyên với người Hà Nội dùng giọng Hà Nội (bộ dịch).
-- Chữ tục và viết tắt (đm, vcl, cc) giữ nguyên, không đổi.
+Luật dùng giọng (giữ nguyên trên trang kèm phụ đề; ai nói giọng nào; bố, mẹ không đổi; chữ tục giữ nguyên; câu giống hệt thì không bọc) ở [[LAW.dialect.ha-tinh]] (chuyển 19/11). Còn lại ở đây là ghi chú cho từng chữ:
+
 - "Rứa" chỉ thay "thế" (không thay "à"): giữ nguyên "à" (chốt 01/11).
-- Câu giống hệt giữa hai giọng thì để nguyên, không bọc `[[ht]]`.
 - Tin nhắn chat giữ lối viết tắt: "mi" thay "m", "tau" viết tắt "t".

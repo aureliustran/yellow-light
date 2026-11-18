@@ -64,6 +64,8 @@ Most of the story still lives in old files. Until a folder exists in its new for
 | Registers | `R0`–`R10` as `lib/registers/REG.*` (aliases); full rules still in `content/rules/registers.md` |
 | Laws | old sources: `content/01-rules-viet.md`, `content/01c-rules-thanh-phan.md`, `content/rules/` |
 | Checks marked `planned` in `docs/framework/tooling.md` | not run by `canon:check` yet: do them by reading, and say so in your report. No resolved blocks or write-kits are generated yet |
-| Proposals | `content/proposals/<descriptive-name>.md`; frontmatter `kind: proposal` with `id: PROP-NNN` (next free number: grep `PROP-`) |
+| Proposals | `content/proposals/<descriptive-name>.md`; frontmatter `kind: proposal` with `id: PROP-NNN` (next free number: grep `PROP-`); once merged into canon, move to `proposals/_merged/` with `merged-into` |
+| Lookup tables | `content/storage/STO.<name>.md` (Hà Tĩnh dictionary `STO.ha-tinh`, display blocks `STO.display-blocks`) |
+| Real-world info for scenes | `content/info/<domain>/` (`INFO.humor.meme`: memes with `valid-from`; check `LAW.check.info-valid` before using one) |
 
 Index of old sources: `content/README.md`.

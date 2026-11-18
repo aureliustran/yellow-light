@@ -2,6 +2,8 @@
 
 Nov 5, 2026 · @aureliustran. Nghiên cứu ngày 5/11: twist, thoại hài, cách xây tình tiết hài, tư duy sáng tạo, văn phong hài. Đây là tầng 2 và tầng 3 của kho hài. Tầng 1 (meme, vật liệu) và tầng 4 (sổ tình tiết hài đã có) ở `kho/hai.md`.
 
+> **Đã chuyển 19/11** → style: [[TEC.humor.lenses]] (§0, §7), [[TEC.humor.twist]] (§1), [[TEC.humor.reaction]] (§2.1–2.2), [[TEC.humor.heighten]] (§2.3–2.4), [[TEC.humor.volley]] (§2.5–2.6), [[TEC.humor.button]] (§2.7), [[TEC.humor.callback]] (§4.7–4.8), [[PAT.humor.game]] (§4.1–4.5), [[PAT.humor.snowball]] (§4.6), [[PAT.humor.beat]] (§5); §6 vào markers của [[REG.doi-thuong]]; §3.1 vào mục `style` của [[SOL.VU]], §3.2 vào mục `style` của [[ROM.TN]]. Meme (tầng 1) ở [[INFO.humor.meme]]. Sửa ở entity đích, file giữ làm nguồn gốc và mẫu.
+
 **Nhãn:** toàn file là `[nghiên cứu 05/11]`: nguyên liệu kỹ thuật, chưa chốt thành luật. Mẫu lấy từ chương cũ (`content/posts/legacy/`) và mẫu thử của tác giả (`claude/ban-nhap/thu-v6/mau-vu-thuyen-chui.md`). Nguồn ngoài ở cuối file. Tên tác giả và tác phẩm nước ngoài chỉ ở tài liệu, không lên trang.
 
 **Vì sao có file này:** tác giả nhận xét (05/11): văn phong hài của Claude quá nhạt, thiếu twist, thiếu phản ứng hợp lý trong thoại hài, thiếu kỹ thuật viết và kỹ thuật xây tình tiết. Meme chỉ là vật liệu, chưa phải tình tiết.
@@ -245,7 +247,7 @@ Người đọc biết điều nhân vật không biết, nên mỗi câu của 
 - **Chữ lật nằm cuối câu.**
 - **Lặp nguyên văn làm nhịp** ("Khung là khung." ×3).
 - **Bỏ thẻ thoại, dùng cử chỉ;** bỏ tên gọi trong thoại, người thật ít gọi tên nhau.
-- **Khẩu ngữ đúng người:** giọng Hà Tĩnh giữa Thuyên và Vũ (`rules/dialect/tu-dien-ha-tinh.md`); tiếng Anh chen trong meme; chữ tục theo `rules/swearing/chui-bay-thiet-ke.md`.
+- **Khẩu ngữ đúng người:** giọng Hà Tĩnh giữa Thuyên và Vũ ([[STO.ha-tinh]]); tiếng Anh chen trong meme; chữ tục theo `rules/swearing/chui-bay-thiet-ke.md`.
 - **Không:** giải thích câu đùa; nhân vật cười câu của mình; người kể bình; dồn chữ tục; hài chạm cái đau.
 
 ---

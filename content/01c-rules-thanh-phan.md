@@ -6,6 +6,8 @@ Bổ sung cho 01-rules-viet.md. Quy ước khi viết chương mới để trang
 
 ## Nguyên tắc
 
+> **Đã chuyển 19/11** → bảng khối và quy ước từng loại: [[STO.display-blocks]]; luật: [[LAW.display.blocks]]. Mục *Quy trình* vẫn ở đây.
+
 Khi trong truyện xuất hiện một tài liệu mà nhân vật nhìn thấy nguyên văn, đừng viết nó thành dòng in nghiêng hay đoạn văn thường. Viết nó thành khối riêng. In nghiêng chỉ dành cho suy nghĩ.
 
 | Tài liệu | Khối | Giao diện |

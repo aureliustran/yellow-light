@@ -2,7 +2,7 @@
 id: LAW.display.blocks
 kind: law
 status: locked
-updated: 2026-11-13
+updated: 2026-11-19
 aspect: display
 tier: cung
 basis: "[[ART.0#ART.0.2 · Khối hiển thị]]"
@@ -11,6 +11,7 @@ applies-to: "*"
 except: "none"
 supersedes: none
 technique: none
+data: "[[STO.display-blocks]]"
 check: human
 severity: error
 sources:
@@ -22,7 +23,7 @@ Thuộc [[LAW.default]], phần **cứng**: không node nào bỏ được; lu�
 
 ### C1
 
-Tài liệu nhân vật nhìn thấy nguyên văn (tin nhắn, email, văn bản, code, bảng tính, ghi chú tay) viết thành khối riêng theo bảng của `01c-rules-thanh-phan.md`; in nghiêng chỉ dành cho suy nghĩ. ^C1
+Tài liệu nhân vật nhìn thấy nguyên văn (tin nhắn, email, văn bản, code, bảng tính, ghi chú tay) viết thành khối riêng theo bảng [[STO.display-blocks]]; in nghiêng chỉ dành cho suy nghĩ. ^C1
 
 ### C2
 

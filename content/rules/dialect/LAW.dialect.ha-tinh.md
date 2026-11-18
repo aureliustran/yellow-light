@@ -2,7 +2,7 @@
 id: LAW.dialect.ha-tinh
 kind: law
 status: locked
-updated: 2026-11-13
+updated: 2026-11-19
 aspect: dialect
 tier: cung
 basis: "[[ART.0#ART.0.4 · Giọng địa phương]]"
@@ -11,11 +11,12 @@ applies-to: "participants hoặc pov thuộc FAM.T, PAST.T; cảnh có bố mẹ
 except: "none"
 supersedes: none
 technique: none
+data: "[[STO.ha-tinh]]"
 check: human
 severity: error
 sources:
   - "[[01-rules-viet|01-rules-viet.md, Giọng địa phương]]"
-  - "[[rules/dialect/tu-dien-ha-tinh|rules/dialect/tu-dien-ha-tinh.md §3 (chốt 01/11)]]"
+  - "[[STO.ha-tinh|STO.ha-tinh (bản cũ rules/dialect/tu-dien-ha-tinh.md §3, chốt 01/11)]]"
 ---
 # LAW.dialect.ha-tinh · Giọng Hà Tĩnh
 
@@ -23,7 +24,7 @@ Thuộc [[LAW.default]], phần **cứng**: không node nào bỏ được; lu�
 
 ### C1
 
-Giọng Hà Tĩnh của bố mẹ Thuyên giữ nguyên trên trang, kèm phụ đề bằng khối `[[ht: gốc || chuẩn]]`; chữ lấy theo `rules/dialect/tu-dien-ha-tinh.md`. ^C1
+Giọng Hà Tĩnh của bố mẹ Thuyên giữ nguyên trên trang, kèm phụ đề bằng khối `[[ht: gốc || chuẩn]]`; chữ tra trong [[STO.ha-tinh]]. ^C1
 
 ### C2
 
