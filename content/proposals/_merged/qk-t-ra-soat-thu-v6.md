@@ -1,10 +1,12 @@
 ---
 id: PROP-015
 kind: proposal
-status: proposed
+status: agreed
+merged-into: "[[PAST.T]]"
+merged: 2026-11-19
 updated: 2026-11-19
 touches: []
-aliases: ["qk-t-ra-soat-thu-v6", "proposals/qk-t-ra-soat-thu-v6"]
+aliases: ["qk-t-ra-soat-thu-v6", "de-xuat/qk-t-ra-soat-thu-v6"]
 ---
 # Rà soát bản nháp thu-v6 (ch.0–5) và quyết định 31/10
 

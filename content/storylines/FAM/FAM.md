@@ -11,13 +11,13 @@ style: {default: REG.doi-thuong}
 aliases: [GD, Tuyến gia đình]
 sources:
   - "_archive/tuyen/README.md §4 (chuyển 10/11)"
-  - "[[proposals/cay-tuyen|proposals/cay-tuyen.md]]"
+  - "[[proposals/_merged/cay-tuyen|proposals/_merged/cay-tuyen.md]]"
 ---
 # FAM · Tuyến gia đình
 
 Gốc của các node `FAM.*`. Khung (T2, 10/11): chỉ có `weight` và `children`; mọi mục khác chờ chuyển.
 
-**Gia đình ở trục hiện tại** (2024–2025 trở đi), tách khỏi `PAST` (quá khứ); giao `THR` rất nặng (`proposals/cay-tuyen.md`).
+**Gia đình ở trục hiện tại** (2024–2025 trở đi), tách khỏi `PAST` (quá khứ); giao `THR` rất nặng (`proposals/_merged/cay-tuyen.md`).
 
 ## weight
 

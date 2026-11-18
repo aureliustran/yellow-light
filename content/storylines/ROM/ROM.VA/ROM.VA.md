@@ -10,11 +10,11 @@ weight: {P1: D, P2: D, AFTER: D}
 aliases: [RM.VA, Vũ – An Nhiên]
 sources:
   - "_archive/tuyen/README.md §4 (chuyển 10/11)"
-  - "[[proposals/cay-tuyen|proposals/cay-tuyen.md]]"
+  - "[[proposals/_merged/cay-tuyen|proposals/_merged/cay-tuyen.md]]"
 ---
 # ROM.VA · Vũ – An Nhiên
 
-Tuyến phụ hài; giao `SOL.HD` (`proposals/cay-tuyen.md`). **Không còn tùy chọn** `locked 14/11` (tác giả): một trong ba tuyến tình cảm riêng của hội đồng Nhi (cùng [[ROM.CD]], [[ROM.NL]]).
+Tuyến phụ hài; giao `SOL.HD` (`proposals/_merged/cay-tuyen.md`). **Không còn tùy chọn** `locked 14/11` (tác giả): một trong ba tuyến tình cảm riêng của hội đồng Nhi (cùng [[ROM.CD]], [[ROM.NL]]).
 
 **Khung** (T2, 10/11): `weight`; từ 14/11 có `identity`, `mirror`. Mục khác chờ chuyển.
 

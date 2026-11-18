@@ -4,7 +4,7 @@ kind: proposal
 status: proposed
 updated: 2026-11-19
 touches: []
-aliases: ["qk-t-plan-viet-lai-quang-1-v3", "proposals/qk-t-plan-viet-lai-quang-1-v3"]
+aliases: ["qk-t-plan-viet-lai-quang-1-v3", "de-xuat/qk-t-plan-viet-lai-quang-1-v3"]
 ---
 # Plan viết lại QK.T quãng 1 (mầm non → hết cấp 2) và ch.0 · bản 3 (cấu trúc bản 4)
 

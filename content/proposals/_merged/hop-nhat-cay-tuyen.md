@@ -1,14 +1,16 @@
 ---
 id: PROP-006
 kind: proposal
-status: proposed
+status: agreed
+merged-into: "[[TREE]]"
+merged: 2026-11-19
 updated: 2026-11-19
 touches: []
-aliases: ["hop-nhat-cay-tuyen", "proposals/hop-nhat-cay-tuyen"]
+aliases: ["hop-nhat-cay-tuyen", "de-xuat/hop-nhat-cay-tuyen"]
 ---
 # Đèn vàng – Cây tuyến làm cây quyết định, hợp nhất với kiến trúc hiện hành
 
-Oct 25, 2026 · @aureliustran. **[đề xuất]** Chưa duyệt. Yêu cầu của tác giả (25/10): dùng cây tuyến (`proposals/cay-tuyen.md`) làm cây quyết định để AI biết tập trung vào tuyến nào khi lập plan; đọc lại kiến trúc và quy trình cũ; chọn cây tuyến làm kiến trúc chính nếu nó khớp với cái đã có, nếu không thì đề xuất các phương án hợp nhất.
+Oct 25, 2026 · @aureliustran. **[đề xuất]** Chưa duyệt. Yêu cầu của tác giả (25/10): dùng cây tuyến (`proposals/_merged/cay-tuyen.md`) làm cây quyết định để AI biết tập trung vào tuyến nào khi lập plan; đọc lại kiến trúc và quy trình cũ; chọn cây tuyến làm kiến trúc chính nếu nó khớp với cái đã có, nếu không thì đề xuất các phương án hợp nhất.
 
 Đã đọc: `kien-truc.md`, `quy-trinh.md`, `README.md`, `canon/cau-hoi.md`, Project `claude/v2/de-xuat-kien-truc.md` (đã thay), skill `den-vang-tong-hop-cot-truyen`, `den-vang-pipeline`.
 

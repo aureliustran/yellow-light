@@ -4,7 +4,7 @@ kind: proposal
 status: proposed
 updated: 2026-11-19
 touches: []
-aliases: ["kien-truc-framework", "proposals/kien-truc-framework"]
+aliases: ["kien-truc-framework", "de-xuat/kien-truc-framework"]
 ---
 # Đèn vàng – Framework: docs và content như một codebase
 

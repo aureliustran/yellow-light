@@ -4,7 +4,7 @@ kind: proposal
 status: proposed
 updated: 2026-11-19
 touches: []
-aliases: ["th-nguyen-lieu-tu-canon", "proposals/th-nguyen-lieu-tu-canon"]
+aliases: ["th-nguyen-lieu-tu-canon", "de-xuat/th-nguyen-lieu-tu-canon"]
 ---
 # Đèn vàng – Nguyên liệu TH: những gì canon v2 lấy từ bản cũ
 

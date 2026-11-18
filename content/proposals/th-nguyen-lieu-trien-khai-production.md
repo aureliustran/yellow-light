@@ -4,7 +4,7 @@ kind: proposal
 status: proposed
 updated: 2026-11-19
 touches: []
-aliases: ["th-nguyen-lieu-trien-khai-production", "proposals/th-nguyen-lieu-trien-khai-production"]
+aliases: ["th-nguyen-lieu-trien-khai-production", "de-xuat/th-nguyen-lieu-trien-khai-production"]
 ---
 # Đèn vàng – Nguyên liệu TH: thiết kế hệ phân tán đưa model lên production (bản cũ)
 

@@ -4,7 +4,7 @@ kind: proposal
 status: proposed
 updated: 2026-11-19
 touches: []
-aliases: ["qk-t-cap-3-motif-lop-10", "proposals/qk-t-cap-3-motif-lop-10"]
+aliases: ["qk-t-cap-3-motif-lop-10", "de-xuat/qk-t-cap-3-motif-lop-10"]
 ---
 # Đèn vàng – QK.T cấp 3: motif thất bại, hội chuyên Anh, lớp 10 và MMO
 

@@ -1,10 +1,11 @@
 ---
 id: PROP-013
 kind: proposal
-status: proposed
+status: superseded
+superseded-by: "[[PROP-014]]"
 updated: 2026-11-19
 touches: []
-aliases: ["qk-t-plan-viet-lai-quang-1-v2", "proposals/qk-t-plan-viet-lai-quang-1-v2"]
+aliases: ["qk-t-plan-viet-lai-quang-1-v2", "de-xuat/qk-t-plan-viet-lai-quang-1-v2"]
 ---
 # Plan viết lại QK.T quãng 1 (mầm non → hết cấp 2) và ch.0 · bản 2
 

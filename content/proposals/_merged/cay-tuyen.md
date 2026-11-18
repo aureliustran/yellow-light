@@ -1,10 +1,12 @@
 ---
 id: PROP-004
 kind: proposal
-status: proposed
+status: agreed
+merged-into: "[[TREE]]"
+merged: 2026-11-19
 updated: 2026-11-19
 touches: []
-aliases: ["cay-tuyen", "proposals/cay-tuyen"]
+aliases: ["cay-tuyen", "de-xuat/cay-tuyen"]
 ---
 # Đèn vàng – Cây tuyến: nguồn sự thật cho tình tiết
 

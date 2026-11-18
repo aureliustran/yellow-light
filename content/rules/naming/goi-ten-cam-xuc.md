@@ -1,6 +1,6 @@
 # Đèn vàng – Gọi tên cảm xúc ở POV Thuyên
 
-Oct 28, 2026 · @aureliustran. Sửa Oct 28, 2026 (13:22: thêm §4a, QK.T quãng 1 gọi tên mãnh liệt kèm nhân sinh quan). Luật câu chữ cho lời kể POV Thuyên. Nguồn: chốt 26/10 (23:44 → 23:49), ghi ở `proposals/rm-x11-dem-say.md` §3. File này **thay** dòng "Cấm gọi tên trong lời kể POV Thuyên" và câu "không bao giờ được người kể gọi tên" ở mục *Cảm xúc chuyển dạng, không gọi tên* (chốt 18/10) của `01-rules-viet.md`, trừ các ngoại lệ ở §4. Khi `01-rules-viet.md` chuyển vào `rules/`, gộp file này vào đó.
+Oct 28, 2026 · @aureliustran. Sửa Oct 28, 2026 (13:22: thêm §4a, QK.T quãng 1 gọi tên mãnh liệt kèm nhân sinh quan). Luật câu chữ cho lời kể POV Thuyên. Nguồn: chốt 26/10 (23:44 → 23:49), ghi ở `proposals/_merged/rm-x11-dem-say.md` §3. File này **thay** dòng "Cấm gọi tên trong lời kể POV Thuyên" và câu "không bao giờ được người kể gọi tên" ở mục *Cảm xúc chuyển dạng, không gọi tên* (chốt 18/10) của `01-rules-viet.md`, trừ các ngoại lệ ở §4. Khi `01-rules-viet.md` chuyển vào `rules/`, gộp file này vào đó.
 
 **Nhãn:** `[chốt dd/mm]` tác giả duyệt · `[đề xuất]` chưa duyệt.
 
@@ -29,7 +29,7 @@ Lý do của tác giả: luật cũ có vì Thuyên là người kiểm soát c�
 
 - Gọi tên dày thì lấn át tình tiết. Hành động và thoại gánh cảnh; gọi tên chỉ đặt ở chỗ nó làm được việc mà hành động không làm được.
 - Mỗi lần gọi tên: một câu ngắn, đứng sau một chi tiết cụ thể, không thay chi tiết bằng tính từ.
-- **Mẫu:** cảnh đêm say (`proposals/rm-x11-dem-say.md` §2) gọi tên bốn chỗ trong khoảng 1.200 chữ:
+- **Mẫu:** cảnh đêm say (`proposals/_merged/rm-x11-dem-say.md` §2) gọi tên bốn chỗ trong khoảng 1.200 chữ:
   - "Anh không muốn biết khi nào nó hết." (sau phép đếm ở nụ hôn má)
   - "Anh thấy đau. Cô đã thấy anh. Chỉ là không ai tính phiếu của cô." (chỗ tham vọng mọc ra)
   - "Mắt anh cay." (trước lời hứa)
@@ -111,6 +111,6 @@ Khi một cảnh có cả nhịp được gọi tên và nhịp R8, chuyển b�
 | `01-rules-viet.md` | *Cảm xúc chuyển dạng, không gọi tên*: câu luật đầu mục; dòng *Hồi phục* của bảng chuyển dạng ("lời kể vẫn không gọi tên"); dòng đầu của *Ranh với các luật khác*. Đã thêm dòng trỏ sang file này. Bảng chuyển dạng theo tuổi nay quy định *dạng* của cảm xúc (cả người, dồn một chỗ, một cử động nhỏ), không quy định có gọi tên hay không |
 | `rules/registers.md` | Đã sửa 28/10: dòng phân việc, §0.3, §2.1, §2.5, §3, §5, §7. Đã sửa 04/11 (vào repo 13/11): R10 Nội tâm (§0.6, §1, §2.6, §3, §4.2, §5, §7, §8); 13:52: §2.6.3 nhịp tiêu cực quãng 1 |
 | `_archive/tuyen/qua-khu/thuyen.md`, `thuyen-co-may.md` | Đã sửa 28/10: luật sợi gối, luật riêng QK.T, câu dẫn §5 TB |
-| `proposals/qk-t-plan-viet-lai-quang-1-v2.md` | Plan v3 viết theo §4a |
-| `proposals/rm-handoff.md` §5 | Đề xuất 1 (POV), 2 (ngôn tình chỉ qua thoại) bị thay; câu B đã trả lời |
+| `proposals/_merged/qk-t-plan-viet-lai-quang-1-v2.md` | Plan v3 viết theo §4a |
+| `proposals/_merged/rm-handoff.md` §5 | Đề xuất 1 (POV), 2 (ngôn tình chỉ qua thoại) bị thay; câu B đã trả lời |
 | Skill `den-vang-van-phong`, `den-vang-pipeline`, `den-vang-ra-soat` | Tiêu chí chấm "gọi tên cảm xúc ở POV Thuyên"; thêm tiêu chí §4a cho QK.T |

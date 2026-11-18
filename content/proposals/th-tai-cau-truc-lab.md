@@ -4,7 +4,7 @@ kind: proposal
 status: proposed
 updated: 2026-11-19
 touches: []
-aliases: ["th-tai-cau-truc-lab", "proposals/th-tai-cau-truc-lab"]
+aliases: ["th-tai-cau-truc-lab", "de-xuat/th-tai-cau-truc-lab"]
 ---
 # Đèn vàng – Tái cấu trúc tuyến Thriller: kế hoạch
 

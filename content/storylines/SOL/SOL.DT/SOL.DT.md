@@ -11,7 +11,7 @@ style: {BREAK: REG.day, AFTER: REG.day}
 aliases: [SL.DT, Đời sống Thuyên]
 sources:
   - "_archive/tuyen/README.md §4 (chuyển 10/11)"
-  - "[[proposals/cay-tuyen|proposals/cay-tuyen.md]]"
+  - "[[proposals/_merged/cay-tuyen|proposals/_merged/cay-tuyen.md]]"
 ---
 # SOL.DT · Đời sống Thuyên
 

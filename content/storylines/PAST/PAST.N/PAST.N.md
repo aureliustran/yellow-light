@@ -11,7 +11,7 @@ aliases: [QK.N, Quá khứ Nhi]
 sources:
   - "_archive/tuyen/README.md §4"
   - "_archive/tuyen/qua-khu/nhi.md (chuyển T3, 10/11)"
-  - "[[proposals/cay-tuyen|proposals/cay-tuyen.md]]"
+  - "[[proposals/_merged/cay-tuyen|proposals/_merged/cay-tuyen.md]]"
 ---
 # PAST.N · Quá khứ Nhi
 
@@ -82,7 +82,7 @@ Mỗi mảnh là một lần cô chọn công cụ: khéo hay đanh đá ([[FN.n
 Ở phần mở đầu chỉ có mảnh vụn trong các interlude 1b–5b; không kể trọn neo nào. Quá khứ thật của Nhi, từ N.4, để sang GĐ1, sau giao điểm đề "boyfriend" 8/12 (cũ X-05) `locked 31/10` (Q-050).
 
 ### PAST.N.R6
-Kênh K17 (Q-001) `locked 29/10`: Tài khoản và shop không bao giờ có gia đình, nhà riêng, sự kiện của Astrea; handle không dùng "Sóc". Thuyên thấy: giàu, hot mạng, khớp K3. Dòng đầy đủ: `proposals/q-001-thuyen-biet-than-phan-nhi.md` §4.
+Kênh K17 (Q-001) `locked 29/10`: Tài khoản và shop không bao giờ có gia đình, nhà riêng, sự kiện của Astrea; handle không dùng "Sóc". Thuyên thấy: giàu, hot mạng, khớp K3. Dòng đầy đủ: `proposals/_merged/q-001-thuyen-biet-than-phan-nhi.md` §4.
 
 ## events
 
@@ -235,12 +235,12 @@ Tác giả, 30/10: tác động của Thảo lên cốt truyện và bài học 
 
 ## handoffs
 
-- **RM:** `proposals/rm-handoff.md` §9 trỏ về file này; session RM đọc thẳng `_archive/tuyen/qua-khu/nhi.md` cho mọi chất liệu về Nhi. §9 chỉ giữ việc riêng của RM: lớp nghi ngờ, hợp tác shop, tuyến Phong, gương ở hiện tại.
+- **RM:** `proposals/_merged/rm-handoff.md` §9 trỏ về file này; session RM đọc thẳng `_archive/tuyen/qua-khu/nhi.md` cho mọi chất liệu về Nhi. §9 chỉ giữ việc riêng của RM: lớp nghi ngờ, hợp tác shop, tuyến Phong, gương ở hiện tại.
 - **Q-001:** dòng K17 `locked 29/10`; §3 thêm dòng Khải biết kế hoạch lượt 2 nên càng đề phòng Thuyên (cho session TH).
 - **Kiến trúc, Q-049:** đã đóng 31/10 (lịch 2024–2025). Ch.1 thu-v6 đã ghi T7 5/10/2024, *Summit 2024*; trang phục ch.1 (cardigan hồng nhạt, váy trắng, Vespa hồng) khớp §1.5. Interlude Nhi v1 còn ghi năm 2026: lịch mới ở §8.
 - **Plan phần mở đầu PAST.T, Q-050** `locked 31/10`: ở phần mở đầu PAST.N chỉ có mảnh vụn trong các interlude 1b–5b (§8). Phần quá khứ thật của Nhi, từ N.4, để sang GĐ1, sau X-05. Vì vậy mức S của PAST.N nên đặt ở GĐ1, không ở phần mở đầu.
 
-- **Lớp nghi ngờ của Thuyên** (thuộc ROM.TN, ghi để lần ngược) `locked 29/10, hướng`: Tiểu thư nhà giàu, hot Instagram, TikTok mà thích mình thì quá vô lý: thêm một lớp lý do hợp lý để anh tin Nhi không thích anh. Cô đanh đá với anh, nên anh càng tin. Triển khai: `proposals/rm-handoff.md` §9.2.
+- **Lớp nghi ngờ của Thuyên** (thuộc ROM.TN, ghi để lần ngược) `locked 29/10, hướng`: Tiểu thư nhà giàu, hot Instagram, TikTok mà thích mình thì quá vô lý: thêm một lớp lý do hợp lý để anh tin Nhi không thích anh. Cô đanh đá với anh, nên anh càng tin. Triển khai: `proposals/_merged/rm-handoff.md` §9.2.
 
 ## gaps
 

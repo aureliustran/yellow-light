@@ -4,7 +4,7 @@ kind: proposal
 status: proposed
 updated: 2026-11-19
 touches: []
-aliases: ["qk-t-plan-ch1-het-cap-2", "proposals/qk-t-plan-ch1-het-cap-2"]
+aliases: ["qk-t-plan-ch1-het-cap-2", "de-xuat/qk-t-plan-ch1-het-cap-2"]
 ---
 # Plan phần mở đầu: từ ch.1 đến hết chuỗi hồi tưởng (cấp 2 → hết cấp 3)
 

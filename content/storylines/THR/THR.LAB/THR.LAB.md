@@ -11,11 +11,11 @@ style: {AFTER: REG.day}
 aliases: [TH.LAB, Phe ở lab]
 sources:
   - "_archive/tuyen/README.md §4 (chuyển 10/11)"
-  - "[[proposals/cay-tuyen|proposals/cay-tuyen.md]]"
+  - "[[proposals/_merged/cay-tuyen|proposals/_merged/cay-tuyen.md]]"
 ---
 # THR.LAB · Phe ở lab
 
-Lão Tuấn, phe "rắn", hội kỹ sư, Thảo; ván phòng thủ GĐ1, ván tấn công và thủ đoạn chủ động GĐ2; blacklist và bảng giá người ở đáy (`proposals/cay-tuyen.md`).
+Lão Tuấn, phe "rắn", hội kỹ sư, Thảo; ván phòng thủ GĐ1, ván tấn công và thủ đoạn chủ động GĐ2; blacklist và bảng giá người ở đáy (`proposals/_merged/cay-tuyen.md`).
 
 **Khung** (T2, 10/11): chỉ có `weight`; mọi mục khác chờ chuyển.
 

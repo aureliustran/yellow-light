@@ -4,7 +4,7 @@ kind: proposal
 status: proposed
 updated: 2026-11-19
 touches: []
-aliases: ["th-co-cau-nhan-su", "proposals/th-co-cau-nhan-su"]
+aliases: ["th-co-cau-nhan-su", "de-xuat/th-co-cau-nhan-su"]
 ---
 # Đèn vàng – TH: tái cơ cấu nhân sự lab Thiên Nhãn
 

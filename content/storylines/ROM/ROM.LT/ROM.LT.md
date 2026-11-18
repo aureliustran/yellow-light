@@ -10,11 +10,11 @@ weight: {OPEN: C, P1: C, P2: D, AFTER: D}
 aliases: [RM.LT, Linh – Tùng]
 sources:
   - "_archive/tuyen/README.md §4 (chuyển 10/11)"
-  - "[[proposals/cay-tuyen|proposals/cay-tuyen.md]]"
+  - "[[proposals/_merged/cay-tuyen|proposals/_merged/cay-tuyen.md]]"
 ---
 # ROM.LT · Linh – Tùng
 
-Thuyên làm quân sư cho Tùng từ cấp 3: gương nhỏ của quân sư cho Phong; giao `PAST.T` (`proposals/cay-tuyen.md`).
+Thuyên làm quân sư cho Tùng từ cấp 3: gương nhỏ của quân sư cho Phong; giao `PAST.T` (`proposals/_merged/cay-tuyen.md`).
 
 **Khung** (T2, 10/11): chỉ có `weight`; mọi mục khác chờ chuyển.
 

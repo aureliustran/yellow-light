@@ -12,7 +12,7 @@ aliases: [SL.VU, Vũ và khu tập thể]
 sources:
   - "_archive/tuyen/README.md §4"
   - "_archive/tuyen/sl/vu.md (chuyển T5, 10/11)"
-  - "[[proposals/cay-tuyen|proposals/cay-tuyen.md]]"
+  - "[[proposals/_merged/cay-tuyen|proposals/_merged/cay-tuyen.md]]"
   - "[[proposals/qk-t-plan-ch1-het-cap-2|proposals/qk-t-plan-ch1-het-cap-2.md §4]]"
 ---
 # SOL.VU · Vũ và khu tập thể

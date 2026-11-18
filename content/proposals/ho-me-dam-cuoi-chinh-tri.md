@@ -8,7 +8,7 @@ aliases: [ho-me-dam-cuoi-chinh-tri, họ mẹ, đám cưới chính trị]
 touches: ["[[SEC-001]]", "[[SEC-002]]", "[[CH.nhi]]", "CH.khai (chưa có file)", "mẹ Nhi (chưa có file)", "nhà ngoại Nhi (chưa có entity)"]
 sources:
   - "Tác giả 13/11 (chat): Nhi dùng họ mẹ, Khải dùng họ bố, nên kể cả Thuyên tra ra Khải là con trai Chủ tịch thì cũng không tra ra Nhi; đám cưới của bố mẹ Nhi là đám cưới chính trị, hai gia tộc địa vị ngang nhau, giải thích vì sao Nhi họ mẹ và vì sao cô thành quân cờ của bố mẹ; dùng cả hai lớp che, PROP-002 che ở các nơi ngoài công ty."
-  - "[[proposals/q-001-thuyen-biet-than-phan-nhi|q-001-thuyen-biet-than-phan-nhi.md §2–§4]]"
+  - "[[proposals/_merged/q-001-thuyen-biet-than-phan-nhi|q-001-thuyen-biet-than-phan-nhi.md §2–§4]]"
 ---
 # PROP-002 · Họ mẹ và đám cưới chính trị
 

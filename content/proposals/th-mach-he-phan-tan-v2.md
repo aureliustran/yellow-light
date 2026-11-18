@@ -4,7 +4,7 @@ kind: proposal
 status: proposed
 updated: 2026-11-19
 touches: []
-aliases: ["th-mach-he-phan-tan-v2", "proposals/th-mach-he-phan-tan-v2"]
+aliases: ["th-mach-he-phan-tan-v2", "de-xuat/th-mach-he-phan-tan-v2"]
 ---
 # Đèn vàng – TH: mạch hệ phân tán, Java → Go, chỉnh cho v2
 

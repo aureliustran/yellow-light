@@ -1,10 +1,12 @@
 ---
 id: PROP-009
 kind: proposal
-status: proposed
+status: agreed
+merged-into: "[[CFG.levels]]"
+merged: 2026-11-19
 updated: 2026-11-19
 touches: []
-aliases: ["ngan-sach-tuyen", "proposals/ngan-sach-tuyen"]
+aliases: ["ngan-sach-tuyen", "de-xuat/ngan-sach-tuyen"]
 ---
 # Đèn vàng – Ngân sách theo tuyến
 

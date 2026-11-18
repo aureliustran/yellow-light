@@ -4,7 +4,7 @@ kind: proposal
 status: proposed
 updated: 2026-11-19
 touches: []
-aliases: ["th-mang-luoi-loi-ich", "proposals/th-mang-luoi-loi-ich"]
+aliases: ["th-mang-luoi-loi-ich", "de-xuat/th-mang-luoi-loi-ich"]
 ---
 # Đèn vàng – TH: mạng lưới lợi ích, phe phái như mắt xích, thiết kế nhân sự lab
 

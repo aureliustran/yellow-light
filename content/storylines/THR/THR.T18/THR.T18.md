@@ -11,11 +11,11 @@ style: {BREAK: REG.so-cai}
 aliases: [TH.T18, Tầng 18]
 sources:
   - "_archive/tuyen/README.md §4 (chuyển 10/11)"
-  - "[[proposals/cay-tuyen|proposals/cay-tuyen.md]]"
+  - "[[proposals/_merged/cay-tuyen|proposals/_merged/cay-tuyen.md]]"
 ---
 # THR.T18 · Tầng 18
 
-Khải truy dấu vết, Morpheus (*khách*, bay sang Mỹ), lật bài 15/7 (`proposals/cay-tuyen.md`).
+Khải truy dấu vết, Morpheus (*khách*, bay sang Mỹ), lật bài 15/7 (`proposals/_merged/cay-tuyen.md`).
 
 **Khung** (T2, 10/11): chỉ có `weight`; mọi mục khác chờ chuyển.
 

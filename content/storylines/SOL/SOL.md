@@ -11,7 +11,7 @@ style: {default: REG.doi-thuong}
 aliases: [SL, Tuyến đời thường]
 sources:
   - "_archive/tuyen/README.md §4 (chuyển 10/11)"
-  - "[[proposals/cay-tuyen|proposals/cay-tuyen.md]]"
+  - "[[proposals/_merged/cay-tuyen|proposals/_merged/cay-tuyen.md]]"
 ---
 # SOL · Tuyến đời thường
 

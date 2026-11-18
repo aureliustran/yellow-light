@@ -37,7 +37,7 @@ Tác giả, 05/11: cảnh này **chứa nhiều tầng ý nghĩa hơn một tìn
 5. **Hai khóa giữ Nhi im**, và rượu ở đêm say (X-11) gỡ cả hai:
    - *Mặt lịch sự:* nói "em thích anh" với người đang nói điều người khác muốn nghe thì sẽ được đáp lại bằng một câu không biết thật hay không. Radar thật giả của cô quay sang chính anh.
    - *Thân phận:* muốn gỡ "câu chuyện hai người" thì phải nói ai xếp nó: bố mẹ hai nhà, danh sách mai mối (Q-001).
-   - Gieo cho thoại đêm say: "Anh cứ đẩy em sang chỗ người ta…", "mọi người không cho em về bên anh" (`proposals/rm-x11-dem-say.md` §2).
+   - Gieo cho thoại đêm say: "Anh cứ đẩy em sang chỗ người ta…", "mọi người không cho em về bên anh" (`proposals/_merged/rm-x11-dem-say.md` §2).
 
 ## open
 

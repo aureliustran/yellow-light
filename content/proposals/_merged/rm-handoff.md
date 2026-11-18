@@ -1,10 +1,12 @@
 ---
 id: PROP-016
 kind: proposal
-status: proposed
+status: agreed
+merged-into: "[[ROM]]"
+merged: 2026-11-19
 updated: 2026-11-19
 touches: []
-aliases: ["rm-handoff", "proposals/rm-handoff"]
+aliases: ["rm-handoff", "de-xuat/rm-handoff"]
 ---
 # Handoff – Tuyến RM (Romance)
 
@@ -12,7 +14,7 @@ Oct 26, 2026 · @aureliustran. Bàn giao từ session 19/10 → 26/10 (session d
 
 ## 1. Việc của session này
 
-Dựng và viết tuyến RM theo cây tuyến (`content/proposals/cay-tuyen.md` §4 RM, §5, §6, §11 bước 4–5):
+Dựng và viết tuyến RM theo cây tuyến (`content/proposals/_merged/cay-tuyen.md` §4 RM, §5, §6, §11 bước 4–5):
 1. **RM.TN** (Thuyên – Nhi, mức GĐ1 SS+, GĐ2 SSS, GÃY SS+): chuyển BRIEF, KHO, RR vào node; đánh mã `TN-`; tách tình tiết của Phong sang `RM.PN`, của Diệp Anh sang `RM.TD`; ghi khoảng trống.
 2. **RM.PN, RM.TD, RM.LT, RM.VA**: dựng khung, chỉ chuyển cái đã có.
 3. **Giao điểm có RM**, dày nhất trước: X-06 (quân sư bí mật), X-09 (tất niên, gala), X-10 (*Mixue*), X-11 (đêm say), rồi X-05, X-08, X-12, X-13, X-17.
@@ -26,16 +28,16 @@ Tác giả chốt, Claude ghi sổ. Claude chỉ đề xuất.
 | # | File | Để biết |
 | --- | --- | --- |
 | 1 | `content/README.md`, `content/kien-truc.md`, `content/quy-trinh.md` | Kho gốc là repo; nhãn; thứ tự ưu tiên khi lệch |
-| 2 | `content/proposals/cay-tuyen.md` §1a, §4 (RM), §5, §6, §8, §11 | Node, mức, giao điểm, khuôn file, ánh xạ |
+| 2 | `content/proposals/_merged/cay-tuyen.md` §1a, §4 (RM), §5, §6, §8, §11 | Node, mức, giao điểm, khuôn file, ánh xạ |
 | 3 | `content/canon/cau-hoi.md` | Q-001 → Q-021 phần lớn thuộc RM; Q-101 → Q-107 đã đóng |
 | 4 | **BRIEF:** `content/brief-tinh-cam-thuyen-nhi.md` | Mạch tình cảm chính, lịch 2024–2025 theo ngày, khung chương GĐ1. **Chỉ có trên `origin/main`**, đọc bằng `git show origin/main:content/brief-tinh-cam-thuyen-nhi.md` (mục 7) |
 | 5 | **GALA:** Project `claude/v2/05-gala-va-quan-su-bi-mat.md` | Tất niên, gala, quân sư bí mật; chốt 24/10 (mới hơn 00, 01) |
 | 6 | **KHO:** `content/03-kho-nhi-thich-thuyen.md` | Ba gu của Nhi, chín nấc, kho khuôn A–H, E2, E3, công thức sinh tình tiết |
 | 7 | **RR:** Project `claude/v2/04-rui-ro-tuyen-thuyen-nhi.md` | Rủi ro tuyến; một phần đã lỗi thời (Q-003) |
-| 8 | `content/proposals/q-001-thuyen-biet-than-phan-nhi.md` | Thuyên biết thân phận Nhi lúc nào: dàn xếp khách quan, sổ 16 kênh (X-13) |
+| 8 | `content/proposals/_merged/q-001-thuyen-biet-than-phan-nhi.md` | Thuyên biết thân phận Nhi lúc nào: dàn xếp khách quan, sổ 16 kênh (X-13) |
 | 9 | `content/02-hoi-dong-nhi.md` | HĐQT 🎀: ba thành viên, người yêu cũ là công tử thật, "Hai cách sa ngã" |
 | 10 | `content/00-quyet-dinh-v2.md` mục 2, 4, 5, 8; `content/01-mach-truyen-v2.md` mục 2, 4 | Nền chốt 19/10; nhớ đọc cùng mục 4 dưới đây (chỗ đã bị thay) |
-| 11 | `content/proposals/th-handoff-x11-dem-say.md` | X-11 đêm say đã được session TH đặt lại ở bản lề GĐ1 → GĐ2 |
+| 11 | `content/proposals/_merged/th-handoff-x11-dem-say.md` | X-11 đêm say đã được session TH đặt lại ở bản lề GĐ1 → GĐ2 |
 | 12 | Project `claude/v2/bible-v2.md` | Bible hợp nhất tạm (chưa chuyển về `canon/bible.md`) |
 | 13 | Project `content/_archive/tuyen/qua-khu/nhi.md` (QK.N) | **Mọi chất liệu về Nhi** do session QK.N giữ: tuổi, chiều cao, KOC và shop, khéo và đanh đá, màu hồng, gu tự khai, hai lượt mai mối, Phong, NT. Đọc thẳng, không chép lại (mục 9) |
 
