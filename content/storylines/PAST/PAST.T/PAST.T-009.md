@@ -5,7 +5,7 @@ parent: "[[PAST.T]]"
 status: agreed
 updated: 2026-11-10
 date: "2017-04"
-goal: "serves PAST.T.G1"
+serves: ["[[PAST.T#^G1]]"]
 event: "Bài chín điểm, cãi đến cùng, bẻ roi, lớp 7. Đêm ấy: sổ hai cột, ghét thằng bé cột điện."
 participants: ["[[CH.thuyen]]"]
 axis: [AX1, AX4, AX9]

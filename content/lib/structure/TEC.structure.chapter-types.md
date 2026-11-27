@@ -10,7 +10,7 @@ applies-to: "*"
 effective: "OPEN → POST"
 check: human
 sources:
-  - "[[01-rules-viet|01-rules-viet.md, Tiết lộ thông tin và kể quá khứ (quy ước tên chốt 15/10)]]"
+  - "_archive/nguon-v2/01-rules-viet.md, Tiết lộ thông tin và kể quá khứ (quy ước tên chốt 15/10)"
 ---
 # TEC.structure.chapter-types · Loại chương, tên chương, kể quá khứ
 

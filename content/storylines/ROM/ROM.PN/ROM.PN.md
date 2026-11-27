@@ -3,19 +3,19 @@ id: ROM.PN
 kind: node
 parent: "[[ROM]]"
 status: proposed
-updated: 2026-11-14
-participants: ["[[CH.nhi]]"]
+updated: 2026-11-15
+participants: ["[[CH.phong]]", "[[CH.nhi]]"]
 axes: [AX1]
 weight: {P1: S, P2: A, BREAK: A, AFTER: B}
 style: {P1: REG.doi-thuong, P2: REG.doi-thuong, AFTER: REG.doi-thuong}
 aliases: [RM.PN, Phong → Nhi]
 sources:
   - "_archive/tuyen/README.md §4 (chuyển 10/11)"
-  - "[[de-xuat/cay-tuyen|de-xuat/cay-tuyen.md]]"
+  - "[[proposals/_merged/cay-tuyen|proposals/_merged/cay-tuyen.md]]"
 ---
 # ROM.PN · Phong → Nhi
 
-Một chiều: thích, quân sư dạy, gala tỏ tình, nói với Nhi, câu hỏi ở tiệc aim, người ở lại. Gương: Phong hỏi, Thuyên đọc (`de-xuat/cay-tuyen.md`).
+Một chiều: thích, quân sư dạy, gala tỏ tình, nói với Nhi, câu hỏi ở tiệc aim, người ở lại. Gương: Phong hỏi, Thuyên đọc (`proposals/_merged/cay-tuyen.md`).
 
 **Khung** (T2, 10/11): chỉ có `weight`; mọi mục khác chờ chuyển.
 

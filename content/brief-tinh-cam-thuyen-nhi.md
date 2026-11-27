@@ -97,7 +97,7 @@ Thuyên quy tiền ra **bún riêu** [nguyên liệu: bản cũ ch.17, ch.30].
 
 ## 5d. Dịu dàng không thừa nhận: kho hành động
 
-Luật viết nằm ở `01-rules-viet.md`, mục "Dịu dàng không thừa nhận". Kho dưới đây dùng dần; mỗi cử chỉ đi kèm một câu độc miệng che lại.
+Luật viết nằm ở `_archive/nguon-v2/01-rules-viet.md`, mục "Dịu dàng không thừa nhận". Kho dưới đây dùng dần; mỗi cử chỉ đi kèm một câu độc miệng che lại.
 
 ### Ăn uống, sức khỏe
 - **Học sinh nộp bài lúc khuya → anh tự đặt ship đồ ăn đến nhà cô.**
@@ -163,11 +163,11 @@ Luật viết nằm ở `01-rules-viet.md`, mục "Dịu dàng không thừa nh�
 
 **Đặt vào timeline:** buổi 1 nấc 1 → ngoại khóa chụp ảnh, mưa nấc 2 → arcade, đêm trốn nhà nấc 2–3 → tháng 1–3 (Nhi mập mờ từ phía cô) nấc 3 → đêm say cuối giai đoạn 1 nấc 4, viết bằng sự kiểm soát (không cắt phăng) → giai đoạn 2 nấc 4 tối đa ở các cảnh tỉnh, cả hai chiều.
 
-**Cách viết** (theo *3107*): giác quan cụ thể kể cả vị và nhiệt; phản ứng lan trên da; đo bằng đơn vị rất nhỏ (một phân, hai đốt ngón tay, năm giây); ẩn dụ từ chữ và giấy; câu ngắn đứng riêng một dòng để dừng nhịp; một vật làm trật tự giữa lúc rối (tấm sticker, cốc đá, đống xu). Giới hạn và cách viết cảnh thân mật theo `01-rules-viet.md`, mục "Cảnh nóng và fan service".
+**Cách viết** (theo *3107*): giác quan cụ thể kể cả vị và nhiệt; phản ứng lan trên da; đo bằng đơn vị rất nhỏ (một phân, hai đốt ngón tay, năm giây); ẩn dụ từ chữ và giấy; câu ngắn đứng riêng một dòng để dừng nhịp; một vật làm trật tự giữa lúc rối (tấm sticker, cốc đá, đống xu). Giới hạn và cách viết cảnh thân mật theo `_archive/nguon-v2/01-rules-viet.md`, mục "Cảnh nóng và fan service".
 
 ## 5f. Kho chi tiết gợi cảm (Thuyên – Nhi)
 
-Dùng theo thang ở mục 5e: cùng một chi tiết, nấc càng cao thì ý nghĩ của Thuyên càng đi xa. Giới hạn và cách viết theo `01-rules-viet.md`, mục "Cảnh nóng và fan service".
+Dùng theo thang ở mục 5e: cùng một chi tiết, nấc càng cao thì ý nghĩ của Thuyên càng đi xa. Giới hạn và cách viết theo `_archive/nguon-v2/01-rules-viet.md`, mục "Cảnh nóng và fan service".
 
 **Trục chính: tưởng gầy mà mềm.** Da cô lún xuống mỗi lần có gì chạm vào, rồi đầy dần lên lại, như mặt nệm sau khi người ta đứng dậy: ngón tay dưới cằm lúc chỉnh quai mũ, vệt quai túi trên vai, cạp quần cắt vào eo, má dưới ngón cái lúc lau nước mắt. Da cô giữ lại vết của mọi thứ đè lên nó đủ lâu.
 

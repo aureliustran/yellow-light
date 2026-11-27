@@ -7,7 +7,7 @@ parent: "[[CH.nhi.mechanics]]"
 aliases: [fn.nhi.thich, ba gu, chín nấc, gu tự khai]
 sources:
   - "_archive/tuyen/qua-khu/nhi.md §1.6 (locked 30–31/10)"
-  - "[[03-kho-nhi-thich-thuyen|03-kho-nhi-thich-thuyen.md §0–1 (proposed)]]"
+  - "_archive/nguon-v2/03-kho-nhi-thich-thuyen.md §0–1 (proposed)"
 ---
 # FN.nhi.thich
 
@@ -25,7 +25,7 @@ body      GU MẮT  cao, vai rộng, mặc đẹp không cố, chút "bad"; size
 out       câu tự chối theo nấc; hành vi chủ động kiểu Marin từ nấc 6
 effects   với Thuyên: anh đạt gu mắt, đạt gu lòng ở dạng ngầm, đạt gu ẩn; trượt cái thước gia thế, đạt nhu cầu thật
 uses      [[B.nhi-004]], [[B.nhi-005]], [[FN.nhi.cam]]
-render    [[PAT.caught-caring]], [[PAT.permission-flip]]; chất liệu theo gu: [[ROM.TN]] `seed` (chẻ `03-kho` §2, 15/11)
+render    [[PAT.caught-caring]]; chất liệu theo gu: [[ROM.TN]] `seed` (chẻ `03-kho` §2, 15/11)
 ```
 
 ## notes

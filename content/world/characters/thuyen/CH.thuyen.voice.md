@@ -7,7 +7,7 @@ aliases: [giọng Thuyên, giọng nền Thuyên, SCALE.exl, EXL, Nấc-HS, than
 exports: []
 parent: "[[CH.thuyen]]"
 sources:
-  - "[[01-rules-viet|01-rules-viet.md (Giọng của Thuyên theo đối tượng; Tự thoại hiện sinh, chốt 18/10; Lời kể biểu cảm có chủ đích, chốt 18/10; Văn phong trần tục, chốt 19/10; Cảm xúc chuyển dạng, chốt 18/10, chuyển 14/11)]]"
+  - "_archive/nguon-v2/01-rules-viet.md (Giọng của Thuyên theo đối tượng; Tự thoại hiện sinh, chốt 18/10; Lời kể biểu cảm có chủ đích, chốt 18/10; Văn phong trần tục, chốt 19/10; Cảm xúc chuyển dạng, chốt 18/10, chuyển 14/11)"
   - "_archive/tuyen/qua-khu/thuyen-cai-toi-doc-co-che.md §4.6"
   - "[[rules/registers|rules/registers.md]]"
   - "_archive/core/SCALE.exl.md (chuyển 13/11)"
@@ -47,7 +47,7 @@ Tầng thấp nhất của chuỗi giọng: tình tiết > node × giai đoạn 
 
 ## address `locked 15/10` · chuyển 14/11
 
-Xưng hô của Thuyên theo quan hệ, và cách người kể POV Thuyên gọi nhân vật ([[LAW.address.relation]]). Chuyển nguyên từ `01-rules-viet.md` *Xưng hô* (tác giả 14/11: vào gói giọng).
+Xưng hô của Thuyên theo quan hệ, và cách người kể POV Thuyên gọi nhân vật ([[LAW.address.relation]]). Chuyển nguyên từ `_archive/nguon-v2/01-rules-viet.md` *Xưng hô* (tác giả 14/11: vào gói giọng).
 
 | Quan hệ | Xưng hô |
 | --- | --- |

@@ -3,8 +3,8 @@ id: SCH.event
 kind: schema
 entity: event
 status: proposed
-updated: 2026-11-13
-required: [id, kind, parent, status, updated, goal, event]
+updated: 2026-11-28
+required: [id, kind, parent, status, updated, event]
 required-one-of: [date, span]
 aliases: [SCH.event, schema.event]
 sources:
@@ -24,18 +24,19 @@ Only what is the event's own, plus explicit deviations from what it inherits.
 | --- | --- | --- |
 | `parent` | the owning node or intersection | yes |
 | `date` · `span` | day (`config/calendar.md`), or a stretch | one of them |
-| `goal` | `serves [[<parent>.G<n>]]` + the event's own goal in one sentence | yes |
+| `serves` | the goals the event serves, all of its own parent: `["[[ROM.TN#^G2]]", "[[ROM.TN#^G3]]"]` (1-N, `locked 28/11`) | yes (warning while the parent has no `goals`) |
+| `goal` | the event's own goal in one sentence, when it adds to the goals served | optional |
 | `done-when` | observable end condition | when useful |
 | `event` | what happens, one or two sentences | yes |
 | `participants` · `place` | `[[CH.…]]` · `[[SET.…]]` | when not all of the node's |
 | `calls` | the functions the action is built from, any number of `innate` functions and `method`s together: `[[FN.thuyen.phong-kin]](K1+K2+K4)` | when any |
 | `must-show` · `must-hide` | what has to reach the page · what must not (`[[SEC-003]]`) | when any |
-| `axis` | `AX1` | inside an existential band |
-| `beliefs` | beliefs consumed or produced, with the stage when it matters: `[[B.thuyen-030]] (dien-giai)`. Replaces `level` (dropped with the scales, 13/11) | when any |
+| `axis` | axes, a list: `[AX1, AX4]` (0-N) | inside an existential band |
+| `beliefs` | beliefs the event consumes (0-N), with the stage when it matters: `[[B.thuyen-030]] (dien-giai)`. Only what this event uses; the node's list is inherited, not repeated. Replaces `level` (dropped with the scales, 13/11) | when any |
 | `values` | values used to choose in this event: `[[V.thuyen-004]]` | when any; required in a PAST event |
 | `outcome` | the result of the action | required in a PAST event |
 | `reflect` | how the character reads the result, with which tool and inside which limit | required in a PAST event |
-| `belief-out` | the belief the turn produces, with the operation: `new` · `upgrade` · `change` | required in a PAST event |
+| `belief-out` | the beliefs the turn produces, a list, each with the operation: `["[[B.thuyen-036]] (new)", "[[B.thuyen-017]] (upgrade)"]` (0-N; 1-N in a PAST event, `locked 28/11`) | required in a PAST event |
 | `fuel` · `cost` | fuel (7 kinds, `core/shared-mechanics`) · price paid | from node level `S` up |
 | `changes` | attributes, relations, secrets that change: `SEC-003: +[[CH.thuyen]]` | when any |
 | `causes` | events in other nodes it causes | when any |
@@ -52,12 +53,12 @@ Body: a few lines of free notes. Then the resolved block.
 
 ## Resolved part (generated)
 
-At the end of the file, between `<!-- SINH -->` and `<!-- /SINH -->`, written by `canon:check`: `path`, `phase` and ages, `goal-chain`, `state-in`, `laws`, `register` (with where it came from), `voices`, `how` (patterns and techniques in force), `appears` (blueprint, scene, role). Never edited by hand (`LAW.check.resolved-fresh`).
+At the end of the file, between `<!-- SINH -->` and `<!-- /SINH -->`, written by `canon:check`: `path`, `phase` and ages, `goal-chain`, `beliefs-in-play` (owner node `beliefs` ∪ event `beliefs`), `state-in`, `laws`, `register` (with where it came from), `voices`, `how` (patterns and techniques in force), `appears` (blueprint, scene, role). Never edited by hand (`LAW.check.resolved-fresh`).
 
 ## Rules
 
 1. Exactly one parent node; other nodes refer to the event by id only.
-2. Goal serves a goal of its own parent (`LAW.check.goal-chain`).
+2. Every goal in `serves` is a goal of its own parent (`LAW.check.cardinality`, scope `owner-goal`). Counts of every link field: [relationships](../../docs/framework/relationships.md#registry).
 3. Every event has a `status`; a `locked` event has a date or span.
 4. An override without a reason, or of an article, is an error (`LAW.check.override-reason`).
 5. In generated tables, wikilinks never use aliases `[[a|b]]` (`LAW.check.table-pipe`).

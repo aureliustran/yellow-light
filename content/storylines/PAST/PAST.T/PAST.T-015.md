@@ -5,7 +5,7 @@ parent: "[[PAST.T]]"
 status: proposed
 updated: 2026-11-10
 span: "lớp 10–11 (2019–21)"
-goal: "serves PAST.T.G2"
+serves: ["[[PAST.T#^G2]]"]
 event: "Ám ảnh luyện tập: 5 giờ, chạy, hít đất, hít xà; vở giáo án; chuyên sâu thay vì dàn trải; tiếp thu kỹ thuật phức tạp bằng cách tổ hợp các kỹ thuật nhỏ."
 participants: ["[[CH.thuyen]]"]
 axis: [AX3]

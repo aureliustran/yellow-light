@@ -14,7 +14,7 @@ technique: none
 check: human
 severity: error
 sources:
-  - "[[01-rules-viet|01-rules-viet.md, Nguyên tắc chung (chốt 15/10)]]"
+  - "_archive/nguon-v2/01-rules-viet.md, Nguyên tắc chung (chốt 15/10)"
   - "[[rules/naming/goi-ten-cam-xuc|rules/naming/goi-ten-cam-xuc.md §2 (chốt 26/10)]]"
 ---
 # LAW.disclosure.purpose · Giấu hay nói đều có mục đích

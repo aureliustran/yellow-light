@@ -4,7 +4,7 @@ kind: guide
 status: draft
 updated: 2026-11-10
 sources:
-  - "[[quy-trinh|quy-trinh.md §4.2, §4.3]]"
+  - "_archive/nguon-v2/quy-trinh.md §4.2, §4.3"
 ---
 # Task: propose options
 

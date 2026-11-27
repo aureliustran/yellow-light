@@ -4,7 +4,8 @@ kind: guide
 status: draft
 updated: 2026-11-10
 sources:
-  - "[[01-rules-viet|01-rules-viet.md]]"
+  - "[[TEC.lexicon.compound]]"
+  - "_archive/nguon-v2/01-rules-viet.md (nguồn cũ)"
   - "Nguyên tắc chung"
   - "\"Từ phức là đa số, từ đơn là thiểu số\" (locked 10/11); hội thoại 10/11"
 ---
@@ -12,7 +13,7 @@ sources:
 
 **Trigger:** "rà luật từ phức", "scan and fix từ phức", or after a batch of new design files.
 
-**Rule (Vietnamese, `01-rules-viet.md`, *Nguyên tắc chung*):** *từ phức là đa số, từ đơn là thiểu số*. Từ phức = từ ghép (Hán Việt và thuần Việt) và từ láy. Each compound word carries a concept, so meaning is deeper and more concise than a chain of single-syllable words. Short rhythm stays short: rewrite the words, not the rhythm.
+**Rule (Vietnamese, [[TEC.lexicon.compound]]; nguồn cũ: `_archive/nguon-v2/01-rules-viet.md` *Nguyên tắc chung*):** *từ phức là đa số, từ đơn là thiểu số*. Từ phức = từ ghép (Hán Việt và thuần Việt) và từ láy. Each compound word carries a concept, so meaning is deeper and more concise than a chain of single-syllable words. Short rhythm stays short: rewrite the words, not the rhythm.
 
 > Before: *Thương thì người ta rút lại được.*
 > After: *Tình thương là một ân huệ: người khác ban cho, nên người khác có quyền thu hồi.*

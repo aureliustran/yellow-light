@@ -2,7 +2,7 @@
 id: CH.thuyen.beliefs
 kind: character
 status: agreed
-updated: 2026-11-15
+updated: 2026-11-19
 aliases:
   - niềm tin Thuyên
   - NT Thuyên
@@ -44,6 +44,7 @@ exports:
   - "[[B.thuyen-036]]"
   - "[[B.thuyen-037]]"
   - "[[B.thuyen-038]]"
+  - "[[B.thuyen-039]]"
 parent: "[[CH.thuyen]]"
 sources:
   - "_archive/tuyen/qua-khu/README.md §4"
@@ -51,7 +52,7 @@ sources:
   - "_archive/tuyen/qua-khu/thuyen-hai-cai-toi.md §11"
   - "_archive/tuyen/qua-khu/thuyen-da-nhan-cach.md §7"
   - "_archive/tuyen/qua-khu/thuyen-cai-toi-doc-co-che.md §4.5"
-  - "[[de-xuat/qk-t-plan-viet-lai-quang-1-v3|de-xuat/qk-t-plan-viet-lai-quang-1-v3.md §0]]"
+  - "[[proposals/qk-t-plan-viet-lai-quang-1-v3|proposals/qk-t-plan-viet-lai-quang-1-v3.md §0]]"
 ---
 # CH.thuyen.beliefs · Niềm tin của Thuyên
 
@@ -59,7 +60,7 @@ sources:
 
 Mỗi niềm tin là một mục `### BL-NNN`. Mã cũ `NT-nn` là alias (`NT-24` = `B.thuyen-024`). `consumed-by` sẽ sinh từ trường `beliefs` của tình tiết; cột *Tiêu thụ* dưới đây chép từ nguồn cũ, giữ tới khi tình tiết chuyển xong.
 
-**Mã** `locked 11/11` (tác giả): `B.<id nhân vật>-<số>`; số đếm riêng trong từng nhân vật, nên thêm niềm tin cho một người không đẩy số của người khác. Mã cũ: `BL-001…035` → `B.thuyen-001…035` (giữ số); `BL-040…045` → `B.nhi-001…006`; `BL-050` → `B.vu-001`. Số `028` của Thuyên không dùng (`036` dùng từ 14/11; `037`, `038` dùng từ 15/11).
+**Mã** `locked 11/11` (tác giả): `B.<id nhân vật>-<số>`; số đếm riêng trong từng nhân vật, nên thêm niềm tin cho một người không đẩy số của người khác. Mã cũ: `BL-001…035` → `B.thuyen-001…035` (giữ số); `BL-040…045` → `B.nhi-001…006`; `BL-050` → `B.vu-001`. Số `028` của Thuyên không dùng (`036` dùng từ 14/11; `037`, `038` dùng từ 15/11; `039` từ 19/11).
 
 Trạng thái: `agreed` cho NT-01 … NT-10 (đã lên trang ở bản v2 cũ, nay ở `_archive/`, sẽ kể lại ở interlude quãng 1); còn lại theo nguồn. Mặt kia (`other-face`) chưa có trong nguồn cho phần lớn niềm tin: ghi `none`, điền khi chuyển PAST.T.
 
@@ -97,7 +98,7 @@ Trạng thái: `agreed` cho NT-01 … NT-10 (đã lên trang ở bản v2 cũ, n
 - **root:** B.thuyen-022
 - **axes:** AX4, AX8
 - **definition:** Phần thật nhất của anh bị dùng để làm anh đau, nên anh đeo mặt nạ vô cảm, đùa, phủ nhận; đeo đủ lâu thì tin đó là mặt thật.
-- **members:** [[B.thuyen-022]], [[B.thuyen-011]], [[B.thuyen-014]], [[B.thuyen-032]], [[B.thuyen-025]]
+- **members:** [[B.thuyen-022]], [[B.thuyen-011]], [[B.thuyen-014]], [[B.thuyen-032]], [[B.thuyen-025]], [[B.thuyen-039]] (`proposed 19/11`: kẻ vô cảm không có người tâm giao, con của 022 và 038)
 
 ## C5 · Sức mạnh
 

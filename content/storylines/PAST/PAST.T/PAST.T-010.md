@@ -5,7 +5,7 @@ parent: "[[PAST.T]]"
 status: agreed
 updated: 2026-11-10
 date: "2018-07"
-goal: "serves PAST.T.G1"
+serves: ["[[PAST.T#^G1]]"]
 event: "Giấy khen, 47 lượt thích, lớp 8; giải huyện học ít vẫn có (vị trí: proposed); bác Hùng bình luận 'con bác năm ngoái giải tỉnh rồi đó'; vỏ gối có vết răng, mẹ tưởng chuột, bảy đêm có bẫy, không ai biết."
 participants: ["[[CH.thuyen]]"]
 axis: [AX3, AX5]

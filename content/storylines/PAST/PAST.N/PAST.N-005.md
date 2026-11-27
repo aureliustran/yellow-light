@@ -5,7 +5,7 @@ parent: "[[PAST.N]]"
 status: page
 updated: 2026-11-10
 span: "lớp 12 (2022–23), 3/2023"
-goal: "serves PAST.N.G1"
+serves: ["[[PAST.N#^G1]]"]
 event: "*Hồng*: tự học; IELTS 5.5 → 6.0 → 6.5; tự để dành tiền mua máy ảnh phim cũ 2,4 triệu (cũ: 3/2025, nay 3/2023); cuộn đầu có tấm mẹ gỡ xương cá, tấm cuối là Vespa còn nơ đỏ; gốc của kiểu ảnh daily"
 participants: ["[[CH.nhi]]"]
 axis: [AX7, AX5]

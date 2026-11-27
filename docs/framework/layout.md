@@ -47,10 +47,10 @@ content/
 │   └── <domain>/          one per cross-posting site: *.txt, convert.md
 ├── canon/ · proposals/ · audits/ · assets/    cross-cutting
 ├── _views/ · symbols.md   generated
-└── _archive/              dropped or fully migrated material, read-only, out of the graph (`_archive/tuyen/`: old thread modules, migrated into `storylines/` 10/11)
+└── _archive/              dropped or fully migrated material, read-only, out of the graph (`_archive/tuyen/`: old thread modules, migrated into `storylines/` 10/11; `_archive/nguon-v2/`: flat v2 source files of `content/`, fully migrated or superseded, moved from 28/11)
 ```
 
-Folders not yet created are built during migration (B3–B7). Until then, flat files at the top of `content/` and `kho/` are the old sources; proposals live in `proposals/` (was `de-xuat/`, moved 19/11) (`_archive/tuyen/` is fully migrated, kept read-only for tracing) (`content/README.md`).
+Folders not yet created are built during migration (B3–B7). Until then, flat files at the top of `content/` are the old sources not yet fully migrated; once a file is fully migrated it moves to `_archive/nguon-v2/` and every reference to it is rewritten to that path; proposals live in `proposals/` (was `de-xuat/`, moved 19/11) (`_archive/tuyen/` is fully migrated, kept read-only for tracing) (`content/README.md`).
 
 **File name = id**, unique across the vault (see [ids.md](ids.md)). Chapter files in `posts/` keep their names because the import parser and the site depend on them; their ids are mapped in the edition file.
 

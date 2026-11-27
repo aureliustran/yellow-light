@@ -10,7 +10,7 @@ applies-to: "*"
 effective: "OPEN → POST"
 check: human
 sources:
-  - "[[01-rules-viet|01-rules-viet.md, Nhịp kể]]"
+  - "_archive/nguon-v2/01-rules-viet.md, Nhịp kể"
 ---
 # TEC.pace.flashback · Nhịp hồi tưởng
 

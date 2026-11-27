@@ -9,8 +9,8 @@ from:
   - "[[V.thuyen-009]]"
 aliases: [fn.thuyen.luoi-co-chon-loc, lười có chọn lọc]
 sources:
-  - "[[M-he-gia-tri|M-he-gia-tri.md §3b]]"
-  - "[[01-rules-viet|01-rules-viet.md (Lười có chọn lọc, chốt 19/10)]]"
+  - "_archive/nguon-v2/M-he-gia-tri.md §3b"
+  - "_archive/nguon-v2/01-rules-viet.md (Lười có chọn lọc, chốt 19/10)"
 ---
 # FN.thuyen.luoi-co-chon-loc
 
@@ -37,7 +37,7 @@ render    đối trọng hài: vụng việc nhỏ (khâu cúc, cơm khê) vì m
 
 ## detail
 
-`M-he-gia-tri.md` §3b; `01-rules-viet.md` mục *Lười có chọn lọc, tối ưu trước khi làm*.
+`_archive/nguon-v2/M-he-gia-tri.md` §3b; `_archive/nguon-v2/01-rules-viet.md` mục *Lười có chọn lọc, tối ưu trước khi làm*.
 
 ## chain `13/11`
 

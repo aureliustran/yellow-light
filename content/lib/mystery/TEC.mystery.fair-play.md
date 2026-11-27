@@ -10,7 +10,7 @@ applies-to: "node thuộc THR; cảnh đấu trí ở node khác"
 effective: "OPEN → POST"
 check: human
 sources:
-  - "[[01-rules-viet|01-rules-viet.md, Đấu trí và trinh thám; Kỹ thuật trinh thám áp dụng cho mạch lab]]"
+  - "_archive/nguon-v2/01-rules-viet.md, Đấu trí và trinh thám; Kỹ thuật trinh thám áp dụng cho mạch lab"
 ---
 # TEC.mystery.fair-play · Đấu trí bằng thông tin không đầy đủ
 

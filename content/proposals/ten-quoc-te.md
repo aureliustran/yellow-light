@@ -51,7 +51,7 @@ Nhịp gợi thêm (tùy chọn, hợp L4): ở nhà Nhi kể về "anh Thuyên"
 - **SEC-001** `guard`: thêm tên quốc tế vào L2 (lớp ở công ty); K8, K10 ghi khóa mới.
 - **q-001** §4 K8, K10 và §7 câu 4: bỏ "một họ phổ biến" (Nhi họ Tô theo mẹ, [[PROP-002]]).
 - **CH.thuyen**, **CH.nhi**, CH.khai: thêm khóa `tên quốc tế` ở `identity`.
-- **Luật viết** (`01-rules-viet.md` hoặc một law mới): tên quốc tế chỉ trong thoại và giấy tờ ở công sở; người kể gọi tên Việt; không chêm tiếng Anh ngoài tên.
+- **Luật viết** (một luật trong `rules/`, gợi ý mở rộng [[LAW.address.relation]], hoặc một law mới): tên quốc tế chỉ trong thoại và giấy tờ ở công sở; người kể gọi tên Việt; không chêm tiếng Anh ngoài tên.
 - **Ngoài công ty, B không lấp:** tên pháp lý của Tổng giám đốc (đăng ký doanh nghiệp, báo chí, báo cáo thường niên) và họ tên tiếng Việt trên tài khoản ngân hàng. Phần này giao cho [[PROP-002]]: Thuyên tra ra Khải cũng không ra Nhi.
 
 ## questions

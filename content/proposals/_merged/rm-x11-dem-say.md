@@ -142,7 +142,7 @@ Trên bàn, cốc Jäger của cô còn một ngụm. Đá đã tan thành một
 
 ## 3. Luật gọi tên cảm xúc ở POV Thuyên [chốt 26/10, 23:47]
 
-Thay dòng "Lời kể POV Thuyên không gọi tên cảm xúc" trong `01-rules-viet.md`.
+Thay dòng "Lời kể POV Thuyên không gọi tên cảm xúc" trong `_archive/nguon-v2/01-rules-viet.md`.
 
 - **Lời kể POV Thuyên được gọi tên cảm xúc và dùng chất ngôn tình** khi có ít nhất một trong ba điều kiện:
   1. Anh mất kiểm soát (đêm say, cú gãy, đáy).
@@ -172,7 +172,7 @@ Thay dòng "Lời kể POV Thuyên không gọi tên cảm xúc" trong `01-rules
 | BRIEF §9, §10 bước 1, §5e | "Anh không tin… xác nhận ở GĐ2"; thang gợi GĐ2 | Chốt 23:19, 23:25 |
 | `content/00-quyet-dinh-v2.md` §4; bible-v2 §8.2, §8.3 | "Thuyên tin Nhi không thích mình" | Chỉ đúng đến hết đêm say |
 | `content/proposals/_merged/th-handoff-x11-dem-say.md` §4 | Ràng buộc 3 (nghe sai một chữ), 4 (hòa với chốt "anh không tin") | Chốt 23:19, 23:23. Báo session TH |
-| `content/01-rules-viet.md` | Luật không gọi tên cảm xúc ở POV Thuyên | Mục 3. Session kiến trúc ghi |
+| `_archive/nguon-v2/01-rules-viet.md` | Luật không gọi tên cảm xúc ở POV Thuyên | Mục 3. Session kiến trúc ghi |
 | `content/proposals/_merged/rm-handoff.md` §5 | Đề xuất 1, 2; câu B | Mục 3 trả lời |
 | `content/02-hoi-dong-nhi.md` §1 | "Hè sau lớp 11 (2024)" | Năm chưa dời theo trục mới; Nhi 19 tuổi ở trục hiện tại |
 | `content/proposals/_merged/cay-tuyen.md` §5 | X-11: giai đoạn, node, mức | Thêm TH.LAB, bản lề GĐ1 → GĐ2, SSS. Session kiến trúc ghi |

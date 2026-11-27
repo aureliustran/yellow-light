@@ -5,7 +5,7 @@ parent: "[[PAST.T]]"
 status: agreed
 updated: 2026-11-10
 date: "2019-06"
-goal: "serves PAST.T.G1"
+serves: ["[[PAST.T#^G1]]"]
 event: "Phiếu thi chuyên ('Có rứa mới bằng con nhà người ta'), đỗ chuyên Toán thứ tư, mẹ gọi sang nhà bác Hùng, Casio dây rộng."
 participants: ["[[CH.thuyen]]"]
 axis: [AX1]

@@ -30,7 +30,7 @@ Frontmatter: `id`, `kind: info`, `domain`, `status`, `updated`, and where the do
 | --- | --- |
 | `styles` | styles (`REG.*`, `TEC.*`, `PAT.*`) whose scenes may use it (humor: the humor styles) |
 | `nodes` | nodes whose events may use it (economics: the node where the topic comes up) |
-| `characters` | characters who may say or think it |
+| `_archive/nguon-v2/characters.yaml` | characters who may say or think it |
 
 A leaf inherits the domain's scope and may narrow it.
 
@@ -48,4 +48,4 @@ Frontmatter: `id`, `kind: info`, `domain`, `status`, `updated`, `sources` (real 
 
 ## Retrieval
 
-For an event: its resolved style and node chain, its participants and date → domains whose `styles`, `nodes` or `characters` match → leaves whose `valid` is before the date and whose `known-by` fits the participants → suggestions, with how often each item has been used. Written into the event's resolved block. The writer's choice goes into the event field `info` (`[[INFO.humor.meme#six seven]]`). `LAW.check.info-valid` warns when an item's `valid-from` is later than the event's `date` (story calendar 2024–2025). The suggestion list in the resolved block waits for resolved blocks to exist (`docs/framework/storylines.md`).
+For an event: its resolved style and node chain, its participants and date → domains whose `styles`, `nodes` or `_archive/nguon-v2/characters.yaml` match → leaves whose `valid` is before the date and whose `known-by` fits the participants → suggestions, with how often each item has been used. Written into the event's resolved block. The writer's choice goes into the event field `info` (`[[INFO.humor.meme#six seven]]`). `LAW.check.info-valid` warns when an item's `valid-from` is later than the event's `date` (story calendar 2024–2025). The suggestion list in the resolved block waits for resolved blocks to exist (`docs/framework/storylines.md`).

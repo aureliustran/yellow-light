@@ -1,6 +1,6 @@
 # Module: Viết cảm xúc mạnh bằng giác quan (màu, nhiệt, độ ẩm, vị…)
 
-Oct 18, 2026 · @aureliustran. Trạng thái: **nghiên cứu và đề xuất, chờ duyệt.** Mở rộng mục *Màu sắc của lời kể* trong `den-vang/01-rules-viet.md` (mục *Cảm xúc chuyển dạng, không gọi tên*) cho những khoảnh khắc cảm xúc mạnh. Chưa sửa rules hay chương.
+Oct 18, 2026 · @aureliustran. Trạng thái: **nghiên cứu và đề xuất, chờ duyệt.** Mở rộng mục *Màu sắc của lời kể* trong `_archive/nguon-v2/01-rules-viet.md` (mục *Cảm xúc chuyển dạng, không gọi tên*) cho những khoảnh khắc cảm xúc mạnh. Chưa sửa rules hay chương.
 
 ## 0. Gốc: 3107 đã làm gì
 

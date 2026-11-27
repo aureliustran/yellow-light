@@ -8,7 +8,7 @@ type: innate
 aliases: [fn.thuyen.lang-kinh, lăng kính, đọc người]
 sources:
   - "_archive/tuyen/qua-khu/thuyen-lang-kinh.md §1–4"
-  - "[[M-he-gia-tri|M-he-gia-tri.md §3a, §3c]]"
+  - "_archive/nguon-v2/M-he-gia-tri.md §3a, §3c"
 ---
 # FN.thuyen.lang-kinh
 
@@ -39,7 +39,7 @@ render    khối R10 khi tính, R4 khi bắn (tên lửa); R8, R9 (khí thải);
 
 ## detail
 
-`thuyen-lang-kinh.md` §1–4 (bảng §3.4); `M-he-gia-tri.md` §3a, §3c; thang theo lớp: `M-he-gia-tri.md` §3 (bảng còn số chương cũ).
+`thuyen-lang-kinh.md` §1–4 (bảng §3.4); `_archive/nguon-v2/M-he-gia-tri.md` §3a, §3c; thang theo lớp: `_archive/nguon-v2/M-he-gia-tri.md` §3 (bảng còn số chương cũ).
 
 ## chain `13/11`
 

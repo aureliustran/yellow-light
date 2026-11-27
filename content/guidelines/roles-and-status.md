@@ -4,7 +4,7 @@ kind: guide
 status: draft
 updated: 2026-11-10
 sources:
-  - "[[quy-trinh|quy-trinh.md §1–§3, §4.8]]"
+  - "_archive/nguon-v2/quy-trinh.md §1–§3, §4.8"
   - "[[config/statuses|config/statuses.md]]"
 ---
 # Roles, decisions and status

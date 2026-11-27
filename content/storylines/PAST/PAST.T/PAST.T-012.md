@@ -5,7 +5,7 @@ parent: "[[PAST.T]]"
 status: agreed
 updated: 2026-11-10
 span: "lớp 9 (2018–19)"
-goal: "serves PAST.T.G1"
+serves: ["[[PAST.T#^G1]]"]
 event: "Phiếu khảo sát tâm lý: trả lời thật thì không ai gọi."
 participants: ["[[CH.thuyen]]"]
 axis: [AX4]

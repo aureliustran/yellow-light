@@ -5,7 +5,7 @@ parent: "[[PAST.N]]"
 status: page
 updated: 2026-11-10
 span: "8 tuổi, 2013 (cũ 2015)"
-goal: "serves PAST.N.G1"
+serves: ["[[PAST.N#^G1]]"]
 event: "*Màu be*: váy hồng đổi sang be; Khải 19 tuổi bóc bảy con tôm, 'Váy hồng đẹp hơn'; bố: 'Thằng lớn thì theo tôi. Còn con bé thì sau này lấy được chồng tử tế là tôi mừng.'; Khải: 'Lời đúng đắn thì để dành. Thời điểm cần thiết mới nói ra.'"
 participants: ["[[CH.nhi]]"]
 axis: [AX7]

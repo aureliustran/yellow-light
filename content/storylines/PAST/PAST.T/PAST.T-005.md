@@ -5,7 +5,7 @@ parent: "[[PAST.T]]"
 status: agreed
 updated: 2026-11-10
 span: "lớp 4 (2013–14)"
-goal: "serves PAST.T.G1"
+serves: ["[[PAST.T#^G1]]"]
 event: "Mẹ gỡ xương cá."
 participants: ["[[CH.thuyen]]"]
 axis: [AX4]

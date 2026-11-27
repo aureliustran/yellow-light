@@ -101,6 +101,6 @@ Việc kế tiếp của bảng cũ (`_archive/tuyen/qua-khu/README.md` §6):
 
 1. ~~Dựng `qua-khu/thuyen.md`~~ `[27/10]` đã dựng; chờ duyệt các dòng `proposed` và các câu treo ở `thuyen-hai-cai-toi.md` §13.
 2. `[27–28/10]` B.thuyen-024, B.thuyen-025: chờ tác giả cập nhật; quyết cảnh mẹ khen Nam ở ch.3 và câu gối nói ở ch.2–3 (sửa chương đã lên trang).
-3. Sửa canon cũ vì "không giải" và vì bỏ Vy (`thuyen-hai-cai-toi.md` §10, §16): ch.1, `characters.yaml`, chương cấp 3 đã đăng, bible, phác thảo cấp 3, rules mục *Cách kể*.
+3. Sửa canon cũ vì "không giải" và vì bỏ Vy (`thuyen-hai-cai-toi.md` §10, §16): ch.1, `_archive/nguon-v2/characters.yaml`, chương cấp 3 đã đăng, bible, phác thảo cấp 3, rules mục *Cách kể*.
 4. ~~Dựng `nhi.md`~~ đã dựng và chuyển ([[PAST.N]]); `diep-anh.md`, `khai.md` chưa dựng.
 - PAST.DA, PAST.K: chưa có bảng neo; dựng ở độ mỏng khi tới lượt.

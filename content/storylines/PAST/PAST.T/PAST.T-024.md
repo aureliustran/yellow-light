@@ -5,7 +5,7 @@ parent: "[[PAST.T]]"
 status: page
 updated: 2026-11-10
 span: "học kỳ hai năm nhất (xuân 2023)"
-goal: "serves PAST.T.G3"
+serves: ["[[PAST.T#^G3]]"]
 event: "Hackathon ba mươi sáu tiếng: đọc ba người trong mười phút, chia việc; đội giải Nhì; về sau vào CLB Tin học, đầu năm hai thành phó ban."
 participants: ["[[CH.thuyen]]"]
 axis: [AX4]

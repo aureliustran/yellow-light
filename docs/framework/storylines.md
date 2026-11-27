@@ -49,7 +49,7 @@ The event→chapter link is not stored on the event; blueprints own it ([bluepri
 | laws | accumulate (see [rules-engine.md](rules-engine.md)) | `override` with a reason; articles never |
 | goals | decompose: an event's goal `serves` a goal of its parent node | none; change the parent |
 
-Checks: `LAW.check.goal-chain` (an event's goal serves a goal of its own parent), `LAW.check.goal-coverage` (a node goal with no serving event is reported as a gap), `LAW.check.override-reason`, `LAW.check.resolved-fresh`.
+Checks: `LAW.check.goal-chain` (every goal in an event's `serves` is a goal of its own parent; an event may serve several, [relationships](relationships.md#goals-served-by-an-event-locked-2811)), `LAW.check.goal-coverage` (a node goal with no serving event is reported as a gap; an event counts for every goal it serves), `LAW.check.override-reason`, `LAW.check.resolved-fresh`.
 
 ## Intersections `agreed 05/11`
 

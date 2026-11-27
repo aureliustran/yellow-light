@@ -2,7 +2,7 @@
 id: SPEC.model
 kind: spec
 status: draft
-updated: 2026-11-10
+updated: 2026-11-28
 sources:
   - "[[proposals/kien-truc-framework|content/proposals/kien-truc-framework.md §0, §2, §4, §5, §8.1]]"
 ---
@@ -79,6 +79,10 @@ Every value has exactly one owner; everywhere else links to it by id. `LAW.check
 | everything inherited by an event | nobody: resolved by tooling, never stored |
 
 A node never reads another node directly. Values cross nodes only through `world/` (static) or an intersection `X.` (dynamic); causality across nodes is the event field `causes`.
+
+## Relationships `locked 28/11`
+
+Every link is declared on one side, in one field; the reverse side is generated. How many targets a field holds and how many may point back (cardinality) is defined once, in [relationships](relationships.md), and checked by `LAW.check.cardinality`. Schemas name the field and point there for counts. In particular a node and an event may each use many beliefs (`beliefs`), an event may produce several (`belief-out`), and an event may serve several goals of its own owner (`serves`).
 
 ## Static vs dynamic `agreed 05/11`
 

@@ -16,7 +16,7 @@ Oct 25, 2026 · @aureliustran. Bàn giao từ session 25/10 (16:32 → 21:32) sa
 
 Đưa kiến trúc cây tuyến từ đề xuất đến áp dụng:
 1. Xin tác giả trả lời các câu hỏi đang mở (mục 4), tối đa bốn câu một lần, kèm khuyến nghị.
-2. Khi đã có câu trả lời: sửa `kien-truc.md`, `quy-trinh.md`, `README.md` theo `hop-nhat-cay-tuyen.md` §5.
+2. Khi đã có câu trả lời: sửa `_archive/nguon-v2/kien-truc.md`, `_archive/nguon-v2/quy-trinh.md`, `README.md` theo `hop-nhat-cay-tuyen.md` §5.
 3. Dựng `content/_archive/tuyen/README.md`, `content/_archive/tuyen/goc.md`, rồi các node theo lộ trình `cay-tuyen.md` §11 (trừ tuyến TH, xem mục 6).
 4. Sửa skill qua thẻ lưu skill (`propose_skills`): `den-vang-plot-synthesis` thêm bước chọn tuyến; `den-vang-writing-pipeline` bước 0 kéo theo phạm vi; `den-vang-canon` kiểm luật cây; sau đó là script `npm run budget` và các kiểm mới của `canon:check`.
 
@@ -24,7 +24,7 @@ Oct 25, 2026 · @aureliustran. Bàn giao từ session 25/10 (16:32 → 21:32) sa
 
 | # | File | Để biết |
 | --- | --- | --- |
-| 1 | `content/README.md`, `content/kien-truc.md`, `content/quy-trinh.md` | Kiến trúc hiện hành (repo là kho gốc; tác giả chốt, Claude ghi sổ) |
+| 1 | `content/README.md`, `_archive/nguon-v2/kien-truc.md`, `_archive/nguon-v2/quy-trinh.md` | Kiến trúc hiện hành (repo là kho gốc; tác giả chốt, Claude ghi sổ) |
 | 2 | `content/proposals/_merged/cay-tuyen.md` | Cây tuyến: gốc, năm tuyến cấp 1, node, giao điểm, thang D → SSS theo năm giai đoạn, ma trận mức |
 | 3 | `content/proposals/_merged/hop-nhat-cay-tuyen.md` | Đối chiếu với kiến trúc cũ; cây quyết định (lối vào A, B); ba chỗ không khớp và phương án hợp nhất M1, M2, M3 |
 | 4 | `content/proposals/_merged/ngan-sach-tuyen.md` | Ngân sách theo tuyến: hai quỹ, chia hai tầng có sàn, cờ đảo ngược, neo quỹ từ node trục |
@@ -73,14 +73,14 @@ Kèm theo: mỗi giai đoạn 100% thì không so được giữa các giai đo�
 
 - Mọi thay đổi của session cũ **chưa commit**, nằm trong working tree trên máy tác giả (`D:\PROJECTS\den-vang-site\den-vang-site`), nhánh `main`.
 - `main` ở máy đang **chậm 21 commit** so với `origin/main` (gồm `content/brief-tinh-cam-thuyen-nhi.md` mới nhất và bản 00, 01 có chốt 19–20/10). Bản brief mới chỉ đọc được qua `git show origin/main:content/brief-tinh-cam-thuyen-nhi.md`.
-- Trong working tree còn các thay đổi chưa commit của tác giả từ trước (`content/posts/vercel/01-…`, `content/01-rules-viet.md`, `content/02-hoi-dong-nhi.md`, `src/config.ts` và nhiều file mới trong `docs/`).
-- **Việc đầu tiên:** hỏi tác giả muốn xử lý thế nào: tác giả tự commit và pull, hay Claude tạo nhánh `claude/cay-tuyen` (cần quyền xóa cho thư mục repo để git không để lại file khóa, xem `kien-truc.md` §7). Không pull đè lên thay đổi chưa commit.
+- Trong working tree còn các thay đổi chưa commit của tác giả từ trước (`content/posts/vercel/01-…`, `_archive/nguon-v2/01-rules-viet.md`, `content/02-hoi-dong-nhi.md`, `src/config.ts` và nhiều file mới trong `docs/`).
+- **Việc đầu tiên:** hỏi tác giả muốn xử lý thế nào: tác giả tự commit và pull, hay Claude tạo nhánh `claude/cay-tuyen` (cần quyền xóa cho thư mục repo để git không để lại file khóa, xem `_archive/nguon-v2/kien-truc.md` §7). Không pull đè lên thay đổi chưa commit.
 
 ## 6. Ranh giới với session TH (chạy song song)
 
 | | Session kiến trúc (này) | Session TH |
 | --- | --- | --- |
-| Được ghi | `kien-truc.md`, `quy-trinh.md`, `README.md`, `content/canon/*` (thêm Q- được, không sửa Q- của TH), `content/_archive/tuyen/` **trừ** `content/_archive/tuyen/thriller/`, `content/proposals/_merged/cay-tuyen.md`, `hop-nhat-cay-tuyen.md`, `ngan-sach-tuyen.md`, skill | `content/_archive/tuyen/thriller/*`, `content/proposals/th-*.md`, Q- mới về lab |
+| Được ghi | `_archive/nguon-v2/kien-truc.md`, `_archive/nguon-v2/quy-trinh.md`, `README.md`, `content/canon/*` (thêm Q- được, không sửa Q- của TH), `content/_archive/tuyen/` **trừ** `content/_archive/tuyen/thriller/`, `content/proposals/_merged/cay-tuyen.md`, `hop-nhat-cay-tuyen.md`, `ngan-sach-tuyen.md`, skill | `content/_archive/tuyen/thriller/*`, `content/proposals/th-*.md`, Q- mới về lab |
 | Không ghi | `content/_archive/tuyen/thriller/`, `content/proposals/th-*.md` | các file của cột trái |
 | Mức của node TH | Không tự đổi; session TH có thể đề xuất đổi mức hoặc thêm, bớt node TH. Khi tác giả duyệt, session kiến trúc cập nhật ma trận ở `cay-tuyen.md` | Đề xuất trong `proposals/th-*.md` |
 

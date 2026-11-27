@@ -5,7 +5,7 @@ parent: "[[PAST.N]]"
 status: agreed
 updated: 2026-11-10
 span: "2021 → 10/2024"
-goal: "serves PAST.N.G1"
+serves: ["[[PAST.N#^G1]]"]
 event: "Lượt 2, ngầm: bố mẹ chọn người có thể yêu Nhi một cách tự nhiên (Phong, con nhà đối tác của Astrea) và tạo điều kiện; Phong được xếp cạnh Nhi ở mọi bữa tiệc, chuyến đi chung, prom date lớp 12. Nhi không biết; Phong và Khải biết."
 participants: ["[[CH.nhi]]"]
 axis: [AX7]

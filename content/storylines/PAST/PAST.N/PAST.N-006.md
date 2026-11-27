@@ -5,7 +5,7 @@ parent: "[[PAST.N]]"
 status: agreed
 updated: 2026-11-10
 span: "lớp 10 (2020) → đại học"
-goal: "serves PAST.N.G1"
+serves: ["[[PAST.N#^G1]]"]
 event: "Shop và KOC lớn lên: bắt đầu từ lớp 10 bằng pass đồ, rồi nhập hàng, rồi handmade; tự làm mẫu. Một dòng (cũ N.5): món đồ đầu tiên cô bán, gia đình 'giúp' tới mức nó không còn là của cô, cô giành lại (B.nhi-001, B.nhi-002)"
 participants: ["[[CH.nhi]]"]
 axis: [AX7, AX5]

@@ -5,7 +5,7 @@ parent: "[[PAST.N]]"
 status: agreed
 updated: 2026-11-10
 span: "16 tuổi, 2021"
-goal: "serves PAST.N.G1"
+serves: ["[[PAST.N#^G1]]"]
 event: "Năm 16 tuổi, bố mẹ mai mối công khai theo đúng gu Nhi tự khai: Misha, 1m85, đạt mọi ô. Cô thấy nhạt, xóa thư mục ảnh của buổi chụp, kết thúc bằng sự khéo không làm ai mất lòng, rồi viết vào sổ *Mình kén.* và tin mình đã thắng."
 participants: ["[[CH.nhi]]"]
 axis: [AX7]

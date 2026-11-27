@@ -6,7 +6,7 @@ updated: 2026-11-10
 sources:
   - "[[docs/framework/blueprints|docs/framework/blueprints.md]]"
   - "[[schemas/blueprint|schemas/blueprint.md]]"
-  - "[[quy-trinh|quy-trinh.md §4.4]]"
+  - "_archive/nguon-v2/quy-trinh.md §4.4"
 ---
 # Task: plan a chapter (create its blueprint)
 

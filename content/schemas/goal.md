@@ -3,7 +3,7 @@ id: SCH.goal
 kind: schema
 entity: goal
 status: proposed
-updated: 2026-11-10
+updated: 2026-11-28
 required: [id, statement, serves]
 sources:
   - "[[docs/framework/storylines|docs/framework/storylines.md (10/11)]]"
@@ -17,8 +17,8 @@ A goal of a node, decomposed down the tree. See [storylines](../../docs/framewor
 | Field | Meaning |
 | --- | --- |
 | `statement` | one sentence, Vietnamese |
-| `serves` | a goal of the parent node; for a storyline, an axis `AX` |
+| `serves` | one goal of the parent node; for a storyline root, one or more axes `AX` |
 | `phase` | phases in which it is pursued |
 | `done-when` | observable condition |
 
-Generated: `served-by` (child goals and events), coverage gaps (`LAW.check.goal-coverage`).
+Generated: `served-by` (child goals and events; an event serving several goals counts for each, [relationships](../../docs/framework/relationships.md#goals-served-by-an-event-locked-2811)), coverage gaps (`LAW.check.goal-coverage`). An event links a goal as `[[<node>#^G<n>]]`.

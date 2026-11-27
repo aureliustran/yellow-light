@@ -8,7 +8,7 @@ exports: []
 parent: "[[CH.thuyen]]"
 sources:
   - "_archive/tuyen/qua-khu/thuyen-co-may.md §2 (locked 28/10)"
-  - "[[de-xuat/kien-truc-framework|de-xuat/kien-truc-framework.md §13.1]]"
+  - "[[proposals/kien-truc-framework|proposals/kien-truc-framework.md §13.1]]"
 ---
 # CH.thuyen.mechanics · Cỗ máy hiện sinh của Thuyên
 
@@ -40,17 +40,17 @@ Bản đầy đủ: `_archive/tuyen/qua-khu/thuyen-co-may.md` §2 (nguồn cho t
 | Hàm | Một dòng | Nguồn |
 | --- | --- | --- |
 | [[FN.thuyen.thieu]] | cái thiếu bị chối hai lần; thước di động | `co-may` §3 |
-| [[FN.thuyen.phuong-trinh]] | thiếu = khuyết chưa sửa; hệ giá trị bốn tầng, tiên đề, điểm mù | `M-he-gia-tri` §1–2, §4 |
-| [[FN.thuyen.lang-kinh]] | lăng kính sáng đều, đổi hướng quay; tên lửa, khí thải, răn | `thuyen-lang-kinh` §1, §3; `M-he-gia-tri` §3a |
+| [[FN.thuyen.phuong-trinh]] | thiếu = khuyết chưa sửa; hệ giá trị bốn tầng, tiên đề, điểm mù | `_archive/nguon-v2/M-he-gia-tri.md` §1–2, §4 |
+| [[FN.thuyen.lang-kinh]] | lăng kính sáng đều, đổi hướng quay; tên lửa, khí thải, răn | `thuyen-lang-kinh` §1, §3; `_archive/nguon-v2/M-he-gia-tri.md` §3a |
 | [[FN.thuyen.cai-toi]] | cái tôi lành, cái tôi độc, cái cân | `thuyen-hai-cai-toi` §2 |
 | [[FN.thuyen.phong-kin]] | phòng kín: ba lớp, bốn cò K1–K4, cổng ra, giọng, giáo lý kẻ mạnh | `thuyen-cai-toi-doc-co-che` §4.1–4.4, §4.6, §6 |
 | [[FN.thuyen.teu]] | van xả: Ngạo, Trào, Song | `thuyen-da-nhan-cach` §3–5, §8 |
-| [[FN.thuyen.diu-dang]] | quan tâm bằng tay, che bằng miệng; bị hỏi thì phủ nhận và chứng minh | `03-kho` §2 C (15/11) |
+| [[FN.thuyen.diu-dang]] | quan tâm bằng tay, che bằng miệng; bị hỏi thì nhận rồi dồn ngược | `03-kho` §2 C (15/11) |
 | [[FN.thuyen.nhien-lieu]] | công nhận là thuốc giảm đau; nhờn; tăng liều | `thuyen-hai-cai-toi` §7 |
 | [[FN.thuyen.cai-goi]] | bộ phận bị khóa, ba khóa | `co-may` §2; `thuyen.md` §6.3 |
 | [[FN.thuyen.adhd]] | hệ thần kinh chạy bằng hứng thú; dạng kết hợp theo tuổi; luật viết | `thuyen-adhd` §4, §5, §5b |
 | [[FN.thuyen.nang-khieu]] | nhìn ra lõi, học bằng liên kết | `thuyen-hai-cai-toi` §15 |
-| [[FN.thuyen.luoi-co-chon-loc]] | lười có chọn lọc, chăm có mục đích | `M-he-gia-tri` §3b; `01-rules-viet` |
+| [[FN.thuyen.luoi-co-chon-loc]] | lười có chọn lọc, chăm có mục đích | `_archive/nguon-v2/M-he-gia-tri.md` §3b; `_archive/nguon-v2/01-rules-viet.md` |
 | [[FN.thuyen.quan-su]] | giỏi việc người, mù việc mình | B.thuyen-015 (NT-15); `_archive/tuyen/sl/vu.md` §2 |
 | [[FN.thuyen.hai-to-nhap]] | hai sản phẩm: bản trình nộp, bản thật | B.thuyen-005, B.thuyen-008 (13/11) |
 | [[FN.thuyen.di-vong]] | không đối đầu, đi đường vòng | B.thuyen-006 (13/11) |

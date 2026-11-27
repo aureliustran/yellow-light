@@ -35,7 +35,7 @@ Hình mẫu kết hợp đấu trí và rom-com: *Kaguya-sama: Love is War* [đ�
 
 ### 2.1 Thuyên
 
-Giữ lõi bản cũ [nguyên liệu: bible cũ, `ra-soat/ch01-08/he-gia-tri-thuyen.md`, phần mở đầu đang dựng lại ở `danh-sach-chuong-mo-dau.md`]: giỏi đọc người, mù với chính mình; hệ giá trị "không bao giờ đủ"; hài hước và rage bait chỉ với người thân; thực dụng là bình phong; ngoại hình, gu, Casio, Crocs, ảnh aesthetic.
+Giữ lõi bản cũ [nguyên liệu: bible cũ, `ra-soat/ch01-08/he-gia-tri-thuyen.md`, phần mở đầu đang dựng lại ở `_archive/nguon-v2/danh-sach-chuong-mo-dau.md`]: giỏi đọc người, mù với chính mình; hệ giá trị "không bao giờ đủ"; hài hước và rage bait chỉ với người thân; thực dụng là bình phong; ngoại hình, gu, Casio, Crocs, ảnh aesthetic.
 
 **Điểm mới ở v2:**
 - **Yêu bằng đèn vàng [chốt]:** không ghen ra mặt. Thấy Phong thích Nhi thì lùi lại, im lặng, xem mọi thứ đi đến đâu.
@@ -130,7 +130,7 @@ Mốc thời gian lấy từ bản cũ là [nguyên liệu]; cần soát lại k
 
 ### 4.0 Mở đầu và summit
 
-Đang dựng lại riêng: `claude/danh-sach-chuong-mo-dau.md` (bản 3). Ch.1 *Đèn vàng*, quá khứ ch.2–6, summit. Ít chịu ảnh hưởng của v2.
+Đang dựng lại riêng: `_archive/nguon-v2/danh-sach-chuong-mo-dau.md` (bản 3). Ch.1 *Đèn vàng*, quá khứ ch.2–6, summit. Ít chịu ảnh hưởng của v2.
 
 **Cần thêm [đề xuất]:**
 - Summit: Diệp Anh ở hàng thứ hai (blazer trắng) [nguyên liệu: module Diệp Anh mục 6].
@@ -211,12 +211,12 @@ Giữ khung bản cũ [nguyên liệu]: đuổi việc, blacklist; làm lành v�
 | Nguồn | Dùng làm gì ở v2 |
 | --- | --- |
 | `den-vang/02-mach-truyen.md` (bible cũ) | Lõi nhân vật, cơ cấu tập đoàn, động cơ Khải, luật chơi tầng 17, Phần 2–4 |
-| `den-vang/01-rules-viet.md`, `01c`, `01d` | Luật viết, xưng hô, thoại thân mật |
+| `_archive/nguon-v2/01-rules-viet.md`, `01c`, `01d` | Luật viết, xưng hô, thoại thân mật |
 | `den-vang/11-dan-y-phan-1.md` | Mốc thời gian, cảnh cụ thể |
 | Chương `den-vang/03` → `40`, interlude | Cảnh, câu thoại, chi tiết để cóp nhặt |
 | `claude/sua-doi/M-he-gia-tri-*.md`, `the-nhan-vat-nhi.md` | Hệ giá trị Thuyên, Nhi, Diệp Anh |
 | `claude/brief-van-phong-dau-tri.md`, `brief-kieu-ngao-tang-dan.md` | Register đấu trí, thang từ kiêu ngạo |
-| `claude/danh-sach-chuong-mo-dau.md`, `plan-tai-cau-truc-mo-dau.md` | Phần mở đầu (đang dựng) |
+| `_archive/nguon-v2/danh-sach-chuong-mo-dau.md`, `plan-tai-cau-truc-mo-dau.md` | Phần mở đầu (đang dựng) |
 
 **Không được kéo sang v2 khi chưa duyệt:** Diệp Anh là người yêu; đêm lời hứa, đêm say chia tay; Phong "vô hại"; drone "đúng ý tưởng, sai thời điểm"; chị Hạnh thích Thuyên.
 

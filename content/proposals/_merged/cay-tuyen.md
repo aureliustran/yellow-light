@@ -23,7 +23,7 @@ Câu hỏi cho tác giả: Q-022 đến Q-029 (mục 10, đã thêm vào `canon/
 - Bible hiện xếp theo **nhân vật** (mục 4) và **dòng thời gian** (mục 8). Một tình tiết như "Phong tỏ tình trước màn nhảy" nằm cùng lúc ở bible 4.4, bible 8.2, GALA, BRIEF, và từng có ba phiên bản (Q-002).
 - Chỉ Thuyên – Nhi có module riêng (BRIEF, KHO, RR). Lab, Vũ, hội sân, gia đình chỉ có vài dòng rải trong bible, nên không có chỗ nào cho biết tuyến ấy đang thiếu gì.
 - Quá khứ (ch.2–6, M-he-gia-tri, M-cai-nhau-bo-me, M-moi-tinh-vy) đã viết dày nhưng **không nối tường minh** vào hiện tại: không có chỗ nào ghi "cảnh này ở lab chạy được vì niềm tin X sinh ra ở ch.4".
-- `kien-truc.md` đã có thư mục `_archive/tuyen/` nhưng phẳng (thuyen-nhi, lab, diep-anh, su-kien), chưa có gốc, chưa có luật giao.
+- `_archive/nguon-v2/kien-truc.md` đã có thư mục `_archive/tuyen/` nhưng phẳng (thuyen-nhi, lab, diep-anh, su-kien), chưa có gốc, chưa có luật giao.
 
 ## 1. Mô hình
 
@@ -77,7 +77,7 @@ Thứ tự: D < C < B < A < S < SS < SS+ < SSS. Gốc không có mức: nó có 
 
 | Mã | Giai đoạn | Mốc (lịch 2024–2025) | Lõi | Nguồn |
 | --- | --- | --- | --- | --- |
-| MĐ | **Mở đầu** | ch.0 *Nước lạnh* (đáy, kể trước) · hiện tại tuần trước summit (T7 5/10/2024 theo luật dời mốc; danh sách mở đầu còn ghi 3/10/2026) · summit khoảng T7 12/10 → vào lab T2 28/10 | Quá khứ mầm non → đại học (ch.2–6 đã có, ch.7 trở đi chưa xây); summit; nhận lab, Nhi thuê dạy IELTS, MUN | bible §8.1, `danh-sach-chuong-mo-dau.md` |
+| MĐ | **Mở đầu** | ch.0 *Nước lạnh* (đáy, kể trước) · hiện tại tuần trước summit (T7 5/10/2024 theo luật dời mốc; danh sách mở đầu còn ghi 3/10/2026) · summit khoảng T7 12/10 → vào lab T2 28/10 | Quá khứ mầm non → đại học (ch.2–6 đã có, ch.7 trở đi chưa xây); summit; nhận lab, Nhi thuê dạy IELTS, MUN | bible §8.1, `_archive/nguon-v2/danh-sach-chuong-mo-dau.md` |
 | GĐ1 | **Phòng thủ** | 28/10/2024 → khảo sát cuối 3/2025 | [chốt] xác định Thuyên có làm chủ được model không; đấu trí nhẹ, phe rõ; chuỗi Phong, 31/12, tất niên, *Mixue*, đêm say. Thuyên tin Nhi không thích mình, nên lùi | bible §8.2, 00 |
 | GĐ2 | **Tấn công** | 4/2025 → trước ngày gãy | [chốt] kim bài miễn tử, không trượt gì; tự mãn; xác nhận Nhi thích mình nhưng chờ ghế 50 triệu | bible §8.3, BRIEF §9–10 |
 | GÃY | **Điểm gãy** | 15/7 (Khải lật) → tối ngày gãy (16/7 là T4, 18/7 là T6: Q-004) | [chốt] ngày nhận ghế là ngày định tỏ tình; Nhi bị cáo buộc | bible §8.4 |
@@ -337,7 +337,7 @@ Những gì node cần mà chưa có tình tiết (ví dụ: lý do Thuyên thí
 
 ## 7. Thư mục
 
-Thay mục `_archive/tuyen/` trong `kien-truc.md` §2:
+Thay mục `_archive/tuyen/` trong `_archive/nguon-v2/kien-truc.md` §2:
 
 ```
 content/_archive/tuyen/
@@ -366,7 +366,7 @@ content/_archive/tuyen/
 | Hiện tại | Về node |
 | --- | --- |
 | bible §1, §3; M-he-gia-tri §1–2; M-dien-bien-cam-xuc §3, §5 | `goc.md` |
-| `danh-sach-chuong-mo-dau.md`, M-he-gia-tri §3, §7; M-cai-nhau-bo-me; M-moi-tinh-vy; `mau-*`; ch.2–6 v2 | `qua-khu/thuyen.md` + bảng NT |
+| `_archive/nguon-v2/danh-sach-chuong-mo-dau.md`, M-he-gia-tri §3, §7; M-cai-nhau-bo-me; M-moi-tinh-vy; `mau-*`; ch.2–6 v2 | `qua-khu/thuyen.md` + bảng NT |
 | Project `the-nhan-vat-nhi.md`, `M-he-gia-tri-nhi.md` | `qua-khu/nhi.md` (phần sự kiện), `nhan-vat/nhi.md` (phần lõi) |
 | Project `M-he-gia-tri-diep-anh.md` | `qua-khu/diep-anh.md`, `nhan-vat/diep-anh.md` |
 | `brief-tinh-cam-thuyen-nhi.md`, `03-kho`, RR | `romance/thuyen-nhi/`; tình tiết của Phong tách sang `phong-nhi.md`, của Diệp Anh sang `thuyen-diep-anh.md` |
@@ -380,7 +380,7 @@ content/_archive/tuyen/
 
 ## 9. Bible sau khi có cây
 
-Nguyên tắc 1 của `kien-truc.md` là một nguồn cho mỗi loại thông tin. Có cây thì bible không thể vẫn giữ tình tiết. Hai phương án:
+Nguyên tắc 1 của `_archive/nguon-v2/kien-truc.md` là một nguồn cho mỗi loại thông tin. Có cây thì bible không thể vẫn giữ tình tiết. Hai phương án:
 
 | | A. Bible mỏng **[khuyến nghị]** | B. Bible đầy đủ, node là chi tiết |
 | --- | --- | --- |
@@ -406,7 +406,7 @@ Với A, bộ đọc khi bắt đầu session thành: `README.md`, `_archive/tuy
 
 ## 11. Lộ trình
 
-Gộp vào bước 4 của lộ trình `kien-truc.md` §8 (chuyển file), vì đằng nào cũng phải chuyển.
+Gộp vào bước 4 của lộ trình `_archive/nguon-v2/kien-truc.md` §8 (chuyển file), vì đằng nào cũng phải chuyển.
 
 | # | Việc | Phụ thuộc |
 | --- | --- | --- |
@@ -416,7 +416,7 @@ Gộp vào bước 4 của lộ trình `kien-truc.md` §8 (chuyển file), vì �
 | 4 | RM.TN: chuyển BRIEF, KHO, RR; đánh mã TN-; tách tình tiết Phong, Diệp Anh sang node của họ | 2 |
 | 5 | Giao điểm dày nhất trước: X-06, X-08, X-09, X-10, X-11 | 4 |
 | 6 | Bộ khung TH, SL, GD (TH.LAB, TH.MD, TH.T18 trước, theo độ lệch ở mục 1a): chuyển các dòng đang có trong bible, đánh mã, gắn H và Nấc, ghi khoảng trống | 2 |
-| 7 | Sửa `kien-truc.md` (§2, §4, §5), `quy-trinh.md` §4.3; bible theo phương án đã chọn | 1 |
+| 7 | Sửa `_archive/nguon-v2/kien-truc.md` (§2, §4, §5), `_archive/nguon-v2/quy-trinh.md` §4.3; bible theo phương án đã chọn | 1 |
 | 8 | Skill: `den-vang-plot-synthesis` đọc node theo giao điểm của khoảng chương; `den-vang-canon` kiểm luật cây | 7 |
 | 9 | `npm run canon:check` thêm: mỗi tình tiết có một chủ; mỗi NT được tiêu thụ hoặc `[chờ tiêu thụ]`; mỗi mã X, NT, H được trích đều tồn tại; tình tiết của node mức S trở lên có H và Nấc; sinh lại dải hiện sinh và báo chỗ nấc lùi | 7 |
 

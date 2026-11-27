@@ -38,7 +38,7 @@ Not a skill: `compound-words-sweep`, `add-event`, `record-decision`, `sync-bluep
 4. **Generated content** (`_views/`, `symbols.md`, resolved blocks) is read, never written.
 5. **Checks:** finish with `npm run canon:check`; checks marked `planned` in [tooling](tooling.md) are done by reading and reported.
 6. **No story facts inside skills:** no character snapshots, chapter numbers, dates, motif lists. Point to the owner file.
-7. **Style rules** come from `rules/registers.md` §0 (including the compound-words rule, `01-rules-viet.md`), not from a copy.
+7. **Style rules** come from `rules/registers.md` §0 (including the compound-words rule, [[TEC.lexicon.compound]]), not from a copy.
 8. **Transitional:** until a folder is migrated, use the old sources listed in the GUIDELINES transitional table.
 
 ## Gaps this map shows

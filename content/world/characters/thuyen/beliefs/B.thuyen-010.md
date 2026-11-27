@@ -14,7 +14,7 @@ index: "[[CH.thuyen.beliefs]]"
 
 Cụm: [[CH.thuyen.beliefs#C2 · Cái cân|C2 · Cái cân]]
 
-- **definition:** Mọi thứ, kể cả chính mình, đều có ưu khuyết đo được (tiên đề 1 của hệ giá trị, `M-he-gia-tri.md` §2). **Đúng một nửa:** phép đo của anh khách quan thật ([[ART.AX3]]). **Che:** nếu có thứ không đo được, như tình thương, thì công cụ duy nhất của anh vô dụng. **Giá:** cảm xúc không kêu thành tiếng rơi vào điểm mù (AX4). Lăng kính là cơ chế ([[FN.thuyen.lang-kinh]]); niềm tin này là lăng kính quay vào mình và tự phong thành tiên đề.
+- **definition:** Mọi thứ, kể cả chính mình, đều có ưu khuyết đo được (tiên đề 1 của hệ giá trị, `_archive/nguon-v2/M-he-gia-tri.md` §2). **Đúng một nửa:** phép đo của anh khách quan thật ([[ART.AX3]]). **Che:** nếu có thứ không đo được, như tình thương, thì công cụ duy nhất của anh vô dụng. **Giá:** cảm xúc không kêu thành tiếng rơi vào điểm mù (AX4). Lăng kính là cơ chế ([[FN.thuyen.lang-kinh]]); niềm tin này là lăng kính quay vào mình và tự phong thành tiên đề.
 - **ref:** `ý` · Baumeister, Bratslavsky, Finkenauer, Vohs (2001), *Bad Is Stronger Than Good* (thiên lệch tiêu cực)
 - **deviation:** thiên lệch tiêu cực vốn là vô thức; Thuyên biến nó thành phương pháp có chủ đích và tự hào về nó (nét Ngạo).
 - **seen:** `thay`

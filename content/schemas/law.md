@@ -3,7 +3,7 @@ id: SCH.law
 kind: schema
 entity: law
 status: proposed
-updated: 2026-11-13
+updated: 2026-11-28
 required: [id, kind, status, updated, aspect, tier, basis, effective, applies-to, check, severity]
 aliases: [schema.law]
 sources:
@@ -42,7 +42,7 @@ Body: the clauses (Vietnamese), one heading per clause with block id `^C<n>`.
 | --- | --- |
 | `aspect` | **one** aspect |
 | `tier` | `cung` (hard: makes an article concrete; nothing removes it) · `mem` (soft: a safe default; a narrower law replaces it with `supersedes` and a reason). Every law in [[LAW.default]] has one; node decrees are `mem` unless they restate an article |
-| `basis` | the article it rests on (mandatory) |
+| `basis` | the articles it rests on (mandatory, 1-N, `locked 28/11`) |
 | `effective` | one phase, or a range `P1 → P2`; a phase law expires when the next phase starts unless marked extended |
 | `applies-to` | selector |
 | `except` | selector → the more specific law that applies instead |

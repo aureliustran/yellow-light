@@ -1,9 +1,9 @@
 # Đèn vàng – Register (văn phong)
 
-Oct 28, 2026 · @aureliustran. Sửa 13/11 (chuyển vào repo R10 Nội tâm và các sửa 01/11, 04/11 từ bản Project, tác giả chấp nhận; mục thư viện [[REG.noi-tam]]). Sửa 04/11 (thêm **R10 Nội tâm**, §2.6: người kể nói thẳng cảm xúc, suy nghĩ của nhân vật POV; hành động ít, nhanh, dứt khoát; QK.T interlude quãng 2 lấy R10 làm nền; 13:52: nhịp tiêu cực của interlude quãng 1 cũng dùng R10, ghép với bộ kỹ thuật tiêu cực đã có, §2.6.3). Sửa 01/11 (ba interlude đại học trước ch.5 được R8, R9; luật chữ tục; theo `_archive/tuyen/qua-khu/thuyen-cai-toi-doc-co-che.md`). Sửa 28/10 (thêm §2.4 thiết bị của cỗ máy, §2.5 hệ giác quan và cảm xúc; 13:22: QK.T quãng 1 gọi tên mãnh liệt, R8 lùi thành dư chấn, theo `rules/naming/goi-ten-cam-xuc.md` §4a). Nguồn sự thật cho register, đúng chỗ `kien-truc.md` §2 đã chừa (Q-042: "Register về `rules/registers.md`"). Gộp bản đồ R1–R7 của skill `den-vang-van-phong`, thêm **R8 Sổ cái**, **R9 Đắng** và **R10 Nội tâm**, và đặt register vào cây tuyến.
+Oct 28, 2026 · @aureliustran. Sửa 13/11 (chuyển vào repo R10 Nội tâm và các sửa 01/11, 04/11 từ bản Project, tác giả chấp nhận; mục thư viện [[REG.noi-tam]]). Sửa 04/11 (thêm **R10 Nội tâm**, §2.6: người kể nói thẳng cảm xúc, suy nghĩ của nhân vật POV; hành động ít, nhanh, dứt khoát; QK.T interlude quãng 2 lấy R10 làm nền; 13:52: nhịp tiêu cực của interlude quãng 1 cũng dùng R10, ghép với bộ kỹ thuật tiêu cực đã có, §2.6.3). Sửa 01/11 (ba interlude đại học trước ch.5 được R8, R9; luật chữ tục; theo `_archive/tuyen/qua-khu/thuyen-cai-toi-doc-co-che.md`). Sửa 28/10 (thêm §2.4 thiết bị của cỗ máy, §2.5 hệ giác quan và cảm xúc; 13:22: QK.T quãng 1 gọi tên mãnh liệt, R8 lùi thành dư chấn, theo `rules/naming/goi-ten-cam-xuc.md` §4a). Nguồn sự thật cho register, đúng chỗ `_archive/nguon-v2/kien-truc.md` §2 đã chừa (Q-042: "Register về `rules/registers.md`"). Gộp bản đồ R1–R7 của skill `den-vang-van-phong`, thêm **R8 Sổ cái**, **R9 Đắng** và **R10 Nội tâm**, và đặt register vào cây tuyến.
 
 Phân việc với các file khác:
-- `den-vang/01-rules-viet.md` (sau khi chuyển: `content/rules/01-rules-viet.md`) giữ luật câu chữ: chuyển dạng theo tuổi, màu lời kể, tự thoại. Luật gọi tên cảm xúc ở POV Thuyên: `rules/naming/goi-ten-cam-xuc.md` (thay luật "không gọi tên" cũ).
+- Luật câu chữ (chuyển dạng theo tuổi, màu lời kể, tự thoại) ở [[CH.thuyen.voice]] `narration`, `existential` và [[TEC.narration.color]] (nguồn cũ: `_archive/nguon-v2/01-rules-viet.md`). Luật gọi tên cảm xúc ở POV Thuyên: `rules/naming/goi-ten-cam-xuc.md` (thay luật "không gọi tên" cũ).
 - File này giữ: có những register nào, register nào ở node nào trong giai đoạn nào, chuyển giữa chúng ra sao, liều bao nhiêu.
 - Skill `den-vang-van-phong` đọc file này. Chỗ nào skill lệch file này thì file này thắng.
 
@@ -18,7 +18,7 @@ Phân việc với các file khác:
 3. **[chốt 28/10 · ủy quyền] Độ gắt đến từ việc giấu, không từ tính từ.** R8 và R9 vẫn tuân luật "lời kể POV Thuyên không gọi tên cảm xúc". Gắt nằm ở: sự việc trần, con số, khuôn câu lặp, người gây đau thấy mình tử tế, và chỗ không ai an ủi.
    **[chốt 28/10, 13:22] Ngoại lệ QK.T quãng 1:** lời kể đứa trẻ gọi tên cảm xúc mãnh liệt, kèm kết luận nhân sinh của nó; cảnh đỉnh dựng, không tóm; R8 lùi thành dư chấn (chuỗi đếm, kiểm kê, dòng sổ) sau cảnh nóng (`goi-ten-cam-xuc.md` §4a). Lý do: roi vọt phổ biến và bị bình thường hóa trong khung "dạy con"; kể bằng giọng lạnh thì người đọc tự lấp bằng khung ấy (bản thử v4 bị chấm nhẹ, tự sự). Luật 3 này giữ nguyên cho TH.LAB GĐ2, GÃY và R9.
 4. **[chốt 28/10 · ủy quyền] R8, R9 hiếm thì mới nặng.** Chỉ dùng ở ô ma trận cho phép (§3). Ngoài ô thì cần tác giả duyệt và ghi ở cột `Register` của tình tiết.
-5. **[chốt 10/11] Từ phức là đa số, từ đơn là thiểu số, ở mọi register.** Luật gốc ở `01-rules-viet.md` (*Nguyên tắc chung*). Áp cho lời kể, tự thoại, độc thoại, tài liệu thiết kế; thoại thì tự nhiên, ưu tiên từ phức khi nhân vật thông minh, cân nhắc kỹ, hoặc đang diễn giải điều phức tạp. Register ngắn (R3, R7, R8) cũng áp đủ: ngắn là nhịp và cấu trúc câu, không phải độ nghèo của từ (§6.3); luật riêng của register vẫn đứng (R7 ít tính từ, R8 không tính từ chỉ đau và màu). Từ đơn dùng có chủ đích: nhịp cụt khi căng, câu chốt, chửi, âm đệm. Viết đổi từ, giữ nhịp. Trước khi nộp: §7. Quét lại văn bản có sẵn: `guidelines/tasks/compound-words-sweep.md`.
+5. **[chốt 10/11] Từ phức là đa số, từ đơn là thiểu số, ở mọi register.** Luật ở [[TEC.lexicon.compound]] (nguồn cũ: `_archive/nguon-v2/01-rules-viet.md` *Nguyên tắc chung*). Áp cho lời kể, tự thoại, độc thoại, tài liệu thiết kế; thoại thì tự nhiên, ưu tiên từ phức khi nhân vật thông minh, cân nhắc kỹ, hoặc đang diễn giải điều phức tạp. Register ngắn (R3, R7, R8) cũng áp đủ: ngắn là nhịp và cấu trúc câu, không phải độ nghèo của từ (§6.3); luật riêng của register vẫn đứng (R7 ít tính từ, R8 không tính từ chỉ đau và màu). Từ đơn dùng có chủ đích: nhịp cụt khi căng, câu chốt, chửi, âm đệm. Viết đổi từ, giữ nhịp. Trước khi nộp: §7. Quét lại văn bản có sẵn: `guidelines/tasks/compound-words-sweep.md`.
 6. **[chốt 04/11] Nói thẳng cũng là một văn phong.** R10 Nội tâm (§2.6) cho người kể nói thẳng cảm xúc, suy nghĩ của nhân vật POV, thay cho việc dựng cảnh để người đọc tự suy ra. Luật 3 (gắt từ việc giấu) không áp cho R10. R10 không bao giờ chung một nhịp với R8. (Bản Project đánh số luật này là §0.5; trong repo §0.5 là luật từ phức 10/11, nên luật này là §0.6.)
 
 ## 1. Bảng register
@@ -149,7 +149,7 @@ Kỹ thuật nối giác quan với cảm xúc ở khoảnh khắc lý trí dừ
 | R6 Hồi tưởng | Tự ráp từ mảnh giác quan | Ít, đắt |
 | R8 Sổ cái | Tự lấp chỗ bị giấu | Không có |
 | R9 Đắng | Nghe giọng hằn học một khối | Một khối chửi đổng, hướng ra người khác và vào mình |
-| Tự thoại hiện sinh (`01-rules-viet.md`) | Một câu hỏi lớn đứng trên chi tiết | 1–3 câu, câu hỏi hoặc mệnh đề trần |
+| Tự thoại hiện sinh ([[CH.thuyen.voice]] `narration` 1) | Một câu hỏi lớn đứng trên chi tiết | 1–3 câu, câu hỏi hoặc mệnh đề trần |
 | **R10 Nội tâm** | **Lời kể nói thẳng** | **Vận động: nghĩ, đo, so, kết luận, lên kế hoạch. Chiếm phần lớn trang** |
 
 **Luật:**
@@ -165,11 +165,11 @@ Kỹ thuật nối giác quan với cảm xúc ở khoảnh khắc lý trí dừ
 9. **Người kể không biết hơn nhân vật.** Không "anh chưa biết rằng…", không bình, không sửa. Trớ trêu đến từ thứ người đọc đã biết ở chỗ khác (chương trước, POV khác, khung hiện tại).
 
 **Ranh (giữ nguyên các luật khác):**
-- **Phần cần giấu** (`01-rules-viet.md` *Nguyên tắc chung*; `goi-ten-cam-xuc.md` §2): R10 không gọi tên cảm xúc mà nhân vật chưa tự nhận. Với Thuyên từ quãng 2: **cái cần** (được ôm, được nghe, được ghi nhận vì đã cố) không vào khối nội tâm; nó chỉ hiện qua hành vi (cái gối; `_archive/tuyen/qua-khu/thuyen.md` §6.9 D, "nói giáp, giấu cái cần"). Nội tâm càng dày, chỗ trống ấy càng lộ. Ghi chú 13/11: cái cần là cụm C7 của [[CH.thuyen.beliefs]] (`seen: khong`); mở luật 11/11 cho C7 có độc thoại **cảm xúc**, không **nhận thức**, áp ở đêm say ([[X-011-001]]), không áp cho interlude quãng 2.
+- **Phần cần giấu** ([[LAW.disclosure.purpose]]; `goi-ten-cam-xuc.md` §2): R10 không gọi tên cảm xúc mà nhân vật chưa tự nhận. Với Thuyên từ quãng 2: **cái cần** (được ôm, được nghe, được ghi nhận vì đã cố) không vào khối nội tâm; nó chỉ hiện qua hành vi (cái gối; `_archive/tuyen/qua-khu/thuyen.md` §6.9 D, "nói giáp, giấu cái cần"). Nội tâm càng dày, chỗ trống ấy càng lộ. Ghi chú 13/11: cái cần là cụm C7 của [[CH.thuyen.beliefs]] (`seen: khong`); mở luật 11/11 cho C7 có độc thoại **cảm xúc**, không **nhận thức**, áp ở đêm say ([[X-011-001]]), không áp cho interlude quãng 2.
 - **Chữ của nhân vật**, không thuật ngữ tâm lý, triết học. Thuyên: *khuyết, sửa, đủ, cây thước, đường thẳng, bài chạy quá một giây*.
 - **TB-1** giữ: khối nội tâm của Thuyên được mở bằng chữ bộ chịu đựng chỉ ở cú cắt TB-12.
-- **Câu hỏi hiện sinh** nằm trong khối R10 vẫn theo luật ngắn (1–3 câu) của `01-rules-viet.md`. **Chuỗi đi đủ đến *Vì vậy*** vẫn tối đa một mỗi chương hoặc interlude (*Văn phong trần tục của tự thoại*); các khối khác kết bằng một dòng hành động hoặc một lịch tương lai.
-- **Sáu thao tác** dò, lật, tự sửa, bỏ lửng, dồn, rơi (`01-rules-viet.md` *Lời kể biểu cảm có chủ đích*) dùng được trong R10; R10 là chỗ tự nhiên của chúng.
+- **Câu hỏi hiện sinh** nằm trong khối R10 vẫn theo luật ngắn (1–3 câu) của [[CH.thuyen.voice]] `narration` 1. **Chuỗi đi đủ đến *Vì vậy*** vẫn tối đa một mỗi chương hoặc interlude (*Văn phong trần tục của tự thoại*); các khối khác kết bằng một dòng hành động hoặc một lịch tương lai.
+- **Sáu thao tác** dò, lật, tự sửa, bỏ lửng, dồn, rơi ([[CH.thuyen.voice]] `narration` 2) dùng được trong R10; R10 là chỗ tự nhiên của chúng.
 - **Không tự thương thân:** gần chỗ thương thân thì lý lẽ cắt ngang.
 - **Không chung nhịp với R8.** Chuyển bằng ngắt dòng hoặc `---` (§4.2).
 - **Từ phức** (§0.5) áp cho khối nội tâm như mọi lời kể; dòng hành động là register ngắn (§6.3).
@@ -252,7 +252,7 @@ Tương phản giữa hai nhịp nằm ở hai chỗ cùng lúc: **hướng nhì
 **Ghép với bộ kỹ thuật tiêu cực, thứ tự trong một cảnh đỉnh:**
 
 1. **Cảnh dựng** (§4a luật 4): lời người lớn vẫn nói đủ câu, giọng Hà Tĩnh. Ở đây luật 3 của R10 mở rộng: **câu của người lớn cũng là dấu câu**, cùng với dòng hành động. Mỗi câu người lớn là cò cho một khối nội tâm; đứa trẻ phản ứng theo từng câu bằng một khối.
-2. **Khối nội tâm** gánh việc §4a giao: thân biết trước (§2.5-C) → gọi tên mãnh liệt bằng chữ trẻ con → dò, lật sai (`01-rules-viet.md`, *Lời kể biểu cảm*) → kết luận nhân sinh ở cuối khối. Kết luận này được nói như chân lý (§4a luật 3); luật 8 của R10 ("niềm tin chưa tự soi không tuyên bố") không chặn nó, vì đây là thứ đứa trẻ tự rút ra. Niềm tin nền nó chưa soi vẫn nằm trong ngữ pháp. (Bản 04/11 lấy ví dụ *giỏi thì được thương*; phương trình ấy bỏ 11/11. Niềm tin nền và chặng tuổi của nó: [[CH.thuyen.beliefs]], trường `age`.)
+2. **Khối nội tâm** gánh việc §4a giao: thân biết trước (§2.5-C) → gọi tên mãnh liệt bằng chữ trẻ con → dò, lật sai ([[CH.thuyen.voice]] `narration` 2) → kết luận nhân sinh ở cuối khối. Kết luận này được nói như chân lý (§4a luật 3); luật 8 của R10 ("niềm tin chưa tự soi không tuyên bố") không chặn nó, vì đây là thứ đứa trẻ tự rút ra. Niềm tin nền nó chưa soi vẫn nằm trong ngữ pháp. (Bản 04/11 lấy ví dụ *giỏi thì được thương*; phương trình ấy bỏ 11/11. Niềm tin nền và chặng tuổi của nó: [[CH.thuyen.beliefs]], trường `age`.)
 3. **R8 dư chấn** tách bằng `---`: chuỗi đếm, kiểm kê, dòng sổ. R10 và R8 không chung một nhịp (§0.6).
 4. **Đêm, khuôn tràn với cái gối** (§2.5-E): bước "ý nghĩ chạy về nhu cầu" là nội tâm, nên R10 nối thẳng vào.
 5. **R9** giữ chỗ cũ: khung hiện tại, cuối *Nhục nhã* (§2.2).
@@ -443,7 +443,7 @@ Không có nốt ấm sau cảnh này (§4.1 luật 3). Người bị áp chế 
 
 ### 6.3 Từ phức ở register ngắn `[chốt 10/11]`
 
-Ngắn, phẳng, vỡ là nhịp và cấu trúc câu; từ phức giữ nhịp ấy mà mỗi chữ chở nhiều nghĩa hơn (`01-rules-viet.md`, *Từ phức là đa số*). Mẫu kỹ thuật, không phải canon.
+Ngắn, phẳng, vỡ là nhịp và cấu trúc câu; từ phức giữ nhịp ấy mà mỗi chữ chở nhiều nghĩa hơn ([[TEC.lexicon.compound]]). Mẫu kỹ thuật, không phải canon.
 
 **R8 Sổ cái** (QK.T). Bản từ đơn: *Bố lấy roi. Một. Hai. Ba. Phích trên bàn. Tám. Mạ dọn cơm.*
 

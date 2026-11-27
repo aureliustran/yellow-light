@@ -5,7 +5,7 @@ parent: "[[PAST.T]]"
 status: agreed
 updated: 2026-11-10
 span: "đầu đại học (thu 2022)"
-goal: "serves PAST.T.G3"
+serves: ["[[PAST.T#^G3]]"]
 event: "Hà Nội tự do mà yên tĩnh; sách vũ trụ đắt nhất vẫn bọc nilon."
 participants: ["[[CH.thuyen]]"]
 axis: [AX2]

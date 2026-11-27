@@ -14,7 +14,7 @@ technique: none
 check: human
 severity: error
 sources:
-  - "[[01-rules-viet|01-rules-viet.md, Cảnh nóng và fan service, Giới hạn cứng]]"
+  - "_archive/nguon-v2/01-rules-viet.md, Cảnh nóng và fan service, Giới hạn cứng"
   - "[[canon/bible-v2|canon/bible-v2.md §4.2 (chốt 23/10)]]"
 ---
 # LAW.intimacy.limits · Giới hạn cứng của cảnh thân mật
@@ -39,4 +39,4 @@ Chỉ giữa người trưởng thành. ^C4
 
 ### C5
 
-Đồng thuận rõ ràng, tỉnh táo: không có cảnh thân mật khi một bên say (đêm say của Diệp Anh là đêm chia tay, không phải đêm ân ái). `proposed 14/11`, chuyển từ `01-rules-viet.md` *Giới hạn cứng*. ^C5
+Đồng thuận rõ ràng, tỉnh táo: không có cảnh thân mật khi một bên say (đêm say của Diệp Anh là đêm chia tay, không phải đêm ân ái). `proposed 14/11`, chuyển từ `_archive/nguon-v2/01-rules-viet.md` *Giới hạn cứng*. ^C5

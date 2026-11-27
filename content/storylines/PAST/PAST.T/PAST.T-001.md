@@ -5,7 +5,7 @@ parent: "[[PAST.T]]"
 status: agreed
 updated: 2026-11-10
 span: "Tết lớp 1–2 (2011–2012)"
-goal: "serves PAST.T.G1"
+serves: ["[[PAST.T#^G1]]"]
 event: "Đếm bánh chưng; đếm đúng mà không ai tin."
 participants: ["[[CH.thuyen]]"]
 axis: [AX4]

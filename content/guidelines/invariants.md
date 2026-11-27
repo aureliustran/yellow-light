@@ -6,7 +6,7 @@ updated: 2026-11-10
 sources:
   - "docs/framework/*"
   - "CLAUDE.md"
-  - "[[quy-trinh|quy-trinh.md §5]]"
+  - "_archive/nguon-v2/quy-trinh.md §5"
 ---
 # Invariants
 

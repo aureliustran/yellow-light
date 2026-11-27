@@ -38,6 +38,7 @@ sources:
 | `LAW.check.table-pipe` | a wikilink alias `[[a\|b]]` inside a table row | all | built |
 | `LAW.check.weekday` | a weekday does not match its date | all | built |
 | `LAW.check.level-parent` | a child node outweighs its parent in a phase | nodes | built |
+| `LAW.check.cardinality` | a link field holds too few or too many targets, a target of the wrong kind, or out of scope (goal of another owner, belief of a non-participant); rows and counts: [relationships](relationships.md#registry) | entities with a registry row | built |
 | `LAW.check.info-valid` | an event uses an info item before its `valid-from` (warning; the item waits for the timeline) | events, `info/` | built |
 | `LAW.check.id-grammar` | an id breaks the grammar or its parent part disagrees with `parent` | all | planned |
 | `LAW.check.id-immutable` | an id changed since the previous commit without an alias | all | planned |
@@ -48,7 +49,7 @@ sources:
 | `LAW.check.exl-monotonic` | a step goes back between consecutive phase laws | phase laws, `SELF` | planned |
 | `LAW.check.x-consistency` | an intersection holds events, or `x`/`beat` disagree | events, intersections | planned |
 | `LAW.check.secret-leak` | a scene uses a secret someone present does not know yet | events | planned |
-| `LAW.check.goal-chain` · `goal-coverage` | an event goal does not serve its parent's goal · a node goal has no serving event | storylines | planned |
+| `LAW.check.goal-chain` · `goal-coverage` | a goal in an event's `serves` is not its parent's (built inside `LAW.check.cardinality`, scope `owner-goal`) · a node goal has no serving event | storylines | planned |
 | `LAW.check.override-reason` | an override without a reason, or of an article | events | planned |
 | `LAW.check.resolved-fresh` | a resolved block was edited by hand or is stale | events | planned |
 | `LAW.check.lib-basis` · `lib-scope` · `reg-conflict` · `technique-gap` | see [library](library.md#checks) | `lib/`, events | planned |

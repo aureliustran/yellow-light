@@ -6,7 +6,7 @@ updated: 2026-11-10
 parent: "[[CH.thuyen.mechanics]]"
 aliases: [fn.thuyen.phuong-trinh, phương trình, hệ giá trị, bộ chuyển đổi]
 sources:
-  - "[[M-he-gia-tri|M-he-gia-tri.md §1–2, §4]]"
+  - "_archive/nguon-v2/M-he-gia-tri.md §1–2, §4"
   - "_archive/tuyen/qua-khu/thuyen-co-may.md §2"
   - "_archive/tuyen/qua-khu/thuyen.md §6"
 ---
@@ -27,7 +27,7 @@ render    DV-016 (nhịp lật ba bậc); DV-009 (lọc qua phương trình); DV
 
 ## notes
 
-- **Bốn tầng** (`M-he-gia-tri` §1, `locked 18/10`): lăng kính khách quan → hệ giá trị tự sửa → động cơ (bề mặt: thành kẻ mạnh; sự thật: chạy trốn nhãn *kẻ thất bại*) → kỹ năng phòng vệ (luôn có một thứ ở phía trước).
+- **Bốn tầng** (`_archive/nguon-v2/M-he-gia-tri.md` §1, `locked 18/10`): lăng kính khách quan → hệ giá trị tự sửa → động cơ (bề mặt: thành kẻ mạnh; sự thật: chạy trốn nhãn *kẻ thất bại*) → kỹ năng phòng vệ (luôn có một thứ ở phía trước).
 - **Tiên đề** (§2): mọi thứ có ưu – khuyết đo được, mình cũng vậy; khuyết chặn đường thì phải sửa, không chặn thì bỏ (loại môn học thuộc diễn ra vô thức); sửa xong mới được đứng yên; cảm giác mông lung cũng là khuyết.
 - **Điểm mù** (sửa 11/11 theo B.thuyen-030): thấy thước của người khác là chủ quan, tự miễn cho cái cân của mình; không hỏi ai đặt vạch đích cho nó ([[ART.AX3]] .3). Thứ không kêu thành tiếng thì không phải chỗ kẹt.
 - **Hai lớp động cơ** (§4): người ngoài thấy chí cầu tiến; người đọc đúng là phụ nữ (Diệp Anh, rồi Nhi).
@@ -35,7 +35,7 @@ render    DV-016 (nhịp lật ba bậc); DV-009 (lọc qua phương trình); DV
 
 ## detail
 
-`M-he-gia-tri.md` §1–2, §4; `thuyen-co-may.md` §3 (dòng "Bộ chuyển đổi"); `thuyen.md` §6.0–6.5 (NT-24).
+`_archive/nguon-v2/M-he-gia-tri.md` §1–2, §4; `thuyen-co-may.md` §3 (dòng "Bộ chuyển đổi"); `thuyen.md` §6.0–6.5 (NT-24).
 
 ## chain `13/11`
 

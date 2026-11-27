@@ -7,7 +7,7 @@ axis: none
 aliases: [hiến pháp chương 0, chương nền]
 sources:
   [
-    01-rules-viet.md (Nguyên tắc chung,
+    _archive/nguon-v2/01-rules-viet.md (Nguyên tắc chung,
     chốt 15/10; Xưng hô; Giọng địa phương; Địa danh và tổ chức),
     01c-rules-thanh-phan.md,
     canon/bible-v2.md §4.2 (chốt 23/10),
@@ -22,7 +22,7 @@ Căn cứ cho các luật không sinh từ một trục: hình thức, khối hi
 ### ART.0.1 · Hình thức
 
 - **statement:** Giấu hay nói đều phải có mục đích; trước mỗi chỗ giấu hoặc nói, trả lời được _giấu để làm gì_ hoặc _nói để làm gì_.
-- **source:** `01-rules-viet.md` Nguyên tắc chung (`locked 15/10`)
+- **source:** `_archive/nguon-v2/01-rules-viet.md` Nguyên tắc chung (`locked 15/10`)
 - **forbids:** gọi tên cảm xúc hay giải thích động cơ ở phần cần giấu; giấu theo thói quen
 - **applies-to:** mọi tình tiết
 - **status:** `locked 10/11`
@@ -38,7 +38,7 @@ Căn cứ cho các luật không sinh từ một trục: hình thức, khối hi
 ### ART.0.3 · Xưng hô
 
 - **statement:** Xưng hô theo quan hệ, và người kể gọi nhân vật theo cách nhân vật POV gọi trong đầu, đổi khi người ấy đổi.
-- **source:** `01-rules-viet.md` Xưng hô (người kể gọi nhân vật `locked 15/10`)
+- **source:** `_archive/nguon-v2/01-rules-viet.md` Xưng hô (người kể gọi nhân vật `locked 15/10`)
 - **forbids:** người kể đổi cách gọi mà POV chưa đổi
 - **applies-to:** mọi tình tiết
 - **status:** `locked 10/11`
@@ -46,7 +46,7 @@ Căn cứ cho các luật không sinh từ một trục: hình thức, khối hi
 ### ART.0.4 · Giọng địa phương
 
 - **statement:** Giọng Hà Tĩnh của bố mẹ Thuyên giữ nguyên trên trang, kèm phụ đề; Thuyên ở Hà Nội nói giọng chuẩn và chỉ lỡ bật giọng quê khi về nhà hoặc mất kiểm soát.
-- **source:** `01-rules-viet.md` Giọng địa phương; khối `[[ht: … || …]]` (`01c`)
+- **source:** `_archive/nguon-v2/01-rules-viet.md` Giọng địa phương; khối `[[ht: … || …]]` (`01c`)
 - **forbids:** chuẩn hóa giọng của bố mẹ; Thuyên nói giọng quê ở Hà Nội khi không có lý do
 - **applies-to:** `FAM.T`, `PAST.T`, cảnh có bố mẹ Thuyên
 - **status:** `locked 10/11`
@@ -62,7 +62,7 @@ Căn cứ cho các luật không sinh từ một trục: hình thức, khối hi
 ### ART.0.6 · Tên thật, tên hư cấu
 
 - **statement:** Nơi được tả trung tính hay tích cực dùng tên thật và phải đúng; tổ chức làm điều xấu hay gây tranh cãi dùng tên hư cấu; không dùng tên người thật.
-- **source:** `01-rules-viet.md` Địa danh và tổ chức
+- **source:** `_archive/nguon-v2/01-rules-viet.md` Địa danh và tổ chức
 - **forbids:** tên thật cho tổ chức làm điều xấu; tên người thật; chi tiết sai về nơi có thật
 - **applies-to:** mọi tình tiết
 - **status:** `locked 10/11`
@@ -86,7 +86,7 @@ Căn cứ cho các luật không sinh từ một trục: hình thức, khối hi
 ### ART.0.9 · Cảnh thân mật
 
 - **statement:** Cảnh thân mật được viết gợi, nhưng chỉ giữa người trưởng thành, đồng thuận rõ ràng, tỉnh táo, và cắt cảnh ở ngưỡng quan hệ.
-- **source:** `01-rules-viet.md` Cảnh nóng và fan service, *Giới hạn cứng*; bible §4.2 (`locked 23/10`)
+- **source:** `_archive/nguon-v2/01-rules-viet.md` Cảnh nóng và fan service, *Giới hạn cứng*; bible §4.2 (`locked 23/10`)
 - **forbids:** mô tả hành vi quan hệ tình dục; quấy rối viết thành fan service; cảnh thân mật khi một bên say
 - **applies-to:** mọi tình tiết có cảnh thân mật
 - **status:** `proposed 13/11` (câu chữ do Claude soạn, chờ tác giả)

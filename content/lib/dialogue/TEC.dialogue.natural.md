@@ -10,7 +10,7 @@ applies-to: "*"
 effective: "OPEN → POST"
 check: human
 sources:
-  - "[[01-rules-viet|01-rules-viet.md, Lời thoại]]"
+  - "_archive/nguon-v2/01-rules-viet.md, Lời thoại"
 ---
 # TEC.dialogue.natural · Thoại tự nhiên
 

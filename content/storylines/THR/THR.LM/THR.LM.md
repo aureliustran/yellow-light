@@ -3,18 +3,18 @@ id: THR.LM
 kind: node
 parent: "[[THR]]"
 status: proposed
-updated: 2026-11-14
-participants: ["[[CH.thuyen]]"]
+updated: 2026-11-15
+participants: ["[[CH.thuyen]]", "[[CH.diep-anh]]"]
 axes: [AX5]
 weight: {OPEN: C, P1: S, P2: S, BREAK: S, AFTER: A}
 aliases: [TH.LM, Liên minh Diệp Anh]
 sources:
   - "_archive/tuyen/README.md §4 (chuyển 10/11)"
-  - "[[de-xuat/cay-tuyen|de-xuat/cay-tuyen.md]]"
+  - "[[proposals/_merged/cay-tuyen|proposals/_merged/cay-tuyen.md]]"
 ---
 # THR.LM · Liên minh Diệp Anh
 
-Pilot giao nhận chặng cuối, ghế hứa cho cô, ván cược của Khải (`de-xuat/cay-tuyen.md`).
+Pilot giao nhận chặng cuối, ghế hứa cho cô, ván cược của Khải (`proposals/_merged/cay-tuyen.md`).
 
 **Khung** (T2, 10/11): chỉ có `weight`; mọi mục khác chờ chuyển.
 

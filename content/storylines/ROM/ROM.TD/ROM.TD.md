@@ -3,19 +3,19 @@ id: ROM.TD
 kind: node
 parent: "[[ROM]]"
 status: proposed
-updated: 2026-11-14
-participants: ["[[CH.thuyen]]"]
+updated: 2026-11-15
+participants: ["[[CH.thuyen]]", "[[CH.diep-anh]]"]
 axes: [AX5, AX6]
 weight: {OPEN: B, P1: S, P2: C, BREAK: B, AFTER: C}
 style: {BREAK: REG.dau-tri, AFTER: REG.day}
 aliases: [RM.TD, Thuyên – Diệp Anh]
 sources:
   - "_archive/tuyen/README.md §4 (chuyển 10/11)"
-  - "[[de-xuat/cay-tuyen|de-xuat/cay-tuyen.md]]"
+  - "[[proposals/_merged/cay-tuyen|proposals/_merged/cay-tuyen.md]]"
 ---
 # ROM.TD · Thuyên – Diệp Anh
 
-Fan service tháng 11–12, 31/12, dừng thân mật, đổi phe. Nửa romance; nửa liên minh ở `THR.LM` (`de-xuat/cay-tuyen.md`).
+Fan service tháng 11–12, 31/12, dừng thân mật, đổi phe. Nửa romance; nửa liên minh ở `THR.LM` (`proposals/_merged/cay-tuyen.md`).
 
 **Khung** (T2, 10/11): chỉ có `weight`; mọi mục khác chờ chuyển.
 

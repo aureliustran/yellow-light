@@ -5,7 +5,7 @@ parent: "[[PAST.T]]"
 status: proposed
 updated: 2026-11-10
 span: "lớp 10 (2019–20)"
-goal: "serves PAST.T.G2"
+serves: ["[[PAST.T#^G2]]"]
 event: "Sân trọ: gà (ném vào chậu cây), anh Long, Kyrie, đổi tay qua người anh Long; tếu sinh (Ngạo + Trào vô hại)."
 participants: ["[[CH.thuyen]]"]
 axis: [AX2]

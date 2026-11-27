@@ -1,6 +1,6 @@
 # Đèn vàng – Gọi tên cảm xúc ở POV Thuyên
 
-Oct 28, 2026 · @aureliustran. Sửa Oct 28, 2026 (13:22: thêm §4a, QK.T quãng 1 gọi tên mãnh liệt kèm nhân sinh quan). Luật câu chữ cho lời kể POV Thuyên. Nguồn: chốt 26/10 (23:44 → 23:49), ghi ở `proposals/_merged/rm-x11-dem-say.md` §3. File này **thay** dòng "Cấm gọi tên trong lời kể POV Thuyên" và câu "không bao giờ được người kể gọi tên" ở mục *Cảm xúc chuyển dạng, không gọi tên* (chốt 18/10) của `01-rules-viet.md`, trừ các ngoại lệ ở §4. Khi `01-rules-viet.md` chuyển vào `rules/`, gộp file này vào đó.
+Oct 28, 2026 · @aureliustran. Sửa Oct 28, 2026 (13:22: thêm §4a, QK.T quãng 1 gọi tên mãnh liệt kèm nhân sinh quan). Luật câu chữ cho lời kể POV Thuyên. Nguồn: chốt 26/10 (23:44 → 23:49), ghi ở `proposals/_merged/rm-x11-dem-say.md` §3. File này **thay** dòng "Cấm gọi tên trong lời kể POV Thuyên" và câu "không bao giờ được người kể gọi tên" ở mục *Cảm xúc chuyển dạng, không gọi tên* (chốt 18/10), nay là [[CH.thuyen.voice]] `narration` 4 (nguồn cũ: `_archive/nguon-v2/01-rules-viet.md`), trừ các ngoại lệ ở §4. Khi phần còn lại chuyển vào `rules/`, gộp file này vào đó.
 
 **Nhãn:** `[chốt dd/mm]` tác giả duyệt · `[đề xuất]` chưa duyệt.
 
@@ -22,7 +22,7 @@ Lý do của tác giả: luật cũ có vì Thuyên là người kiểm soát c�
 
 ## 2. Hai giới hạn giữ nguyên `[chốt 26/10]`
 
-- **Cảm xúc anh chưa tự nhận ra thì chưa gọi tên.** Giống luật của các POV khác; giữ "phần cần giấu" (`01-rules-viet.md`, *Nguyên tắc chung*). Ví dụ: GĐ1, trước đêm say, không viết "anh thích cô". Gọi tên được cái anh tự nhận: dễ chịu, bực vì cú ghép, khó chịu khi Phong nhắn.
+- **Cảm xúc anh chưa tự nhận ra thì chưa gọi tên.** Giống luật của các POV khác; giữ "phần cần giấu" ([[LAW.disclosure.purpose]]). Ví dụ: GĐ1, trước đêm say, không viết "anh thích cô". Gọi tên được cái anh tự nhận: dễ chịu, bực vì cú ghép, khó chịu khi Phong nhắn.
 - **Không thuật ngữ tâm lý, triết học.** Gọi tên bằng chữ của anh (luật *Tự thoại hiện sinh của Thuyên*).
 
 ## 3. Liều `[chốt 26/10, 23:49]`
@@ -45,7 +45,7 @@ Theo các chốt sau ngày 26/10:
 | --- | --- | --- |
 | **R8 Sổ cái** (TH.LAB GĐ2 áp chế, ngày gãy; ở QK.T quãng 1 chỉ còn là mảnh dư chấn, xem §4a) | Không gọi tên. Độ gắt đến từ việc giấu | `[chốt 28/10]` `rules/registers.md` §0.3, §2.1 |
 | **R9 Đắng** | Không gọi tên cảm xúc của chính anh; gọi tên chữ của người lớn rồi xoay nó | `[chốt 28/10]` `rules/registers.md` §2.2 luật 4 |
-| **Tiêu đề interlude của Thuyên** | Vẫn là tên một cảm xúc | `01-rules-viet.md` |
+| **Tiêu đề interlude của Thuyên** | Vẫn là tên một cảm xúc | [[TEC.structure.chapter-types]] |
 
 ~~**QK.T, lớp quá khứ:** lời kể ghi trạng thái cơ thể, không ghi việc nhận biết nó.~~ Bỏ ngày 28/10 (13:22), thay bằng §4a.
 
@@ -108,7 +108,7 @@ Khi một cảnh có cả nhịp được gọi tên và nhịp R8, chuyển b�
 
 | File | Chỗ |
 | --- | --- |
-| `01-rules-viet.md` | *Cảm xúc chuyển dạng, không gọi tên*: câu luật đầu mục; dòng *Hồi phục* của bảng chuyển dạng ("lời kể vẫn không gọi tên"); dòng đầu của *Ranh với các luật khác*. Đã thêm dòng trỏ sang file này. Bảng chuyển dạng theo tuổi nay quy định *dạng* của cảm xúc (cả người, dồn một chỗ, một cử động nhỏ), không quy định có gọi tên hay không |
+| [[CH.thuyen.voice]] `narration` 4 (nguồn cũ: `_archive/nguon-v2/01-rules-viet.md`) | *Cảm xúc chuyển dạng, không gọi tên*: câu luật đầu mục; dòng *Hồi phục* của bảng chuyển dạng ("lời kể vẫn không gọi tên"); dòng đầu của *Ranh với các luật khác*. Đã thêm dòng trỏ sang file này. Bảng chuyển dạng theo tuổi nay quy định *dạng* của cảm xúc (cả người, dồn một chỗ, một cử động nhỏ), không quy định có gọi tên hay không |
 | `rules/registers.md` | Đã sửa 28/10: dòng phân việc, §0.3, §2.1, §2.5, §3, §5, §7. Đã sửa 04/11 (vào repo 13/11): R10 Nội tâm (§0.6, §1, §2.6, §3, §4.2, §5, §7, §8); 13:52: §2.6.3 nhịp tiêu cực quãng 1 |
 | `_archive/tuyen/qua-khu/thuyen.md`, `thuyen-co-may.md` | Đã sửa 28/10: luật sợi gối, luật riêng QK.T, câu dẫn §5 TB |
 | `proposals/_merged/qk-t-plan-viet-lai-quang-1-v2.md` | Plan v3 viết theo §4a |

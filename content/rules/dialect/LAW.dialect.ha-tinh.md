@@ -15,7 +15,7 @@ data: "[[STO.ha-tinh]]"
 check: human
 severity: error
 sources:
-  - "[[01-rules-viet|01-rules-viet.md, Giọng địa phương]]"
+  - "_archive/nguon-v2/01-rules-viet.md, Giọng địa phương"
   - "[[STO.ha-tinh|STO.ha-tinh (bản cũ rules/dialect/tu-dien-ha-tinh.md §3, chốt 01/11)]]"
 ---
 # LAW.dialect.ha-tinh · Giọng Hà Tĩnh

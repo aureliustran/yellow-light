@@ -14,7 +14,8 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+// CANON_ROOT: chạy trên một cây khác (bài kiểm dùng thư mục tạm).
+const ROOT = process.env.CANON_ROOT ? path.resolve(process.env.CANON_ROOT) : path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const CONTENT = path.join(ROOT, 'content');
 
 // ---------- cấu hình ----------
@@ -234,7 +235,6 @@ law('LAW.check.entity-file', () => {
     if (!target) { add('LAW.check.entity-file', 'error', it, 1, 'thiếu index trỏ tới mục lục của gói'); continue; }
     const need = kind === 'belief' ? 'definition' : 'statement';
     if (!new RegExp('^- \\*\\*' + need + ':\\*\\*', 'm').test(it.body)) add('LAW.check.entity-file', 'error', it, 1, `thiếu mục \`- **${need}:**\` trong thân file`);
-    if (kind === 'belief' && !it.props.axis) add('LAW.check.entity-file', 'warn', it, 1, 'niềm tin chưa có trục (axis): chưa thiết kế từ trục');
     if (!target.links.some((l) => l.target === it.props.id)) add('LAW.check.entity-file', 'error', it, 1, `mục lục ${target.rel} không liệt kê ${it.props.id}`);
   }
 });
@@ -476,6 +476,91 @@ law('LAW.check.level-parent', () => {
   }
 });
 
+// Số lượng liên kết: đọc bảng registry trong docs/framework/relationships.md (giữa <!-- cardinality:start --> và :end).
+function parseRange(s) {
+  const m = (s || '').trim().match(/^(\d+)(?:-(\d+|N))?$/);
+  if (!m) return null;
+  return { min: +m[1], max: m[2] === undefined ? +m[1] : m[2] === 'N' ? Infinity : +m[2] };
+}
+function cardinalityRows() {
+  const spec = items.find((it) => it.rel === 'docs/framework/relationships.md');
+  const block = spec && spec.body.match(/<!-- cardinality:start -->([\s\S]*?)<!-- cardinality:end -->/);
+  if (!block) return [];
+  return block[1].split(/\r?\n/).filter((l) => /^\|/.test(l) && !/^\|\s*(from|---)/.test(l)).map((l) => {
+    const c = l.split('|').slice(1, -1).map((x) => x.trim());
+    const out = c[3].match(/^(\S+)(?:\s*\((\w+)\s+(\S+)\))?/);
+    return { from: c[0], field: c[1], to: c[2].split('/').map((x) => x.trim()), out: parseRange(out[1]), when: out[2] || null, outWhen: out[3] ? parseRange(out[3]) : null, in: parseRange(c[4]), scope: c[5], severity: c[6], check: c[7] };
+  });
+}
+// mục tiêu đích của một tình tiết: [[X#^G2]] → { file: X, goal: 'X.G2' }
+const fieldTargets = (it, field) => {
+  const links = it.links.filter((l) => l.where === 'fm:' + field);
+  if (links.length) return [...new Map(links.map((l) => [l.target + '#' + (l.heading || ''), l])).values()];
+  const raw = (it.props[field] || '').replace(/^\[|\]$/g, '').replace(/"/g, '');
+  return [...new Set(raw.split(',').map((x) => x.trim()).filter(Boolean))].map((t) => ({ target: t, heading: null, line: 1 }));
+};
+const isPast = (it) => it.rel.startsWith('storylines/PAST/');
+law('LAW.check.cardinality', () => {
+  const rows = cardinalityRows().filter((r) => r.check === 'machine' && r.out);
+  const parentItem = (it) => { const l = fieldTargets(it, 'parent')[0]; return l ? resolve(l.target)[0] : null; };
+  const hasGoal = (file, gid) => new RegExp('^###\\s+' + gid.replace(/\./g, '\\.') + '\\b', 'm').test(file.body);
+  for (const r of rows) {
+    const reverse = new Map();
+    for (const it of items) {
+      if (it.props.kind !== r.from || it.id === 'TREE') continue;
+      if (r.from === 'node' && r.field !== 'parent' && /\[\[TREE\]\]/.test(it.props.parent || '')) continue; // gốc storyline
+      if (r.from === 'node' && r.field === 'parent' && /\[\[TREE\]\]/.test(it.props.parent || '')) continue;
+      const targets = fieldTargets(it, r.field);
+      const range = r.when === 'PAST' && r.outWhen && it.props.kind === 'event' && isPast(it) ? r.outWhen : r.out;
+      if (r.field === 'serves' && !targets.length) {
+        const owner = parentItem(it);
+        const ownerHasGoals = owner && /^###\s+\S+\.G\d+\b/m.test(owner.body);
+        add('LAW.check.cardinality', ownerHasGoals ? 'error' : 'warn', it, 1, ownerHasGoals ? 'thiếu serves: tình tiết phải phục vụ ít nhất một mục tiêu của node chủ' : `thiếu serves (node chủ ${owner ? owner.id : '?'} chưa có goals)`);
+        continue;
+      }
+      if (targets.length < range.min || targets.length > range.max) add('LAW.check.cardinality', r.severity, it, 1, `${r.field}: ${targets.length} liên kết, cần ${range.max === Infinity ? `≥${range.min}` : range.min === range.max ? range.min : `${range.min}-${range.max}`}${range === r.outWhen ? ' (PAST)' : ''}`);
+      for (const t of targets) {
+        const hit = resolve(t.target)[0];
+        if (!hit) continue; // LAW.check.resolve đã báo
+        if (!r.to.includes(hit.props.kind)) { add('LAW.check.cardinality', 'error', it, t.line, `${r.field}: [[${t.target}]] là ${hit.props.kind || 'không rõ loại'}, cần ${r.to.join(' / ')}`); continue; }
+        const key = hit.id + (r.field === 'serves' && t.heading ? '#' + t.heading : '');
+        reverse.set(key, (reverse.get(key) || 0) + 1);
+        if (r.scope === 'owner-goal') {
+          const owner = parentItem(it);
+          const g = (t.heading || '').match(/^\^?G(\d+)$/);
+          if (!owner || hit !== owner) add('LAW.check.cardinality', 'error', it, t.line, `serves: [[${t.target}]] không phải node chủ (${owner ? owner.id : '?'}); phục vụ mục tiêu node khác thì là lá của giao điểm`);
+          else if (!g) add('LAW.check.cardinality', 'error', it, t.line, `serves: viết [[${owner.id}#^G<n>]]`);
+          else if (!hasGoal(owner, `${owner.id}.G${g[1]}`)) add('LAW.check.cardinality', 'error', it, t.line, `serves: ${owner.id} không có mục tiêu ${owner.id}.G${g[1]}`);
+        }
+        if (r.scope === 'participant') {
+          const ch = fieldTargets(hit, 'character')[0];
+          const parts = fieldTargets(it, 'participants').map((p) => p.target);
+          if (ch && !parts.includes(ch.target)) add('LAW.check.cardinality', 'error', it, t.line, `beliefs: ${hit.id} của ${ch.target}, không phải người tham gia của ${it.id}`);
+        }
+      }
+    }
+    if (r.in && r.in.min > 0) for (const it of items) if (r.to.includes(it.props.kind) && !(reverse.get(it.id) >= r.in.min)) add('LAW.check.cardinality', 'warn', it, 1, `chưa đủ ${r.in.min} ${r.from}.${r.field} trỏ tới`);
+  }
+});
+
+// view: niềm tin được node, tình tiết nào dùng (consumed-by) và sinh ra (formed qua belief-out)
+function writeBeliefUsage() {
+  const use = new Map();
+  const push = (b, k, v) => { const e = use.get(b) || use.set(b, { nodes: [], events: [], formed: [] }).get(b); e[k].push(v); };
+  for (const it of items) {
+    if (!['node', 'event'].includes(it.props.kind)) continue;
+    for (const t of fieldTargets(it, 'beliefs')) { const b = resolve(t.target)[0]; if (b && b.props.kind === 'belief') push(b.id, it.props.kind === 'node' ? 'nodes' : 'events', it.id); }
+    if (it.props.kind === 'event') for (const t of fieldTargets(it, 'belief-out')) { const b = resolve(t.target)[0]; if (b && b.props.kind === 'belief') push(b.id, 'formed', it.id); }
+  }
+  const beliefs = items.filter((it) => it.props.kind === 'belief').sort((a, b) => a.id.localeCompare(b.id));
+  const code = (xs) => (xs.length ? xs.map((x) => '`' + x + '`').join(', ') : '—');
+  const rows = beliefs.map((b) => { const e = use.get(b.id) || { nodes: [], events: [], formed: [] }; return `| \`${b.id}\` | ${code(e.nodes)} | ${code(e.events)} | ${code(e.formed)} | ${e.nodes.length + e.events.length ? '' : 'chờ'} |`; });
+  const out = ['# belief usage (SINH)', '', 'Sinh bởi `npm run canon:check` từ `beliefs` của node, tình tiết và `belief-out` của tình tiết (docs/framework/relationships.md). Không sửa tay. "chờ": chưa node hay tình tiết nào dùng.', '',
+    '| Niềm tin | Node (beliefs) | Tình tiết (beliefs) | Sinh ra ở (belief-out) | |', '| --- | --- | --- | --- | --- |', ...rows, ''].join('\n');
+  fs.mkdirSync(path.join(CONTENT, '_views'), { recursive: true });
+  fs.writeFileSync(path.join(CONTENT, '_views', 'belief-usage.md'), out);
+}
+
 function parseWeight(raw) {
   const out = {};
   if (!raw) return out;
@@ -554,6 +639,7 @@ function writeGraph() {
 
 if (WRITE && !ONLY_LAW && !ONLY_TARGET) {
   writeSymbols();
+  writeBeliefUsage();
   const g = writeGraph();
   console.log(`views: symbols.md · _views/graph.json (${g.nodes.length} nút, ${g.edges.length} cạnh) · _views/graph.html`);
 }

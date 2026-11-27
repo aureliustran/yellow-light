@@ -3,7 +3,8 @@ id: PAT.permission-flip
 kind: style
 grain: shape
 force: tuy-chon
-status: proposed
+status: superseded
+by: "[[PAT.caught-caring]]"
 updated: 2026-11-15
 applies-to: "cảnh hai người, sau khi người trêu đã thừa nhận với chính mình"
 effective: "P1 → P2"
@@ -11,9 +12,11 @@ check: human
 uses: ["[[TEC.intimacy.gaze]]"]
 aliases: [E3, "giấy phép", "phản đòn giấy phép"]
 sources:
-  - "[[03-kho-nhi-thich-thuyen|03-kho-nhi-thich-thuyen.md §2 E3]] (chuyển 15/11; ý gốc `chốt 23/10`, cơ chế, câu mẫu, luật `đề xuất`)"
+  - "_archive/nguon-v2/03-kho-nhi-thich-thuyen.md §2 E3 (chuyển 15/11; ý gốc `chốt 23/10`, cơ chế, câu mẫu, luật `đề xuất`)"
 ---
 # PAT.permission-flip · Giấy phép
+
+> **Không còn hiệu lực 15/11** (tác giả): khuôn đứng trên tiền đề "Thuyên không bao giờ tự nhận, lời thừa nhận của Nhi là giấy phép". Nay Thuyên được thừa nhận việc mình làm, nên giấy phép mất chỗ đứng; thay bằng [[PAT.caught-caring]] (nhận rồi dồn ngược). Giữ file để lần ngược.
 
 Lật thế của [[PAT.caught-caring]]. Người trêu lỡ thừa nhận mình **cố tình** cho nhìn; người bị trêu lấy lời ấy làm giấy phép: tự làm là phạm luật, được cho phép là hợp lệ. Hết né, hết khựng; người phải ngượng giờ là người trêu. Ở [[ROM.TN]]: Thuyên dùng "Nhi cho anh nhìn" làm cơ sở để nhìn thật (`chốt 23/10`); một phiên bản đùa, vô hại, của tật "được đà lấn tới" ở anh.
 

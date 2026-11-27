@@ -12,7 +12,7 @@ sources:
   - "_archive/tuyen/sl/vu.md §1–2 (locked 30/10)"
   - "[[canon/bible-v2|canon/bible-v2.md §4.5]]"
   - "[[proposals/qk-t-plan-ch1-het-cap-2|proposals/qk-t-plan-ch1-het-cap-2.md §4]]"
-  - "characters.yaml (v1)"
+  - "_archive/nguon-v2/characters.yaml (v1)"
   - "posts/vercel ch.01"
   - "ch.05 (page)"
 ---
@@ -29,7 +29,7 @@ Người bạn thân của Thuyên, "hội đồng một người" của anh. Y�
 | thân thể | béo, cao 1m78, trắng trẻo; phối đồ hợp dáng, một phần nhờ Thuyên. Biệt danh "Vũ Béo" có từ cấp 2 (Vũ cũng từng bị trêu); "vua hợi" giữ | `locked 30/10` |
 | quê | cùng huyện với Thuyên (Hà Tĩnh); cùng trường cấp 2, khác lớp | `locked 30/10` |
 | cấp 3 | nhà chuyển lên thành phố Hà Tĩnh khi Vũ vào cấp 3 (không ở trọ); học THPT Phan Đình Phùng; có mặt ở sân từ thời anh Long | `locked 30/10` |
-| đại học | cùng Thuyên ra Hà Nội; ở nhờ nhà bác trong khu tập thể có sân bóng. Trường: Đại học Kinh tế, ĐHQGHN (UEB; trong truyện gọi bằng tên tiếng Việt, `01-rules-viet.md`). Ngành: chưa có | chỗ ở `page` (ch.01 sửa 13/11, ch.04) · trường `locked 13/11` |
+| đại học | cùng Thuyên ra Hà Nội; ở nhờ nhà bác trong khu tập thể có sân bóng. Trường: Đại học Kinh tế, ĐHQGHN (UEB; trong truyện gọi bằng tên tiếng Việt, [[LAW.places.real-fiction]] ^C1). Ngành: chưa có | chỗ ở `page` (ch.01 sửa 13/11, ch.04) · trường `locked 13/11` |
 | đồ uống | trà sữa (gu của Vũ, không phải của Thuyên) | `locked 31/10` (`nhi.md` §1.9) |
 
 ## record

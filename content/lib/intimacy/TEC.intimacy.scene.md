@@ -10,7 +10,7 @@ applies-to: "nhân vật trưởng thành, mạch hiện tại"
 effective: "OPEN → POST"
 check: human
 sources:
-  - "[[01-rules-viet|01-rules-viet.md, Cảnh nóng và fan service: Cách viết cảnh thân mật, Fan service]]"
+  - "_archive/nguon-v2/01-rules-viet.md, Cảnh nóng và fan service: Cách viết cảnh thân mật, Fan service"
   - "[[01d-rules-thoai-than-mat|01d-rules-thoai-than-mat.md §3 (chuyển 19/11)]]"
 ---
 # TEC.intimacy.scene · Cảnh thân mật và fan service

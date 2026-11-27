@@ -89,7 +89,7 @@ Trạng thái gốc của bản 3: **[đề xuất].** Thay `qk-t-plan-viet-lai-
 
 **Ràng buộc giữ từ bản 2:** đầu ra NT (NT-01 → NT-10, NT-21, NT-22, NT-24, NT-25); vật cầu (tinh vân con cua, tủ kính, cái gối, roi và cái đinh, bể nước, xương cá, Casio dây rộng, Sao Hôm); cỗ máy (`thuyen-co-may.md`); trục H3, H7, H9 (`goc.md`); văn phong (`registers.md`, `goi-ten-cam-xuc.md`, rules `01`, `01c`, `01d`).
 
-**Node QK.T × MĐ, mức SSS:** cần phản biện độc lập cho plan trước khi viết (`quy-trinh.md` 4.3).
+**Node QK.T × MĐ, mức SSS:** cần phản biện độc lập cho plan trước khi viết (`_archive/nguon-v2/quy-trinh.md` 4.3).
 
 ---
 

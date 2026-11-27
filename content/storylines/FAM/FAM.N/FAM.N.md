@@ -3,15 +3,15 @@ id: FAM.N
 kind: node
 parent: "[[FAM]]"
 status: proposed
-updated: 2026-11-14
-participants: ["[[CH.nhi]]"]
+updated: 2026-11-15
+participants: ["[[CH.nhi]]", "[[CH.khai]]"]
 axes: [AX6]
 weight: {OPEN: C, P1: A, P2: A, BREAK: SS, AFTER: S, POST: pending}
 aliases: [GD.N, Nhà Nhi]
 sources:
   - "_archive/tuyen/README.md §4 (chuyển 10/11)"
-  - "[[de-xuat/cay-tuyen|de-xuat/cay-tuyen.md]]"
-  - "[[de-xuat/ho-me-dam-cuoi-chinh-tri|PROP-002]] (tác giả chốt 13/11: liên minh kinh doanh, họ Lý, họ Tô)"
+  - "[[proposals/_merged/cay-tuyen|proposals/_merged/cay-tuyen.md]]"
+  - "[[proposals/ho-me-dam-cuoi-chinh-tri|PROP-002]] (tác giả chốt 13/11: liên minh kinh doanh, họ Lý, họ Tô)"
 ---
 # FAM.N · Nhà Nhi
 
@@ -42,10 +42,10 @@ Chủ tịch, danh sách mai mối, prom date do hai nhà xếp, Khải là anh,
 | -------- | ----------------- | -------------------------------------------------- | ------------------------------------- | -------------------------------- |
 | bố       | họ Lý             | Chủ tịch tập đoàn Astrea; người sở hữu lâu đài     | —                                     | họ `locked 13/11`                |
 | mẹ       | họ Tô             | người trao con mắt; nghề dang dở                   | —                                     | họ `locked 13/11`                |
-| anh trai | **Lý Quang Khải** | Tổng giám đốc; người kế vị; hơn Nhi khoảng 11 tuổi | **Adrian**                            | `locked 13/11` · tuổi `proposed` |
+| anh trai | **Lý Quang Khải** | gói [[CH.khai]] (tách 15/11): Tổng giám đốc; người kế vị | **Adrian**                            | `locked 13/11` |
 | Nhi      | **Tô Mẫn Nhi**    | gói [[CH.nhi]]                                     | **Daphne**                            | `locked 13/11`                   |
 
-Thành viên nào dùng ở từ hai node trở lên, hoặc có hàm riêng, thì tách thành gói `CH.<id>` (Khải là ứng viên đầu tiên).
+Mọi thành viên có thẻ `CH.<id>` (`locked 15/11`, `schemas/character.md` luật 5); danh tính nằm ở thẻ, bảng này chỉ giữ vai trong nhà. Khải đã tách 15/11; bố, mẹ: đợt 2.
 
 ## style
 

@@ -39,7 +39,7 @@ File này giờ chỉ giữ phần **chuyển đổi**: kế hoạch gộp (§13
 
 ### 13.1 Gói Thuyên
 
-**Nguồn:** `M-he-gia-tri.md`, `_archive/tuyen/qua-khu/thuyen-co-may.md`, `thuyen-hai-cai-toi.md`, `thuyen-da-nhan-cach.md`, `thuyen-lang-kinh.md`, Project `thuyen-adhd.md`, Project `thuyen-cai-toi-doc-co-che.md`, mốc trong `qua-khu/thuyen.md`, phần Thuyên trong `01-rules-viet.md`.
+**Nguồn:** `_archive/nguon-v2/M-he-gia-tri.md`, `_archive/tuyen/qua-khu/thuyen-co-may.md`, `thuyen-hai-cai-toi.md`, `thuyen-da-nhan-cach.md`, `thuyen-lang-kinh.md`, Project `thuyen-adhd.md`, Project `thuyen-cai-toi-doc-co-che.md`, mốc trong `qua-khu/thuyen.md`, phần Thuyên trong `_archive/nguon-v2/01-rules-viet.md`.
 
 **Tĩnh** (`world/characters/thuyen/`), cắt theo bộ phận của sơ đồ cỗ máy (`thuyen-co-may.md` §2):
 
@@ -47,12 +47,12 @@ File này giờ chỉ giữ phần **chuyển đổi**: kế hoạch gộp (§13
 | --- | --- |
 | `CH.thuyen.md` · identity | mốc, sinh, 1m83, ADHD dạng kết hợp (`thuyen.md`; `thuyen-adhd.md` chốt 01/11) |
 | · purpose | bible-v2 §3 |
-| · rules | bible-v2 §4.1 (chốt), `M-he-gia-tri` §5 |
+| · rules | bible-v2 §4.1 (chốt), `_archive/nguon-v2/M-he-gia-tri.md` §5 |
 | · attributes | cai-toi-doc, EXL, … |
 | `CH.thuyen.mechanics.md` | sơ đồ, vòng tự nuôi (`co-may` §2) |
 | `fn.thuyen.thieu` | cái thiếu, thước di động (`co-may` §3) |
-| `fn.thuyen.phuong-trinh` | giỏi = được thương; hệ giá trị bốn tầng, tiên đề, điểm mù (`M-he-gia-tri` §1–2, §4) |
-| `fn.thuyen.lang-kinh` | cơ chế; tên lửa, khí thải, răn (`lang-kinh` §1, §3; `M-he-gia-tri` §3a) |
+| `fn.thuyen.phuong-trinh` | giỏi = được thương; hệ giá trị bốn tầng, tiên đề, điểm mù (`_archive/nguon-v2/M-he-gia-tri.md` §1–2, §4) |
+| `fn.thuyen.lang-kinh` | cơ chế; tên lửa, khí thải, răn (`lang-kinh` §1, §3; `_archive/nguon-v2/M-he-gia-tri.md` §3a) |
 | `fn.thuyen.cai-toi` | lành, độc, cái cân (`hai-cai-toi` §2) |
 | `fn.thuyen.phong-kin` | ba lớp, bốn cò, cổng ra, giọng, giáo lý kẻ mạnh (`cai-toi-doc-co-che` §4.1–4.4, §4.6, §6) |
 | `fn.thuyen.teu` | Ngạo, Trào, Song, van xả (`da-nhan-cach` §3–5, §8) |
@@ -60,18 +60,18 @@ File này giờ chỉ giữ phần **chuyển đổi**: kế hoạch gộp (§13
 | `fn.thuyen.cai-goi` | bộ phận bị khóa, ba khóa (`co-may` §2; `thuyen.md` §6.3) |
 | `fn.thuyen.adhd` | hệ thần kinh chạy bằng hứng thú, dạng kết hợp theo tuổi, luật viết (`thuyen-adhd` §4, §5, §5b) |
 | `fn.thuyen.nang-khieu` | nhìn ra lõi, học bằng liên kết (`hai-cai-toi` §15) |
-| `fn.thuyen.luoi-co-chon-loc` | `M-he-gia-tri` §3b; `01-rules-viet` |
+| `fn.thuyen.luoi-co-chon-loc` | `_archive/nguon-v2/M-he-gia-tri.md` §3b; `_archive/nguon-v2/01-rules-viet.md` |
 | `fn.thuyen.quan-su` | giỏi việc người, mù việc mình (BL-15; `sl/vu.md` §2) |
 | `CH.thuyen.beliefs.md` | BL-01 … BL-31 và BL mới (`qua-khu/README` §4; `thuyen.md` §4, §6; `hai-cai-toi` §11; `da-nhan-cach` §7) |
-| `CH.thuyen.voice.md` | giọng nền, tự thoại hiện sinh, lời kể biểu cảm (`01-rules-viet`); DV- vào `render` của hàm |
+| `CH.thuyen.voice.md` | giọng nền, tự thoại hiện sinh, lời kể biểu cảm (`_archive/nguon-v2/01-rules-viet.md`); DV- vào `render` của hàm |
 
 **Động:**
 
 | Đích | Lấy từ |
 | --- | --- |
-| `storylines/SELF/SELF.thuyen/SELF.thuyen.md` | `co-may` §4; `cai-toi-doc-co-che` §4.5 (năm bước hỏng ở P2); `lang-kinh` §4; `M-he-gia-tri` §8 |
-| `storylines/PAST/PAST.T/PAST.T.md` | bảng neo `thuyen.md` §0–3, §5; `M-he-gia-tri` §3; `hai-cai-toi` §3–6, §8–9, §14; `da-nhan-cach` §6; `lang-kinh` §2; `co-may` §6; `thuyen-adhd` §1, §6 |
-| `storylines/FAM/FAM.T/FAM.T.md` | `M-cai-nhau-bo-me.md`; `M-he-gia-tri` §7; `thuyen.md` §6.9 |
+| `storylines/SELF/SELF.thuyen/SELF.thuyen.md` | `co-may` §4; `cai-toi-doc-co-che` §4.5 (năm bước hỏng ở P2); `lang-kinh` §4; `_archive/nguon-v2/M-he-gia-tri.md` §8 |
+| `storylines/PAST/PAST.T/PAST.T.md` | bảng neo `thuyen.md` §0–3, §5; `_archive/nguon-v2/M-he-gia-tri.md` §3; `hai-cai-toi` §3–6, §8–9, §14; `da-nhan-cach` §6; `lang-kinh` §2; `co-may` §6; `thuyen-adhd` §1, §6 |
+| `storylines/FAM/FAM.T/FAM.T.md` | `M-cai-nhau-bo-me.md`; `_archive/nguon-v2/M-he-gia-tri.md` §7; `thuyen.md` §6.9 |
 | mục `voice` của ROM.TN, SOL.VU, THR.LAB | giọng theo người, theo nơi |
 
 **Ra khỏi canon:** tư liệu, hình mẫu → `assets/research/thuyen/`; việc treo → `canon/questions.md`, `proposals/`; kỹ thuật cảnh thể thao → `lib/style/`; kho chửi → `rules/swearing/`; plan tái hiện → `plans/`.
@@ -115,12 +115,12 @@ File này giờ chỉ giữ phần **chuyển đổi**: kế hoạch gộp (§13
 | --- | --- |
 | `config/levels.md`, `phases.md` | `_archive/tuyen/README.md` §3 |
 | `config/calendar.md` | bible-v2 §2; bảng lớp ↔ năm học |
-| `config/statuses.md`, `ids.md` | `README.md` (nhãn); `kien-truc.md` §5; §3 file này |
+| `config/statuses.md`, `ids.md` | `README.md` (nhãn); `_archive/nguon-v2/kien-truc.md` §5; §3 file này |
 | `schemas/` | `_archive/tuyen/README.md` §7; `qua-khu/README.md` §2; §5–§8 file này |
 | `core/axes.md`, `exl.md`, `shared-mechanics.md` | `_archive/tuyen/goc.md`; `M-dien-bien-cam-xuc.md` phần thang |
 | `core/constitution/` | **mới**: Claude dựng nháp từ câu gốc AX (`goc.md` §2) và các chốt nền |
 | `storylines/README.md`, `past/README.md` | `_archive/tuyen/README.md` §1–2, §5–6; `qua-khu/README.md` §1–3 |
-| `rules/<aspect>/` | tách `01-rules-viet.md` theo khía cạnh; `01c` → `display/`; Project `01d` → `intimacy/`; `goi-ten-cam-xuc.md` → `naming/`; Project `chui-bay-thiet-ke.md` → `swearing/`; Project `tu-dien-ha-tinh.md` → `dialect/`; `registers.md` §5 → `dose/` |
+| `rules/<aspect>/` | tách `_archive/nguon-v2/01-rules-viet.md` theo khía cạnh; `01c` → `display/`; Project `01d` → `intimacy/`; `goi-ten-cam-xuc.md` → `naming/`; Project `chui-bay-thiet-ke.md` → `swearing/`; Project `tu-dien-ha-tinh.md` → `dialect/`; `registers.md` §5 → `dose/` |
 | `lib/style/registers.md` | `rules/registers.md` (§3 → `voice` của node; §2.4 → hàm Thuyên; §6 → `assets/samples/`) |
 | `lib/humor/`, `lib/senses.md`, `lib/self-inference.md` | `kho/hai-ky-thuat.md`; `M-cam-xuc-giac-quan.md`; `M-tu-suy-dien.md` |
 
@@ -132,9 +132,9 @@ File này giờ chỉ giữ phần **chuyển đổi**: kế hoạch gộp (§13
 | tách rồi `bible.md` sinh lại | Project `canon/bible-v2.md`, `01-mach-truyen-v2.md` |
 | `canon/questions.md` | `canon/cau-hoi.md` |
 | `proposals/_merged/` | `cay-tuyen`, `hop-nhat-cay-tuyen`, `handoff-kien-truc-cay-tuyen`, Project `hop-nhat-loi-cu` |
-| `plans/` | `danh-sach-chuong-mo-dau.md`; lịch P1 `brief-tinh-cam` §7 |
+| `plans/` | `_archive/nguon-v2/danh-sach-chuong-mo-dau.md`; lịch P1 `brief-tinh-cam` §7 |
 | `assets/` | `kho/hai.md`; kho bối cảnh romance; `mau-*.md` → `samples/`; legacy: `02-mach-truyen`, `11-dan-y-phan-1`, `plan-legacy`, `handoff`, `lich-su-hoi-thoai`, `brief-giai-doan-2`, `brief-nhi-truong-quoc-te`, `chuc-nang-ban-le`, `tinh-tiet-moi-ban-le`, `phac-thao-cap-3`, `ban-dich-de-xuat`, `M-moi-tinh-vy` |
-| sinh vào `content/` | `ghi-chu-nhan-vat-theo-chuong.md` |
+| sinh vào `content/` | `_archive/nguon-v2/ghi-chu-nhan-vat-theo-chuong.md` |
 
 ## 14. Thứ tự làm
 

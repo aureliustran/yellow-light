@@ -5,7 +5,7 @@ parent: "[[PAST.T]]"
 status: page
 updated: 2026-11-10
 span: "đầu năm hai (thu 2023) → 2/2024"
-goal: "serves PAST.T.G3"
+serves: ["[[PAST.T#^G3]]"]
 event: "Đề tài nghiên cứu: nhận cả phần của Đức và Lan, tay bận thì cái đau ngủ; thầy Bình hỏi *Tại sao là em?* chưa trả lời được; đề tài lên cấp quốc gia tháng 2/2024; cùng tháng qua phỏng vấn thực tập."
 participants: ["[[CH.thuyen]]"]
 axis: [AX3, AX4]

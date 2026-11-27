@@ -2,7 +2,7 @@
 
 Oct 8, 2026 · @aureliustran.
 
-Bổ sung cho 01-rules-viet.md. Quy ước khi viết chương mới để trang đọc dựng đúng giao diện. Mỗi loại tài liệu xuất hiện trong truyện có một khối riêng, giống tin nhắn (chat) và bản dịch (tap để đổi).
+Bổ sung cho _archive/nguon-v2/01-rules-viet.md. Quy ước khi viết chương mới để trang đọc dựng đúng giao diện. Mỗi loại tài liệu xuất hiện trong truyện có một khối riêng, giống tin nhắn (chat) và bản dịch (tap để đổi).
 
 ## Nguyên tắc
 

@@ -6,7 +6,7 @@ status: proposed
 updated: 2026-11-08
 sources:
   - "README.md \"Nhãn\""
-  - "[[kien-truc|kien-truc.md §5]]"
+  - "_archive/nguon-v2/kien-truc.md §5"
   - "[[proposals/kien-truc-framework|kien-truc-framework.md §3]]"
 ---
 # statuses · Trạng thái

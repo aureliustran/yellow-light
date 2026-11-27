@@ -5,7 +5,7 @@ parent: "[[PAST.T]]"
 status: proposed
 updated: 2026-11-10
 span: "24–25/2/2021 → 4/2021"
-goal: "serves PAST.T.G2"
+serves: ["[[PAST.T#^G2]]"]
 event: "Thi học sinh giỏi quốc gia môn Tin: khinh bài dễ, dồn giờ cho bài khó. 13/3/2021, giữa tiết Hóa: không giải. Đáy: phẳng, tếu tắt. Ôm gối mà không cãi; giọng vang lên là giọng của chính anh: *Gà vcl.*"
 participants: ["[[CH.thuyen]]"]
 axis: [AX3]

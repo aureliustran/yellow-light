@@ -14,7 +14,7 @@ technique: none
 check: human
 severity: error
 sources:
-  - "[[01-rules-viet|01-rules-viet.md, Cảnh nóng và fan service, Giới hạn cứng]]"
+  - "_archive/nguon-v2/01-rules-viet.md, Cảnh nóng và fan service, Giới hạn cứng"
   - "[[canon/bible-v2|canon/bible-v2.md §4.2 (chốt 23/10)]]"
 ---
 # LAW.under-18.base · Dưới 18 tuổi

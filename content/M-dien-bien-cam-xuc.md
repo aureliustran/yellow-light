@@ -54,7 +54,7 @@ Bản đề xuất trước ("chữ chỉ cảm xúc thu hẹp dần theo tuổi
 - **Chuỗi thay cho tên gọi:** hành vi hoặc cơ thể → anh đoán nguyên nhân (có thể lệch) → anh xử lý (gạt, gọi bằng tên khác, chuyển việc) → dấu vết.
 - **Nâng cấp bằng màu sắc của lời kể:** nhuộm chữ, bảng màu giác quan cho từng trạng thái, cùng một vật đổi màu theo tâm trạng, nhịp câu là nhiệt độ.
 
-Bảng chuyển dạng theo tuổi, bảng màu và các ranh: xem `den-vang/01-rules-viet.md`, mục *Cảm xúc chuyển dạng, không gọi tên*.
+Bảng chuyển dạng theo tuổi, bảng màu và các ranh: xem `_archive/nguon-v2/01-rules-viet.md`, mục *Cảm xúc chuyển dạng, không gọi tên*.
 
 **Cơ sở kỹ thuật:**
 - **Vật tương quan** (*objective correlative*, T. S. Eliot, 1919): cảm xúc được gợi bằng một chuỗi vật, tình huống, sự việc, thay vì gọi tên.

@@ -4,7 +4,7 @@ Oct 25, 2026 · @aureliustran. Sửa Oct 26, 2026 (tác giả chốt theo khuy�
 
 **Trạng thái:** `xung đột` hai nguồn nói khác nhau · `mở` chưa có câu trả lời · `đã trả lời → D-xxx` (mã D- có sau khi chuyển sổ quyết định; trước đó ghi nguồn và ngày).
 
-**Nguồn viết tắt:** [00] `00-quyet-dinh-v2.md` · [01] `01-mach-truyen-v2.md` · [HĐ] `02-hoi-dong-nhi.md` · [KHO] `03-kho-nhi-thich-thuyen.md` · [RR] `04-rui-ro-tuyen-thuyen-nhi.md` · [GALA] `05-gala-va-quan-su-bi-mat.md` · [BRIEF] `brief-tinh-cam-thuyen-nhi.md`.
+**Nguồn viết tắt:** [00] `00-quyet-dinh-v2.md` · [01] `01-mach-truyen-v2.md` · [HĐ] `02-hoi-dong-nhi.md` · [KHO] `_archive/nguon-v2/03-kho-nhi-thich-thuyen.md` · [RR] `04-rui-ro-tuyen-thuyen-nhi.md` · [GALA] `05-gala-va-quan-su-bi-mat.md` · [BRIEF] `brief-tinh-cam-thuyen-nhi.md`.
 
 **Lưu ý đồng bộ (26/10, sửa 29/10):** bản này ghi trên Project và đã chép về repo ngày 29/10. Phiên RM và TH cũng thêm Q-; khi sync về repo, merge tay các dòng Q- mới của hai phiên, đánh lại số nếu trùng Q-037 trở đi. Q-047 đến Q-056 là mã tạm.
 
@@ -95,7 +95,7 @@ Lịch sử của câu hỏi:
 | Q-030 | Cây tuyến làm kiến trúc chính T1 và cây quyết định ở cửa vào T2 | **[chốt 26/10]** Có | proposals/_merged/hop-nhat-cay-tuyen §1, §4 |
 | Q-031 | Tình tiết đã chốt nằm ở đâu | **[chốt 26/10]** M1: node là canon, luật tầng theo nhãn | proposals/_merged/hop-nhat-cay-tuyen §3 |
 | Q-032 | Bốn vai theo mức, mục "Không đụng", luật va chạm theo nhịp | **[chốt 26/10]** Duyệt. Vai trục đổi tên thành DẪN (Q-046) | proposals/_merged/hop-nhat-cay-tuyen §4 |
-| Q-033 | Mức của node chủ quyết định độ nặng quy trình | **[chốt 26/10]** Duyệt (bảng ở `quy-trinh.md` 4.3) | proposals/_merged/hop-nhat-cay-tuyen §4.3 |
+| Q-033 | Mức của node chủ quyết định độ nặng quy trình | **[chốt 26/10]** Duyệt (bảng ở `_archive/nguon-v2/quy-trinh.md` 4.3) | proposals/_merged/hop-nhat-cay-tuyen §4.3 |
 | Q-037 | Khuôn trục H và chữ H2 | **[chốt 26/10]** Khuôn (Câu gốc, Câu trên trang, Nguồn của tác giả, Họ ý, Trạng thái); H2 dùng "sống tốt". Câu gốc của H1, H3 do Claude dựng, chờ câu thô của tác giả; H6, H7 chưa có câu. **[28/10]** H3, H7, H9 đã có câu gốc dạng đoạn từ câu thô của tác giả (`goc.md` §2) | proposals/_merged/hop-nhat-loi-cu §4 |
 | Q-038 | Dùng nguyên văn câu ngoài truyện | **[chốt 26/10]** Nguồn công cộng, nhân vật quen câu từ chỗ khác, không trích thẳng; ghi nguồn | proposals/_merged/hop-nhat-loi-cu §4.4 |
 | Q-039 | Đổi tên các thang nấc | **[chốt 26/10]** Nấc-HS, Nấc-TT, Nấc-RM. Hai thang của Nhi: cần đọc lại rồi gộp hoặc giữ, chưa làm | proposals/_merged/hop-nhat-loi-cu §2 dòng 1 |

@@ -14,7 +14,7 @@ technique: none
 check: human
 severity: error
 sources:
-  - "[[01-rules-viet|01-rules-viet.md, Nhân vật xám và trầm cảm: Khắc họa trầm cảm]]"
+  - "_archive/nguon-v2/01-rules-viet.md, Nhân vật xám và trầm cảm: Khắc họa trầm cảm"
 ---
 # LAW.harm.depression · Khắc họa trầm cảm
 

@@ -53,6 +53,7 @@ Entity definitions (fields, types, per-kind rules) live in [`content/schemas/`](
 | File | Covers | Status |
 | --- | --- | --- |
 | [model.md](model.md) | layers, entity kinds (one line each → schema), ownership, static/dynamic, dependency direction | draft |
+| [relationships.md](relationships.md) | links between entities: declared vs generated side, cardinality registry read by `canon:check`, beliefs in nodes and events, goals served | draft |
 | [ids.md](ids.md) | id grammar, kind registry, case rules, inline ids, immutability, aliases | draft |
 | [layout.md](layout.md) | folder tree of `content/`, `posts/`, `crosspost/`, `scripts/paths.mjs`, Obsidian vault | draft |
 | [rules-engine.md](rules-engine.md) | constitution → law → decree → override, selectors, overlap resolution, phase effect | draft |

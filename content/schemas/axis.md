@@ -33,4 +33,4 @@ An existential axis of the story (old `H<n>`). The root holds axes, not mechanis
 3. Living modern authors: idea and concept name only.
 4. A component becomes an axis when it is concise and has enough layers of meaning; several components may join one axis.
 5. A paragraph root is woven from the author's raw sentences; what Claude joined is marked in `author`.
-6. Root sentences follow the compound-words rule (`01-rules-viet.md`, locked 10/11).
+6. Root sentences follow the compound-words rule ([[TEC.lexicon.compound]], locked 10/11).

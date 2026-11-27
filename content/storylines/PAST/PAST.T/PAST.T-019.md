@@ -5,7 +5,7 @@ parent: "[[PAST.T]]"
 status: proposed
 updated: 2026-11-10
 span: "4–5/2021"
-goal: "serves PAST.T.G2"
+serves: ["[[PAST.T#^G2]]"]
 event: "Hiếu không an ủi: 'Ông chỉ tôi bài ni.'; 'Chơi không? Thiếu một.'; trận anh ghi nhiều điểm nhất mà đội thua, không ai bỏ đi."
 participants: ["[[CH.thuyen]]"]
 axis: [AX2, AX8]

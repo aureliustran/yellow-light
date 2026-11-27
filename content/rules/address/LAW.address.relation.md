@@ -14,7 +14,7 @@ technique: none
 check: human
 severity: error
 sources:
-  - "[[01-rules-viet|01-rules-viet.md, Xưng hô (chốt 15/10)]]"
+  - "_archive/nguon-v2/01-rules-viet.md, Xưng hô (chốt 15/10)"
 ---
 # LAW.address.relation · Xưng hô theo quan hệ
 

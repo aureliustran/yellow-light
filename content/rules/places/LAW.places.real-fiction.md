@@ -14,7 +14,7 @@ technique: none
 check: human
 severity: error
 sources:
-  - "[[01-rules-viet|01-rules-viet.md, Địa danh và tổ chức]]"
+  - "_archive/nguon-v2/01-rules-viet.md, Địa danh và tổ chức"
 ---
 # LAW.places.real-fiction · Tên thật, tên hư cấu
 

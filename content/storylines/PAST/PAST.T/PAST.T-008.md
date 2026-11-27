@@ -5,7 +5,7 @@ parent: "[[PAST.T]]"
 status: proposed
 updated: 2026-11-10
 span: "lớp 6 (2015–16)"
-goal: "serves PAST.T.G1"
+serves: ["[[PAST.T#^G1]]"]
 event: "Khai sinh cái tôi lành: cô Toán cầm bài ngắn nhất lớp lên, 'Cả lớp xem bạn Thuyên giải.' Tai nóng, tay run, đêm ấy nhớ từng chữ. Cùng năm, cuộc cãi với cái gối bắt đầu."
 participants: ["[[CH.thuyen]]"]
 axis: [AX3]

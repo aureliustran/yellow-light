@@ -117,7 +117,7 @@ Bản chính ở [[CH.nhi.beliefs]] (khuôn hai lớp). Bảng dưới giữ ngu
 
 Phần PAST.N cần có trong từng interlude Nhi ở phần mở đầu. Interlude Nhi là việc của ROM; mục này chỉ ghi phần quá khứ. Không phải blueprint.
 
-Nguồn: bốn interlude Nhi v1 (`content/posts/legacy/05b-hong-phan.md`, `06b-mau-giay-can.md`, `09b-kem-vien-nhu-vang.md`, `10b-hong-dat.md`) đối chiếu với thu-v6 ch.1–5 và plan `proposals/qk-t-plan-ch1-het-cap-2.md`. Interlude Nhi là việc của RM (`[giao RM]` ở plan PAST.T §1); mục này chỉ ghi phần PAST.N cần có trong từng interlude. Luật đặt tên: một màu có sắc độ, mở bằng một dòng ghi chú trong điện thoại cô (`01-rules-viet.md`). Register ấm và sắc (§0).
+Nguồn: bốn interlude Nhi v1 (`content/posts/legacy/05b-hong-phan.md`, `06b-mau-giay-can.md`, `09b-kem-vien-nhu-vang.md`, `10b-hong-dat.md`) đối chiếu với thu-v6 ch.1–5 và plan `proposals/qk-t-plan-ch1-het-cap-2.md`. Interlude Nhi là việc của RM (`[giao RM]` ở plan PAST.T §1); mục này chỉ ghi phần PAST.N cần có trong từng interlude. Luật đặt tên: một màu có sắc độ, mở bằng một dòng ghi chú trong điện thoại cô ([[TEC.structure.chapter-types]]). Register ấm và sắc (§0).
 
 **Bản nháp** `[31/10]`: đã viết đủ năm interlude theo mục này, ở `claude/ban-nhap/thu-v6/01b-hong-phan.md`, `02b-xanh-matcha.md`, `03b-mau-giay-can.md`, `04b-kem-vien-nhu-vang.md`, `05b-hong-dat.md`. Chờ tác giả đọc.
 
@@ -231,7 +231,7 @@ Tác giả, 30/10: tác động của Thảo lên cốt truyện và bài học 
 **Hệ quả cho tuyến khác** (PAST.N không sửa hộ):
 - `02-hoi-dong-nhi.md`: §0 (radar sau vụ năm lớp 9; gương "lớp 7–8 cô dùng gia thế hạ Thảo"), §1 toàn bộ, các dòng "năm xưa" ở §2–4, bảng §5 và đoạn sau 16/7: viết lại theo §4 và §5.2 ở đây. Thuộc RM hoặc SOL.HD.
 - Bible và `01-mach-truyen-v2.md`: mọi chỗ nhắc người yêu cũ, Đăng, *Vàng kim*.
-- `03-kho-nhi-thich-thuyen.md` §0: gốc gu mắt và gu lòng đã chốt đổi sang lời tự khai năm 16 tuổi (§1.6); giờ có thêm Misha là bằng chứng sống của gu ấy.
+- `_archive/nguon-v2/03-kho-nhi-thich-thuyen.md` §0: gốc gu mắt và gu lòng đã chốt đổi sang lời tự khai năm 16 tuổi (§1.6); giờ có thêm Misha là bằng chứng sống của gu ấy.
 
 ## handoffs
 

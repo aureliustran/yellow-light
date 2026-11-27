@@ -146,7 +146,7 @@ Mỗi khuôn có một câu né đi kèm. Thiếu câu né thì không còn là 
 
 ### E2. Chọc anh bằng chính sự để ý và quan tâm của anh
 
-> **Đã chuyển 15/11** → [[PAT.caught-caring]] (nhịp, kết, fails, câu mẫu); theo nấc: `ROM.TN.R5`; không tự thừa nhận, tật hai giây: `ROM.TN.R4`, [[ROM.TN]] `voice`.
+> **Không còn hiệu lực 15/11** (tác giả): Thuyên được thừa nhận việc mình làm (`ROM.TN.R4`). Khuôn chối, chứng cứ ngoại phạm, tật hai giây và bốn câu mẫu dưới đây bỏ; khuôn thay: [[PAT.caught-caring]] (nhận rồi dồn ngược, rút từ bản tác giả của [[ROM.TN-001]]).
 
 **[chốt 23/10]**
 - Nhi chọc Thuyên bằng chính sự để ý và quan tâm anh dành cho cô. Ví dụ, cô hỏi thẳng: *"Sao anh nhìn đùi em lâu vậy?"* Anh chối cực chill, **mất khoảng hai giây để lấy lại bình tĩnh**, bằng một **lập luận logic**.
@@ -211,7 +211,7 @@ Mỗi khuôn có một câu né đi kèm. Thiếu câu né thì không còn là 
 
 ### E3. Phản đòn của Thuyên: giấy phép
 
-> **Đã chuyển 15/11** → [[PAT.permission-flip]]; chỉ từ nấc 6: `ROM.TN.R5`.
+> **Không còn hiệu lực 15/11**: tiền đề "anh không bao giờ tự nhận" đã bỏ; [[PAT.permission-flip]] để `superseded`.
 
 **[chốt 23/10]** Thuyên có thể dùng "Nhi cho anh nhìn" làm **cơ sở để nhìn thật**, một khi Nhi thừa nhận.
 
@@ -264,7 +264,7 @@ Hội đồng là khán giả của các câu này. Biên bản của Minh Châu
 
 ## 3. Công thức sinh tình tiết
 
-> **Đã chuyển 15/11** → không chép: bảy bước là các trường của lá (`schemas/event.md`): nấc → `state`/`relation` của ROM.TN; gu và chủ động → `calls` [[FN.nhi.thich]]; Thuyên làm gì, né gì → `calls` [[FN.thuyen.diu-dang]], `uses` PAT; ai chứng kiến → `participants`; đối chiếu → `mirror`. Phép kiểm → `fails` của hai PAT và `ROM.TN.R1`–`R5`.
+> **Đã chuyển 15/11** → không chép: bảy bước là các trường của lá (`schemas/event.md`): nấc → `state`/`relation` của ROM.TN; gu và chủ động → `calls` [[FN.nhi.thich]]; Thuyên làm gì, né gì → `calls` [[FN.thuyen.diu-dang]], `uses` PAT; ai chứng kiến → `participants`; đối chiếu → `mirror`. Phép kiểm → `fails` của [[PAT.caught-caring]] và `ROM.TN.R1`–`R5` (các phép kiểm về khuôn E2, E3 bỏ 15/11).
 
 1. **Nấc:** Nhi đang ở nấc nào (mục 1)?
 2. **Động cơ:** cảnh chạm gu nào: mắt (A), ẩn (B), lòng (C), tia lửa (D)? Nếu cô chủ động thì là E, E2; nếu anh phản đòn thì là E3.

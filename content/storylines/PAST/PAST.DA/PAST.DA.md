@@ -3,14 +3,14 @@ id: PAST.DA
 kind: node
 parent: "[[PAST]]"
 status: proposed
-updated: 2026-11-14
-participants: []
+updated: 2026-11-15
+participants: ["[[CH.diep-anh]]"]
 axes: []
 weight: {P1: B, P2: B, BREAK: C, AFTER: C}
 aliases: [QK.DA, Quá khứ Diệp Anh]
 sources:
   - "_archive/tuyen/README.md §4 (chuyển 10/11)"
-  - "[[de-xuat/cay-tuyen|de-xuat/cay-tuyen.md]]"
+  - "[[proposals/_merged/cay-tuyen|proposals/_merged/cay-tuyen.md]]"
 ---
 # PAST.DA · Quá khứ Diệp Anh
 

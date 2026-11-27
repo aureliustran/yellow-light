@@ -11,7 +11,7 @@ sources:
   - "[[canon/bible-v2|canon/bible-v2.md §4.5]]"
   - "[[02-hoi-dong-nhi|02-hoi-dong-nhi.md §4 (tuyến phụ)]]"
   - "[[rules/registers|rules/registers.md (R1)]]"
-  - "[[01-rules-viet|01-rules-viet.md (Giọng địa phương)]]"
+  - "_archive/nguon-v2/01-rules-viet.md (Giọng địa phương)"
   - "posts/vercel ch.05 (page)"
 ---
 # CH.vu.voice · Giọng nền của Vũ

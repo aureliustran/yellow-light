@@ -37,7 +37,7 @@ Stages are the trace of the loop: each stage is one upgrade or change, and point
 - `ngo-nhan` (misconception): the child's conclusion, usually an accusation, drawn straight from the wound.
 - `dien-giai` (interpretation): the same belief re-derived later through the objective lens, more general and more defensible.
 
-`seen` describes **only what the character sees**. It never limits what the reader is told: a belief with `seen: khong` can still reach the reader through narration, details, behaviour, or another character's POV, under the hide-or-tell rules (`01-rules-viet.md`, *Nguyên tắc chung*) `agreed 10/11`.
+`seen` describes **only what the character sees**. It never limits what the reader is told: a belief with `seen: khong` can still reach the reader through narration, details, behaviour, or another character's POV, under the hide-or-tell rules ([[LAW.disclosure.purpose]]) `agreed 10/11`.
 
 An innate psychological effect that the character holds no thought about is **not a belief**: it goes to a function (`FN.*`) as a definition only.
 
@@ -64,7 +64,7 @@ Frontmatter (`id`, `kind: belief`, `status`, `updated`, `character: [[CH.<id>]]`
 | `formed` | the PAST events in which the belief forms; one per stage when it is upgraded or changed `locked 13/11` |
 | `status` | `config/statuses.md` |
 
-`consumed-by` is generated from events' `beliefs` field. A belief no event consumes is listed as *waiting*: a candidate for planning.
+`consumed-by` is generated from the `beliefs` field of events and nodes (a node or event may list many beliefs, [relationships](../../docs/framework/relationships.md#beliefs-in-nodes-and-events-locked-2811)); view: `_views/belief-usage.md`. A belief no event consumes is listed as *waiting*: a candidate for planning.
 
 **Clusters** `agreed 10/11`: beliefs are grouped by the existential question the character answers, not by axis. Each cluster is a `## C<n> · <name>` section in the index file with `question`, `root`, `axes`, a shared `definition` and a `members` line (links, in age order); the members themselves are the belief files. A cluster may be definition-only (a question the character never asks, all `seen: khong`).
 

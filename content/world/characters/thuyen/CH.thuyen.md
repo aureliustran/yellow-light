@@ -23,14 +23,14 @@ sources:
   - "04aa"
   - "04c"
   - "ch.05 (page)"
-  - "characters.yaml (v1)"
+  - "_archive/nguon-v2/characters.yaml (v1)"
   - "[[proposals/qk-t-cap-3-motif-lop-10|proposals/qk-t-cap-3-motif-lop-10.md §1]]"
   - "_archive/tuyen/qua-khu/thuyen.md (mốc, §1–3, §6.9)"
   - "_archive/tuyen/qua-khu/thuyen-co-may.md §2–4"
   - "_archive/tuyen/qua-khu/thuyen-adhd.md §4, §7"
   - "_archive/tuyen/qua-khu/nhi.md §1"
   - "[[canon/bible-v2|canon/bible-v2.md §3, §4.1]]"
-  - "[[M-he-gia-tri|M-he-gia-tri.md §5]]"
+  - "_archive/nguon-v2/M-he-gia-tri.md §5"
   - "_archive/tuyen/qua-khu/thuyen-cai-toi-doc-co-che.md"
 ---
 # CH.thuyen · Thuyên
@@ -116,7 +116,7 @@ Chỉ khai tên, tập giá trị và node chủ. Giá trị theo giai đoạn d
 | Thuộc tính | Tập giá trị | Node chủ | Nguồn · trạng thái |
 | --- | --- | --- | --- |
 | `cai-toi-doc` | `ngu` (ngủ) · `thuc-co-dieu-kien` (thức có điều kiện, bị nhốt trong đầu) · `phong-kin-hong` (phòng kín hỏng từng lớp) · `chiem-cho` (chiếm chỗ) | `SELF.thuyen` | `thuyen-cai-toi-doc-co-che.md` §4.5, §7 · `agreed 05/11` (tập giá trị theo khung) |
-| `lang-kinh` (hướng quay của lăng kính) | `vao-minh` · `vao-nguoi-yeu` · `ra-nhom` · `vao-ban-co` · `vao-khuyet-nguoi-khac` | `SELF.thuyen` | `M-he-gia-tri.md` §5.3 · `proposed` (tên giá trị) |
+| `lang-kinh` (hướng quay của lăng kính) | `vao-minh` · `vao-nguoi-yeu` · `ra-nhom` · `vao-ban-co` · `vao-khuyet-nguoi-khac` | `SELF.thuyen` | `_archive/nguon-v2/M-he-gia-tri.md` §5.3 · `proposed` (tên giá trị) |
 | `cai-goi` (bộ phận bị khóa) | `khoa` (ba khóa còn) · `tran-trui` (gãy, hết nhiên liệu) · `mo` (có người ôm) | `SELF.thuyen` | `thuyen-co-may.md` §2 · `proposed` (tên giá trị) |
 | `luc-keo` (lực kéo của phép đo: khoảng cách tới phiên bản lý tưởng) | `cao` · `vua` · `thap` | `SELF.thuyen` | hội thoại 10/11 · `locked 10/11` (mô hình) · `proposed` (tên giá trị) |
 | `luc-day` (lực đẩy: tự ti, ám ảnh quá khứ) | `manh` · `yeu`; tính theo tâm thế (`binh-yen` → `yeu`; `tinh-toan`, `tham-vong` → `manh`) | `SELF.thuyen` | hội thoại 10/11 · `locked 10/11` (luật) · `proposed` (tên giá trị) |
@@ -137,4 +137,4 @@ Những dòng của bible §4.1 nói về **cách anh cư xử trong một quan 
 | cợt nhả là lúc anh không tính (với Nhi, Vũ / Diệp Anh, lab) | `voice` của `ROM.TN`, `SOL.VU`, `THR.LAB` |
 | gặp Morpheus ở tất niên và ngưỡng mộ ông | node của tuyến lab, giao điểm gala |
 | đơn vị bún riêu | `SELF.thuyen` (mốc biến chất), cảnh ở `ROM.TN` |
-| luật viết (`M-he-gia-tri.md` §5: hiện qua hành vi, cảnh rảnh là cảnh đau, …) | `rules/` và `lib/` (B4–B7) |
+| luật viết (`_archive/nguon-v2/M-he-gia-tri.md` §5: hiện qua hành vi, cảnh rảnh là cảnh đau, …) | `rules/` và `lib/` (B4–B7) |

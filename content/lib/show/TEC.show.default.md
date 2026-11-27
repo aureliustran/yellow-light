@@ -10,7 +10,7 @@ applies-to: "*"
 effective: "OPEN → POST"
 check: human
 sources:
-  - "[[01-rules-viet|01-rules-viet.md, Nguyên tắc chung]]"
+  - "_archive/nguon-v2/01-rules-viet.md, Nguyên tắc chung"
 ---
 # TEC.show.default · Cho thấy là mặc định
 

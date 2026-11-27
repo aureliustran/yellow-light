@@ -1,6 +1,6 @@
 # Module: Mạch cãi nhau giữa Thuyên và bố mẹ
 
-Oct 18, 2026 · @aureliustran. Trạng thái: **đã duyệt hướng (18/10, 18:04), chưa sửa chương.** Bổ sung cho `M-he-gia-tri.md` §7.4 (ba lần cãi), §7.9 (chiến tranh lạnh) và `claude/plan-tai-cau-truc-mo-dau.md`.
+Oct 18, 2026 · @aureliustran. Trạng thái: **đã duyệt hướng (18/10, 18:04), chưa sửa chương.** Bổ sung cho `_archive/nguon-v2/M-he-gia-tri.md` §7.4 (ba lần cãi), §7.9 (chiến tranh lạnh) và `claude/plan-tai-cau-truc-mo-dau.md`.
 
 **Thay đổi so với plan:** bố mẹ không im lặng nghe Thuyên cãi. Khi đuối lý, họ chửi. Dòng "bố im lặng, bỏ mâm" ở ch.7 mới đổi thành: bố chửi, rồi mới bỏ mâm.
 

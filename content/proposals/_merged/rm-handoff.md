@@ -19,7 +19,7 @@ Dựng và viết tuyến RM theo cây tuyến (`content/proposals/_merged/cay-t
 2. **RM.PN, RM.TD, RM.LT, RM.VA**: dựng khung, chỉ chuyển cái đã có.
 3. **Giao điểm có RM**, dày nhất trước: X-06 (quân sư bí mật), X-09 (tất niên, gala), X-10 (*Mixue*), X-11 (đêm say), rồi X-05, X-08, X-12, X-13, X-17.
 4. Chốt với tác giả **bộ quy ước viết cảnh tình cảm** (mục 5), rồi đưa vào `rules/` khi kiến trúc cho phép.
-5. Khi tác giả bảo viết: viết cảnh, chương thuộc RM theo `quy-trinh.md` và skill tương ứng.
+5. Khi tác giả bảo viết: viết cảnh, chương thuộc RM theo `_archive/nguon-v2/quy-trinh.md` và skill tương ứng.
 
 Tác giả chốt, Claude ghi sổ. Claude chỉ đề xuất.
 
@@ -27,12 +27,12 @@ Tác giả chốt, Claude ghi sổ. Claude chỉ đề xuất.
 
 | # | File | Để biết |
 | --- | --- | --- |
-| 1 | `content/README.md`, `content/kien-truc.md`, `content/quy-trinh.md` | Kho gốc là repo; nhãn; thứ tự ưu tiên khi lệch |
+| 1 | `content/README.md`, `_archive/nguon-v2/kien-truc.md`, `_archive/nguon-v2/quy-trinh.md` | Kho gốc là repo; nhãn; thứ tự ưu tiên khi lệch |
 | 2 | `content/proposals/_merged/cay-tuyen.md` §1a, §4 (RM), §5, §6, §8, §11 | Node, mức, giao điểm, khuôn file, ánh xạ |
 | 3 | `content/canon/cau-hoi.md` | Q-001 → Q-021 phần lớn thuộc RM; Q-101 → Q-107 đã đóng |
 | 4 | **BRIEF:** `content/brief-tinh-cam-thuyen-nhi.md` | Mạch tình cảm chính, lịch 2024–2025 theo ngày, khung chương GĐ1. **Chỉ có trên `origin/main`**, đọc bằng `git show origin/main:content/brief-tinh-cam-thuyen-nhi.md` (mục 7) |
 | 5 | **GALA:** Project `claude/v2/05-gala-va-quan-su-bi-mat.md` | Tất niên, gala, quân sư bí mật; chốt 24/10 (mới hơn 00, 01) |
-| 6 | **KHO:** `content/03-kho-nhi-thich-thuyen.md` | Ba gu của Nhi, chín nấc, kho khuôn A–H, E2, E3, công thức sinh tình tiết |
+| 6 | **KHO:** `_archive/nguon-v2/03-kho-nhi-thich-thuyen.md` | Ba gu của Nhi, chín nấc, kho khuôn A–H, E2, E3, công thức sinh tình tiết |
 | 7 | **RR:** Project `claude/v2/04-rui-ro-tuyen-thuyen-nhi.md` | Rủi ro tuyến; một phần đã lỗi thời (Q-003) |
 | 8 | `content/proposals/_merged/q-001-thuyen-biet-than-phan-nhi.md` | Thuyên biết thân phận Nhi lúc nào: dàn xếp khách quan, sổ 16 kênh (X-13) |
 | 9 | `content/02-hoi-dong-nhi.md` | HĐQT 🎀: ba thành viên, người yêu cũ là công tử thật, "Hai cách sa ngã" |
@@ -83,7 +83,7 @@ Doc của session cũ viết trước các chốt 20/10 và 24/10. Khi lệch, t
 
 ## 5. Việc treo: bộ quy ước viết cảnh tình cảm Thuyên – Nhi
 
-Session cũ đề xuất (23/10), tác giả mới chốt **một điểm** (gọi thẳng tên bộ phận cơ thể, đã ghi vào KHO §2A). Chưa có file nào lưu phần còn lại; đây là bản duy nhất. Khi chốt xong, đưa vào `rules/` (hoặc nơi `kien-truc.md` quy định).
+Session cũ đề xuất (23/10), tác giả mới chốt **một điểm** (gọi thẳng tên bộ phận cơ thể, đã ghi vào KHO §2A). Chưa có file nào lưu phần còn lại; đây là bản duy nhất. Khi chốt xong, đưa vào `rules/` (hoặc nơi `_archive/nguon-v2/kien-truc.md` quy định).
 
 **[đề xuất] 1. POV**
 - **POV Thuyên** (mặc định ở chương mạch chính): cảnh trêu nhau, cãi nhau, ánh nhìn. Cái bạo của Nhi hiện ra qua chỗ anh đứng nhận đòn. Được: đếm giây, cái tật, lập luận ngoại phạm, ý nghĩ bỏ lửng, "À." Không được: gọi tên cảm xúc của anh; giải thích Nhi đang nghĩ gì.
@@ -121,7 +121,7 @@ Session cũ đề xuất (23/10), tác giả mới chốt **một điểm** (g�
 
 | | Session RM (này) | Session TH | Session kiến trúc |
 | --- | --- | --- | --- |
-| Được ghi | `content/_archive/tuyen/romance/*`, giao điểm mà node chủ là RM, `content/proposals/rm-*.md`, Q- mới về romance | `content/_archive/tuyen/thriller/*`, `content/proposals/th-*.md`, Q- mới về lab | `kien-truc.md`, `quy-trinh.md`, `README.md`, `content/canon/*`, `content/_archive/tuyen/` trừ `thriller/` và `romance/`, `cay-tuyen.md`, `hop-nhat-cay-tuyen.md`, `ngan-sach-tuyen.md`, skill |
+| Được ghi | `content/_archive/tuyen/romance/*`, giao điểm mà node chủ là RM, `content/proposals/rm-*.md`, Q- mới về romance | `content/_archive/tuyen/thriller/*`, `content/proposals/th-*.md`, Q- mới về lab | `_archive/nguon-v2/kien-truc.md`, `_archive/nguon-v2/quy-trinh.md`, `README.md`, `content/canon/*`, `content/_archive/tuyen/` trừ `thriller/` và `romance/`, `cay-tuyen.md`, `hop-nhat-cay-tuyen.md`, `ngan-sach-tuyen.md`, skill |
 | Không ghi | file của hai cột kia | | `thriller/`, `romance/`, `th-*`, `rm-*` |
 
 - **Đổi so với handoff kiến trúc:** bước 4 của lộ trình cây tuyến (RM.TN) chuyển từ session kiến trúc sang session này; `content/_archive/tuyen/romance/` thuộc session này. **Báo tác giả để tác giả báo lại session kiến trúc**, hoặc ghi một dòng vào `handoff-kien-truc-cay-tuyen.md` nếu tác giả cho phép.
@@ -134,15 +134,15 @@ Session cũ đề xuất (23/10), tác giả mới chốt **một điểm** (g�
 
 - Mọi thay đổi **chưa commit**, nằm trong working tree trên máy tác giả (`D:\PROJECTS\den-vang-site\den-vang-site`), nhánh `main`.
 - `main` ở máy **chậm so với `origin/main`** (gồm `content/brief-tinh-cam-thuyen-nhi.md`). BRIEF chỉ đọc được qua `git show origin/main:content/brief-tinh-cam-thuyen-nhi.md`. Không pull đè lên thay đổi chưa commit.
-- Working tree có nhiều thay đổi của tác giả và các session khác (`content/posts/vercel/01-…`, `content/01-rules-viet.md`, `src/config.ts`, `content/canon/`, `content/proposals/`, `content/README.md`, `kien-truc.md`, `quy-trinh.md`, các file `M-*.md`…).
-- Session cũ đã đưa vào `docs/`: `02-hoi-dong-nhi.md` (bản 23/10) và `03-kho-nhi-thich-thuyen.md` (mới). `00` và `01` ở `docs/` đã là bản cuối của session cũ.
-- **Việc đầu tiên:** hỏi tác giả xử lý git thế nào (tác giả tự commit và pull, hay Claude tạo nhánh `claude/tuyen-rm`; xóa file trong repo cần quyền xóa, xem `kien-truc.md` §7).
+- Working tree có nhiều thay đổi của tác giả và các session khác (`content/posts/vercel/01-…`, `_archive/nguon-v2/01-rules-viet.md`, `src/config.ts`, `content/canon/`, `content/proposals/`, `content/README.md`, `_archive/nguon-v2/kien-truc.md`, `_archive/nguon-v2/quy-trinh.md`, các file `M-*.md`…).
+- Session cũ đã đưa vào `docs/`: `02-hoi-dong-nhi.md` (bản 23/10) và `_archive/nguon-v2/03-kho-nhi-thich-thuyen.md` (mới). `00` và `01` ở `docs/` đã là bản cuối của session cũ.
+- **Việc đầu tiên:** hỏi tác giả xử lý git thế nào (tác giả tự commit và pull, hay Claude tạo nhánh `claude/tuyen-rm`; xóa file trong repo cần quyền xóa, xem `_archive/nguon-v2/kien-truc.md` §7).
 
 ## 8. Quy ước giữ nguyên
 
 - Tác giả chốt, Claude ghi sổ; Claude chỉ đề xuất.
 - Văn bản trong doc: tiếng Việt, câu ngắn, không gạch ngang dài làm dấu câu, header ngày như các file khác.
-- Lời kể POV Thuyên không gọi tên cảm xúc; POV khác được gọi tên kèm chi tiết (`01-rules-viet.md`).
+- Lời kể POV Thuyên không gọi tên cảm xúc; POV khác được gọi tên kèm chi tiết (`_archive/nguon-v2/01-rules-viet.md`).
 - Kiểm thứ trong tuần bằng code; lịch 2024–2025 theo luật dời mốc "+2 ngày, giữ thứ".
 - Cuối mỗi lượt có thay đổi: đồng bộ file đã đổi lên Project, cùng đường dẫn.
 
@@ -207,7 +207,7 @@ Session QK.N ghi, không sửa node RM. **Mọi chất liệu về Nhi nằm ở
 ### 9.6 Canon RM cần sửa theo `nhi.md` (không sửa hộ)
 
 - BRIEF §3 "cãi là mặc định": đọc là đanh đá khi giành quyền lợi hoặc bị chọc cay quá.
-- `03-kho-nhi-thich-thuyen.md` §0: gốc của gu mắt và gu lòng (đang ghi từ người yêu cũ) đổi thành lời cô tự khai năm 16 tuổi, gia đình dạy; thêm môn đăng hộ đối là hình dạng vẽ sai của gu ẩn.
+- `_archive/nguon-v2/03-kho-nhi-thich-thuyen.md` §0: gốc của gu mắt và gu lòng (đang ghi từ người yêu cũ) đổi thành lời cô tự khai năm 16 tuổi, gia đình dạy; thêm môn đăng hộ đối là hình dạng vẽ sai của gu ẩn.
 - Thẻ Nhi: nếu bỏ Thảo, thang nấc cần chiếc thang khác (ứng viên: Thuyên, Khải, hội đồng, shop).
 
 ### 9.7 Bổ trợ cảm xúc và lý trí: động lực của RM.TN

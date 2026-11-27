@@ -17,7 +17,7 @@ Before the framework (state of early November 2026):
 - Two overlapping trees (content tiers T0–T4 and the storyline tree). Characters, value systems and laws had no home, so they fell into the nearest node (six files on Thuyên's psychology under `_archive/tuyen/qua-khu/`, Vũ's card under `_archive/tuyen/sl/vu.md`).
 - One file mixed definition, mechanism, development by school year, how it reaches the page, research and open items; the same machine was described from six angles.
 - References were `file §number`; reverse references were written by hand.
-- Laws were one block (`01-rules-viet.md`, 64 KB); one law replaced another in prose ("this file replaces line … of …").
+- Laws were one block (`_archive/nguon-v2/01-rules-viet.md`, 64 KB); one law replaced another in prose ("this file replaces line … of …").
 - Eleven files existed only in the claude.ai Project.
 - Agents spent many tokens loading whole files to find one rule.
 
@@ -57,11 +57,11 @@ Before the framework (state of early November 2026):
 | --- | --- |
 | `goc.md` (28/10): a mechanism lives in the node that carries it | definition in the character package; values over time in nodes |
 | `goc.md`: the root holds axes, no laws | the root also produces the constitution; laws rest on it |
-| `kien-truc.md` §1.5: a session reads README, bible, questions | read `GUIDELINES.md`; `symbols.md`; questions; the bible is a view |
+| `_archive/nguon-v2/kien-truc.md` §1.5: a session reads README, bible, questions | read `GUIDELINES.md`; `symbols.md`; questions; the bible is a view |
 | M1 (Q-031) | kept and extended: every dynamic value in its owner node |
 | Q-027 | kept; intersections have their own tree |
 | `registers.md` §3 | becomes the `voice` of nodes; the matrix is a view |
-| `goi-ten-cam-xuc.md` replacing a line of `01-rules-viet.md` | becomes `supersedes` |
+| `goi-ten-cam-xuc.md` replacing a line of `_archive/nguon-v2/01-rules-viet.md` | becomes `supersedes` |
 | codes H, NT, TB, QK, RM, TH, SL, GD, MĐ, GĐ, GÃY, HP | renamed by script; old codes become aliases |
 
 Migration and open questions: `content/proposals/kien-truc-framework.md`.

@@ -10,7 +10,7 @@ applies-to: "*"
 effective: "OPEN → POST"
 check: human
 sources:
-  - "[[01-rules-viet|01-rules-viet.md, Nguyên tắc chung (chốt 10/11)]]"
+  - "_archive/nguon-v2/01-rules-viet.md, Nguyên tắc chung (chốt 10/11)"
   - "[[rules/registers|rules/registers.md §0.5, §6.3]]"
 ---
 # TEC.lexicon.compound · Từ phức là đa số

@@ -19,7 +19,7 @@ Oct 28, 2026 · @aureliustran. **Trạng thái: [đề xuất].** Thay `qk-t-pla
 - **Cỗ máy và trục:** `thuyen-co-may.md` (giai đoạn máy theo nấc, TB-1 đến TB-16, khoảnh khắc ba linh kiện), `goc.md` (H3, H7, H9 đã chốt 28/10).
 - **Văn phong:** `registers.md` (ô QK.T × MĐ; §2.1 R8; §2.2 R9; §2.4 thiết bị; §2.5 hệ giác quan và cảm xúc), rules `01`, `01c`, `01d`.
 
-**Node QK.T, giai đoạn MĐ, mức SSS:** theo `quy-trinh.md` 4.3, cần phản biện độc lập trước khi viết.
+**Node QK.T, giai đoạn MĐ, mức SSS:** theo `_archive/nguon-v2/quy-trinh.md` 4.3, cần phản biện độc lập trước khi viết.
 
 ---
 
@@ -285,7 +285,7 @@ Mã tình tiết `QT-xx`. Nhãn: **(mới)** tình tiết mới; **(giữ)** l�
 - **`thuyen.md` §1:** viết lại bảng neo theo mã QT-; đánh dấu các dòng `[trang]` cũ là `[thay bởi plan bản 2]` khi tác giả duyệt.
 - **NT-26, NT-27:** thêm vào `thuyen.md` §4 và `qua-khu/README.md`.
 - **`thuyen-co-may.md` §6:** khoảnh khắc ba linh kiện theo số chương mới.
-- **Đánh số lại:** chương đại học thành ch.9; `danh-sach-chuong-mo-dau.md` và mọi chỗ trích số chương cũ.
+- **Đánh số lại:** chương đại học thành ch.9; `_archive/nguon-v2/danh-sach-chuong-mo-dau.md` và mọi chỗ trích số chương cũ.
 - **Interlude quãng 2:** *Tủi hổ* tiêu thụ NT-27 (cô bạn mập mờ sợ anh). GĐ2: QT-38 (ông bố ở quán) và QT-41 (cả xóm gọi là dữ) là hai vang cho cảnh áp chế.
 
 ## 6. Quy trình

@@ -2,7 +2,7 @@
 id: B.thuyen-001
 kind: belief
 status: locked
-updated: 2026-11-13
+updated: 2026-11-28
 character: "[[CH.thuyen]]"
 aliases: ["NT-01"]
 cluster: C3
@@ -23,6 +23,6 @@ Cụm: [[CH.thuyen.beliefs#C3 · Lời nói|C3 · Lời nói]]
 - **children:** B.thuyen-026
 - **other-face:** none
 - **age:** mầm non đến lớp 3 (chặng hiện sinh 1, bảng `existential` của [[CH.thuyen.voice]]; trước 13/11: `EXL 1`)
-- **origin:** PAST.T 1.1: đếm bánh chưng, Tết lớp 1–2
+- **origin:** PAST.T.Q1: cái cổng, lớp 1, tối cuối tháng 11/2010 (*Sợ*, 05b), `locked 28/11` (tác giả, xương sống [[PROP-003]]). Đếm bánh chưng, Tết lớp 2 (*Sợ*): nhịp xác nhận, không sinh chặng. Trước 28/11: `PAST.T 1.1: đếm bánh chưng, Tết lớp 1–2`.
 - **consumed (nguồn cũ):** ROM.TN: dịu dàng không thừa nhận; khuôn E2
-- **status-note:** `locked 10/11` · alias `NT-01`
+- **status-note:** `locked 10/11` · alias `NT-01` · origin đổi 28/11

@@ -12,7 +12,7 @@ aliases: ["hop-nhat-cay-tuyen", "de-xuat/hop-nhat-cay-tuyen"]
 
 Oct 25, 2026 · @aureliustran. **[đề xuất]** Chưa duyệt. Yêu cầu của tác giả (25/10): dùng cây tuyến (`proposals/_merged/cay-tuyen.md`) làm cây quyết định để AI biết tập trung vào tuyến nào khi lập plan; đọc lại kiến trúc và quy trình cũ; chọn cây tuyến làm kiến trúc chính nếu nó khớp với cái đã có, nếu không thì đề xuất các phương án hợp nhất.
 
-Đã đọc: `kien-truc.md`, `quy-trinh.md`, `README.md`, `canon/cau-hoi.md`, Project `claude/v2/de-xuat-kien-truc.md` (đã thay), skill `den-vang-tong-hop-cot-truyen`, `den-vang-pipeline`.
+Đã đọc: `_archive/nguon-v2/kien-truc.md`, `_archive/nguon-v2/quy-trinh.md`, `README.md`, `canon/cau-hoi.md`, Project `claude/v2/de-xuat-kien-truc.md` (đã thay), skill `den-vang-tong-hop-cot-truyen`, `den-vang-pipeline`.
 
 Câu hỏi cho tác giả: Q-030 đến Q-033 (mục 6, đã thêm vào `canon/cau-hoi.md`).
 
@@ -20,7 +20,7 @@ Câu hỏi cho tác giả: Q-030 đến Q-033 (mục 6, đã thêm vào `canon/c
 
 ## 1. Kết luận
 
-**Chọn cây tuyến làm kiến trúc chính cho tầng T1 (thiết kế) và cho cửa vào tầng T2 (kế hoạch).** Giữ nguyên T0, T3, T4 và gần hết quy ước của `kien-truc.md`. Cây tuyến khớp phần lớn với cái đã có. Ba chỗ không khớp cần chọn cách hợp nhất (mục 3).
+**Chọn cây tuyến làm kiến trúc chính cho tầng T1 (thiết kế) và cho cửa vào tầng T2 (kế hoạch).** Giữ nguyên T0, T3, T4 và gần hết quy ước của `_archive/nguon-v2/kien-truc.md`. Cây tuyến khớp phần lớn với cái đã có. Ba chỗ không khớp cần chọn cách hợp nhất (mục 3).
 
 ## 2. Đối chiếu
 
@@ -37,7 +37,7 @@ Câu hỏi cho tác giả: Q-030 đến Q-033 (mục 6, đã thêm vào `canon/c
 | §2 `ke-hoach/khung-chuong-gd1.md` là bảng chương | Node có cột "Chương"; giao điểm có thứ tự | **Chồng (X2)** |
 | §6 skill `plot-synthesis`: yêu cầu → pattern → khoảng trống | Không có bước nào chọn tuyến; pattern chỉ mọc từ yêu cầu tác giả | **Thiếu (X3)**: đây là chỗ cây quyết định cắm vào |
 | Skill `pipeline` bước 0 kéo một danh sách file cố định (đường dẫn legacy) | Kéo theo phạm vi tuyến | Thiếu (X3) |
-| `quy-trinh.md` §4: chọn quy trình theo loại việc | Có thể chọn độ nặng quy trình theo mức node | Bổ sung được (mục 4.3) |
+| `_archive/nguon-v2/quy-trinh.md` §4: chọn quy trình theo loại việc | Có thể chọn độ nặng quy trình theo mức node | Bổ sung được (mục 4.3) |
 
 ## 3. Ba chỗ không khớp và phương án hợp nhất
 
@@ -48,9 +48,9 @@ Câu hỏi cho tác giả: Q-030 đến Q-033 (mục 6, đã thêm vào `canon/c
 | Cách làm | `_archive/tuyen/` có hai tầng: dòng `[chốt D-xxx]` là T0, dòng `[đề xuất]` là T1, cùng một file, phân bằng nhãn | Node chỉ giữ đề xuất và trích mã; tình tiết chốt chép lên bible kèm mã `TN-` | Mỗi node hai file: `chot.md` (T0) và `de-xuat.md` (T1) |
 | Bible | mỏng (phương án A ở `cay-tuyen` §9) | đầy đủ | mỏng |
 | Đúng ý "tuyến là nguồn sự thật cho tình tiết" | Có | Không: nguồn vẫn là bible | Có |
-| Giữ luật tầng của `kien-truc` §4 | Nới: luật chuyển từ "theo thư mục" sang "theo nhãn" | Giữ nguyên | Giữ nguyên |
+| Giữ luật tầng của `_archive/nguon-v2/kien-truc.md` §4 | Nới: luật chuyển từ "theo thư mục" sang "theo nhãn" | Giữ nguyên | Giữ nguyên |
 | Rủi ro | Đề xuất bị đọc nhầm thành canon; chặn bằng `canon:check` (dòng không nhãn = lỗi) | Lặp đúng lỗi Q-002: một tình tiết hai chỗ | Gấp đôi số file; hay quên chuyển dòng từ file này sang file kia khi chốt |
-| Sửa `kien-truc` | §4: T0 thêm "dòng chốt trong `_archive/tuyen/`"; luật luồng đổi thành "không tạo chốt ngoài lượt tác giả chốt" | ít | §2 thêm khuôn hai file |
+| Sửa `_archive/nguon-v2/kien-truc.md` | §4: T0 thêm "dòng chốt trong `_archive/tuyen/`"; luật luồng đổi thành "không tạo chốt ngoài lượt tác giả chốt" | ít | §2 thêm khuôn hai file |
 
 Gộp Q-023 (bible mỏng hay đầy đủ) vào câu này: chọn M1 hoặc M3 thì bible mỏng; chọn M2 thì bible đầy đủ.
 
@@ -117,7 +117,7 @@ Lối vào B chính là thứ thiếu ở vụ Q-002: đổi chỗ Phong tỏ t�
 
 ### 4.3 Mức quyết định độ nặng quy trình
 
-Bổ sung cho `quy-trinh.md` §4:
+Bổ sung cho `_archive/nguon-v2/quy-trinh.md` §4:
 
 | Mức của node chủ ở giai đoạn của việc | Quy trình | Phản biện độc lập |
 | --- | --- | --- |
@@ -150,14 +150,14 @@ Ví dụ này cũng cho thấy cây quyết định làm lộ ra cái mà cách 
 
 | File | Thay đổi |
 | --- | --- |
-| `kien-truc.md` §2 | Thay cây `_archive/tuyen/` bằng cây ở `cay-tuyen` §7; thêm `ke-hoach/tong-hop/<khoảng>/pham-vi-tuyen.md` |
-| `kien-truc.md` §4 | Theo phương án X1 đã chọn; T1 ghi rõ cây tuyến là kiến trúc của tầng |
-| `kien-truc.md` §5 | Thêm mã `TN-…`, `X-`, `NT-`, `H`; luật nhãn |
-| `kien-truc.md` §6 | `plot-synthesis` thêm bước chọn tuyến; `writing-pipeline` bước 0 kéo theo phạm vi; `canon` kiểm luật cây; `audit` ghi ngược vào node |
-| `quy-trinh.md` §3 | Bộ đọc khi bắt đầu session thêm `_archive/tuyen/goc.md`, `_archive/tuyen/README.md` |
-| `quy-trinh.md` §4 | Thêm §4.0 "Chọn tuyến" (lối vào A, B); bảng 4.3 cho độ nặng quy trình |
+| `_archive/nguon-v2/kien-truc.md` §2 | Thay cây `_archive/tuyen/` bằng cây ở `cay-tuyen` §7; thêm `ke-hoach/tong-hop/<khoảng>/pham-vi-tuyen.md` |
+| `_archive/nguon-v2/kien-truc.md` §4 | Theo phương án X1 đã chọn; T1 ghi rõ cây tuyến là kiến trúc của tầng |
+| `_archive/nguon-v2/kien-truc.md` §5 | Thêm mã `TN-…`, `X-`, `NT-`, `H`; luật nhãn |
+| `_archive/nguon-v2/kien-truc.md` §6 | `plot-synthesis` thêm bước chọn tuyến; `writing-pipeline` bước 0 kéo theo phạm vi; `canon` kiểm luật cây; `audit` ghi ngược vào node |
+| `_archive/nguon-v2/quy-trinh.md` §3 | Bộ đọc khi bắt đầu session thêm `_archive/tuyen/goc.md`, `_archive/tuyen/README.md` |
+| `_archive/nguon-v2/quy-trinh.md` §4 | Thêm §4.0 "Chọn tuyến" (lối vào A, B); bảng 4.3 cho độ nặng quy trình |
 | `README.md` | Bản đồ thêm `_archive/tuyen/`; bộ đọc mới |
-| Skill | Đề xuất qua thẻ lưu skill khi sửa lần đầu, đúng luật đổi tên ở `kien-truc` §6 |
+| Skill | Đề xuất qua thẻ lưu skill khi sửa lần đầu, đúng luật đổi tên ở `_archive/nguon-v2/kien-truc.md` §6 |
 
 ## 6. Câu hỏi cho tác giả
 

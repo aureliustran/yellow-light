@@ -10,7 +10,7 @@ applies-to: "*"
 effective: "OPEN → POST"
 check: human
 sources:
-  - "[[01-rules-viet|01-rules-viet.md, Viết chuyên môn cho người đọc phổ thông]]"
+  - "_archive/nguon-v2/01-rules-viet.md, Viết chuyên môn cho người đọc phổ thông"
 ---
 # TEC.expertise.layman · Viết chuyên môn cho người đọc phổ thông
 

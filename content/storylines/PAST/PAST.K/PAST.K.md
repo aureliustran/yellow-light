@@ -3,14 +3,14 @@ id: PAST.K
 kind: node
 parent: "[[PAST]]"
 status: proposed
-updated: 2026-11-14
-participants: []
+updated: 2026-11-15
+participants: ["[[CH.khai]]"]
 axes: []
 weight: {P2: C, BREAK: B, AFTER: C, POST: pending}
 aliases: [QK.K, Quá khứ Khải]
 sources:
   - "_archive/tuyen/README.md §4 (chuyển 10/11)"
-  - "[[de-xuat/cay-tuyen|de-xuat/cay-tuyen.md]]"
+  - "[[proposals/_merged/cay-tuyen|proposals/_merged/cay-tuyen.md]]"
 ---
 # PAST.K · Quá khứ Khải
 

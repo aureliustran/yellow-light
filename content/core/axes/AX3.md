@@ -24,7 +24,7 @@ Trục hiện sinh (mã cũ `H3`). Trạng thái: `locked 28/10`; câu gốc vi�
 
 ## author
 
-"không bao giờ đủ"; "đủ là bao nhiêu"; nhãn *kẻ thất bại* do bố mẹ đặt (`M-he-gia-tri` §1–2); "đối với những người trưởng thành từ thời xưa thì hạnh phúc của họ là đủ đầy về vật chất, nên họ nghĩ anh đủ đầy, k thiếu thốn gì" (28/10); "cái tôi lành mạnh sinh ra… cái tôi k lành mạnh được nuôi dưỡng bởi chênh lệch áp suất giữa sự công nhận của người ngoài và bố mẹ" (27/10). Hai cây thước, hai lực, cái cân (10/11). Câu đầu và các câu nối do Claude dựng; hai câu cuối viết lại 10/11 theo lời tác giả ("trận roi").
+"không bao giờ đủ"; "đủ là bao nhiêu"; nhãn *kẻ thất bại* do bố mẹ đặt (`_archive/nguon-v2/M-he-gia-tri.md` §1–2); "đối với những người trưởng thành từ thời xưa thì hạnh phúc của họ là đủ đầy về vật chất, nên họ nghĩ anh đủ đầy, k thiếu thốn gì" (28/10); "cái tôi lành mạnh sinh ra… cái tôi k lành mạnh được nuôi dưỡng bởi chênh lệch áp suất giữa sự công nhận của người ngoài và bố mẹ" (27/10). Hai cây thước, hai lực, cái cân (10/11). Câu đầu và các câu nối do Claude dựng; hai câu cuối viết lại 10/11 theo lời tác giả ("trận roi").
 
 ## components
 

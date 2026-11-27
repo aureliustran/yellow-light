@@ -33,8 +33,8 @@ Hướng của tác giả, nguyên văn từ nguồn cũ.
 
 1. **Lore phản anh hùng.** PAST.T dựng theo quá khứ của một kẻ phản anh hùng, từ lúc sinh ra đến lớp 11. Việc bị bắt nạt trước lớp 6 được thể hiện trực tiếp; việc biến chất được thể hiện cho đến lớp 11.
 2. **Trước lớp 6.** Anh bị bắt nạt từ mọi phía (ở nhà và ở trường). Thuyên hồi bé là một đứa trẻ béo, lùn, xấu xí, nerd, mê vũ trụ một cách công khai. Các thành phần khác của quãng này giữ.
-3. **Từ lớp 6.** Anh trở nên to cao và có niềm tin tuyệt đối vào tư duy của mình: lăng kính khách quan thành quyền lực mềm, thể chất thành quyền lực cứng. Anh hủy diệt những kẻ bắt nạt vì anh thích vậy.
-4. **Không nhất thiết đánh nhau.** Anh to cao khiến người ta sợ; đánh nhau với anh là quyết định ngu ngốc. Bố anh ở quê có chức danh, anh là con ông cháu cha, nên từ cấp 2 (khi người ta đã có nhận thức) không ai bắt nạt anh công khai. Anh không cần bạo lực: anh đánh vào danh dự và lòng tự tôn của kẻ bắt nạt, và biến kẻ bắt nạt thành đối tượng bị bắt nạt bằng cách định hình góc nhìn cho người khác. Mẫu: kẻ bắt nạt sĩ gái lúc đá bóng; anh làm nó bẽ mặt bằng cách hủy diệt nó trên sân và trash talk cho nó cay; nó cay thì phải đấm anh, mà đấm anh thì bị truất quyền thi đấu.
+3. **Từ lớp 6.** (Phần thể chất sửa 22/11, xem mục 20 của khối này.) Anh trở nên to cao và có niềm tin tuyệt đối vào tư duy của mình: lăng kính khách quan thành quyền lực mềm, thể chất thành quyền lực cứng. Anh hủy diệt những kẻ bắt nạt vì anh thích vậy.
+4. **Không nhất thiết đánh nhau.** (Phần thể chất sửa 22/11, xem mục 20 của khối này.) Anh to cao khiến người ta sợ; đánh nhau với anh là quyết định ngu ngốc. Bố anh ở quê có chức danh, anh là con ông cháu cha, nên từ cấp 2 (khi người ta đã có nhận thức) không ai bắt nạt anh công khai. Anh không cần bạo lực: anh đánh vào danh dự và lòng tự tôn của kẻ bắt nạt, và biến kẻ bắt nạt thành đối tượng bị bắt nạt bằng cách định hình góc nhìn cho người khác. Mẫu: kẻ bắt nạt sĩ gái lúc đá bóng; anh làm nó bẽ mặt bằng cách hủy diệt nó trên sân và trash talk cho nó cay; nó cay thì phải đấm anh, mà đấm anh thì bị truất quyền thi đấu.
 5. **Cơ sở cho GĐ2.** Một người chưa bao giờ thao túng thì không thể thao túng ở mức của GĐ2; các sự kiện ở PAST là cơ sở ấy. Việc anh hiểu tâm lý con người từ bé cũng là nền cho ngộ nhận sau thất bại lớp 11.
 6. **Khác biệt PAST và LAB.**
 
@@ -56,12 +56,19 @@ Hướng của tác giả, nguyên văn từ nguồn cũ.
 13. **Cách làm.** Niềm tin trước: Claude soạn `design`, đề xuất lá hình thành (`proposed`), tác giả duyệt; lập khung cả ba quãng rồi mới đào sâu; lá mới đánh số tiếp từ PAST.T-028, lá cũ 001–027 giữ tới khi bản mới thay thì `superseded`; trang đã đăng chỉ là chất liệu. (14/11)
 14. **Đối tượng và hai chế độ.** Đối tượng anh nhắm đến là kẻ mạnh dùng sức mạnh để đàn áp, bắt nạt. Với những người mạnh hơn hẳn, cụ thể là người lớn, các niềm tin phòng thủ vẫn đứng, và chúng là những niềm tin để dựng hòa khí.
 15. **Bố mẹ thuộc chế độ phòng thủ.** Bố mẹ là người lớn: anh đàn áp bố mẹ bằng bộ phòng thủ (siết tin, vắng mặt, nắm thể diện), không gài thế công khai như với bạn học. (Claude nêu, tác giả đồng ý 15/11.)
+16. **Hai thái cực** (tác giả 19/11). Sự kiện chỉ tương tác bằng lời nói (khen, chê, móc mỉa) thường không đủ sức xây niềm tin. Phải thể hiện được sự cực đoan giữa hai thái cực: mỏng manh, yếu đuối (bên trong) và bị bắt nạt (bên ngoài); kêu cứu (bên trong) và đổ lỗi cho nạn nhân (bên ngoài).
+17. **Mượn tình tiết** (tác giả 19/11). Dùng các sự kiện tương tự ở truyện khác (tìm theo từ khóa như "tuổi thơ đau khổ"), cắt xén cho phù hợp, bên cạnh tự viết; mượn cả cách khắc họa nội tâm (cân nhắc đẩy vào style).
+18. **Muối xát vào nỗi đau** (tác giả 19/11). Nỗi đau thể hiện như kết quả của hành động, trong tâm trí người chịu đựng; sự vô cảm của những người xung quanh khiến nỗi đau ấy rát thêm, như xát muối.
+19. **Sẵn sàng để độc giả quay lưng với bố mẹ** (tác giả 19/11). Không giảm nhẹ sự phán xét của độc giả với bố mẹ: chính vì vậy, ở quãng chữa lành người đọc mới thấy rõ cái sai của bố mẹ. Giảm nhẹ thì không hoàn thiện được nỗi đau của hiện tại cũng như ý nghĩa của đoạn hồi phục. Ở hồi phục, bố mẹ có thừa nhận cái sai; cụ thể thế nào chưa ghi rõ.
+20. **Thể chất theo tuổi** (tác giả 22/11, thay phần thể chất của mục 3, 4). Cấp 2 không thể đưa Thuyên thành cao to hẳn: vừa cao to, vừa học giỏi, vừa khôn khéo thì không khác gì trùm trường, và như thế quá thuận lợi. Cao to để tới năm 15, 16 tuổi, khi dậy thì. Cấp 2 anh vẫn cao nhưng ở mức khá, và đỡ béo hơn. Vì không có sự áp đảo về thể hình, anh phải tận dụng tốt tư duy và sự khôn khéo.
+
+21. **Bạn bè cùng lứa** (tác giả 27/11). Chuyện bạn bè nên nghiêng về suy nghĩ đơn giản của lứa tuổi hơn là bạn giả, bạn thật.
 
 ### viết lại PAST.T · Đề xuất của Claude trên hướng 15/11 `proposed`
 
 Chưa được tác giả trả lời riêng; không dùng như canon.
 
-- **Mốc thể chất hai bậc:** lớp 6 quyền lực mềm (lăng kính, được cô Toán công nhận); lớp 7–8 dậy thì mới có quyền lực cứng. Sân bóng lớp 10 vẫn là đấu trường mới nơi anh còn yếu; mẫu hủy diệt bằng thể thao (hướng 4) hợp từ lớp 10–11.
+- ~~**Mốc thể chất hai bậc:**~~ thay bởi hướng 20 (22/11). lớp 6 quyền lực mềm (lăng kính, được cô Toán công nhận); lớp 7–8 dậy thì mới có quyền lực cứng. Sân bóng lớp 10 vẫn là đấu trường mới nơi anh còn yếu; mẫu hủy diệt bằng thể thao (hướng 4) hợp từ lớp 10–11.
 - **Định nghĩa bất bại:** từ lớp 6, không ai thắng được anh trong một cuộc đối đầu; người duy nhất hạ được anh là chính anh (khinh bài dễ), và thứ duy nhất anh mất là những thứ không phải cuộc đấu (cô bạn mập mờ, sự công nhận ở nhà). Anh bất bại một phần vì chọn trận ([[CH.thuyen.beliefs]] C5: ở lại nơi mình là kẻ mạnh).
 - **Bộ luật riêng:** anh tự đặt giới hạn (ví dụ không đụng người chưa từng đụng mình) và phá nó ở lớp 11; việc phá luật là biến chất, người kể không cần nói.
 - **Cung leo thang:** định nghĩa "kẻ bắt nạt" nở dần (kẻ từng đánh anh → kẻ coi thường anh → bất kỳ ai thấy anh yếu). Mẫu gài thế dùng tối đa ba lần; một lần hỏng (đối phương khóc hoặc bỏ đi thay vì đấm): anh vẫn thắng nhưng không được gì (*Trống rỗng*).
@@ -71,6 +78,8 @@ Chưa được tác giả trả lời riêng; không dùng như canon.
 - **Lực đẩy ở GĐ2 chìm chứ không mất:** theo C5 đã khóa (ở P2 anh tưởng mọi thứ là lực kéo). "Nhịn" của GĐ2 có gốc ở tư thế của đứa trẻ dưới cây roi ([[B.thuyen-006]]); PAST cho thấy hai chế độ song song: yếu ở nhà, mạnh ở trường.
 - **Cơ chế bố mẹ lấy lại thế trên:** đòn bẩy của anh là thể diện của bố mẹ (cho hoặc rút lời khoe); không có giải thì đòn bẩy mất. Bố mẹ không coi lần thua là chuyện lớn, và chính điều đó xóa thứ anh dồn hết vào. Anh giữ tư thế (không về, không báo tin) tới thư nhận từ Mỹ, lần đầu anh phải hỏi bố mẹ kể từ đêm bẻ roi. Đàn áp bố mẹ dồn về lớp 7–9; lên cấp 3 là đàn áp từ xa (vắng mặt, siết tin). Ghế 50 triệu ở GĐ2 là mua lại đòn bẩy ấy.
 - **Niềm tin và value thêm 15/11** (tác giả: "thêm belief và value theo ý m"): [[B.thuyen-037]] (kẻ đè người chỉ dừng khi bị hạ, C5), [[B.thuyen-038]] (người ta đối xử với cái vỏ, C1), [[V.thuyen-013]] (hạ kẻ đè người). Chặng mới cho niềm tin cũ chưa ghi vào file: [[B.thuyen-021]] khuếch đại (chuẩn bị đủ thì không thua), [[B.thuyen-024]] chặng lớp 11 (không được công nhận là kẻ mạnh thì không còn gì), [[B.thuyen-023]] chỗ lật sau cú gãy.
+- **Hệ quả của hướng 19 (đề xuất 19/11):** hướng 28/10 (bảng neo §6.1) "viết theo lẽ luân lý: mẹ thương con theo cách của mẹ, đứa trẻ hiểu theo cách của đứa trẻ" là lớp đệm giảm phán xét: PAST không đưa ra lời bào chữa ấy, nếu có thì chỉ trong miệng bố mẹ như một hạt muối; vế "không trả lời mẹ thương ai hơn" giữ. [[B.thuyen-004]] (`locked 14/11`) giữ sự tử tế của mẹ nhưng đổi chức năng: tử tế đến sai lúc, không xóa được cái sai; ở hồi phục anh thấy cả hai, không cái nào trừ cái nào. Luật R8 "người gây đau thấy mình tử tế" giữ, vì nó làm phán xét tăng chứ không giảm. Bố mẹ là người thường, không độc thoại phản diện, không bạo lực vô cớ; xã hội đứng về phía họ (đó là muối). Hai chỗ `locked` trên chờ tác giả xác nhận trước khi ghi đè.
+- **Khuôn ba nhịp và hai thái cực:** xem [[PROP-003]] §khuôn.
 - **Còn mở:** kẻ chế giễu sau cú trượt có mặt người hay chỉ là tiếng xì xào; anh Long thuộc nhóm nào; Hiếu (lá cũ [[PAST.T-019]]) giữ, bỏ, hay đổi vai; ràng buộc sang THR.LAB (phía đối diện phải sai thật ở một điểm để "anh đúng" đứng được).
 - **Phải sửa kèm khi viết lại:** [[CH.thuyen]] (thân thể hồi bé), [[FAM.T]] (chức danh của bố, bố mẹ bị đàn áp, cơ chế thể diện), [[B.thuyen-022]] (mặt nạ vô cảm che cái thích), [[B.thuyen-027]], [[B.thuyen-029]] (chặng lớp 11 "thô, trực tiếp" đọc là công khai), các trang đã đăng có quá khứ.
 
@@ -145,6 +154,8 @@ Canon hiện có hai nguồn nói về hài của Thuyên, và chúng chưa kh�
 **Đổi canon kéo theo:** `thuyen-hai-cai-toi.md` §2 đang ghi cái tôi độc ở đại học là *"ngủ yên"*. Theo hướng này nó thành **"thức có điều kiện, bị nhốt trong đầu"** (§7 ở dưới).
 
 ## goals
+
+Node con `locked 28/11` (tác giả, [[PROP-003]] câu 1): [[PAST.T.Q1]], [[PAST.T.Q2]] phục vụ G1; [[PAST.T.Q3]], [[PAST.T.Q4]] phục vụ G2; [[PAST.T.Q5]] phục vụ G3. Lá mới mang id node con; lá cũ 001…027 `superseded` khi được dùng lại.
 
 ### PAST.T.G1 · Quãng 1: Áp suất không (mầm non → lớp 9)
 
@@ -437,7 +448,7 @@ Phần quá khứ phải lên trang: ba quãng, chuỗi interlude, thiết bị 
 - **Khung Ngọc Anh có sẵn chỗ:** plan cũ đã đề xuất "Hồi cấp ba anh có thi quốc gia không ạ?" / "Thi rồi. Về tay trắng." Cả bàn cười vì tưởng anh đùa. Câu này đúng là Trào-thước nói thật bằng giọng đùa (B.thuyen-013).
 - **Phần mở đầu ngắn lại:** quãng 2 rời khỏi mở đầu.
 
-#### 14.2 Luật interlude Thuyên (theo `01-rules-viet.md`, chốt 19/10)
+#### 14.2 Luật interlude Thuyên (theo [[TEC.structure.chapter-types]], chốt 19/10)
 
 1. **Tên là một cảm xúc.** Chỗ duy nhất cảm xúc của anh được gọi tên, và chỉ ở tiêu đề; lời kể bên trong vẫn không gọi tên. Ẩn dụ: lý trí đàn áp cảm xúc, cái tên bị đặt ra ngoài, trên đầu trang. **Tên là cảm xúc lý trí anh đã đè xuống trong quãng ấy**, không phải cảm xúc anh thừa nhận.
 2. **Đứng ngoài dòng thời gian của mạch chính.**
@@ -461,7 +472,7 @@ Bổ sung: chèn khi hiện tại chạm niềm tin của mảnh ấy (luật 4 
 #### 14.4 Phải xử lý
 
 - Các chương cấp 3 đã đăng (*Sân trọ*, *Băng rôn*, *Ghế đá* bản cũ) chuyển thành interlude, sửa theo hướng bỏ Vy và không giải; quyết cách đổi trên site.
-- `claude/danh-sach-chuong-mo-dau.md` chỉ còn quãng 1 và quãng 3; bảng chương cấp 3 của phác thảo thành bảng interlude.
+- `_archive/nguon-v2/danh-sach-chuong-mo-dau.md` chỉ còn quãng 1 và quãng 3; bảng chương cấp 3 của phác thảo thành bảng interlude.
 - Rules mục *Cách kể* và *Hai mục đích của chương 2–7* ("quá khứ được kể trọn một lần ở chương 2–7") cần sửa: quãng 2 kể sau summit.
 
 ### co-may §5 · Thiết bị trên trang (TB-) `locked 28/10`
@@ -836,12 +847,12 @@ Không dùng "rejection sensitive dysphoria" như thuật ngữ chính thức (c
 
 | File | Sửa |
 | --- | --- |
-| `M-he-gia-tri.md` | Thêm §3c trỏ về đây |
+| `_archive/nguon-v2/M-he-gia-tri.md` | Thêm §3c trỏ về đây |
 | `_archive/tuyen/qua-khu/thuyen.md` §4 | B.thuyen-029: tiêu thụ ở GĐ2 đổi theo §3; thêm dòng NT mới (số chờ) |
 | `_archive/tuyen/qua-khu/thuyen-co-may.md` §2, §3 | Khí thải đổi định nghĩa; thêm răn |
 | `_archive/tuyen/qua-khu/thuyen-hai-cai-toi.md` §9 | Ghi chú "gốc thị uy dời sang lab" sửa theo §3.1, §4 |
 | `rules/registers.md` §2.6.2, §4.3, §6.2 | Vang khuôn câu thuộc khí thải và răn, không thuộc tên lửa; mẫu thực tập sinh đổi mục đích |
-| `01-rules-viet.md`, *Giọng theo đối tượng* | "người dưới" đổi theo §3 |
+| [[CH.thuyen.voice]] `dialogue` (giọng theo đối tượng) | "người dưới" đổi theo §3 |
 
 ## dropped
 
@@ -851,7 +862,7 @@ Không dùng "rejection sensitive dysphoria" như thuật ngữ chính thức (c
 
 | Chỗ | Xử lý |
 | --- | --- |
-| Chương đã đăng `06-chuong-04-san-tro`, `08-chuong-06-ghe-da`; card Vy trong `characters.yaml` | Phần cấp 3 chuyển thành interlude (mục 14); cần quyết cách gỡ trên site khi đăng lại |
+| Chương đã đăng `06-chuong-04-san-tro`, `08-chuong-06-ghe-da`; card Vy trong `_archive/nguon-v2/characters.yaml` | Phần cấp 3 chuyển thành interlude (mục 14); cần quyết cách gỡ trên site khi đăng lại |
 | Sợi "tay": Vy tát, anh chặn → Nhi tát, "lần này anh không chặn" `locked v2` | Đổi mốc đầu sang lần chụp roi năm lớp 7 (ch.4) |
 | "Anh có bao giờ thật sự thích em không?" (đã đăng) | Bỏ, hoặc chuyển cho cô bạn ở dạng nhẹ |
 | S7 "chắc ai cũng thế" lật ở ghế đá | Sau khi cô bạn đi: "chắc đứa nào thấy cũng thế" |
@@ -903,7 +914,7 @@ Không dùng "rejection sensitive dysphoria" như thuật ngữ chính thức (c
 
 | Chỗ | Hiện tại | Sửa thành |
 | --- | --- | --- |
-| **Ch.1 (đã đăng)** và card Thuyên trong `characters.yaml` | "giải Nhì quốc gia môn Tin" | Thành tích thay thế (câu hỏi 11), ví dụ giải Nhất tỉnh Tin, đội tuyển quốc gia |
+| **Ch.1 (đã đăng)** và card Thuyên trong `_archive/nguon-v2/characters.yaml` | "giải Nhì quốc gia môn Tin" | Thành tích thay thế (câu hỏi 11), ví dụ giải Nhất tỉnh Tin, đội tuyển quốc gia |
 | **Ch.5 cũ *Băng rôn* (đã đăng)** | Giải Nhì giữa tiết Hóa, băng rôn trước cổng, cuộc gọi khoe về, bác Hùng "sửa máy tính à?", bố "Toán mới là môn chính", đêm *Không bao giờ đủ* | Chuyển vào interlude quãng 2. Cuộc gọi, bác Hùng, "Toán mới là môn chính", *Không bao giờ đủ* dời sang C6b (sau giải tỉnh và đứng đầu đội Tin). Tiết Hóa: điện thoại rung, tên người khác. Băng rôn là của người khác (Nam; cả đội năm ấy) |
 | Ch.5 cũ, khung Ngọc Anh (đã đăng) | Ảnh cầm giấy khen giải Nhì, "giải nghệ sớm" | "Hồi cấp ba anh có thi quốc gia không ạ?" / "Thi rồi. Về tay trắng." |
 | **Ch.6 cũ *Ghế đá* (đã đăng)** | Tải giấy chứng nhận giải Nhì lúc xét tuyển | Xét tuyển bằng SAT và IELTS |
@@ -991,7 +1002,7 @@ Còn treo:
 2. **Luật "không bao giờ khoe ồn khi thắng"** (skill nhân vật): đề xuất đọc là về lúc thắng, còn Ngạo nói ra khi không thắng gì. Cần xác nhận.
 3. **Vũ có lần không cười không?** Đề xuất một lần, trước câu "sống hay sống sót".
 4. **Ngạo ở lab:** đã định hướng thành kiêu ngạo im (cái tôi độc); cần tác giả xác nhận.
-5. Chưa chạy `canon:check`; chưa đối chiếu `01-rules-viet.md`, `01d-rules-thoai-than-mat.md`.
+5. Chưa chạy `canon:check`; chưa đối chiếu `_archive/nguon-v2/01-rules-viet.md`, `01d-rules-thoai-than-mat.md`.
 
 #### da-nhan-cach §12 · Việc kế tiếp
 

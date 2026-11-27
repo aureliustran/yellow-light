@@ -5,7 +5,7 @@ parent: "[[PAST.T]]"
 status: agreed
 updated: 2026-11-10
 span: "lớp 4 (2013–14)"
-goal: "serves PAST.T.G1"
+serves: ["[[PAST.T#^G1]]"]
 event: "Cái phích vỡ; roi, nằm sấp. Ôm gối dưới ngực, cái gối 'nói' (phần gối: proposed)."
 participants: ["[[CH.thuyen]]"]
 axis: [AX3, AX4]

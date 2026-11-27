@@ -2,7 +2,7 @@
 
 Oct 10, 2026 · @aureliustran.
 
-Bổ sung cho `01-rules-viet.md`, áp dụng cho **cả truyện** (chỉ đạo 10/10). Chỗ nào mâu thuẫn với `01-rules-viet.md` thì theo file này. Chương mẫu: **3107** (cảnh thân mật), brief `claude/brief-nang-cap-date-diep-anh.md` mục 2.8–2.9 (date).
+Bổ sung cho `_archive/nguon-v2/01-rules-viet.md`, áp dụng cho **cả truyện** (chỉ đạo 10/10). Chỗ nào mâu thuẫn với `_archive/nguon-v2/01-rules-viet.md` thì theo file này. Chương mẫu: **3107** (cảnh thân mật), brief `claude/brief-nang-cap-date-diep-anh.md` mục 2.8–2.9 (date).
 
 ## 1. Thoại thường: âm đệm và chỗ ngắt
 
@@ -54,7 +54,7 @@ Ký hiệu: `…` hụt hơi, bỏ lửng; `~` kéo dài, lên giọng; `—` b�
 
 > **Đã chuyển 19/11** → [[TEC.intimacy.scene]] (bước 8–15); giới hạn: [[LAW.intimacy.limits]], [[LAW.under-18.base]]. Sửa ở entity đích, không sửa ở đây.
 
-Bỏ dòng "viết kín, dừng ở ngưỡng cửa" trong `01-rules-viet.md`. Giới hạn cứng vẫn như mục "Cảnh nóng và fan service": không mô tả hành vi quan hệ, không tả bộ phận sinh dục, chỉ giữa người trưởng thành, tỉnh táo, đồng thuận rõ ràng. Không bao giờ có yếu tố gợi dục với nhân vật dưới 18 tuổi.
+Bỏ dòng "viết kín, dừng ở ngưỡng cửa" trong `_archive/nguon-v2/01-rules-viet.md`. Giới hạn cứng vẫn như mục "Cảnh nóng và fan service": không mô tả hành vi quan hệ, không tả bộ phận sinh dục, chỉ giữa người trưởng thành, tỉnh táo, đồng thuận rõ ràng. Không bao giờ có yếu tố gợi dục với nhân vật dưới 18 tuổi.
 
 1. **Đổi văn phong đúng lúc hết tính toán.** Phần trước vẫn tả cảnh. Đến lúc chạm thì chuyển sang diễn biến cảm xúc: ngoại cảnh gần như biến mất, chỉ còn da, hơi thở, giọng, nhịp tim. Mỗi cảm giác dẫn tới một điều nhân vật hiểu ra. Hết khoảnh khắc thì văn về lại tả cảnh.
 2. **Thoại ít, câu nào cũng vỡ,** ngắt 1–2 lần, có âm thanh. Nghĩa đầy đủ đi qua nội tâm của người nghe.
