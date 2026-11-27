@@ -2,13 +2,14 @@
 
 Sinh bởi `npm run canon:check`. Không sửa tay. Mã → file → một câu. Mã viết trong backtick để file này không tạo cạnh trong đồ thị.
 
-Có phần đầu (frontmatter): 349 file. Chưa chuyển sang khuôn mới (legacy): 113 file.
+Có phần đầu (frontmatter): 354 file. Chưa chuyển sang khuôn mới (legacy): 108 file.
 
 | Mã | Loại | Trạng thái | File | Tóm tắt |
 | --- | --- | --- | --- | --- |
 | `ART.0` | `constitution` | `locked` | `core/constitution/ART.0.md` | Căn cứ cho các luật không sinh từ một trục: hình thức, khối hiển thị, xưng hô, giọng địa phương, ranh dưới 18 tuổi, cấu trúc. **Bản nháp … |
 | `ART.AX3` | `constitution` | `locked` | `core/constitution/ART.AX3.md` | Các điều lấy căn cứ ở **thành tố**, không ở câu gốc. Câu gốc là lời kể, chỉ kể được thước của người khác; nó nằm ở `samples`. Luật giai đ… |
 | `AX1` | `axis` | `locked` | `core/axes/AX1.md` | Trục hiện sinh (mã cũ `H1`). Trạng thái: `locked 10/11` (câu gốc do Claude dựng, chờ lời của tác giả, Q-037). Khuôn và luật dùng: `schema… |
+| `AX10` | `axis` | `proposed` | `core/axes/AX10.md` | Trục hiện sinh mới. Trạng thái: `proposed`; câu gốc tác giả duyệt 28/11, trục chưa `locked`. Khuôn và luật dùng: `schemas/axis.md`. |
 | `AX2` | `axis` | `locked` | `core/axes/AX2.md` | Trục hiện sinh (mã cũ `H2`). Trạng thái: `locked 26/10` (câu gốc và câu trên trang). Khuôn và luật dùng: `schemas/axis.md`. |
 | `AX3` | `axis` | `locked` | `core/axes/AX3.md` | Trục hiện sinh (mã cũ `H3`). Trạng thái: `locked 28/10`; câu gốc viết lại 10/11 (hai câu cuối, rồi luật từ phức). Hiến pháp: `core/consti… |
 | `AX4` | `axis` | `locked` | `core/axes/AX4.md` | Trục hiện sinh (mã cũ `H4`). Trạng thái: `locked 10/11` (tác giả duyệt nguyên trạng; câu gốc chưa trau). Khuôn và luật dùng: `schemas/axi… |
@@ -290,6 +291,7 @@ Có phần đầu (frontmatter): 349 file. Chưa chuyển sang khuôn mới (leg
 | `STO.ha-tinh` | `store` | `locked` | `storage/STO.ha-tinh.md` | Nov 1, 2026 · @aureliustran. Nguồn: tác giả bổ sung 01/11 `[stated]`; các mục ở §2 rút từ chữ đã có trên trang (ch.2–5, interlude). Khi v… |
 | `STY.default` | `preset` | `locked` | `lib/STY.default.md` | Tầng trên cùng của style `locked 13/11` (tác giả). Style của tuyến và node **kế thừa** bộ này và chỉ ghi đè phần mềm; event kế thừa style… |
 | `TEC.character.grey` | `style` | `agreed` | `lib/character/TEC.character.grey.md` | Không ai tốt hoàn toàn, và không ai được chữa lành bằng một cảnh duy nhất. |
+| `TEC.dialogue.chat` | `style` | `locked` | `lib/dialogue/TEC.dialogue.chat.md` | Luật chung cho khối `:::chat` ([[STO.display-blocks]]). Kênh nào dùng cho việc gì: [[SET.nhan-tin]]. Viết tắt chỉ trong tin nhắn: [[TEC.d… |
 | `TEC.dialogue.natural` | `style` | `locked` | `lib/dialogue/TEC.dialogue.natural.md` | Lời thoại viết như người nói thật. Thuộc [[STY.default]], luôn bật ở mọi register, kể cả R0; chỉ nới bằng `except` kèm lý do. |
 | `TEC.expertise.layman` | `style` | `locked` | `lib/expertise/TEC.expertise.layman.md` | Người đọc không cần hiểu chuyên môn, chỉ cần hiểu ai được, ai mất, ai bị phản bội. Thuộc [[STY.default]], bật mặc định; register của tuyế… |
 | `TEC.humor.button` | `style` | `proposed` | `lib/humor/TEC.humor.button.md` | Kết nhịp hài bằng hành động, âm thanh, hoặc một người bỏ đi. Thông tin (meme, tiếng lóng) để nhân vật dùng: [[INFO.humor]]. |
@@ -301,7 +303,9 @@ Có phần đầu (frontmatter): 349 file. Chưa chuyển sang khuôn mới (leg
 | `TEC.humor.volley` | `style` | `proposed` | `lib/humor/TEC.humor.volley.md` | Đối đáp hài nhanh, mỗi câu là một nước, và chở theo thứ không ai nói ra. Thông tin (meme, tiếng lóng) để nhân vật dùng: [[INFO.humor]]. |
 | `TEC.humor.want-clash` | `style` | `proposed` | `lib/humor/TEC.humor.want-clash.md` | Rút ra khi so bản Claude (viết theo `assets/kho/hai-ky-thuat.md`) với bản tác giả sửa, hai cảnh mẫu 05/11: [[ROM.TN-001]] (dòng 1–7) và [… |
 | `TEC.interiority.ideal-self` | `style` | `proposed` | `lib/interiority/TEC.interiority.ideal-self.md` | Đưa lực kéo ([[B.thuyen-034]]) lên trang qua lời người kể. Phục vụ register R10 ([[REG.noi-tam]], khối nội tâm, `rules/registers.md` §2.6… |
+| `TEC.interiority.modes` | `style` | `agreed` | `lib/interiority/TEC.interiority.modes.md` | Theo cách chia của Dorrit Cohn (*Transparent Minds*, 1978). Khối nội tâm dày (gián tiếp tự do toàn phần) là register [[REG.noi-tam]]; kỹ … |
 | `TEC.interiority.purposeful-drift` | `style` | `locked` | `lib/interiority/TEC.interiority.purposeful-drift.md` | Ý lan man phải cài cắm điều gì đó về nhân vật hoặc cốt truyện. Thuộc [[STY.default]], bật mặc định; register của tuyến, node hoặc event đ… |
+| `TEC.interiority.self-inference` | `style` | `agreed` | `lib/interiority/TEC.interiority.self-inference.md` | Nhân vật tự dựng một lời giải thích từ dữ kiện thiếu: về động cơ người khác ("bố không muốn biết"), về chính mình ("mình nhìn sai"), hay … |
 | `TEC.intimacy.gaze` | `style` | `agreed` | `lib/intimacy/TEC.intimacy.gaze.md` | Chỉ cho nhân vật trưởng thành ở mạch hiện tại. Người đọc nhìn qua mắt nhân vật đang bị cuốn hút, không phải người kể đứng ngoài liệt kê c… |
 | `TEC.intimacy.scene` | `style` | `agreed` | `lib/intimacy/TEC.intimacy.scene.md` | Truyện có cảnh thân mật và fan service, gắn nhãn 18+ khi đăng. Mục tiêu là kích thích người đọc, nhưng cảnh nào cũng phải làm được việc c… |
 | `TEC.lexicon.compound` | `style` | `locked` | `lib/lexicon/TEC.lexicon.compound.md` | Từ phức (từ ghép Hán Việt, thuần Việt; từ láy) là đa số, từ đơn là thiểu số `locked 10/11`. Thuộc [[STY.default]], luôn bật ở mọi registe… |
@@ -310,6 +314,7 @@ Có phần đầu (frontmatter): 349 file. Chưa chuyển sang khuôn mới (leg
 | `TEC.pace.flashback` | `style` | `locked` | `lib/pace/TEC.pace.flashback.md` | Hồi tưởng nhanh hơn hiện tại, nhưng không phải tóm tắt; chuẩn là pace của ch.2–7. Thuộc [[STY.default]], bật mặc định; register của tuyến… |
 | `TEC.pace.present` | `style` | `locked` | `lib/pace/TEC.pace.present.md` | Mạch kể hiện tại không bao giờ được rush. Thuộc [[STY.default]], luôn bật ở mọi register, kể cả R0; chỉ nới bằng `except` kèm lý do. |
 | `TEC.prose.human` | `style` | `locked` | `lib/prose/TEC.prose.human.md` | Viết giống người, không gọn gàng, logic tuyệt đối như máy. Thuộc [[STY.default]], bật mặc định; register của tuyến, node hoặc event được … |
+| `TEC.senses.intensity` | `style` | `agreed` | `lib/senses/TEC.senses.intensity.md` | Lấy năm nước đi của chương 3107 ([[TEC.intimacy.scene]]) áp cho mọi cảm xúc mạnh: nhục, giận, sợ, sụp, rỗng, vỡ, khinh, thương ập tới, đá… |
 | `TEC.setting.concrete` | `style` | `locked` | `lib/setting/TEC.setting.concrete.md` | Ngoại cảnh cụ thể, có giác quan. Thuộc [[STY.default]], bật mặc định; register của tuyến, node hoặc event được cấm nó (`forbids`). |
 | `TEC.show.default` | `style` | `locked` | `lib/show/TEC.show.default.md` | Người đọc tự cảm nhận qua chi tiết. Thuộc [[STY.default]], bật mặc định; register của tuyến, node hoặc event được cấm nó (`forbids`). |
 | `TEC.structure.chapter-types` | `style` | `agreed` | `lib/structure/TEC.structure.chapter-types.md` | Quy ước đặt tên, mục đích từng loại chương ngoài mạch chính, và cách kể, gọi lại quá khứ. **Đã đối chiếu trang đăng 14/11.** Còn chờ: nội… |

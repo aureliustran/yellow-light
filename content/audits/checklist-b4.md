@@ -135,19 +135,42 @@ Quét `content/` đối chiếu `proposals/kien-truc-framework.md` §13–14 (B0
 - [x] **`_archive/nguon-v2/03-kho-nhi-thich-thuyen.md`** (15/11): chẻ hết, mỗi mục có dòng trỏ. Mới: [[FN.thuyen.diu-dang]] (C, method từ [[V.thuyen-010]]); [[ROM.TN]] thêm `laws` R1–R6, `seed` S1–S20, `mirror` › `contrasts`, câu né, câu tự chối theo nấc ở `voice`; luật gọi tên bộ phận cơ thể vào [[TEC.intimacy.gaze]]. Schema node thêm mục `seed` (`proposed 15/11`). Kho chất liệu không cần kiểu entity riêng. Khuôn E2, E3 bỏ 15/11 (tác giả: Thuyên được thừa nhận việc mình làm): [[PAT.caught-caring]] viết lại từ bản tác giả của ROM.TN-001, ROM.TN-002; [[PAT.permission-flip]] `superseded`.
 - [ ] **`brief-tinh-cam-thuyen-nhi.md`**: §5d kho hành động vào `seed` của ROM.TN; §7 lịch buổi học thành lá `ROM.TN-NNN` (trùng mục C *ROM.TN B4c*).
 - [ ] **`canon/bible-v2.md`, `01-mach-truyen-v2.md`**: tách vào entity, sinh lại `bible.md`.
-- [x] **`02-hoi-dong-nhi.md` §5–6** (14/11): vào mục `relation` của SOL.HD (bảng theo giai đoạn, "bàn cào móng", câu sau 16/7, đòn mẫu; đòn cũ của An Nhiên thay bằng nhịp lẻ).
+- [x] **`_archive/nguon-v2/02-hoi-dong-nhi.md` §5–6** (14/11): vào mục `relation` của SOL.HD (bảng theo giai đoạn, "bàn cào móng", câu sau 16/7, đòn mẫu; đòn cũ của An Nhiên thay bằng nhịp lẻ).
 - [ ] **`proposals/q-001-…`**: X-13, mẫu `lib/patterns/`. Q-001 §7 đã duyệt 14/11: làm được rồi.
 
 ### Chưa migrate (không entity nào trích)
 - [ ] **`00-quyet-dinh-v2.md`** → `canon/decisions.md`, đánh số `D-` (chưa có sổ `D-`).
 - [ ] **`05-gala-va-quan-su-bi-mat.md`** → X-09, X-06.
 - [ ] **`M-cai-nhau-bo-me.md`** → FAM.T.
-- [ ] **`M-cam-xuc-giac-quan.md`, `M-tu-suy-dien.md`** → `lib/senses`, `lib/self-inference`.
-- [ ] **`M-dien-bien-cam-xuc.md`** → `core/` (phần thang; xem lại vì loại `scale` bỏ 13/11).
+- [ ] **`_archive/nguon-v2/M-cam-xuc-giac-quan.md`, `_archive/nguon-v2/M-tu-suy-dien.md`** → `lib/senses`, `lib/self-inference`.
+- [ ] **`_archive/nguon-v2/M-dien-bien-cam-xuc.md`** → `core/` (phần thang; xem lại vì loại `scale` bỏ 13/11).
 - [ ] **`canon/cau-hoi.md`** → `canon/questions.md`.
 - [x] **`ghi-chu-nhan-vat-theo-chuong.md`**: dữ liệu v1, archive 28/11; ghi chú cho bản đăng phụ sẽ sinh từ thẻ `CH.*` khi cần.
-- [x] **Archive đợt A** (28/11): dời vào `_archive/nguon-v2/` các file đã chuyển hết hoặc bị thay: `01-rules-viet`, `kien-truc`, `quy-trinh`, `03-kho-nhi-thich-thuyen`, `M-he-gia-tri`, `danh-sach-chuong-mo-dau`, `ghi-chu-nhan-vat-theo-chuong`, `characters.yaml`; viết lại chỗ trỏ ở 97 file. Đợt B (chuyển nốt rồi archive): `01c`, `01d`, `02-hoi-dong-nhi`, `brief-tinh-cam-thuyen-nhi`, `M-tu-suy-dien`, `M-cam-xuc-giac-quan`, `M-dien-bien-cam-xuc`, `M-cai-nhau-bo-me`. Đợt C (cần sổ hoặc quyết định): `00-quyet-dinh-v2`, `canon/cau-hoi`, `01-mach-truyen-v2`, `canon/bible-v2`, `04-rui-ro-tuyen-thuyen-nhi`, `05-gala-va-quan-su-bi-mat`.
+- [x] **Archive thêm** (28/11, sau đối chiếu từng mục): `02-hoi-dong-nhi` (phủ hết bởi SOL.HD, PAST.N.HD; §1 bỏ 31/10), `01c-rules-thanh-phan` (*Quy trình* vào `docs/framework/tooling.md`), `04-rui-ro-tuyen-thuyen-nhi` (Q-003 đóng; R2 → Q-108, R4 → Q-109, 7b → Q-013; Q-020 bỏ).
+- [x] **Archive đợt A** (28/11): dời vào `_archive/nguon-v2/` các file đã chuyển hết hoặc bị thay: `01-rules-viet`, `kien-truc`, `quy-trinh`, `03-kho-nhi-thich-thuyen`, `M-he-gia-tri`, `danh-sach-chuong-mo-dau`, `ghi-chu-nhan-vat-theo-chuong`, `characters.yaml`; viết lại chỗ trỏ ở 97 file. Đợt B (chuyển nốt rồi archive): `brief-tinh-cam-thuyen-nhi`, `M-cai-nhau-bo-me` (`01d` và ba module `M-` kỹ thuật xong 28/11). Đợt C (cần sổ hoặc quyết định): `00-quyet-dinh-v2`, `canon/cau-hoi`, `01-mach-truyen-v2`, `canon/bible-v2`, `05-gala-va-quan-su-bi-mat`.
 - [x] **Sang `assets/` (chỉ dời, 14/11):** `assets/kho/` (kho bối cảnh romance, `hai.md`), `assets/samples/` (`mau-*.md`), `assets/legacy/` (`M-moi-tinh-vy` và `02-mach-truyen`, `11-dan-y-phan-1`, `handoff`, `lich-su-hoi-thoai`, `brief-giai-doan-2`, `brief-nhi-truong-quoc-te`, `chuc-nang-ban-le`, `tinh-tiet-moi-ban-le`, `phac-thao-cap-3`, `ban-dich-de-xuat`.
+
+### Đối chiếu 9 file nguồn còn lại (28/11)
+
+Tách phần đã có **bản nâng cấp** (thay bởi thứ tốt hơn, theo kế hoạch migrate và sổ thay thế: vòng niềm tin → giá trị của model, trường vòng của tình tiết, đề xuất `th-*`, [[X-011-001]], bible-v2 §10, `rm-handoff` §4) khỏi phần **còn thiếu thật**. Chỉ phần còn thiếu thật cần migrate; archive khi phần ấy xong.
+
+| File | Đã có bản nâng cấp | Còn thiếu thật |
+| --- | --- | --- |
+| `_archive/nguon-v2/M-tu-suy-dien.md` | §0 → [[FN.thuyen.lang-kinh]], model luật 6; §5 điểm neo → lá PAST.T (nấc `ngo-nhan` / `dien-giai`); §5b → vòng của model, `rules/hien-sinh.md` (xoắn ốc); §5c → [[CH.thuyen.voice]] `narration` 3; luật 3, 5 → lăng kính, vòng | §1 bốn cơ chế kịch tính (mới có Hitchcock ở [[TEC.mystery.fair-play]]); §2 bảng lệch nhận thức; §3 cấu trúc nhịp suy diễn, ba mức khoảng hở; luật 1, 2, 4, 6. Chờ duyệt |
+| `_archive/nguon-v2/M-dien-bien-cam-xuc.md` | §2 chuỗi tám mắt xích → trường vòng của tình tiết + `narration` 4 + `existential`; §2.1 → `reflect`, nấc `ngo-nhan`; §3 → `existential`, `hien-sinh`; §5 mật độ → `dose` của register; §6 → kế hoạch PAST.T | §1 ba cách đưa nội tâm, luật pha (R10 mới phủ gián tiếp tự do); §2.3 bảng dò, lật theo tuổi; §2.4 chống khuôn thưởng phạt; §4 mẫu → `assets/samples`. Chờ duyệt |
+| `_archive/nguon-v2/M-cam-xuc-giac-quan.md` | §0 → [[TEC.intimacy.scene]]; nấc 1 → [[TEC.narration.color]]; §5 bảng áp cảnh → lá PAST.T | chín kênh; thang nấc 2–4 và hạ; luật 1, 2, 5, 6; hồ sơ giận, sụp, vỡ, thương ập tới, đáy; mẫu. Chờ duyệt |
+| `M-cai-nhau-bo-me` | cây thước di động → [[FAM.T]] `relation`; "mẹ đem so" → [[FN.thuyen.thieu]]; cãi đến cùng cấp 2 → lá PAST.T | kho câu chửi, câu xương sống (→ giọng thẻ bố, mạ, đợt 2); nguyên tắc chuyển sân; trận bữa giỗ; các cuộc gọi đại học |
+| `_archive/nguon-v2/01d-rules-thoai-than-mat.md` | §3 → [[TEC.intimacy.scene]] | §1 âm đệm, mật độ, âm đệm theo người; §2 âm thanh trên trang; §4 chương đặc biệt; §5 emoji, tách tin. [[TEC.dialogue.natural]], [[TEC.intimacy.scene]] còn trỏ về file này |
+| `brief-tinh-cam-thuyen-nhi` | §3 → [[FN.nhi.phan-khang]]; §5d (cơ chế) → [[ROM.TN]] `voice`, [[FN.thuyen.diu-dang]]; đêm say → [[X-011-001]]; 31/12 → [[CH.diep-anh]], [[ROM.TD]]; lịch → 2024–2025 | §1 luật ghép nhịp; §2, 2b ngoại khóa; 5c sticker; cử chỉ cụ thể §5d (→ `seed`); 5e thang gợi (CH.thuyen ghi `moved` nhưng chưa có đích); §5f; §6–7 lịch, từng buổi (lá ROM.TN, `plans/`); §8–11 |
+| `00-quyet-dinh-v2` | §2 → thẻ; §3 phe phái lab → `proposals/th-co-cau-nhan-su`, `th-mang-luoi-loi-ich`, `th-tai-cau-truc-lab` (còn `proposed`); Phong nhận giọng Thuyên, Gia Huy, drone từ matcha → bỏ hoặc thay (bible-v2 §10) | vai trò sổ `D-`; §6 cờ và bài phía Thuyên (bàn cờ ↔ lá bài tự vận hành); §7 hai sân (SOL.SAN khung); ghế 50 triệu và lời tỏ tình 16/7 ở node; Sóc lộ ở đêm say (Q-107 đóng, chưa có entity giữ) |
+| `01-mach-truyen-v2` | §2 → thẻ; §3 → đề xuất `th-*`; mốc 2026/2027 → lịch 2024–2025 | §4 dòng thời gian Phần 1 thành lá (B4c); §5 Phần 2–4 (Q-043) |
+| `05-gala-va-quan-su-bi-mat` | §5 đêm say → [[X-011-001]]; §2b → [[SEC-001]]; §4 → [[CH.phong]] `moved`; Morpheus → [[CH.khai]], [[THR.T18]] | §1 chốt 24/10 (sự kiện 2–3 ngày, Nhi và Phong không can thiệp lúc Thuyên làm consultant); §2 khung ba chương (`plans/`); §3 quân sư; §6 lá bài úp (Q-017); `goals` của X-009 |
+
+- Phần lab của `00` và `01-mach` chỉ tính là đã thay khi các đề xuất `th-*` được duyệt và vào [[THR.LAB]].
+- Gần xong: `_archive/nguon-v2/M-dien-bien-cam-xuc.md`, `00-quyet-dinh-v2` (thêm sổ `D-`).
+
+- [x] **Làm 28/11: phần chỉ cần duyệt** (tác giả cho chuyển): `01d` → [[TEC.dialogue.natural]], [[TEC.dialogue.chat]] (mới), [[TEC.structure.chapter-types]], âm đệm vào giọng từng người; `M-tu-suy-dien` → [[TEC.interiority.self-inference]]; `M-dien-bien-cam-xuc` → [[TEC.interiority.modes]], [[CH.thuyen.voice]] (dò, lật theo tuổi; khuôn thưởng phạt), `assets/samples/mau-chuoi-cam-xuc-lop6.md`; `M-cam-xuc-giac-quan` → [[TEC.senses.intensity]], `assets/samples/mau-ket-qua-quoc-gia.md`. Bốn file này archive vào `_archive/nguon-v2/`. Thêm: brief §1, §2 → `ROM.TN.R7`, `ROM.TN.R8`; §2b, §5c, §5d, §5f → `seed` của ROM.TN; §5e → thang gợi ở `nac-thich`; `00` §5 → [[X-018]], §6 → [[THR]] `game`, §7 → [[SOL.SAN]] `identity`, Sóc → [[X-011]]; `05` §1 → [[X-009]].
+- [ ] **Chờ thông tin trước khi làm** (giữ ở gốc `content/`): `M-cai-nhau-bo-me` (thẻ bố, mạ Thuyên, đợt 2); `brief` §6–11 (mục tiêu của ROM.TN để lịch thành lá); `00-quyet-dinh-v2` (schema và sổ `D-`; duyệt đề xuất `th-*` cho phần lab); `01-mach-truyen-v2` (B4c, Q-043); `05-gala` (mục tiêu của X-009, Q-002, Q-017; khung ba chương vào `plans/`).
 
 ### Đề xuất, node, thư mục
 - [ ] **`proposals/` → `proposals/`**: `cay-tuyen`, `hop-nhat-*`, `handoff-kien-truc-*` sang `_merged/`; `th-*` vào node THR; `rm-*`, `qk-t-*` là nguồn B4c và viết lại PAST.

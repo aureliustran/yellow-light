@@ -371,7 +371,7 @@ content/_archive/tuyen/
 | Project `M-he-gia-tri-diep-anh.md` | `qua-khu/diep-anh.md`, `nhan-vat/diep-anh.md` |
 | `brief-tinh-cam-thuyen-nhi.md`, `03-kho`, RR | `romance/thuyen-nhi/`; tình tiết của Phong tách sang `phong-nhi.md`, của Diệp Anh sang `thuyen-diep-anh.md` |
 | GALA | `giao-diem/x-09`, `x-06` (quân sư bí mật) |
-| `02-hoi-dong-nhi.md` | `slice-of-life/hoi-dong-nhi.md` |
+| `_archive/nguon-v2/02-hoi-dong-nhi.md` | `slice-of-life/hoi-dong-nhi.md` |
 | bible §5, §6; `brief-van-phong-dau-tri.md` | `thriller/` |
 | bible §7 | `slice-of-life/vu.md`, `hoi-san.md` |
 | M-he-gia-tri §8 | `goc.md` (cung hiện sinh, GÃY); tình tiết bảng giá người về `thriller/lab.md` |

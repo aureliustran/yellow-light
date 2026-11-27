@@ -2,6 +2,9 @@
 
 Oct 18, 2026 · @aureliustran. Trạng thái: **đề xuất, chờ duyệt.** Áp cho các chương quá khứ (ch.2 đến hết đại học) và mở đầu *Nước lạnh*. Chưa sửa rules, chương hay bible.
 
+
+> **Đã chuyển hết 28/11** (tác giả cho chuyển): §1 → [[TEC.interiority.modes]]; §2.3 bảng theo tuổi → [[CH.thuyen.voice]] (dò, lật theo tuổi); §2.4 → [[CH.thuyen.voice]] `forbidden`; §4 → `assets/samples/mau-chuoi-cam-xuc-lop6.md`; §2, §2.1, §2.2, §3, §5, §6 đã có bản nâng cấp (trường vòng của lá, `narration` 4, `existential`, `dose`, kế hoạch PAST.T). File lưu trữ, chỉ đọc.
+
 ## 0. Vì sao cần
 
 Hai bản nháp ch.3–4 (18/10) kể sự việc và gài một câu tự thoại, nhưng bỏ trống đoạn giữa: anh hiểu sự việc thế nào, cảm thấy gì sau đó, và cái cảm ấy chạm vào câu hỏi lớn nào. Kết quả là Thuyên giống một con vật được huấn luyện: làm đúng thì được thưởng, làm sai thì bị phạt.

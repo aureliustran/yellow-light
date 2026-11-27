@@ -30,46 +30,6 @@
    "effective": ""
   },
   {
-   "id": "01c-rules-thanh-phan",
-   "path": "01c-rules-thanh-phan.md",
-   "title": "Đèn vàng – Rules thành phần hiển thị",
-   "layer": "legacy",
-   "kind": "",
-   "status": "",
-   "weight": {},
-   "effective": ""
-  },
-  {
-   "id": "01d-rules-thoai-than-mat",
-   "path": "01d-rules-thoai-than-mat.md",
-   "title": "Đèn vàng – Rules thoại và cảnh thân mật (bổ sung)",
-   "layer": "legacy",
-   "kind": "",
-   "status": "",
-   "weight": {},
-   "effective": ""
-  },
-  {
-   "id": "02-hoi-dong-nhi",
-   "path": "02-hoi-dong-nhi.md",
-   "title": "Đèn vàng v2 – Hội đồng quản trị của Nhi",
-   "layer": "legacy",
-   "kind": "",
-   "status": "",
-   "weight": {},
-   "effective": ""
-  },
-  {
-   "id": "04-rui-ro-tuyen-thuyen-nhi",
-   "path": "04-rui-ro-tuyen-thuyen-nhi.md",
-   "title": "Đèn vàng v2 – Tuyến Thuyên – Nhi: rủi ro và phương pháp xử lý",
-   "layer": "legacy",
-   "kind": "",
-   "status": "",
-   "weight": {},
-   "effective": ""
-  },
-  {
    "id": "05-gala-va-quan-su-bi-mat",
    "path": "05-gala-va-quan-su-bi-mat.md",
    "title": "Đèn vàng v2 – Gala tất niên, Morpheus và quân sư bí mật",
@@ -220,9 +180,29 @@
    "effective": ""
   },
   {
+   "id": "mau-chuoi-cam-xuc-lop6",
+   "path": "assets/samples/mau-chuoi-cam-xuc-lop6.md",
+   "title": "Mẫu: một chuỗi cảm xúc đủ tám mắt xích (lớp 6)",
+   "layer": "assets",
+   "kind": "",
+   "status": "",
+   "weight": {},
+   "effective": ""
+  },
+  {
    "id": "mau-cuon-sach-tinh-van",
    "path": "assets/samples/mau-cuon-sach-tinh-van.md",
    "title": "Mẫu: cuốn sách, tinh vân trong xe rác",
+   "layer": "assets",
+   "kind": "",
+   "status": "",
+   "weight": {},
+   "effective": ""
+  },
+  {
+   "id": "mau-ket-qua-quoc-gia",
+   "path": "assets/samples/mau-ket-qua-quoc-gia.md",
+   "title": "Mẫu: kết quả quốc gia giữa tiết Hóa (nấc 2 → 4 → hạ)",
    "layer": "assets",
    "kind": "",
    "status": "",
@@ -336,6 +316,16 @@
    "layer": "core",
    "kind": "axis",
    "status": "locked",
+   "weight": {},
+   "effective": ""
+  },
+  {
+   "id": "AX10",
+   "path": "core/axes/AX10.md",
+   "title": "AX10 · Đường chân trời",
+   "layer": "core",
+   "kind": "axis",
+   "status": "proposed",
    "weight": {},
    "effective": ""
   },
@@ -650,6 +640,16 @@
    "effective": "\"OPEN → POST\""
   },
   {
+   "id": "TEC.dialogue.chat",
+   "path": "lib/dialogue/TEC.dialogue.chat.md",
+   "title": "TEC.dialogue.chat · Tin nhắn: emoji và tách tin",
+   "layer": "lib",
+   "kind": "style",
+   "status": "locked",
+   "weight": {},
+   "effective": "\"OPEN → POST\""
+  },
+  {
    "id": "TEC.dialogue.natural",
    "path": "lib/dialogue/TEC.dialogue.natural.md",
    "title": "TEC.dialogue.natural · Thoại tự nhiên",
@@ -760,12 +760,32 @@
    "effective": "OPEN → BREAK"
   },
   {
+   "id": "TEC.interiority.modes",
+   "path": "lib/interiority/TEC.interiority.modes.md",
+   "title": "TEC.interiority.modes · Ba cách đưa nội tâm lên trang",
+   "layer": "lib",
+   "kind": "style",
+   "status": "agreed",
+   "weight": {},
+   "effective": "\"OPEN → POST\""
+  },
+  {
    "id": "TEC.interiority.purposeful-drift",
    "path": "lib/interiority/TEC.interiority.purposeful-drift.md",
    "title": "TEC.interiority.purposeful-drift · Suy nghĩ vu vơ có chủ đích",
    "layer": "lib",
    "kind": "style",
    "status": "locked",
+   "weight": {},
+   "effective": "\"OPEN → POST\""
+  },
+  {
+   "id": "TEC.interiority.self-inference",
+   "path": "lib/interiority/TEC.interiority.self-inference.md",
+   "title": "TEC.interiority.self-inference · Tự suy diễn để tạo kịch tính",
+   "layer": "lib",
+   "kind": "style",
+   "status": "agreed",
    "weight": {},
    "effective": "\"OPEN → POST\""
   },
@@ -1010,6 +1030,16 @@
    "effective": "\"OPEN → AFTER\""
   },
   {
+   "id": "TEC.senses.intensity",
+   "path": "lib/senses/TEC.senses.intensity.md",
+   "title": "TEC.senses.intensity · Viết cảm xúc mạnh bằng giác quan",
+   "layer": "lib",
+   "kind": "style",
+   "status": "agreed",
+   "weight": {},
+   "effective": "\"OPEN → POST\""
+  },
+  {
    "id": "TEC.setting.concrete",
    "path": "lib/setting/TEC.setting.concrete.md",
    "title": "TEC.setting.concrete · Ngoại cảnh sống động",
@@ -1063,36 +1093,6 @@
    "id": "M-cai-nhau-bo-me",
    "path": "M-cai-nhau-bo-me.md",
    "title": "Module: Mạch cãi nhau giữa Thuyên và bố mẹ",
-   "layer": "legacy",
-   "kind": "",
-   "status": "",
-   "weight": {},
-   "effective": ""
-  },
-  {
-   "id": "M-cam-xuc-giac-quan",
-   "path": "M-cam-xuc-giac-quan.md",
-   "title": "Module: Viết cảm xúc mạnh bằng giác quan (màu, nhiệt, độ ẩm, vị…)",
-   "layer": "legacy",
-   "kind": "",
-   "status": "",
-   "weight": {},
-   "effective": ""
-  },
-  {
-   "id": "M-dien-bien-cam-xuc",
-   "path": "M-dien-bien-cam-xuc.md",
-   "title": "Module: Diễn biến cảm xúc và thang hiện sinh của Thuyên (phần mở đầu)",
-   "layer": "legacy",
-   "kind": "",
-   "status": "",
-   "weight": {},
-   "effective": ""
-  },
-  {
-   "id": "M-tu-suy-dien",
-   "path": "M-tu-suy-dien.md",
-   "title": "Module: Tự suy diễn để tạo kịch tính",
    "layer": "legacy",
    "kind": "",
    "status": "",
@@ -4783,28 +4783,23 @@
  ],
  "edges": [
   {
-   "s": "01c-rules-thanh-phan",
-   "t": "STO.display-blocks",
+   "s": "00-quyet-dinh-v2",
+   "t": "X-018",
    "type": "link"
   },
   {
-   "s": "01c-rules-thanh-phan",
-   "t": "LAW.display.blocks",
+   "s": "00-quyet-dinh-v2",
+   "t": "THR",
    "type": "link"
   },
   {
-   "s": "01d-rules-thoai-than-mat",
-   "t": "TEC.intimacy.scene",
+   "s": "00-quyet-dinh-v2",
+   "t": "SOL.SAN",
    "type": "link"
   },
   {
-   "s": "01d-rules-thoai-than-mat",
-   "t": "LAW.intimacy.limits",
-   "type": "link"
-  },
-  {
-   "s": "01d-rules-thoai-than-mat",
-   "t": "LAW.under-18.base",
+   "s": "05-gala-va-quan-su-bi-mat",
+   "t": "X-009",
    "type": "link"
   },
   {
@@ -4880,6 +4875,21 @@
   {
    "s": "hai-ky-thuat",
    "t": "STO.ha-tinh",
+   "type": "link"
+  },
+  {
+   "s": "mau-chuoi-cam-xuc-lop6",
+   "t": "SPEC.model",
+   "type": "link"
+  },
+  {
+   "s": "mau-chuoi-cam-xuc-lop6",
+   "t": "TEC.interiority.modes",
+   "type": "link"
+  },
+  {
+   "s": "mau-ket-qua-quoc-gia",
+   "t": "TEC.senses.intensity",
    "type": "link"
   },
   {
@@ -5058,6 +5068,136 @@
    "type": "link"
   },
   {
+   "s": "checklist-b4",
+   "t": "X-011-001",
+   "type": "link"
+  },
+  {
+   "s": "checklist-b4",
+   "t": "FN.thuyen.lang-kinh",
+   "type": "link"
+  },
+  {
+   "s": "checklist-b4",
+   "t": "FAM.T",
+   "type": "link"
+  },
+  {
+   "s": "checklist-b4",
+   "t": "FN.thuyen.thieu",
+   "type": "link"
+  },
+  {
+   "s": "checklist-b4",
+   "t": "TEC.dialogue.natural",
+   "type": "link"
+  },
+  {
+   "s": "checklist-b4",
+   "t": "FN.nhi.phan-khang",
+   "type": "link"
+  },
+  {
+   "s": "checklist-b4",
+   "t": "ROM.TD",
+   "type": "link"
+  },
+  {
+   "s": "checklist-b4",
+   "t": "THR.T18",
+   "type": "link"
+  },
+  {
+   "s": "checklist-b4",
+   "t": "THR.LAB",
+   "type": "link"
+  },
+  {
+   "s": "checklist-b4",
+   "t": "TEC.dialogue.chat",
+   "type": "link"
+  },
+  {
+   "s": "checklist-b4",
+   "t": "TEC.interiority.self-inference",
+   "type": "link"
+  },
+  {
+   "s": "checklist-b4",
+   "t": "TEC.interiority.modes",
+   "type": "link"
+  },
+  {
+   "s": "checklist-b4",
+   "t": "TEC.senses.intensity",
+   "type": "link"
+  },
+  {
+   "s": "checklist-b4",
+   "t": "X-018",
+   "type": "link"
+  },
+  {
+   "s": "checklist-b4",
+   "t": "THR",
+   "type": "link"
+  },
+  {
+   "s": "checklist-b4",
+   "t": "SOL.SAN",
+   "type": "link"
+  },
+  {
+   "s": "checklist-b4",
+   "t": "X-011",
+   "type": "link"
+  },
+  {
+   "s": "checklist-b4",
+   "t": "X-009",
+   "type": "link"
+  },
+  {
+   "s": "brief-tinh-cam-thuyen-nhi",
+   "t": "ROM.TN",
+   "type": "link"
+  },
+  {
+   "s": "brief-tinh-cam-thuyen-nhi",
+   "t": "FN.nhi.phan-khang",
+   "type": "link"
+  },
+  {
+   "s": "brief-tinh-cam-thuyen-nhi",
+   "t": "FN.thuyen.diu-dang",
+   "type": "link"
+  },
+  {
+   "s": "cau-hoi",
+   "t": "B.thuyen-036",
+   "type": "link"
+  },
+  {
+   "s": "cau-hoi",
+   "t": "SEC-001",
+   "type": "link"
+  },
+  {
+   "s": "cau-hoi",
+   "t": "FN.thuyen.diu-dang",
+   "type": "link"
+  },
+  {
+   "s": "cau-hoi",
+   "t": "ROM.TN",
+   "type": "link"
+  },
+  {
+   "s": "cau-hoi",
+   "t": "CH.phong",
+   "type": "link"
+  },
+  {
    "s": "cau-hoi",
    "t": "CH.thuyen",
    "type": "link"
@@ -5086,6 +5226,41 @@
    "s": "CFG.statuses",
    "t": "PROP-008",
    "type": "sources"
+  },
+  {
+   "s": "AX10",
+   "t": "AX3",
+   "type": "link"
+  },
+  {
+   "s": "AX10",
+   "t": "B.thuyen-001",
+   "type": "link"
+  },
+  {
+   "s": "AX10",
+   "t": "AX7",
+   "type": "link"
+  },
+  {
+   "s": "AX10",
+   "t": "AX9",
+   "type": "link"
+  },
+  {
+   "s": "AX10",
+   "t": "AX4",
+   "type": "link"
+  },
+  {
+   "s": "AX10",
+   "t": "TEC.lexicon.compound",
+   "type": "link"
+  },
+  {
+   "s": "AX10",
+   "t": "CORE",
+   "type": "link"
   },
   {
    "s": "ART.AX3",
@@ -5288,8 +5463,63 @@
    "type": "link"
   },
   {
+   "s": "TEC.dialogue.chat",
+   "t": "STO.display-blocks",
+   "type": "link"
+  },
+  {
+   "s": "TEC.dialogue.chat",
+   "t": "SET.nhan-tin",
+   "type": "link"
+  },
+  {
+   "s": "TEC.dialogue.chat",
+   "t": "TEC.dialogue.natural",
+   "type": "link"
+  },
+  {
+   "s": "TEC.dialogue.chat",
+   "t": "CH.thuyen.voice",
+   "type": "link"
+  },
+  {
    "s": "TEC.dialogue.natural",
    "t": "STY.default",
+   "type": "link"
+  },
+  {
+   "s": "TEC.dialogue.natural",
+   "t": "CH.thuyen.voice",
+   "type": "link"
+  },
+  {
+   "s": "TEC.dialogue.natural",
+   "t": "CH.nhi.voice",
+   "type": "link"
+  },
+  {
+   "s": "TEC.dialogue.natural",
+   "t": "CH.vu.voice",
+   "type": "link"
+  },
+  {
+   "s": "TEC.dialogue.natural",
+   "t": "CH.diep-anh",
+   "type": "link"
+  },
+  {
+   "s": "TEC.dialogue.natural",
+   "t": "CH.khai",
+   "type": "link"
+  },
+  {
+   "s": "TEC.dialogue.natural",
+   "t": "LAW.dialect.ha-tinh",
+   "type": "link"
+  },
+  {
+   "s": "TEC.dialogue.natural",
+   "t": "TEC.dialogue.chat",
    "type": "link"
   },
   {
@@ -5438,19 +5668,34 @@
    "type": "link"
   },
   {
+   "s": "TEC.interiority.modes",
+   "t": "REG.noi-tam",
+   "type": "link"
+  },
+  {
    "s": "TEC.interiority.purposeful-drift",
    "t": "STY.default",
+   "type": "link"
+  },
+  {
+   "s": "TEC.interiority.self-inference",
+   "t": "SPEC.model",
+   "type": "link"
+  },
+  {
+   "s": "TEC.interiority.self-inference",
+   "t": "FN.thuyen.lang-kinh",
+   "type": "link"
+  },
+  {
+   "s": "TEC.interiority.self-inference",
+   "t": "CH.thuyen.voice",
    "type": "link"
   },
   {
    "s": "TEC.intimacy.gaze",
    "t": "LAW.intimacy.limits",
    "type": "link"
-  },
-  {
-   "s": "TEC.intimacy.scene",
-   "t": "01d-rules-thoai-than-mat",
-   "type": "sources"
   },
   {
    "s": "TEC.intimacy.scene",
@@ -5465,6 +5710,11 @@
   {
    "s": "TEC.intimacy.scene",
    "t": "REG.than-mat",
+   "type": "link"
+  },
+  {
+   "s": "TEC.intimacy.scene",
+   "t": "TEC.dialogue.natural",
    "type": "link"
   },
   {
@@ -5828,6 +6078,21 @@
    "type": "sources"
   },
   {
+   "s": "TEC.senses.intensity",
+   "t": "TEC.intimacy.scene",
+   "type": "link"
+  },
+  {
+   "s": "TEC.senses.intensity",
+   "t": "TEC.narration.color",
+   "type": "link"
+  },
+  {
+   "s": "TEC.senses.intensity",
+   "t": "LAW.naming.emotion",
+   "type": "link"
+  },
+  {
    "s": "TEC.setting.concrete",
    "t": "STY.default",
    "type": "link"
@@ -5835,6 +6100,11 @@
   {
    "s": "TEC.show.default",
    "t": "STY.default",
+   "type": "link"
+  },
+  {
+   "s": "TEC.structure.chapter-types",
+   "t": "TEC.intimacy.scene",
    "type": "link"
   },
   {
@@ -6459,11 +6729,6 @@
   },
   {
    "s": "LAW.display.blocks",
-   "t": "01c-rules-thanh-phan",
-   "type": "sources"
-  },
-  {
-   "s": "LAW.display.blocks",
    "t": "LAW.default",
    "type": "link"
   },
@@ -6946,11 +7211,6 @@
    "s": "SCH.value",
    "t": "SPEC.model",
    "type": "link"
-  },
-  {
-   "s": "STO.display-blocks",
-   "t": "01c-rules-thanh-phan",
-   "type": "sources"
   },
   {
    "s": "STO.display-blocks",
@@ -9654,6 +9914,11 @@
   },
   {
    "s": "ROM.TN",
+   "t": "TEC.intimacy.scene",
+   "type": "link"
+  },
+  {
+   "s": "ROM.TN",
    "t": "B.thuyen-017",
    "type": "link"
   },
@@ -9725,6 +9990,11 @@
   {
    "s": "ROM.TN",
    "t": "B.thuyen-002",
+   "type": "link"
+  },
+  {
+   "s": "ROM.TN",
+   "t": "LAW.intimacy.limits",
    "type": "link"
   },
   {
@@ -9968,6 +10238,11 @@
    "type": "sources"
   },
   {
+   "s": "SOL.SAN",
+   "t": "CH.thuyen",
+   "type": "link"
+  },
+  {
    "s": "SOL.VU",
    "t": "SOL",
    "type": "parent"
@@ -10096,6 +10371,16 @@
    "s": "THR",
    "t": "PROP-004",
    "type": "sources"
+  },
+  {
+   "s": "THR",
+   "t": "CH.khai",
+   "type": "link"
+  },
+  {
+   "s": "THR",
+   "t": "CH.diep-anh",
+   "type": "link"
   },
   {
    "s": "THR",
@@ -12319,6 +12604,16 @@
   },
   {
    "s": "CH.thuyen.voice",
+   "t": "TEC.dialogue.natural",
+   "type": "link"
+  },
+  {
+   "s": "CH.thuyen.voice",
+   "t": "TEC.dialogue.chat",
+   "type": "link"
+  },
+  {
+   "s": "CH.thuyen.voice",
    "t": "FN.thuyen.phong-kin",
    "type": "link"
   },
@@ -13254,11 +13549,6 @@
   },
   {
    "s": "CH.vu.voice",
-   "t": "02-hoi-dong-nhi",
-   "type": "sources"
-  },
-  {
-   "s": "CH.vu.voice",
    "t": "registers",
    "type": "sources"
   },
@@ -13578,9 +13868,14 @@
    "type": "sources"
   },
   {
-   "s": "00-quyet-dinh-v2",
-   "t": "02-hoi-dong-nhi",
-   "type": "ref"
+   "s": "SPEC.tooling",
+   "t": "STO.display-blocks",
+   "type": "link"
+  },
+  {
+   "s": "SPEC.tooling",
+   "t": "LAW.display.blocks",
+   "type": "link"
   },
   {
    "s": "00-quyet-dinh-v2",
@@ -13600,11 +13895,6 @@
   {
    "s": "05-gala-va-quan-su-bi-mat",
    "t": "brief-tinh-cam-thuyen-nhi",
-   "type": "ref"
-  },
-  {
-   "s": "05-gala-va-quan-su-bi-mat",
-   "t": "04-rui-ro-tuyen-thuyen-nhi",
    "type": "ref"
   },
   {
@@ -13724,11 +14014,6 @@
   },
   {
    "s": "lich-su-hoi-thoai",
-   "t": "01c-rules-thanh-phan",
-   "type": "ref"
-  },
-  {
-   "s": "lich-su-hoi-thoai",
    "t": "posts/legacy/17b-hong-canh-sen",
    "type": "ref"
   },
@@ -13844,11 +14129,6 @@
   },
   {
    "s": "checklist-b4",
-   "t": "02-hoi-dong-nhi",
-   "type": "ref"
-  },
-  {
-   "s": "checklist-b4",
    "t": "00-quyet-dinh-v2",
    "type": "ref"
   },
@@ -13864,22 +14144,12 @@
   },
   {
    "s": "checklist-b4",
-   "t": "M-cam-xuc-giac-quan",
-   "type": "ref"
-  },
-  {
-   "s": "checklist-b4",
-   "t": "M-tu-suy-dien",
-   "type": "ref"
-  },
-  {
-   "s": "checklist-b4",
-   "t": "M-dien-bien-cam-xuc",
-   "type": "ref"
-  },
-  {
-   "s": "checklist-b4",
    "t": "cau-hoi",
+   "type": "ref"
+  },
+  {
+   "s": "checklist-b4",
+   "t": "SPEC.tooling",
    "type": "ref"
   },
   {
@@ -13888,8 +14158,13 @@
    "type": "ref"
   },
   {
-   "s": "brief-tinh-cam-thuyen-nhi",
-   "t": "02-hoi-dong-nhi",
+   "s": "checklist-b4",
+   "t": "mau-chuoi-cam-xuc-lop6",
+   "type": "ref"
+  },
+  {
+   "s": "checklist-b4",
+   "t": "mau-ket-qua-quoc-gia",
    "type": "ref"
   },
   {
@@ -13905,16 +14180,6 @@
   {
    "s": "bible-v2",
    "t": "01-mach-truyen-v2",
-   "type": "ref"
-  },
-  {
-   "s": "bible-v2",
-   "t": "02-hoi-dong-nhi",
-   "type": "ref"
-  },
-  {
-   "s": "bible-v2",
-   "t": "04-rui-ro-tuyen-thuyen-nhi",
    "type": "ref"
   },
   {
@@ -13945,16 +14210,6 @@
   {
    "s": "cau-hoi",
    "t": "01-mach-truyen-v2",
-   "type": "ref"
-  },
-  {
-   "s": "cau-hoi",
-   "t": "02-hoi-dong-nhi",
-   "type": "ref"
-  },
-  {
-   "s": "cau-hoi",
-   "t": "04-rui-ro-tuyen-thuyen-nhi",
    "type": "ref"
   },
   {
@@ -14023,6 +14278,16 @@
    "type": "ref"
   },
   {
+   "s": "AX10",
+   "t": "SCH.axis",
+   "type": "ref"
+  },
+  {
+   "s": "AX10",
+   "t": "CORE",
+   "type": "ref"
+  },
+  {
    "s": "AX2",
    "t": "SCH.axis",
    "type": "ref"
@@ -14070,11 +14335,6 @@
   {
    "s": "AX9",
    "t": "CORE",
-   "type": "ref"
-  },
-  {
-   "s": "ART.0",
-   "t": "01c-rules-thanh-phan",
    "type": "ref"
   },
   {
@@ -14150,11 +14410,6 @@
   {
    "s": "GUIDE.reading",
    "t": "PROP-008",
-   "type": "ref"
-  },
-  {
-   "s": "GUIDE.reading",
-   "t": "01c-rules-thanh-phan",
    "type": "ref"
   },
   {
@@ -14263,11 +14518,6 @@
    "type": "ref"
   },
   {
-   "s": "GUIDE.task.write-scene",
-   "t": "01c-rules-thanh-phan",
-   "type": "ref"
-  },
-  {
    "s": "GUIDE.main",
    "t": "SPEC.framework",
    "type": "ref"
@@ -14280,16 +14530,6 @@
   {
    "s": "GUIDE.main",
    "t": "registers",
-   "type": "ref"
-  },
-  {
-   "s": "GUIDE.main",
-   "t": "01c-rules-thanh-phan",
-   "type": "ref"
-  },
-  {
-   "s": "GUIDE.main",
-   "t": "01d-rules-thoai-than-mat",
    "type": "ref"
   },
   {
@@ -14348,11 +14588,6 @@
    "type": "ref"
   },
   {
-   "s": "TEC.dialogue.natural",
-   "t": "01d-rules-thoai-than-mat",
-   "type": "ref"
-  },
-  {
    "s": "TEC.humor.button",
    "t": "hai-ky-thuat",
    "type": "ref"
@@ -14398,8 +14633,8 @@
    "type": "ref"
   },
   {
-   "s": "TEC.intimacy.scene",
-   "t": "01d-rules-thoai-than-mat",
+   "s": "TEC.interiority.modes",
+   "t": "mau-chuoi-cam-xuc-lop6",
    "type": "ref"
   },
   {
@@ -14490,6 +14725,11 @@
   {
    "s": "REG.than-mat",
    "t": "registers",
+   "type": "ref"
+  },
+  {
+   "s": "TEC.senses.intensity",
+   "t": "mau-ket-qua-quoc-gia",
    "type": "ref"
   },
   {
@@ -14724,11 +14964,6 @@
   },
   {
    "s": "PROP-008",
-   "t": "04-rui-ro-tuyen-thuyen-nhi",
-   "type": "ref"
-  },
-  {
-   "s": "PROP-008",
    "t": "CFG.levels",
    "type": "ref"
   },
@@ -14745,11 +14980,6 @@
   {
    "s": "PROP-008",
    "t": "CFG.statuses",
-   "type": "ref"
-  },
-  {
-   "s": "PROP-008",
-   "t": "M-dien-bien-cam-xuc",
    "type": "ref"
   },
   {
@@ -14780,16 +15010,6 @@
   {
    "s": "PROP-008",
    "t": "hai-ky-thuat",
-   "type": "ref"
-  },
-  {
-   "s": "PROP-008",
-   "t": "M-cam-xuc-giac-quan",
-   "type": "ref"
-  },
-  {
-   "s": "PROP-008",
-   "t": "M-tu-suy-dien",
    "type": "ref"
   },
   {
@@ -15043,11 +15263,6 @@
    "type": "ref"
   },
   {
-   "s": "PROP-004",
-   "t": "02-hoi-dong-nhi",
-   "type": "ref"
-  },
-  {
    "s": "PROP-005",
    "t": "PROP-006",
    "type": "ref"
@@ -15070,11 +15285,6 @@
   {
    "s": "PROP-005",
    "t": "brief-tinh-cam-thuyen-nhi",
-   "type": "ref"
-  },
-  {
-   "s": "PROP-005",
-   "t": "02-hoi-dong-nhi",
    "type": "ref"
   },
   {
@@ -15189,11 +15399,6 @@
   },
   {
    "s": "PROP-016",
-   "t": "02-hoi-dong-nhi",
-   "type": "ref"
-  },
-  {
-   "s": "PROP-016",
    "t": "00-quyet-dinh-v2",
    "type": "ref"
   },
@@ -15245,11 +15450,6 @@
   {
    "s": "PROP-017",
    "t": "PROP-016",
-   "type": "ref"
-  },
-  {
-   "s": "PROP-017",
-   "t": "02-hoi-dong-nhi",
    "type": "ref"
   },
   {
@@ -15553,11 +15753,6 @@
    "type": "ref"
   },
   {
-   "s": "STO.display-blocks",
-   "t": "01c-rules-thanh-phan",
-   "type": "ref"
-  },
-  {
    "s": "FAM",
    "t": "PROP-004",
    "type": "ref"
@@ -15588,6 +15783,11 @@
    "type": "ref"
   },
   {
+   "s": "X-009",
+   "t": "05-gala-va-quan-su-bi-mat",
+   "type": "ref"
+  },
+  {
    "s": "X-011-001",
    "t": "PROP-017",
    "type": "ref"
@@ -15595,6 +15795,16 @@
   {
    "s": "X-011",
    "t": "PROP-017",
+   "type": "ref"
+  },
+  {
+   "s": "X-011",
+   "t": "00-quyet-dinh-v2",
+   "type": "ref"
+  },
+  {
+   "s": "X-018",
+   "t": "00-quyet-dinh-v2",
    "type": "ref"
   },
   {
@@ -15719,11 +15929,6 @@
   },
   {
    "s": "PAST.N",
-   "t": "02-hoi-dong-nhi",
-   "type": "ref"
-  },
-  {
-   "s": "PAST.N",
    "t": "01-mach-truyen-v2",
    "type": "ref"
   },
@@ -15765,11 +15970,6 @@
   {
    "s": "PAST.T",
    "t": "PROP-014",
-   "type": "ref"
-  },
-  {
-   "s": "PAST.T",
-   "t": "01d-rules-thoai-than-mat",
    "type": "ref"
   },
   {
@@ -15844,12 +16044,12 @@
   },
   {
    "s": "ROM.TN",
-   "t": "goi-ten-cam-xuc",
+   "t": "brief-tinh-cam-thuyen-nhi",
    "type": "ref"
   },
   {
    "s": "ROM.TN",
-   "t": "brief-tinh-cam-thuyen-nhi",
+   "t": "goi-ten-cam-xuc",
    "type": "ref"
   },
   {
@@ -15899,11 +16099,6 @@
   },
   {
    "s": "SOL.HD",
-   "t": "02-hoi-dong-nhi",
-   "type": "ref"
-  },
-  {
-   "s": "SOL.HD",
    "t": "00-quyet-dinh-v2",
    "type": "ref"
   },
@@ -15925,6 +16120,11 @@
   {
    "s": "SOL.SAN",
    "t": "PROP-004",
+   "type": "ref"
+  },
+  {
+   "s": "SOL.SAN",
+   "t": "00-quyet-dinh-v2",
    "type": "ref"
   },
   {
@@ -15995,6 +16195,11 @@
   {
    "s": "THR.LM",
    "t": "registers",
+   "type": "ref"
+  },
+  {
+   "s": "THR",
+   "t": "00-quyet-dinh-v2",
    "type": "ref"
   },
   {

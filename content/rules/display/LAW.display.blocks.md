@@ -15,7 +15,7 @@ data: "[[STO.display-blocks]]"
 check: human
 severity: error
 sources:
-  - "[[01c-rules-thanh-phan|01c-rules-thanh-phan.md]]"
+  - "_archive/nguon-v2/01c-rules-thanh-phan.md"
 ---
 # LAW.display.blocks · Tài liệu nguyên văn đi bằng khối
 

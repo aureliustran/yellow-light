@@ -4,7 +4,7 @@ Oct 25, 2026 · @aureliustran. Sửa Oct 26, 2026 (tác giả chốt theo khuy�
 
 **Trạng thái:** `xung đột` hai nguồn nói khác nhau · `mở` chưa có câu trả lời · `đã trả lời → D-xxx` (mã D- có sau khi chuyển sổ quyết định; trước đó ghi nguồn và ngày).
 
-**Nguồn viết tắt:** [00] `00-quyet-dinh-v2.md` · [01] `01-mach-truyen-v2.md` · [HĐ] `02-hoi-dong-nhi.md` · [KHO] `_archive/nguon-v2/03-kho-nhi-thich-thuyen.md` · [RR] `04-rui-ro-tuyen-thuyen-nhi.md` · [GALA] `05-gala-va-quan-su-bi-mat.md` · [BRIEF] `brief-tinh-cam-thuyen-nhi.md`.
+**Nguồn viết tắt:** [00] `00-quyet-dinh-v2.md` · [01] `01-mach-truyen-v2.md` · [HĐ] `_archive/nguon-v2/02-hoi-dong-nhi.md` · [KHO] `_archive/nguon-v2/03-kho-nhi-thich-thuyen.md` · [RR] `_archive/nguon-v2/04-rui-ro-tuyen-thuyen-nhi.md` · [GALA] `05-gala-va-quan-su-bi-mat.md` · [BRIEF] `brief-tinh-cam-thuyen-nhi.md`.
 
 **Lưu ý đồng bộ (26/10, sửa 29/10):** bản này ghi trên Project và đã chép về repo ngày 29/10. Phiên RM và TH cũng thêm Q-; khi sync về repo, merge tay các dòng Q- mới của hai phiên, đánh lại số nếu trùng Q-037 trở đi. Q-047 đến Q-056 là mã tạm.
 
@@ -27,7 +27,8 @@ Lịch sử của câu hỏi:
 - **[GALA, chốt 24/10]:** Phong tỏ tình **trước màn nhảy mở màn ở gala**; tiệc aim chỉ còn câu hỏi.
 - Bible hợp nhất đang theo 24/10. Cần tác giả xác nhận để đánh dấu chốt 20/10 là "thay bởi", rồi sửa 00, 01, BRIEF.
 
-### Q-003 · xung đột · Doc rủi ro (RR) còn dùng phần nào?
+### Q-003 · **đã trả lời 28/11** · Doc rủi ro (RR) còn dùng phần nào?
+- **Kết (28/11):** R1 → [[B.thuyen-036]], [[SEC-001]] (dàn xếp khách quan); R3 → [[B.thuyen-036]], [[FN.thuyen.diu-dang]], [[ROM.TN]] `mirror`; R5 → [[CH.phong]] `purpose`; R6 lỗi thời (khuôn E2 bỏ 15/11); 7a lỗi thời (Thảo bỏ 31/10). Còn mở: R2 → Q-108 (và Q-012), R4 → Q-109, 7b → Q-013. File RR archive ở `_archive/nguon-v2/04-rui-ro-tuyen-thuyen-nhi.md`.
 - RR viết trên bản 00, 01 cũ (chưa có chốt 19–20/10). Theo [GALA §7]: R4 (dời mốc), R5 (Phong) và mảnh "giọng Thuyên" đã lỗi thời; R1, R2, R3, R6 còn đứng.
 - Cần tác giả xác nhận, rồi chọn gói A hay B cho phần còn đứng (xem Q-020).
 
@@ -64,7 +65,7 @@ Lịch sử của câu hỏi:
 | Q-017 | Lá bài úp của Nhi (biết chuyện quân sư) lật ở ngày gãy hay để Phần Lan? | GALA §6 |
 | Q-018 | Đêm say, sau câu "Anh dạy Phong à?": anh né, hay nhận việc mà giấu động cơ? | GALA §5 |
 | Q-019 | Tất niên: khách sạn ở Hà Nội hay resort? Giữ chi tiết máy ảnh, cuộn phim chưa tráng của Phong? | GALA §2, §4 |
-| Q-020 | Gói xử lý rủi ro tuyến Thuyên – Nhi: A hay B (sau Q-001, Q-003) | RR §8 |
+| Q-020 | ~~Gói xử lý rủi ro tuyến Thuyên – Nhi: A hay B~~ **bỏ 28/11**: phần lớn phương án đã được thay bởi SEC-001, B.thuyen-036 hoặc lỗi thời; phần còn lại tách thành Q-108, Q-109 | RR §8 |
 | Q-021 | **Đã trả lời 14/11: có** ([[CH.thuyen]] `rules` 7). Áp nguyên tắc "Thuyên sai do dàn xếp khách quan, không do lơ đãng" cho mọi lần anh đọc sai trong truyện (Morpheus thành *khách*, mặt Phong thành *đang chờ*, Diệp Anh)? | de-xuat Q-001 §7 |
 | Q-034 | Ngân sách: hai quỹ (chữ, effort), chia hai tầng có sàn 50% cho node trục, dự phòng 10%, quỹ là trần và sàn. **Còn bốn sửa treo từ 21:25** (quỹ effort thành "100% mỗi giai đoạn, phần trăm là độ sâu đầu tư"; bỏ dự phòng effort; Q-036 đổi; thêm dòng "thứ có hạn là chú ý người đọc và thời gian duyệt") | proposals/_merged/ngan-sach-tuyen §2; handoff §3 |
 | Q-035 | Ngân sách: thang trọng số D 0 → SSS 10, và ba cờ đảo ngược | proposals/_merged/ngan-sach-tuyen §2, §4 |
@@ -79,6 +80,8 @@ Lịch sử của câu hỏi:
 | Q-055 | **Kiến trúc:** Ngân sách QK ở MĐ: chuỗi mười ba interlude khoảng 40.000 chữ cộng phần né khoảng 13.000 chữ, vượt mức của rules cũ. Gộp vào Q-034 đến Q-036 | proposals/qk-t-plan-ch1-het-cap-2 §7 |
 | Q-056 | **Cho session GD, RM, TH (session QK, 30/10 đêm):** Thuyên có em trai (con cả; quậy, "nghịch mà khôn", ích kỉ vô tư; kém 4–5 tuổi, đề xuất), chi tiết `qua-khu/thuyen.md` §6.9. Cần xử ở hiện tại: (1) em hiện khoảng 15–16 tuổi, có mặt không ở cuộc gọi 4 phút 12 giây, Tết của Nhi, trị liệu gia đình (GD.T, mức SS); (2) cảnh GĐ1 hoặc HP: có người vượt cái thước của anh, anh định nói "nó khác" rồi nhận ra câu đó là của ai (hết vai người dịch thước); (3) mạ khen Vũ là đứa "biết hỏi han" hay đứa riêng; (4) tên em, Lâm | proposals/qk-t-plan-ch1-het-cap-2 §9 |
 | Q-057 | **Cho tác giả (session QK, 02/11):** Cụm cấp 3 lớp 10: (1) tiền MMO thành vốn shop giày, quần áo hay bỏ shop; (2) tool chết hoặc Thuyên rời hội chuyên Anh lúc nào, vì sao; (3) cô bạn mập mờ có thuộc hội chuyên Anh; (4) nghề của bố mẹ Thuyên; (5) ngôn ngữ cảm xúc trong những thứ anh không hiểu; (6) bốn mươi bảy lượt thích 7/2018 hay 7/2020 | proposals/qk-t-cap-3-motif-lop-10 §8 |
+| Q-108 | **Ngày gãy (RR §R2):** Thuyên biết thân phận Nhi đêm 15/7 ([[SEC-001]]); lời buộc tội đo cô bằng lâu đài ("em giấu anh chín tháng", [[ROM.TN]] `breaks`). Còn chọn: lớp bề mặt có dùng **bằng chứng kín và tin đồn có người thả** (RR 2.1: thứ lên bàn chỉ Nhi có; Khải để lab đồn nguồn tin là em gái mình) và **phóng chiếu** (RR 2.3: chính anh từng dùng điều Nhi kể về hướng của Khải để đi nước) không? Nhi vô tình làm lộ (2.2): Q-012 | RR §R2 (`_archive/nguon-v2/04-rui-ro-tuyen-thuyen-nhi.md`) |
+| Q-109 | **Phân nhiệt giai đoạn 1 (RR §R4):** dùng "hai loại tiền tệ" (Diệp Anh mang nhiệt cơ thể, Nhi mang nhiệt thân mật: bắt quả tang, cãi nhau, quan tâm giấu, RR 4.1)? Nhi ghen ra mặt ở GĐ1 ở liều nhẹ, hai, ba khoảnh khắc (RR 4.3)? Phương án dời mốc (4.2) lỗi thời theo GALA §7 | RR §R4 (`_archive/nguon-v2/04-rui-ro-tuyen-thuyen-nhi.md`) |
 
 ## Đã đóng (đáp án đã có trong doc; đánh mã D- khi chuyển sổ)
 
