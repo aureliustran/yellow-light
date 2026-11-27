@@ -107,6 +107,23 @@ Nhi thích Thuyên tới đâu: tiến trình của quan hệ, nên ở node qua
 
 **Luật nấc:** `ROM.TN.R1` (mục `laws`). Khuếch đại chạy song song từ nấc 4: profile và ngoại hình được lãng mạn hóa ("Người này làm cái gì cũng thấy đẹp trai", canon).
 
+**Thang gợi theo toàn truyện** `agreed 28/11` (chuyển từ `brief-tinh-cam-thuyen-nhi.md` §5e):
+
+Độ gợi tăng dần trên cả quá trình viết, không phải trong một cảnh. Trong một cảnh, nấc đứng yên; thứ được phép tăng trong cảnh là hành động của nhân vật.
+
+**Cơ chế:** Thuyên không đọc được Nhi, nhưng hành vi của cô đổi theo mức thích: ngồi gần hơn, chạm nhiều hơn, mặc cho anh xem, nhìn lâu hơn. Kích thích tăng thì suy nghĩ của anh chạy xa hơn. Độ gợi trong đầu Thuyên thành **nhiệt kế ngầm** cho người đọc, đo cảm xúc của Nhi, thứ chính Thuyên không đo được. Chiều POV Nhi áp ngược lại: độ gợi trong interlude của cô tăng theo mức Thuyên thích cô (dâng mạnh sau đêm 31/12).
+
+| Nấc | Nhi thích Thuyên đến đâu | Suy nghĩ của Thuyên |
+| --- | --- | --- |
+| 1 | Tò mò, "thấy đẹp trai chứ không thích" | Ba giây, chi tiết nhỏ (môi, gáy), cắt ngay |
+| 2 | Bắt đầu thích, chưa nhận | Ý nghĩ đi nửa câu: da lún dưới ngón tay, vệt quai túi trên vai |
+| 3 | Biết mình thích, cố giấu | Ý nghĩ đi trọn câu về chạm: eo, hông, đùi; cơ thể anh phản ứng rõ |
+| 4 (tối đa) | Thích đến mức không giấu được | Ý nghĩ ham muốn đi hết câu, dừng lâu, chi tiết thân mật nhất rules cho phép; dừng ở ngưỡng hành vi |
+
+**Đặt vào timeline:** buổi 1 nấc 1 → ngoại khóa chụp ảnh, mưa nấc 2 → arcade, đêm trốn nhà nấc 2–3 → tháng 1–3 (Nhi mập mờ từ phía cô) nấc 3 → đêm say cuối giai đoạn 1 nấc 4, viết bằng sự kiểm soát (không cắt phăng) → giai đoạn 2 nấc 4 tối đa ở các cảnh tỉnh, cả hai chiều.
+
+**Cách viết** (theo *3107*, [[TEC.intimacy.scene]]): giác quan cụ thể kể cả vị và nhiệt; phản ứng lan trên da; đo bằng đơn vị rất nhỏ (một phân, hai đốt ngón tay, năm giây); ẩn dụ từ chữ và giấy; câu ngắn đứng riêng một dòng để dừng nhịp; một vật làm trật tự giữa lúc rối (tấm sticker, cốc đá, đống xu). Giới hạn và cách viết cảnh thân mật theo `_archive/nguon-v2/01-rules-viet.md`, mục "Cảnh nóng và fan service".
+
 - Nấc 2 (phục) là chỗ cái thước của cô bắt đầu lung lay: lối nhận ra đi từ cái thước (gia thế) tới cái lõi (thực lực) `locked 31/10`.
 - Nấc 6 trở đi: hành vi chủ động kiểu Marin (đầu ra của [[FN.nhi.thich]]).
 - Nguồn: `_archive/nguon-v2/03-kho-nhi-thich-thuyen.md` §1 (chưa chốt); thang trong thẻ Nhi cũ xây quanh Thảo đã mất gốc (Thảo bỏ 31/10).
@@ -216,6 +233,30 @@ Kết của [[PAT.caught-caring]] theo vị trí: kết **lùi** (đổi mặt, 
 ### ROM.TN.R6
 Tuyến mập mờ, **không quan hệ tình dục** `chốt 23/10`. Trước mập mờ: chỉ ánh nhìn và trêu; khi mập mờ: đụng chạm nhẹ. Nhi cố tình cho nhìn là một dạng chủ động kiểu Marin: cô dùng việc anh ngượng làm trò chơi, và thắng.
 
+### ROM.TN.R7 · Ghép nhịp buổi học `agreed 28/11`
+Chuyển từ `brief-tinh-cam-thuyen-nhi.md` §1 (tác giả cho chuyển 28/11).
+
+Bản brief trước gom nhịp theo ngày, nên một buổi học chứa những nhịp không liên quan nhau. Luật mới:
+
+1. **Mỗi buổi học có một chiến trường:** một kỹ năng hoặc một dạng đề IELTS. Cả buổi là một cuộc cãi quanh chiến trường đó.
+2. **Một nhịp cũ chỉ vào buổi nếu nó đánh nhau trên chiến trường ấy.** Ví dụ: chữ *kid* vào buổi 1, vì nó bật ra đúng lúc anh gạch ý thừa của cô. Lời chê và câu "Đừng khen em" vào buổi Writing, vì đó là buổi bài bị gạch đỏ.
+3. **Nhịp nào không phải chuyện học thì ra hoạt động ngoại khóa,** không nhét vào buổi học.
+4. **Mỗi buổi để lại một hệ quả cho buổi sau:** một đồ vật, một thói quen, một câu được gọi lại. Nối các buổi bằng nhân quả, không bằng lịch.
+5. Buổi học kết thúc bằng một **hiệp phụ** (có hoặc không). Hiệp phụ "có" thường thành hoạt động ngoại khóa.
+
+### ROM.TN.R8 · Hoạt động ngoại khóa `agreed 28/11`
+Chuyển từ `brief-tinh-cam-thuyen-nhi.md` §2.
+
+- **Tên do Nhi đặt:** "hoạt động ngoại khóa". Cô đánh số (*Hoạt động ngoại khóa số 1*) và gửi lịch trong tin nhắn như một thông báo nhà trường.
+- **Mỗi buổi ngoại khóa có một cái cớ IELTS:** chụp ảnh là *describe a photograph*, mall là từ vựng mua sắm, phim là bài review. Thuyên biết đó là cớ, vẫn đi, vẫn chấm điểm từ vựng của cô giữa đường.
+- **Nguồn:** hình mẫu Marin (sổ quyết định mục 2). Cô cảm được anh ủ rũ, không hỏi vì sao, kéo anh đến chỗ *cô* thích, và trân trọng đúng cái đam mê "vô dụng" của anh.
+- **Luật trớ trêu** (kho, mục "Cảnh trớ trêu"):
+  - Lỗi khởi đầu nhỏ và là lỗi của chính nhân vật.
+  - Thế giới chặn ba lớp.
+  - Cuối buổi, quan hệ khác đi một nấc.
+- **Thuyên ở ngoại khóa là thoải mái nhất** (mục 5): cợt nhả, không tính. Đây là chỗ cử chỉ dịu dàng không thừa nhận rơi ra nhiều nhất.
+- **Khán giả:** hội đồng chen vào bằng kế hoạch "tình cờ" và thường phản tác dụng (kho: "Kế hoạch hội đồng phản tác dụng"). Phong được hội đồng sắp đặt cho có mặt. Vũ là người Thuyên kể lại sau.
+
 ## seed
 
 Chất liệu chưa có ngày, chưa có mục tiêu (`schemas/node.md` `seed`, 15/11). Lá nào dùng một dòng thì ghi dòng đó vào `sources` của lá và gạch dòng ở đây. Nguồn: `03-kho` §2 (chữ nghiêng: nguyên liệu bản cũ). Kho hành động `brief-tinh-cam-thuyen-nhi.md` §5d chưa chép (B4c).
@@ -242,6 +283,119 @@ Chất liệu chưa có ngày, chưa có mục tiêu (`schemas/node.md` `seed`, 
 | S18 | Kéo anh đi chơi khi anh ủ rũ, không hỏi vì sao (khung "hiệp phụ") | nấc 6, [[FN.nhi.thich]] (Marin) | E · `proposed` |
 | S19 | Trân trọng đúng thứ bố anh từng vứt: vũ trụ, mắt chụp ảnh | nấc 6; [[B.thuyen-002]] | E · `proposed` |
 | S20 | Cài Locket vào máy anh, dạy anh chụp ảnh daily (*ch.23 cũ*) | nấc 6 | E · `proposed` |
+
+### seed từ BRIEF `agreed 28/11`
+
+Chuyển 28/11 từ `brief-tinh-cam-thuyen-nhi.md` §2b, §5c, §5d, §5f. Cùng luật dùng dòng như bảng trên; mục nào được một lá dùng thì ghi vào `sources` của lá và gạch ở đây.
+
+#### Ngoại khóa là cách Thuyên tự học từ nhỏ (§2b)
+
+- Thuyên học tiếng Anh bằng chính thứ mình thích, không bằng giáo trình [nguyên liệu: ch.2 và ch.4 cũ, bible cũ mục "Nền tiếng Anh"]:
+  - Video vũ trụ tiếng Anh, phụ đề tự động, Google Dịch, trên cái máy tính bố mẹ mua "để học tiếng Anh online".
+  - Video phân tích bóng rổ bật tốc độ 0.75, tua đi tua lại.
+  - Tài liệu lập trình.
+- Vì vậy ngoại khóa không chỉ là cái cớ của Nhi. **Nó đúng phương pháp của anh**: học bằng trải nghiệm thật.
+- **Cách lộ ra:**
+  - Ở hiệp phụ buổi 1, Nhi hỏi anh học từ đâu. Anh trả lời nửa đùa: "Từ mấy ông già đứng giữa sa mạc chỉ lên trời."
+  - Đến ngoại khóa số 1, anh mới nói thật: học bằng thứ mình thích thì không quên.
+  - Từ đó, cô đặt tên cho các buổi ngoại khóa. Anh thì lén biến chúng thành giáo trình: mỗi buổi chuẩn bị sẵn một danh sách từ vựng, không cho cô biết.
+- **Lớp ngầm:**
+  - Đó là cách học của một đứa trẻ không ai dạy. Nhi đang trả tiền, gấp đôi, để học cách ấy.
+  - Marin: cô trân trọng đúng cái đam mê "vô dụng" (vũ trụ) đã dạy anh tiếng Anh. Đó là cái mà bố anh từng vứt.
+- **Số buổi học và ngoại khóa không giới hạn.** Chỉ cần mỗi buổi có một chiến trường hoặc một trải nghiệm riêng, và đổi quan hệ đi một nấc.
+
+#### Sticker *18 MONTH WARRANTY* (§5c, giữ từ ch.13 cũ)
+
+- **Nguyên liệu:**
+  - Nhi cãi rằng quán bật điều hòa mười tám độ, để chứng minh tai anh đỏ không phải vì nóng.
+  - Sticker trên máy là *18 MONTH WARRANTY*: bảo hành 18 tháng, không phải 18 độ.
+  - Bản cũ ghi *month*, không phải *year*.
+  - Trong lúc cô cãi với tờ sticker, tai anh kịp nguội. "Cuộc đời anh chưa bao giờ thiếu bình phong."
+- **Vị trí:** buổi 1, ở quán học cố định, ngay sau đoạn tập âm *th*. Đây cũng là lần đầu anh thấy cô ngậm một câu lại.
+- **Gọi lại:**
+  - Quán ấy thành "căn cứ". Mỗi lần ngồi dưới máy điều hòa, cô liếc lên tờ sticker.
+  - Tối 16/7 là khoảng chín tháng sau buổi 1: "bảo hành mười tám tháng" thành một câu đau, Nhi nói hoặc nghĩ. Hoặc để dành đến Phần Lan.
+
+#### Dịu dàng không thừa nhận: kho hành động (§5d; cơ chế ở [[FN.thuyen.diu-dang]])
+
+Luật viết: mục `voice` của node này. Kho dưới đây dùng dần; mỗi cử chỉ đi kèm một câu độc miệng che lại.
+
+#### Ăn uống, sức khỏe
+- **Học sinh nộp bài lúc khuya → anh tự đặt ship đồ ăn đến nhà cô.**
+  - Cô chưa nói đói. Anh biết giờ cô nộp bài là giờ cô bỏ bữa.
+  - Tin nhắn: "ăn đi rồi chữa."
+  - Thứ có giá trị với cô không phải tiền mà là việc anh biết giờ. Anh vẫn nhẩm ra bún riêu.
+- Gọi sẵn đồ uống trước khi cô đến quán học: đúng món, đúng lượng đá. Trời lạnh thì tự đổi sang đồ nóng.
+- Để dành quả dâu trên bánh cho cô (gọi lại quả dâu ở ch.13): "anh không ăn dâu."
+- Buổi học câm sau đêm mưa: trên bàn đã có kẹo ngậm và một cốc trà gừng, không ai nhắc.
+- Đêm trước thi thử: "ngủ đi. đề mai anh đoán rồi, không có gì mới."
+
+#### Thời tiết, đi đường
+- Đi bộ thì luôn đứng phía ngoài lòng đường, đổi bên khi qua đường mà không nói.
+- Ô nghiêng về phía cô, vai mình ướt (A3). Khoác áo bomber cho cô trong đêm lạnh.
+- Chỉnh quai mũ tai mèo cho cô: "cài thế này rơi đầu thì mất học phí."
+- Sau vụ Vespa chết máy: thứ Hai nào cũng nhắn "đổ xăng chưa", giả vờ là nhắc lịch học.
+- Mang sạc dự phòng ở ngoại khóa chụp ảnh, vì biết máy cô hay hết pin.
+- Những tối về muộn: chạy xe sau Vespa của cô đến đầu ngõ rồi rẽ. Cô không biết; hội đồng ngồi trong xe đi sau thì thấy.
+
+#### Học
+- **Tôn trọng câu "Đừng khen em":** anh thôi khen bằng lời, chuyển sang đánh một ngôi sao nhỏ ở lề, không chữ, cạnh câu hay. Cô phát hiện ra sau vài tuần.
+- Chấm bài bằng mực tím, theo đúng quy ước của cô, không phải của anh.
+- Chấm lúc 2 giờ sáng nhưng hẹn giờ gửi lúc 7 giờ, vì biết cô sẽ thức chờ.
+- Soạn đề đúng chỗ yếu cũ của cô. In đề trên giấy hồng: "hết giấy trắng."
+- Ở ngoại khóa: lén chuẩn bị danh sách từ vựng cho từng buổi, để quên trong túi áo cô.
+
+#### Để ý chi tiết
+- Cô kể lặt vặt một bộ phim muốn xem. Hai tuần sau, ngoại khóa ở mall có vé đúng phim ấy. "Tiện có vé."
+- Thấy cô xoa tay vì điều hòa (dưới tấm sticker *18 MONTH WARRANTY*), anh đổi chỗ với cô: "chỗ này nhìn bảng rõ hơn."
+- Kính trượt khỏi mũi cô thì anh đẩy giấy về phía cô, để cô khỏi phải cúi.
+- Ngoại khóa chụp ảnh: chụp cô ở góc đẹp, gửi đúng ba tấm đẹp nhất, xóa những tấm xấu trước khi cô kịp thấy.
+
+#### Che chở trước người khác
+- **Anh chê cô được, người khác thì không.** Ở sân pickup, một người lạ cười cú ném của cô. Anh vẫn ít nói, nhưng pha sau anh cô lập đúng người ấy.
+- Ai nhắc đến gia thế của cô (Phong, hội đồng, người ở sân), anh lái câu chuyện đi.
+  - Trớ trêu: ở cảnh "thầy thì nghèo quá", chính anh phạm luật này.
+- Đêm nhậu: ngồi lại đến khi hội đồng đến, áo trên vai cô, ghế kéo ra một khoảng.
+
+#### Khi cô dỗi, buồn
+- Giọng đổi: "kid" mềm đi, câu ngắn, không đùa.
+- Không hỏi vì sao (gương của Nhi khi thấy anh ủ rũ). Anh đẩy hộp giấy ăn sang, rồi ngồi im.
+- Để cô đấm, lần này đưa vai ra trước.
+- Kéo đi ăn kem (Mixue), hoặc chạy đi mua đúng món cô hay ăn khi buồn.
+- Sau cảnh "thầy thì nghèo quá", cô không đấm. Tối đó anh nhắn một tin không có câu đùa nào, lần đầu tiên.
+
+#### Câu độc miệng đi kèm (mẫu)
+- "Ăn đi rồi chữa. Đói thì viết như người say."
+- "Che ô cho học phí, không phải cho em."
+- "Ngồi chỗ anh đi, chỗ này lạnh, anh cần bộ não tỉnh."
+
+#### Kho chi tiết gợi cảm (§5f; dùng theo thang gợi ở `nac-thich`)
+
+Dùng theo thang ở mục 5e: cùng một chi tiết, nấc càng cao thì ý nghĩ của Thuyên càng đi xa. Giới hạn: [[LAW.intimacy.limits]]; cách viết: [[TEC.intimacy.gaze]], [[TEC.intimacy.scene]].
+
+**Trục chính: tưởng gầy mà mềm.** Da cô lún xuống mỗi lần có gì chạm vào, rồi đầy dần lên lại, như mặt nệm sau khi người ta đứng dậy: ngón tay dưới cằm lúc chỉnh quai mũ, vệt quai túi trên vai, cạp quần cắt vào eo, má dưới ngón cái lúc lau nước mắt. Da cô giữ lại vết của mọi thứ đè lên nó đủ lâu.
+
+**Nhịp một khoảnh khắc:** chạm tình cờ hoặc "tiện tay" → da lún rồi đầy lại, anh nhận ra cô mềm hơn vẻ gầy → ý nghĩ chạy (dài hay ngắn theo nấc) → một vật để bám vào cho tỉnh (tấm sticker, đống xu, khóa quai mũ) → câu độc miệng đóng lại, thường đổi lại một cú đấm.
+
+| Chi tiết | Bối cảnh | Phản ứng của Thuyên |
+| --- | --- | --- |
+| Áo trễ vai: da mịn ở vai, hõm xương quai xanh, vệt quai túi, dây áo lót mảnh lộ một vệt | Buổi học dưới điều hòa | Nhìn lên sticker *18 MONTH WARRANTY*, đọc hai lần; tăng nhiệt độ điều hòa. "Em hở vai thế này mai lại mất giọng." Cô không kéo áo lên |
+| Baby tee: vệt eo lộ khi cô vươn tay, đường hông, cạp quần cắt vào eo | Mall, arcade, máy gắp thú | Thắng máy gắp vì không dám nhìn sang. "Áo em co lại hay em lớn ra?" |
+| Ngón tay dưới cằm lúc chỉnh quai mũ tai mèo | Mọi lần đi xe | Vệt hồng mờ hình đốt ngón tay. "Lần sau cài lệch thì tự chịu" |
+| Váy ngắn, đùi lúc co chân lên ghế nhung | Buổi học | Ý nghĩ gối đầu lên đùi |
+| Tóc ướt dính má và cổ, áo ướt bám vào người | Ngoại khóa chụp ảnh về dính mưa | Ba giây quay về; trùm áo khoác lên cô: "Che máy ảnh. Máy đắt hơn em." |
+| Áo khoác của anh trùm quá gối, tay áo dài quá ngón | Đêm trốn nhà | Nhìn lâu nhất ở đêm này: cô trong áo của mình |
+| Cắn dây chun khi buộc lại tóc, gáy lộ ra | Buổi học | Ý nghĩ về cái dây chun |
+| Liếm môi khi nghĩ câu trả lời | Buổi học Speaking | Đổi chủ đề sang phát âm |
+| Mắt cá chân, móng chân sơn hồng trong dép | Công viên, buổi học | Một giây, rồi chê màu sơn |
+| Áo phông bị gió thổi dính vào người | Ngoại khóa ở bãi đá sông Hồng | Lùi ra sau chụp ảnh, nhìn qua ống kính cho an toàn |
+| Môi bóng sau cốc trà sữa | Mọi buổi | Gọi lại môi lúc tập âm *th* ở buổi 1 |
+| Cổ áo len trượt khi cô ngủ gật trên bàn | Buổi học khuya trước thi thử | Kéo cổ áo lên, rút tay ngay. Cô không biết |
+
+**Chiều ngược lại, Nhi nhìn Thuyên** (độ gợi theo mức anh thích cô): cẳng tay lúc xắn tay áo, đường gân chạy đến cái Casio (A5); ở sân, áo ướt dính lưng, cơ bụng lộ khi lên rổ, giọt mồ hôi trượt xuống yết hầu [nguyên liệu ch.23]; kính nửa gọng lúc chấm bài; đỏ gáy khi bị cô bắt gặp đang nhìn. Nhi không có ba giây: nhìn bao lâu tùy thích, nói ra luôn, rồi ngượng trong interlude.
+
+**Giai đoạn 2:** khi anh tự mãn và biết cô thích mình, ánh nhìn của anh không còn bị cắt; anh cho phép mình nhìn lâu. Nhi nhận ra, và đó là một dấu hiệu nhỏ của biến chất.
+
 
 ## events
 

@@ -11,7 +11,7 @@ aliases: [SL.HD, Hội đồng quản trị của Nhi, GRP.hoi-dong-nhi, hội �
 sources:
   - "_archive/tuyen/README.md §4 (chuyển 10/11)"
   - "[[proposals/_merged/cay-tuyen|proposals/_merged/cay-tuyen.md]]"
-  - "nhóm GRP.hoi-dong-nhi (đã gộp vào 11/11, file đã xoá; nguồn của nó: 02-hoi-dong-nhi.md §0, §2–4, canon/bible-v2.md §4.6, _archive/tuyen/qua-khu/nhi.md §4, §5.2)"
+  - "nhóm GRP.hoi-dong-nhi (đã gộp vào 11/11, file đã xoá; nguồn của nó: _archive/nguon-v2/02-hoi-dong-nhi.md §0, §2–4, canon/bible-v2.md §4.6, _archive/tuyen/qua-khu/nhi.md §4, §5.2)"
 ---
 # SOL.HD · Hội đồng quản trị của Nhi
 
@@ -52,7 +52,7 @@ Vai và cách đối đầu `locked 14/11` (tác giả). Tên và cá tính khá
 
 ## relation
 
-Hội đồng ↔ Thuyên theo giai đoạn. Chuyển 14/11 từ `02-hoi-dong-nhi.md` §5–6 (tên, cá tính ở file nguồn là `[đề xuất]`; khớp R3 `locked 19/10`).
+Hội đồng ↔ Thuyên theo giai đoạn. Chuyển 14/11 từ `_archive/nguon-v2/02-hoi-dong-nhi.md` §5–6 (tên, cá tính ở file nguồn là `[đề xuất]`; khớp R3 `locked 19/10`).
 
 | Giai đoạn | Hội đồng | Thuyên | Trạng thái |
 | --- | --- | --- | --- |
@@ -63,7 +63,7 @@ Hội đồng ↔ Thuyên theo giai đoạn. Chuyển 14/11 từ `02-hoi-dong-nh
 
 Sau 16/7, hội đồng quay lại chống bằng câu "Đã bảo mà. Misha thì không bao giờ thế." (thay đề xuất cũ "sợ anh thành hắn", vì người yêu cũ Đăng đã bỏ 31/10; [[PAST.N]]).
 
-**"Bàn cào móng"** `locked 19/10`: tin nhắn trả lời story của một thành viên; khi lén theo dõi Instagram của anh, người gửi nhận ra chính mình từng gửi câu ấy; đường về Thuyên qua Nhi kể lại, hoặc anh tự tra. Người gửi là Bảo Ngọc `proposed` (`02-hoi-dong-nhi.md` §3, `00-quyet-dinh-v2.md`, bible-v2).
+**"Bàn cào móng"** `locked 19/10`: tin nhắn trả lời story của một thành viên; khi lén theo dõi Instagram của anh, người gửi nhận ra chính mình từng gửi câu ấy; đường về Thuyên qua Nhi kể lại, hoặc anh tự tra. Người gửi là Bảo Ngọc `proposed` (`_archive/nguon-v2/02-hoi-dong-nhi.md` §3, `00-quyet-dinh-v2.md`, bible-v2).
 
 **Đòn mẫu** `proposed` (theo vai chốt 14/11 ở `identity`):
 - Minh Châu "phỏng vấn" anh, hỏi gia thế (bước tấn công trực diện). Anh trả lời thật ("công chức huyện"), thản nhiên đến mức cô mất đà, rồi tiện tay chỉ ra lỗ trong bộ câu hỏi.
@@ -114,9 +114,9 @@ Không đưa nhân vật LGBTQ+ và nét kỳ thị đồng tính của Thuyên 
 | --- | --- |
 | hội đồng ở lượt 1 mai mối (chấm Misha 10/10, đóng dấu "kén"; vai từng người) | `PAST.N.HD` |
 | hội đồng gặp Thuyên theo giai đoạn; đòn mẫu; "bàn cào móng"; sau 16/7 quay lại chống ("Đã bảo mà. Misha thì không bao giờ thế.") | đã chuyển 14/11 vào `relation` của node này; cảnh có Nhi và Thuyên vẫn là lá `ROM.TN` |
-| mọi dòng "năm xưa" về người yêu cũ (Đăng) ở `02-hoi-dong-nhi.md` §1–4 | **bỏ** `locked 31/10`; thay theo `nhi.md` §5.2 |
+| mọi dòng "năm xưa" về người yêu cũ (Đăng) ở `_archive/nguon-v2/02-hoi-dong-nhi.md` §1–4 | **bỏ** `locked 31/10`; thay theo `nhi.md` §5.2 |
 | gương "lớp 7–8 Nhi dùng gia thế hạ Thảo" | **bỏ** cùng Thảo `locked 31/10` |
 
 ## gaps
 
-- `arc`, `goals`, `relation`, `state`, `voice`, tình tiết: chờ chuyển (`02-hoi-dong-nhi.md` §5, brief, gala).
+- `arc`, `goals`, `relation`, `state`, `voice`, tình tiết: chờ chuyển (brief, gala; `02-hoi-dong-nhi` đã chuyển hết, archive 28/11).

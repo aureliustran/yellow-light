@@ -2,7 +2,7 @@
 id: CH.thuyen.voice
 kind: character
 status: locked
-updated: 2026-11-14
+updated: 2026-11-28
 aliases: [giọng Thuyên, giọng nền Thuyên, SCALE.exl, EXL, Nấc-HS, thang hiện sinh]
 exports: []
 parent: "[[CH.thuyen]]"
@@ -28,6 +28,8 @@ Tầng thấp nhất của chuỗi giọng: tình tiết > node × giai đoạn 
 - Tin nhắn: viết tắt, không dấu câu chuẩn, nhưng không trả lời như bot.
 - Kiểm nhanh: bỏ câu này đi, người đối diện có thấy anh lạnh không? Có thì thêm lớp người. Quá ba câu mà không giảng bài, không cãi thì cắt.
 - Ngoại lệ có chủ đích: giai đoạn biến chất (cụt dần với người thân), trầm cảm (nói ít vì cạn), lúc cố tình làm đau. Khi đó cụt là tín hiệu.
+
+**Âm đệm** `locked 10/10` (chuyển 28/11 từ `01d` §1; bảng chung: [[TEC.dialogue.natural]]): không react trong lời nói; "ơ", "này", "hả", "á", "trời" gần như không bao giờ có. Âm đệm của anh chỉ là ngập ngừng để nghĩ phải nói gì ("Thì…", "Ừm…", "Kiểu…", dừng giữa câu, tự sửa), dày hơn với Vũ, Nhi, Diệp Anh; kéo chữ khi nũng. Ở tầng mười bảy và với người lớn thì gần như không có. Tin nhắn: không gửi tiếng bật bằng chữ, nhưng được gửi "??" hoặc một tin chỉ có emoji ([[TEC.dialogue.chat]]).
 
 **Theo loại người** (đổi giọng theo người là cách người đọc thấy năng lực đọc người, không cần kể):
 
@@ -88,6 +90,16 @@ Người kể đi theo Thuyên bằng gián tiếp tự do. Ba lớp:
 
 **Theo giai đoạn** (giá trị theo giai đoạn thuộc `SELF.thuyen`, B3c): tự thoại từ hỏi ngây thơ về vũ trụ (lớp 3–7) → lần đầu hỏi về cây thước (lớp 11) → lời thề lạnh (lớp 12) → vô hình giữa đám đông (đại học) → tự đẻ việc (P1) → thưa dần, thay bằng danh sách (P2) → quay lại dồn dập (đổ vỡ). Dò/lật: nhiều và ngây thơ (mầm non – lớp 5) → lý luận (lớp 6–9) → ít dò, *À.* (lớp 10–12) → cú lật biến mất (đại học → lab) → dò quay lại mà không có *Hóa ra* nào đến (đổ vỡ).
 
+**Dò, lật theo tuổi** `agreed 28/11` (chuyển từ `_archive/nguon-v2/M-dien-bien-cam-xuc.md` §2.3; đi cùng `narration` 2, 4):
+
+| Giai đoạn | Dò | Lật | Ví dụ hướng |
+| --- | --- | --- | --- |
+| Mầm non – lớp 5 | nhiều, ngây thơ: *Hay là…? Liệu bố có…?* | *À. Hóa ra…*, nhận ra kiểu trẻ con, thường sai | *Hay là bố không thích sao. À. Hóa ra sách nào thi không ra thì là sách xấu.* |
+| Lớp 6–9 | thành lý luận: *Nếu vì…, thì…* | lật lạnh hơn, kèm kết luận thành quy tắc | *À. Không phải sai. Là chọn sai lúc.* |
+| Lớp 10–12 | ít dò; tự sửa nhiều | lật rất ngắn: *À.* | *Không. Không phải ghen. Là chưa đủ.* |
+| Đại học → lab | gần như không dò; anh nghĩ mình đã biết hết | cú lật biến mất: đó là triệu chứng | — |
+| Đáy | dò quay lại, dồn dập, không lật được | không có *Hóa ra* nào đến | *Liệu từ đầu… Hay là… Không.* |
+
 ## existential `locked 28/10` · chuyển 13/11
 
 Độc thoại hiện sinh theo tuổi: chuyển từ thang `SCALE.exl` (cũ, `Nấc-HS`, bỏ 13/11, tác giả). Bốn mối lo lớn theo Yalom (chết, tự do, cô đơn, vô nghĩa) là bản đồ, không dùng chữ ấy trên trang. Chuỗi đi hai chiều: từ vật cụ thể sang khái niệm, từ thế giới bên ngoài sang chính mình. Cột "Dạng câu" là phần của giọng; mối lo và tiến trình nay nằm ở niềm tin (trường `age` và các chặng của từng niềm tin). Số chặng giữ nguyên số nấc cũ để tra lại các lá PAST cũ (`EXL n`) tới khi PAST viết lại xong. Luật viết đi kèm: `rules/hien-sinh.md`.
@@ -126,3 +138,4 @@ Câu hiện sinh của anh nghe như một kỹ sư nhìn lên trời, không nh
 - Độc thoại dài, triết luận; câu hỏi lớn thay cho chi tiết.
 - "Ngầu cụt lủn" kiểu nam chính lạnh lùng.
 - Tả hành vi quan sát khi đọc người (tiếng dép, tiếng bát, nét mặt): năng lực chỉ lộ qua cái anh nói và cái anh nghe ra.
+- **Khuôn thưởng phạt** `locked 19/10` (chuyển 28/11 từ `_archive/nguon-v2/M-dien-bien-cam-xuc.md` §2.4): không viết Thuyên như vật thí nghiệm, hành vi không bị phần thưởng hay đòn roi định hình; anh vẫn làm lại điều mình muốn, vẫn cãi, dù biết giá. Cái làm anh đổi là kết cục của những trận cãi đến cùng (không ai nhường, không ai thắng, không gì đổi). Mạch "làm tốt mà không vui" (lớp 6 lần đầu làm tốt; cuối lớp 8 tờ giấy khen ra ngoài cùng tủ kính mà "Không có gì đến"): không bao giờ viết ra lý do.

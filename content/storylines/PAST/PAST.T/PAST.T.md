@@ -1002,7 +1002,7 @@ Còn treo:
 2. **Luật "không bao giờ khoe ồn khi thắng"** (skill nhân vật): đề xuất đọc là về lúc thắng, còn Ngạo nói ra khi không thắng gì. Cần xác nhận.
 3. **Vũ có lần không cười không?** Đề xuất một lần, trước câu "sống hay sống sót".
 4. **Ngạo ở lab:** đã định hướng thành kiêu ngạo im (cái tôi độc); cần tác giả xác nhận.
-5. Chưa chạy `canon:check`; chưa đối chiếu `_archive/nguon-v2/01-rules-viet.md`, `01d-rules-thoai-than-mat.md`.
+5. Chưa chạy `canon:check`; chưa đối chiếu `_archive/nguon-v2/01-rules-viet.md`, `_archive/nguon-v2/01d-rules-thoai-than-mat.md`.
 
 #### da-nhan-cach §12 · Việc kế tiếp
 

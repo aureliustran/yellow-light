@@ -2,6 +2,9 @@
 
 Oct 19, 2026 · @aureliustran. Trạng thái: **tài liệu tìm hiểu, chờ duyệt.** Chưa sửa rules, chương hay bible.
 
+
+> **Đã chuyển hết 28/11** (tác giả cho chuyển): §1–4 → [[TEC.interiority.self-inference]]; §0, §5, §5b, §5c đã có bản nâng cấp: [[FN.thuyen.lang-kinh]], vòng niềm tin của model, lá PAST.T, [[CH.thuyen.voice]] `narration` 3. File lưu trữ, chỉ đọc.
+
 ## 0. Là gì
 
 **Tự suy diễn:** nhân vật tự dựng một lời giải thích từ dữ kiện thiếu. Lời giải thích ấy có thể về động cơ của người khác ("bố không muốn biết"), về chính mình ("mình nhìn sai"), hay về điều sắp xảy ra ("nói ra thì lại đến cùng").

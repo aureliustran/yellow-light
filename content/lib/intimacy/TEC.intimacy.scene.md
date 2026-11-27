@@ -3,7 +3,7 @@ id: TEC.intimacy.scene
 kind: style
 grain: move
 status: agreed
-updated: 2026-11-19
+updated: 2026-11-28
 aspect: intimacy
 force: tuy-chon
 applies-to: "nhân vật trưởng thành, mạch hiện tại"
@@ -11,7 +11,7 @@ effective: "OPEN → POST"
 check: human
 sources:
   - "_archive/nguon-v2/01-rules-viet.md, Cảnh nóng và fan service: Cách viết cảnh thân mật, Fan service"
-  - "[[01d-rules-thoai-than-mat|01d-rules-thoai-than-mat.md §3 (chuyển 19/11)]]"
+  - "_archive/nguon-v2/01d-rules-thoai-than-mat.md §3 (chuyển 19/11)"
 ---
 # TEC.intimacy.scene · Cảnh thân mật và fan service
 
@@ -27,10 +27,10 @@ Truyện có cảnh thân mật và fan service, gắn nhãn 18+ khi đăng. M�
 6. **Cảnh sau quan trọng ngang cảnh trong:** nằm cạnh nhau, sáng hôm sau, ai dậy trước, ai nói gì, ai im. Đây là chỗ quan hệ thật sự đổi, và được viết gợi cảm thoải mái (da, chăn, áo mượn, vết son).
 7. **Mỗi cảnh thân mật gắn một mốc cảm xúc**; không chèn cho đủ số lượng.
 
-**Lúc chạm** (từ `01d-rules-thoai-than-mat.md` §3, chuyển 19/11; R2 → [[REG.than-mat]] → R2):
+**Lúc chạm** (từ `_archive/nguon-v2/01d-rules-thoai-than-mat.md` §3, chuyển 19/11; R2 → [[REG.than-mat]] → R2):
 
 8. **Đổi văn phong đúng lúc hết tính toán.** Phần trước vẫn tả cảnh. Đến lúc chạm thì chuyển sang diễn biến cảm xúc: ngoại cảnh gần như biến mất, chỉ còn da, hơi thở, giọng, nhịp tim. Mỗi cảm giác dẫn tới một điều nhân vật hiểu ra. Hết khoảnh khắc thì văn về lại tả cảnh.
-9. **Thoại ít, câu nào cũng vỡ,** ngắt 1–2 lần, có âm thanh (bảng âm ở `01d-rules-thoai-than-mat.md` §2). Nghĩa đầy đủ đi qua nội tâm của người nghe.
+9. **Thoại ít, câu nào cũng vỡ,** ngắt 1–2 lần, có âm thanh (bảng âm ở [[TEC.dialogue.natural]] bước 5; nguồn cũ `_archive/nguon-v2/01d-rules-thoai-than-mat.md` §2). Nghĩa đầy đủ đi qua nội tâm của người nghe.
 10. **Độ ẩm và vị giác bằng chi tiết thật,** không bằng tính từ:
    - mồ hôi ở chân tóc gáy, thái dương, hõm xương đòn, kẽ ngón tay;
    - hơi thở đọng trên da;

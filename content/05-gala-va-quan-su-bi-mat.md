@@ -6,6 +6,8 @@ Oct 24, 2026 · @aureliustran. Cập nhật 25/10: thêm bản nháp mẫu đi�
 
 ## 1. Đã chốt
 
+> **Đã chuyển 28/11** → [[X-009]] (đã chốt 24/10), chờ mục tiêu của giao điểm.
+
 - **[chốt 24/10]** Có một sự kiện tất niên của tập đoàn, **rải trong 2–3 ngày**, viết thành **2–3 chương**:
   - **Khối thời gian dài:** Thuyên gặp khách hàng. Anh được đưa đi thử vai **system architect** và tư vấn khách, vì anh là người làm end-to-end và R&D của lab.
   - **Đêm prom:** phần của **Phong**.
@@ -175,7 +177,7 @@ Bốn lớp chồng lên nhau, lớp sau đỡ lớp trước:
   - Chốt 20/10 "Phong không tỏ tình ở giai đoạn 1" và "định tỏ tình ở tiệc Nhi đạt aim, rút lại" được thay bằng mục 1 và mục 6 ở đây.
   - Câu hỏi mở số 7 ("Nhi nhận ra giọng Thuyên trong lời Phong"): thay bằng mục 4 (Phong nói thẳng).
   - Mục 9 "Bản lề sang giai đoạn 2": chèn sự kiện tất niên giữa 31/12 và *Mixue*.
-- `04-rui-ro-tuyen-thuyen-nhi.md` viết trên bản `00`, `01` cũ (chưa có chốt 19–20/10), nên đã lỗi thời một phần: R5, đoạn dời mốc ở R4, và mảnh "giọng Thuyên". R2 (vì sao anh buộc tội Nhi) vẫn đứng. Rủi ro "Morpheus xuất hiện quá ít" được xử lý ở chương B.
+- `_archive/nguon-v2/04-rui-ro-tuyen-thuyen-nhi.md` viết trên bản `00`, `01` cũ (chưa có chốt 19–20/10), nên đã lỗi thời một phần: R5, đoạn dời mốc ở R4, và mảnh "giọng Thuyên". R2 (vì sao anh buộc tội Nhi) vẫn đứng. Rủi ro "Morpheus xuất hiện quá ít" được xử lý ở chương B.
 - Bản cũ, ch.31 *Biểu đồ* (hành lang tầng 18, 20/4): ở v2 có thể giữ làm lần thứ hai Thuyên thấy Morpheus, vẫn trong ngăn *khách*, hoặc bỏ.
 
 ## 8. Bản nháp mẫu: điệu nhảy cuối [đề xuất]
