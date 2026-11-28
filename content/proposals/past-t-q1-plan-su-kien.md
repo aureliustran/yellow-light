@@ -76,11 +76,11 @@ Cột *Lên trang*: **cảnh** (cảnh đầy đủ), **nén** (một đoạn ho
 | 16 | B | Thằng Ty | 4/2012 | nén | [[B.thuyen-001]] (upgrade) |
 | 17 | B | Cái mương | 5/2012 | **cảnh** | [[B.thuyen-001]] (upgrade, đóng) |
 | 18 | C7 | Sao Hôm | hè 2012 | đã đăng (*Sợ*) | (kỷ niệm đẹp duy nhất với bố) |
-| 19 | C | Ông kỹ sư | sau Tết 2013 | chờ tác giả (câu 12 của [[PROP-003]]) | (cược NV-3) |
-| 20 | C | Tranh "Ước mơ của em" | 3/2013 | **cảnh** | [[B.thuyen-002]] (mầm) |
-| 21 | C | Mâm giỗ | 3/2013 | nén | [[B.thuyen-002]] |
-| 22 | C | Ông đi | 4/2013 | nén | (mất người nghe) |
-| 23 | C | Xe rác | 4/2013 | **cảnh** (viết lại *Tiếc nuối*) | [[B.thuyen-002]] (new) |
+| 19 | C | Ông kỹ sư; ông bảo photo rồi đi | sau Tết 2013, vài tuần | chờ tác giả (câu 12 của [[PROP-003]]) | (cược NV-3) |
+| 20 | C | Tranh "Ước mơ của em" | 3/2013, trong mười hai ngày | **cảnh** | [[B.thuyen-002]] (mầm) |
+| 21 | C | Mâm giỗ | 3/2013, trong mười hai ngày | nén | [[B.thuyen-002]] |
+| 22 | C | (gộp vào 19: ông đi trước khi bản photo về nhà) | — | — | — |
+| 23 | C | Xe rác | 3/2013, ngày thứ mười hai | **cảnh** (viết lại *Tiếc nuối*) | [[B.thuyen-002]] (new) |
 | 24 | D | Phích vỡ | 9/2013 | **cảnh** | [[B.thuyen-033]] (new) |
 | 25 | D | Cho xem bài | 11/2013 | **cảnh** | [[B.thuyen-033]] |
 | 26 | D | Ông Bính ở nhà | 12/2013 | nén | [[B.thuyen-033]] |
@@ -195,6 +195,8 @@ Mỗi cảnh: vòng của lá, mục đích, kỹ thuật, R5. Lá nén chỉ gh
 
 #### Chặng C · [[B.thuyen-002]] · thứ mình yêu
 
+**Ràng buộc đã đăng:** cuốn sách "sống được mười hai ngày" (*Tiếc nuối*; gối nói "Mười hai ngày. Con đọc được mười hai ngày."), anh biết câu ngôi sao đã chết "từ năm tám tuổi" (chương 0; sinh 8/5/2004, nên trước 8/5/2013). Vì vậy: ông bảo photo rồi đi trước; từ lúc bản photo về nhà đến xe rác đúng mười hai ngày; tranh và mâm giỗ nằm trong mười hai ngày ấy (sửa 28/11). **Trang sách dùng:** chỉ trang 1 (ngôi sao đã chết, [[AX1]], [[OBJ-002#pages]]), tác giả duyệt 28/11.
+
 **Mục đích của chặng:** hình thành 002 (thứ vô ích thì bị vứt; người yêu nó phải tự tay vứt) theo khung [[OBJ-002]] (`locked 22/11`); diễn giải đúng đầu tiên (giấu) xuất hiện và chính nó dạy anh cách giữ.
 
 **Cảnh 20 · Tranh "Ước mơ của em"**
@@ -223,7 +225,7 @@ Mỗi cảnh: vòng của lá, mục đích, kỹ thuật, R5. Lá nén chỉ gh
 | Kỹ thuật | Giấu và đánh đổi để giữ thứ mình yêu (*Billy Elliot*); phần thưởng đóng niềm tin (*Cà Rốt*). Giữ chi tiết đã đăng: hộp bút, ba tờ pơ-luya, con thạch sùng, ngôi sao đã chết. |
 | R5 | *đúng*, mà vẫn mất. |
 
-**Nén:** 19 · ông kỹ sư (chờ tác giả: câu 12 của [[PROP-003]]; các cuộc hội thoại "mang trọng lượng nặng", bản phác của Claude không được duyệt 22/11); 21 · mâm giỗ (một đoạn: chị Quyên kể cái tên, mẹ "đọc sao với trăng mà Tiếng Việt sáu điểm", bác Hùng "ngắm sao thì ra đồng mà ngắm"; học liệu *Những ngày thơ ấu*: lời ngọt mà độc, đứa trẻ không cho ai thấy cái họ muốn thấy); 22 · ông đi (một câu: cửa cuốn hiệu sách ba buổi chiều).
+**Nén:** 19 · ông kỹ sư, ông bảo photo rồi đi (chờ tác giả: câu 12 của [[PROP-003]]; các cuộc hội thoại "mang trọng lượng nặng", bản phác của Claude không được duyệt 22/11); 21 · mâm giỗ (một đoạn: chị Quyên kể cái tên, mẹ "đọc sao với trăng mà Tiếng Việt sáu điểm", bác Hùng "ngắm sao thì ra đồng mà ngắm"; học liệu *Những ngày thơ ấu*: lời ngọt mà độc, đứa trẻ không cho ai thấy cái họ muốn thấy) (22 gộp vào 19: một câu, cửa cuốn hiệu sách ba buổi chiều, đặt trước khi bản photo về nhà).
 
 #### Chặng D · [[B.thuyen-033]] · đúng mà thua chỗ đứng
 

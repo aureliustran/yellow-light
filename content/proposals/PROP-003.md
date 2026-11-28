@@ -387,6 +387,8 @@ Tác giả trả lời các câu chặn:
 
 - **Kế hoạch sự kiện Q1 (tác giả 28/11: "từ đấy, plan event cho Q1"):** [[PROP-025]] (`proposed`).
 
+- **Nội dung sách làm giá trị trừu tượng (tác giả 28/11):** khái niệm và ý nghĩa phải nối với một giá trị hiện sinh, như bài văn. Trong năm trang Claude đề xuất, **chỉ duyệt trang 1** (ngôi sao đã chết → [[AX1]]), vì nó nối chương 0. Ghi ở [[OBJ-002#pages]]. Bốn trang còn lại không duyệt.
+
 ## questions
 
 1. ~~Năm node con (mức vừa) hay một node với G1–G5 (mức nhẹ)?~~ đã chốt 28/11: mức vừa.

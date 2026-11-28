@@ -6463,6 +6463,11 @@
    "type": "link"
   },
   {
+   "s": "PROP-003",
+   "t": "AX1",
+   "type": "link"
+  },
+  {
    "s": "PROP-004",
    "t": "TREE",
    "type": "merged-into"
@@ -6680,6 +6685,11 @@
   {
    "s": "PROP-025",
    "t": "B.thuyen-026",
+   "type": "link"
+  },
+  {
+   "s": "PROP-025",
+   "t": "AX1",
    "type": "link"
   },
   {
@@ -13804,17 +13814,32 @@
   },
   {
    "s": "OBJ-002",
+   "t": "PAST",
+   "type": "link"
+  },
+  {
+   "s": "OBJ-002",
+   "t": "AX1",
+   "type": "link"
+  },
+  {
+   "s": "OBJ-002",
+   "t": "B.thuyen-018",
+   "type": "link"
+  },
+  {
+   "s": "OBJ-002",
+   "t": "B.thuyen-004",
+   "type": "link"
+  },
+  {
+   "s": "OBJ-002",
    "t": "OBJ-001",
    "type": "link"
   },
   {
    "s": "OBJ-002",
    "t": "B.thuyen-034",
-   "type": "link"
-  },
-  {
-   "s": "OBJ-002",
-   "t": "B.thuyen-018",
    "type": "link"
   },
   {
