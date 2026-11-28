@@ -138,7 +138,7 @@ Có phần đầu (frontmatter): 354 file. Chưa chuyển sang khuôn mới (leg
 | `LAW.places.real-fiction` | `law` | `locked` | `rules/places/LAW.places.real-fiction.md` | Thuộc [[LAW.default]], phần **cứng**: không node nào bỏ được; luật riêng chỉ làm cụ thể thêm. |
 | `LAW.pov.narrator-knowledge` | `law` | `proposed` | `rules/pov/LAW.pov.narrator-knowledge.md` | Thuộc [[LAW.default]], phần **mềm**: node hoặc luật hẹp hơn thay được bằng `supersedes`, kèm lý do. Basis ART.0.7 đang `proposed`. |
 | `LAW.swearing.levels` | `law` | `proposed` | `rules/swearing/LAW.swearing.levels.md` | Thuộc [[LAW.default]], phần **mềm**: node hoặc luật hẹp hơn thay được bằng `supersedes`, kèm lý do. Basis ART.0.8 đang `proposed`. Cách d… |
-| `LAW.under-18.base` | `law` | `locked` | `rules/under-18/LAW.under-18.base.md` | Thuộc [[LAW.default]], phần **cứng**: không node nào bỏ được; luật riêng chỉ làm cụ thể thêm. |
+| `LAW.under-18.base` | `law` | `locked` | `rules/under-18/LAW.under-18.base.md` | Thuộc [[LAW.default]], phần **cứng**: không node nào bỏ được; luật riêng chỉ làm cụ thể thêm |
 | `OBJ-001` | `object` | `agreed` | `world/objects/OBJ-001.md` | **Trạng thái:** các yếu tố lá số tác giả nêu là `locked 19/11`; phần đọc trong truyện và các yếu tố Claude suy ra là `proposed`. |
 | `OBJ-002` | `object` | `agreed` | `world/objects/OBJ-002.md` | **Trạng thái:** ý tưởng và bài văn `locked 22/11` (tác giả); phần đọc trong truyện và cảnh `proposed`. |
 | `PAST` | `node` | `agreed` | `storylines/PAST/PAST.md` | Gốc của các node quá khứ. QK phát triển nhân vật qua hồi tưởng. QK không chạy song song với hiện tại; nó là **nhà sản xuất** cho các tuyế… |
