@@ -2,7 +2,7 @@
 
 Sinh bởi `npm run canon:check`. Không sửa tay. Mã → file → một câu. Mã viết trong backtick để file này không tạo cạnh trong đồ thị.
 
-Có phần đầu (frontmatter): 354 file. Chưa chuyển sang khuôn mới (legacy): 109 file.
+Có phần đầu (frontmatter): 355 file. Chưa chuyển sang khuôn mới (legacy): 109 file.
 
 | Mã | Loại | Trạng thái | File | Tóm tắt |
 | --- | --- | --- | --- | --- |
@@ -214,6 +214,7 @@ Có phần đầu (frontmatter): 354 file. Chưa chuyển sang khuôn mới (leg
 | `PROP-022` | `proposal` | `proposed` | `proposals/th-nguyen-lieu-trien-khai-production.md` | Oct 25, 2026 · @aureliustran. **[nguyên liệu: bản cũ]** Tác giả (25/10, 22:35): phần bản thiết kế hệ thống phân tán để đưa model lên prod… |
 | `PROP-023` | `proposal` | `proposed` | `proposals/th-nguyen-lieu-tu-canon.md` | Oct 25, 2026 · @aureliustran. **[nguyên liệu]** Tác giả (25/10, 22:51): trong bible và canon, những gì lấy được từ truyện cũ, liên quan đ… |
 | `PROP-024` | `proposal` | `proposed` | `proposals/th-tai-cau-truc-lab.md` | Oct 25, 2026 · @aureliustran. **[đề xuất]** Kế hoạch cho session tập trung vào TH. Ý tác giả (25/10, 21:32, nguyên văn ý): TH thật sự rất… |
+| `PROP-025` | `proposal` | `proposed` | `proposals/past-t-q1-plan-su-kien.md` | Kế hoạch dựng từ bản đề xuất sự kiện Q1 ([[PROP-003]]) và kho học liệu: mỗi lá có **vòng của lá** ([[SCH.event]]: `values` → `event` → `o… |
 | `REG.dang` | `style` | `locked` | `lib/registers/REG.dang.md` | Mục của R9 trong thư viện (kind `style`, loại `bundle`). Luật đầy đủ, ma trận và luật chuyển vẫn ở `rules/registers.md` (§1, §2.2) cho tớ… |
 | `REG.dau-tri` | `style` | `agreed` | `lib/registers/REG.dau-tri.md` | Mục của R4 trong thư viện (kind `style`, loại `bundle`). Luật đầy đủ, ma trận và luật chuyển vẫn ở `rules/registers.md` (§1) cho tới khi … |
 | `REG.day` | `style` | `locked` | `lib/registers/REG.day.md` | Mục của R7 trong thư viện (kind `style`, loại `bundle`). Luật đầy đủ, ma trận và luật chuyển vẫn ở `rules/registers.md` (§1, §2.3) cho tớ… |

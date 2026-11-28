@@ -385,6 +385,8 @@ Tác giả trả lời các câu chặn:
 
 - **Gốc tự diễn giải (tác giả 28/11):** "sự tự diễn giải có thể khởi đầu từ các sự kiện bộc lộ cảm xúc nhưng không ai quan tâm, tự quan sát từ bé." Ghi vào [[PAST]] R5 (mục *Gốc*); thêm Chặng 0 · mầm non (`proposed`).
 
+- **Kế hoạch sự kiện Q1 (tác giả 28/11: "từ đấy, plan event cho Q1"):** [[PROP-025]] (`proposed`).
+
 ## questions
 
 1. ~~Năm node con (mức vừa) hay một node với G1–G5 (mức nhẹ)?~~ đã chốt 28/11: mức vừa.

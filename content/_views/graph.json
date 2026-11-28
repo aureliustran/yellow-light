@@ -2030,6 +2030,16 @@
    "effective": ""
   },
   {
+   "id": "PROP-025",
+   "path": "proposals/past-t-q1-plan-su-kien.md",
+   "title": "PROP-025 · Kế hoạch sự kiện Q1 của Thuyên",
+   "layer": "proposals",
+   "kind": "proposal",
+   "status": "proposed",
+   "weight": {},
+   "effective": ""
+  },
+  {
    "id": "PROP-011",
    "path": "proposals/qk-t-cap-3-motif-lop-10.md",
    "title": "Đèn vàng – QK.T cấp 3: motif thất bại, hội chuyên Anh, lớp 10 và MMO",
@@ -6448,6 +6458,11 @@
    "type": "link"
   },
   {
+   "s": "PROP-003",
+   "t": "PROP-025",
+   "type": "link"
+  },
+  {
    "s": "PROP-004",
    "t": "TREE",
    "type": "merged-into"
@@ -6545,6 +6560,176 @@
   {
    "s": "PROP-002",
    "t": "SEC-002",
+   "type": "link"
+  },
+  {
+   "s": "PROP-025",
+   "t": "PAST.T.Q1",
+   "type": "touches"
+  },
+  {
+   "s": "PROP-025",
+   "t": "PROP-003",
+   "type": "touches"
+  },
+  {
+   "s": "PROP-025",
+   "t": "CH.thuyen.beliefs",
+   "type": "touches"
+  },
+  {
+   "s": "PROP-025",
+   "t": "CH.thuyen.values",
+   "type": "touches"
+  },
+  {
+   "s": "PROP-025",
+   "t": "PROP-003",
+   "type": "sources"
+  },
+  {
+   "s": "PROP-025",
+   "t": "hoc-lieu-q1",
+   "type": "sources"
+  },
+  {
+   "s": "PROP-025",
+   "t": "PAST",
+   "type": "sources"
+  },
+  {
+   "s": "PROP-025",
+   "t": "PROP-003",
+   "type": "link"
+  },
+  {
+   "s": "PROP-025",
+   "t": "SCH.event",
+   "type": "link"
+  },
+  {
+   "s": "PROP-025",
+   "t": "PAST",
+   "type": "link"
+  },
+  {
+   "s": "PROP-025",
+   "t": "PAST.T.Q1",
+   "type": "link"
+  },
+  {
+   "s": "PROP-025",
+   "t": "PAST.T",
+   "type": "link"
+  },
+  {
+   "s": "PROP-025",
+   "t": "LAW.harm.pain",
+   "type": "link"
+  },
+  {
+   "s": "PROP-025",
+   "t": "FN.thuyen.lang-kinh",
+   "type": "link"
+  },
+  {
+   "s": "PROP-025",
+   "t": "CH.thuyen.voice",
+   "type": "link"
+  },
+  {
+   "s": "PROP-025",
+   "t": "V.thuyen-004",
+   "type": "link"
+  },
+  {
+   "s": "PROP-025",
+   "t": "V.thuyen-010",
+   "type": "link"
+  },
+  {
+   "s": "PROP-025",
+   "t": "B.thuyen-024",
+   "type": "link"
+  },
+  {
+   "s": "PROP-025",
+   "t": "FN.thuyen.cai-goi",
+   "type": "link"
+  },
+  {
+   "s": "PROP-025",
+   "t": "B.thuyen-001",
+   "type": "link"
+  },
+  {
+   "s": "PROP-025",
+   "t": "B.thuyen-002",
+   "type": "link"
+  },
+  {
+   "s": "PROP-025",
+   "t": "B.thuyen-033",
+   "type": "link"
+  },
+  {
+   "s": "PROP-025",
+   "t": "B.thuyen-004",
+   "type": "link"
+  },
+  {
+   "s": "PROP-025",
+   "t": "B.thuyen-026",
+   "type": "link"
+  },
+  {
+   "s": "PROP-025",
+   "t": "OBJ-002",
+   "type": "link"
+  },
+  {
+   "s": "PROP-025",
+   "t": "FN.thuyen.hai-to-nhap",
+   "type": "link"
+  },
+  {
+   "s": "PROP-025",
+   "t": "B.thuyen-018",
+   "type": "link"
+  },
+  {
+   "s": "PROP-025",
+   "t": "B.thuyen-021",
+   "type": "link"
+  },
+  {
+   "s": "PROP-025",
+   "t": "OBJ-001",
+   "type": "link"
+  },
+  {
+   "s": "PROP-025",
+   "t": "FN.thuyen.phong-kin",
+   "type": "link"
+  },
+  {
+   "s": "PROP-025",
+   "t": "FN.thuyen.phuong-trinh",
+   "type": "link"
+  },
+  {
+   "s": "PROP-025",
+   "t": "CH.thuyen",
+   "type": "link"
+  },
+  {
+   "s": "PROP-025",
+   "t": "GUIDE.main",
+   "type": "link"
+  },
+  {
+   "s": "PROP-025",
+   "t": "FAM.T",
    "type": "link"
   },
   {
@@ -15250,6 +15435,11 @@
   {
    "s": "PROP-008",
    "t": "hai",
+   "type": "ref"
+  },
+  {
+   "s": "PROP-025",
+   "t": "registers",
    "type": "ref"
   },
   {
