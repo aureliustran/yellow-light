@@ -52,6 +52,37 @@ Bốn chỉnh so với [[PROP-003]], cho gọn và liền:
 
 Value sinh sau mỗi chặng (dùng ở lá cuối): sau A, *đếm trong đầu đáng hơn nói ra* (cần tạo, từ 001); sau B, *tự chịu đáng hơn kể* (cần tạo, từ 001 nâng cấp); sau D, [[V.thuyen-004]] (vị thế hơn nói đúng, mầm); sau chặng 0 và cái cổng, [[V.thuyen-010]] (không để ai thấy bên trong, mầm).
 
+### 1b. Bàn cờ: mười bộ luật không viết (`proposed` 28/11)
+
+Tác giả 28/11: Q1 là cuộc chơi (đọc người từ sớm, lăng kính, dữ liệu ít; phải đoán và đi trước một nước vì quyết định của người khác làm anh không an toàn), và **mở rộng luật nhà** theo yêu cầu mở rộng phạm vi người và sự việc. Luật nhà ở *Sợ* là khuôn: vài dòng có số mà ai cũng thuộc, và **một dòng không có số** đứa trẻ phải tự học bằng dữ liệu ("Anh mất gần trọn năm lớp một mới thuộc dòng cuối"). Mỗi thành phần của bản đồ giọng xã hội ([[PROP-003]]) có một bộ luật cùng khuôn ấy. Dòng không có số là thứ anh đoán sai lâu nhất; học được nó là một lần cập nhật niềm tin.
+
+| Bộ luật | Dòng có số (người ta nói ra) | Dòng không có số (thứ thật sự áp) | Anh học ở | Cập nhật |
+| --- | --- | --- | --- | --- |
+| **Nhà** (đã đăng, thêm hai dòng) | Điểm dưới bảy: thiếu mấy điểm, mấy roi. Làm vỡ đồ: năm roi. Nói leo: ba roi. Đổ cho em: thêm. | Khóc trong lúc bị đánh: thêm (đã đăng). **Làm bố mất mặt trước người ngoài.** | cái cổng; A1; B2; D1 | 001; 001 nâng cấp |
+| **Họ nội** (giỗ, mâm, nhà thờ họ) | Trẻ con ngồi mâm dưới. Người lớn hỏi thì khoanh tay, "dạ". Giấy khen đem ra giỗ. | **Con nhà ai làm xấu mặt cả họ thì cả họ nhớ.** | A1 (chị Quyên mang nhãn đi); C2; D4 | 001 (nhãn); 002 |
+| **Xóm** | Nhà có việc thì sang. Đứa nào bị đánh thì can. Giỗ chạp mời nhau. | **Nhà có thì tự lo.** | B4 (thằng Ty) | 001 nâng cấp |
+| **Trường, Đội** | Mười điểm là hoa điểm tốt. Cờ đỏ chấm lớp. Hạnh kiểm Tốt, Khá. Bị bắt nạt thì báo cô. | **Chuyện không làm xấu hồ sơ của lớp thì không có.** | A2 (sổ liên lạc); B3; C1; D2; D4 | 001; 002; 033 |
+| **Khách của bố** (người nhờ việc) | Khách đến thì chào, bưng nước, nhận quà nói "con cảm ơn". | **Lời của khách nặng hơn lời của con.** | A1; B2 (giỏ cam); 26 (ông Bính); nhịp 004 | 001; 033 |
+| **Y tế** | Cân, đo, ghi sổ; béo thì ăn ít lại. | **Con số trên cân nói thay đứa trẻ.** | A3 | 001 |
+| **Chợ** | Mua bán thì đếm tiền, thối tiền. | **Con nít không được tính tiền với người lớn.** | A0 (cái ví); A5 (bà Lựu) | 001 (đóng) |
+| **Bọn trẻ** (cùng lứa, lớn tuổi) | Chơi thì góp. Thua thì chịu. Đứa lớn được trước. | **Đứa mách là đứa thua; đứa nói trước thì được tin.** | B1; B5; D2 (lớp trưởng nói trước) | 001 nâng cấp; 033 |
+| **Thầy tử vi** (số mệnh) | Lá số, cung, sao; thầy phán thì nghe. | **Số nói gì, người lớn nghe phần mình muốn nghe.** | E3 ([[OBJ-001]]) | 024 |
+| **Mạng xã hội** (2015) | Đăng ảnh, thả tim, bình luận. | **Thứ được đăng là thứ khoe được.** | E2; E3 | 024 |
+
+**Luật va nhau, nên không có nước đi an toàn:**
+
+| Va | Một bên bảo | Bên kia bảo | Ở |
+| --- | --- | --- | --- |
+| Trường × nhà | bị bắt nạt thì báo cô | đừng để cô gọi cho bố | B2–B3 |
+| Trường × bọn trẻ | mách thì trường xử | đứa mách là đứa thua | B5; D2 |
+| Họ × nhà | giấy khen đem ra giỗ | giấy "thi trên máy" không tính | E1 |
+| Chợ × nhà | con nít không tính tiền với người lớn | về thiếu tiền thì bị phạt | A5 (anh tự bù) |
+| Khách × sự thật | lời khách nặng hơn | anh đếm, anh thấy | A1; 26 |
+
+**Không bộ luật nào cân sự thật** ([[LAW.truth.thuyen]] C2): nhà cân thể diện, họ cân vai vế, trường cân hồ sơ, chợ cân tuổi, y tế cân con số, bọn trẻ cân ai nói trước. Đứa trẻ học điều đó qua từng dòng không có số, và từ quãng 2 dùng chính các bộ luật này làm bàn cờ ([[LAW.truth.thuyen]] C3).
+
+**Vòng lặp của ván:** dữ kiện → dự đoán (mô hình là niềm tin đang có, trường `beliefs` của lá) → nước đi ([[PAST]] R5) → kết quả → cập nhật (`belief-out`) → mô hình của ván sau. Anh thua vì dữ liệu ít (*chậm*, *lệch*) và vì lăng kính đọc nước đi chứ không đọc lòng người ([[FN.thuyen.lang-kinh]]): anh đánh cờ với những người không hề đánh cờ.
+
 ### 2. Bản đồ cả quãng (theo thời gian)
 
 Cột *Lên trang*: **cảnh** (cảnh đầy đủ), **nén** (một đoạn hoặc một câu trong cảnh khác), **đã đăng** (giữ hoặc sửa nhẹ). Id dự kiến `PAST.T.Q1-NNN` cấp khi tác giả duyệt.
