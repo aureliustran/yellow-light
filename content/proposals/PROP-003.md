@@ -174,6 +174,8 @@ Chỉ giữ sự kiện đã nằm trong định nghĩa của niềm tin `locked
 
 Tác giả 28/11: xóa mọi đề xuất sự kiện cũ của Q1–Q5 (chữ cũ ở git, commit `b9dc4e7`); viết lại cho Q1; cần thay đổi, mở rộng lượng người và sự việc; được sửa cả cảnh đã đăng. Khung giữ nguyên: xương sống chuyển tiếp (`locked 28/11`), [[OBJ-001]], [[OBJ-002]], hướng 19, hướng 21.
 
+**Học liệu** (tác giả 28/11: dùng sự kiện tương tự ở truyện khác, mục đích trong cốt truyện cùng kỹ thuật viết): [[assets/kho/hoc-lieu-q1|assets/kho/hoc-lieu-q1.md]].
+
 **Vì sao bản cũ nhẹ (chẩn đoán 28/11):** lá và niềm tin lệch nhau; niềm tin ngây thơ chưa được đặt cược; một người lớn ở một lần không đủ để đứa trẻ khái quát thành "người lớn"; các tầng xã hội chỉ làm muối dửng dưng; mọi lá cùng một cơ chế (người nhà phạt, người ngoài dửng dưng); giá thấp, đứa trẻ bị động.
 
 **Luật dựng chặng:**

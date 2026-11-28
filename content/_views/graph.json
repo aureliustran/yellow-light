@@ -100,6 +100,16 @@
    "effective": ""
   },
   {
+   "id": "hoc-lieu-q1",
+   "path": "assets/kho/hoc-lieu-q1.md",
+   "title": "Kho học liệu · Q1 của Thuyên: sự kiện tương tự ở truyện khác",
+   "layer": "assets",
+   "kind": "",
+   "status": "",
+   "weight": {},
+   "effective": ""
+  },
+  {
    "id": "02-mach-truyen",
    "path": "assets/legacy/02-mach-truyen.md",
    "title": "Đèn vàng – Mạch truyện",
@@ -4883,6 +4893,41 @@
    "type": "link"
   },
   {
+   "s": "hoc-lieu-q1",
+   "t": "PROP-003",
+   "type": "link"
+  },
+  {
+   "s": "hoc-lieu-q1",
+   "t": "PAST",
+   "type": "link"
+  },
+  {
+   "s": "hoc-lieu-q1",
+   "t": "TEC.interiority.self-inference",
+   "type": "link"
+  },
+  {
+   "s": "hoc-lieu-q1",
+   "t": "FN.thuyen.lang-kinh",
+   "type": "link"
+  },
+  {
+   "s": "hoc-lieu-q1",
+   "t": "LAW.harm.pain",
+   "type": "link"
+  },
+  {
+   "s": "hoc-lieu-q1",
+   "t": "PAST.T",
+   "type": "link"
+  },
+  {
+   "s": "hoc-lieu-q1",
+   "t": "OBJ-002",
+   "type": "link"
+  },
+  {
    "s": "mau-chuoi-cam-xuc-lop6",
    "t": "SPEC.model",
    "type": "link"
@@ -6355,6 +6400,11 @@
   {
    "s": "PROP-003",
    "t": "OBJ-001",
+   "type": "link"
+  },
+  {
+   "s": "PROP-003",
+   "t": "hoc-lieu-q1",
    "type": "link"
   },
   {
