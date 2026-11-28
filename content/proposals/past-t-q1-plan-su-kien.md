@@ -52,36 +52,41 @@ Bốn chỉnh so với [[PROP-003]], cho gọn và liền:
 
 Value sinh sau mỗi chặng (dùng ở lá cuối): sau A, *đếm trong đầu đáng hơn nói ra* (cần tạo, từ 001); sau B, *tự chịu đáng hơn kể* (cần tạo, từ 001 nâng cấp); sau D, [[V.thuyen-004]] (vị thế hơn nói đúng, mầm); sau chặng 0 và cái cổng, [[V.thuyen-010]] (không để ai thấy bên trong, mầm).
 
-### 1b. Bàn cờ: mười bộ luật không viết (`proposed` 28/11)
+### 1b. Bàn cờ: đọc người, không chỉ đọc luật (`proposed` 28/11)
 
-Tác giả 28/11: Q1 là cuộc chơi (đọc người từ sớm, lăng kính, dữ liệu ít; phải đoán và đi trước một nước vì quyết định của người khác làm anh không an toàn), và **mở rộng luật nhà** theo yêu cầu mở rộng phạm vi người và sự việc. Luật nhà ở *Sợ* là khuôn: vài dòng có số mà ai cũng thuộc, và **một dòng không có số** đứa trẻ phải tự học bằng dữ liệu ("Anh mất gần trọn năm lớp một mới thuộc dòng cuối"). Mỗi thành phần của bản đồ giọng xã hội ([[PROP-003]]) có một bộ luật cùng khuôn ấy. Dòng không có số là thứ anh đoán sai lâu nhất; học được nó là một lần cập nhật niềm tin.
+Tác giả 28/11: Q1 là cuộc chơi (đọc người từ sớm, lăng kính, dữ liệu ít; phải đoán và đi trước một nước vì quyết định của người khác làm anh không an toàn); mở rộng luật nhà theo yêu cầu mở rộng phạm vi; và **"thay vì đọc pattern hành vi thành luật, đọc sâu hơn: đọc con người, tức là nguyên do tại sao họ muốn mọi thứ hoạt động theo pattern ấy"**.
 
-| Bộ luật | Dòng có số (người ta nói ra) | Dòng không có số (thứ thật sự áp) | Anh học ở | Cập nhật |
-| --- | --- | --- | --- | --- |
-| **Nhà** (đã đăng, thêm hai dòng) | Điểm dưới bảy: thiếu mấy điểm, mấy roi. Làm vỡ đồ: năm roi. Nói leo: ba roi. Đổ cho em: thêm. | Khóc trong lúc bị đánh: thêm (đã đăng). **Làm bố mất mặt trước người ngoài.** | cái cổng; A1; B2; D1 | 001; 001 nâng cấp |
-| **Họ nội** (giỗ, mâm, nhà thờ họ) | Trẻ con ngồi mâm dưới. Người lớn hỏi thì khoanh tay, "dạ". Giấy khen đem ra giỗ. | **Con nhà ai làm xấu mặt cả họ thì cả họ nhớ.** | A1 (chị Quyên mang nhãn đi); C2; D4 | 001 (nhãn); 002 |
-| **Xóm** | Nhà có việc thì sang. Đứa nào bị đánh thì can. Giỗ chạp mời nhau. | **Nhà có thì tự lo.** | B4 (thằng Ty) | 001 nâng cấp |
-| **Trường, Đội** | Mười điểm là hoa điểm tốt. Cờ đỏ chấm lớp. Hạnh kiểm Tốt, Khá. Bị bắt nạt thì báo cô. | **Chuyện không làm xấu hồ sơ của lớp thì không có.** | A2 (sổ liên lạc); B3; C1; D2; D4 | 001; 002; 033 |
-| **Khách của bố** (người nhờ việc) | Khách đến thì chào, bưng nước, nhận quà nói "con cảm ơn". | **Lời của khách nặng hơn lời của con.** | A1; B2 (giỏ cam); 26 (ông Bính); nhịp 004 | 001; 033 |
-| **Y tế** | Cân, đo, ghi sổ; béo thì ăn ít lại. | **Con số trên cân nói thay đứa trẻ.** | A3 | 001 |
-| **Chợ** | Mua bán thì đếm tiền, thối tiền. | **Con nít không được tính tiền với người lớn.** | A0 (cái ví); A5 (bà Lựu) | 001 (đóng) |
-| **Bọn trẻ** (cùng lứa, lớn tuổi) | Chơi thì góp. Thua thì chịu. Đứa lớn được trước. | **Đứa mách là đứa thua; đứa nói trước thì được tin.** | B1; B5; D2 (lớp trưởng nói trước) | 001 nâng cấp; 033 |
-| **Thầy tử vi** (số mệnh) | Lá số, cung, sao; thầy phán thì nghe. | **Số nói gì, người lớn nghe phần mình muốn nghe.** | E3 ([[OBJ-001]]) | 024 |
-| **Mạng xã hội** (2015) | Đăng ảnh, thả tim, bình luận. | **Thứ được đăng là thứ khoe được.** | E2; E3 | 024 |
+Luật nhà ở *Sợ* là khuôn bề mặt: vài dòng có số và một dòng không có số. Bên dưới mỗi dòng là **một người giữ luật** và **một nguyên do**; nguyên do ấy thường là sức ép từ một tầng phía trên người ấy. Mọi người đều bị ép, theo logic bình thường của họ (hướng 19).
 
-**Luật va nhau, nên không có nước đi an toàn:**
+| Bộ luật | Người giữ | Dòng không có số | Vì sao họ muốn thế | Tầng ép lên họ | Q1, anh đọc ra (lệch) |
+| --- | --- | --- | --- | --- | --- |
+| **Nhà** (đã đăng, thêm một dòng) | mẹ, bố | Khóc trong lúc bị đánh: thêm (đã đăng). Làm bố mất mặt trước người ngoài. | Mẹ là con dâu: họ chấm mẹ qua con. Bố là cán bộ: người trong xã nhìn nhà ông để đo ông. Cả hai lớn lên trong đói; con đã no ấm thì phần còn lại để lo là thể diện ([[AX3]]) | họ nội; xã, cơ quan | *Mẹ ghét mình. Bố thương khách hơn con.* (đọc ý, quy về mình) |
+| **Họ nội** | bác Hùng, cô Hoa, chị Quyên | Con nhà ai làm xấu mặt cả họ thì cả họ nhớ. | Một nhà làm to thì cả họ nhờ; con nhà làm to mà hỏng thì các nhà kém hơn đỡ thấy mình thua. Con cô Hoa kém Thuyên, nên cái nhãn làm cô nhẹ lòng | so sánh giữa các nhà | *Họ ghét mình.* |
+| **Xóm** | bà hàng xóm, nhà Ty | Nhà có thì tự lo. | Thương nhà nghèo là cách xóm giữ nhau. Xóm cần nhà ông có chức (giấy tờ, việc làm) mà cũng ghen nhà ấy; thương con nhà ấy công khai thì như nịnh | nhà có chức | *Mình không đáng thương.* |
+| **Trường, Đội** | cô Vân, cô hiệu phó, cô chủ nhiệm | Chuyện không làm xấu hồ sơ của lớp thì không có. | Thi đua quyết định danh hiệu, thưởng, chuyển công tác; một vụ bắt nạt là một vết trên báo cáo. Lớp trưởng là con cô hiệu phó | phòng giáo dục, chỉ tiêu | *Cô bênh nó.* |
+| **Khách của bố** | ông Bính | Lời của khách nặng hơn lời của con. | Ông cần chữ ký của bố; bố cần ông. Một câu của đứa trẻ có thể làm vỡ cả hai cái lợi | cơ chế xin, cho | *Người lớn bênh nhau.* |
+| **Y tế** | cô Lài | Con số trên cân nói thay đứa trẻ. | Một mình khám năm trăm đứa; tỷ lệ béo phì phải báo lên; không có giờ để nghe | chỉ tiêu báo cáo | *Cô không tin mình.* |
+| **Chợ** | bà Lựu | Con nít không được tính tiền với người lớn. | Bán chịu, lời mỏng. Năm nghìn với nhà ấy không là gì, với bà là một bữa; thối thiếu đứa nhà có là cách bà tự cân lại cho mình | cái nghèo | *Bà gian.* |
+| **Bọn trẻ** | Cường; lớp trưởng | Đứa mách là đứa thua; đứa nói trước thì được tin. | Cường bị bố đánh ở nhà, nghe bố mẹ nói nhà ông X giàu nhờ chức; trấn tiền là lấy lại thứ nó được nghe là của nó. Lớp trưởng sợ mẹ mình (cô hiệu phó) hơn sợ cô chủ nhiệm | bố mẹ chúng | *Chúng ghét mình vì mình béo, vì nhà mình có.* (nửa) |
+| **Thầy tử vi** | thầy | Số nói gì, người lớn nghe phần mình muốn nghe. | Thầy sống bằng nỗi lo của người đến hỏi; nói điều họ trả tiền để nghe | nỗi lo của mẹ | *Mẹ tin thầy hơn tin mình.* |
+| **Mạng xã hội** | mẹ | Thứ được đăng là thứ khoe được. | Mẹ cũng bị chấm: bình luận của họ hàng dưới ảnh là cách họ chấm mẹ | họ, đồng nghiệp | *Mẹ chỉ khoe cái mẹ thích.* |
 
-| Va | Một bên bảo | Bên kia bảo | Ở |
+**Chuỗi sức ép:** phòng giáo dục, xã, cơ quan → bố, ban giám hiệu → mẹ, các cô → họ, xóm, bọn trẻ → Thuyên. Ai cũng bị một tầng ép xuống. Ở Q1 anh đứng ở đáy, và dưới anh không có ai. (Hướng, không thuộc Q1: từ Q2 anh tìm ra người đứng dưới mình, [[AX9]].)
+
+**Độ sâu đọc người lớn dần qua Q1** (mỗi bậc là một lần cập nhật trong vòng lặp):
+
+| Bậc | Lúc | Anh đọc | Lệch ở đâu |
 | --- | --- | --- | --- |
-| Trường × nhà | bị bắt nạt thì báo cô | đừng để cô gọi cho bố | B2–B3 |
-| Trường × bọn trẻ | mách thì trường xử | đứa mách là đứa thua | B5; D2 |
-| Họ × nhà | giấy khen đem ra giỗ | giấy "thi trên máy" không tính | E1 |
-| Chợ × nhà | con nít không tính tiền với người lớn | về thiếu tiền thì bị phạt | A5 (anh tự bù) |
-| Khách × sự thật | lời khách nặng hơn | anh đếm, anh thấy | A1; 26 |
+| 1 · hành vi | chặng 0, cái cổng | khóc thì ra ngoài; nín thì được vào | không thấy người, chỉ thấy luật lệ của cái cổng |
+| 2 · luật | chặng A, B | các dòng không có số | nghĩ luật là của người trước mặt |
+| 3 · người trước mặt | chặng C, D | động cơ của người đang phạt mình | quy động cơ về mình (*mẹ ghét mình*); không thấy tầng trên |
+| 4 · một tầng lên | chặng E | mẹ khoe vì họ so; mẹ tin thầy vì mẹ lo; cô xử vì cô sợ sổ | trúng một nửa: thấy sức ép, vẫn mù với tình cảm người ta dành cho mình (C7) |
 
-**Không bộ luật nào cân sự thật** ([[LAW.truth.thuyen]] C2): nhà cân thể diện, họ cân vai vế, trường cân hồ sơ, chợ cân tuổi, y tế cân con số, bọn trẻ cân ai nói trước. Đứa trẻ học điều đó qua từng dòng không có số, và từ quãng 2 dùng chính các bộ luật này làm bàn cờ ([[LAW.truth.thuyen]] C3).
+**Vòng lặp của ván:** dữ kiện → dự đoán (mô hình là niềm tin và độ sâu đang có) → nước đi ([[PAST]] R5) → kết quả → cập nhật → mô hình của ván sau. Anh thua vì dữ liệu ít (*chậm*, *lệch*) và vì đọc người ở bậc thấp hơn chỗ nguyên do thật nằm.
 
-**Vòng lặp của ván:** dữ kiện → dự đoán (mô hình là niềm tin đang có, trường `beliefs` của lá) → nước đi ([[PAST]] R5) → kết quả → cập nhật (`belief-out`) → mô hình của ván sau. Anh thua vì dữ liệu ít (*chậm*, *lệch*) và vì lăng kính đọc nước đi chứ không đọc lòng người ([[FN.thuyen.lang-kinh]]): anh đánh cờ với những người không hề đánh cờ.
+**Không ai cân sự thật** ([[LAW.truth.thuyen]] C2): mỗi người cân thứ đang ép lên chính họ (thể diện, vai vế, hồ sơ, chữ ký, chỉ tiêu, một bữa ăn). Từ quãng 2 anh dùng chính chuỗi sức ép ấy làm bàn cờ (C3: kéo tầng trên để đẩy tầng dưới).
+
+**Va với canon, chờ tác giả:** [[FN.thuyen.lang-kinh]] ghi lăng kính "khách quan với lập luận, mù với lòng người" (cơ chế `locked 04/11`). Đề xuất đọc cho khớp: anh đọc được **động cơ** (lợi, sợ, sức ép từ tầng trên), mù với **tình cảm** (thương, ghét không vì lợi hại), nhất là tình cảm dành cho mình.
 
 ### 2. Bản đồ cả quãng (theo thời gian)
 
