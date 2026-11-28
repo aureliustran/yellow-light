@@ -391,6 +391,8 @@ Tác giả trả lời các câu chặn:
 
 - **Sự thật (tác giả 28/11):** "đừng dùng từ lẽ phải, đúng, công lý. dùng từ sự thật, và về sau thuyên coi sự thật như 1 công cụ hơn là tham số cho cán cân công lý." Không duyệt hình tượng (trang Galileo, Sao Diêm Vương); giữ quan niệm, làm thành luật: [[LAW.truth.thuyen]] (căn cứ [[ART.0]] điều 0.10, câu chữ `proposed`).
 
+- **Q1 là cuộc chơi (tác giả 28/11):** "về Q1, có thể viết theo form đọc người từ sớm, sử dụng lăng kính, nhưng dữ liệu quá ít nên đưa ra kết quả như đã thống nhất. Anh phải liên tục predict, outmaneuver bởi vì quyết định và hành động của người khác khiến anh cảm thấy không an toàn, ngoài việc không ai quan tâm ra. Đặt anh vào cuộc chơi từ lúc bé, bắt buộc anh phải chống đối, qua quá trình đấu tranh hình thành niềm tin và tư duy từ niềm tin sớm (trong vòng lặp)." Cách áp vào kế hoạch: chờ duyệt ([[PROP-025]]).
+
 ## questions
 
 1. ~~Năm node con (mức vừa) hay một node với G1–G5 (mức nhẹ)?~~ đã chốt 28/11: mức vừa.
