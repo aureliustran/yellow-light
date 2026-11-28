@@ -196,9 +196,9 @@ Ngây thơ: *nói đúng thì người ta tin.* Cơ chế: lời bị trừ giá
 | Lá | Thời gian | Thành phần, logic | Sự việc, lựa chọn của anh | Giá | Phán quyết |
 | --- | --- | --- | --- | --- | --- |
 | A0 · Cái ví (cược) | 4/2011 | Người lạ ngoài chợ | Anh nhặt được cái ví ở cổng chợ huyện, đứng chờ đến khi người đánh rơi quay lại; người ấy đếm tiền, đủ, xoa đầu anh trước mấy người bán hàng: "thằng ni thật thà" | (không) | Nói thật thì được tin |
-| A1 · Phong bì ở tiệc mừng thọ (lá chính) | 8/2011, hè sau lớp 1 | Họ nội, thể diện; người nhờ việc bố | Tiệc mừng thọ bà nội ở quê. Anh thấy thằng Hòe rút một phong bì trên mâm lễ nhét vào túi quần. Anh nói to với bố trước mâm. Ông Bính cười: "trẻ con nói bậy"; không ai bảo Hòe lộn túi. Bố bắt anh khoanh tay xin lỗi ông Bính trước cả họ. Tối, sau khi khách về, bố đánh vì "làm bố mất mặt với người ta" | roi; xin lỗi trước họ | Người lớn đã có câu trả lời trước khi kiểm |
+| A1 · Phong bì ở tiệc mừng thọ (lá chính) | 8/2011, hè sau lớp 1 | Họ nội, thể diện; người nhờ việc bố | Tiệc mừng thọ bà nội ở quê. Anh thấy thằng Hòe rút một phong bì trên mâm lễ nhét vào túi quần. **Tự diễn giải (sai):** nói riêng với bố thì bố bảo trẻ con nói bậy; nói trước mâm thì nhiều người làm chứng, phải có người bảo Hòe lộn túi. Anh nói to trước mâm. Ông Bính cười: "trẻ con nói bậy"; không ai bảo Hòe lộn túi. Bố bắt anh khoanh tay xin lỗi ông Bính trước cả họ. Tối, sau khi khách về, bố đánh vì "làm bố mất mặt với người ta" | roi; xin lỗi trước họ | Người lớn đã có câu trả lời trước khi kiểm |
 | A2 · Nhãn "nói điêu" | 9–10/2011, đầu lớp 2 | Họ nội → xóm → trường | Chị Quyên kể chuyện ở xóm; trẻ con gọi anh "thằng nói điêu". Anh báo cô Thu là bị lấy hộp bút; cô Thu (nghe chuyện ở xóm): "nghe nói em hay bịa, có thật không?", không cho lục cặp ai | hộp bút | Câu chuyện về mình đến trước mình |
-| A3 · Khám sức khỏe | 10/2011 | Y tế, sức khỏe | Cô Lài ghi "béo phì", nói với mẹ trước hàng. Anh nói thật mình ăn ít hơn anh Nam. Cô cười: "béo rứa mà ăn ít". Mẹ cắt cơm tối, cả nhà ăn trước mặt anh nhiều tuần | bữa tối | Cái thân hình đã trả lời thay anh |
+| A3 · Khám sức khỏe | 10/2011 | Y tế, sức khỏe | Cô Lài ghi "béo phì", nói với mẹ trước hàng. Anh nói thật mình ăn ít hơn anh Nam; cô cười: "béo rứa mà ăn ít". **Tự diễn giải (sai):** cái cân là bằng chứng, cân xuống thì cô phải tin. Anh bỏ ăn sáng hai tuần, đổ phần xôi cho chó nhà bác Thành, xin cô cân lại. Cô Lài bận, không cân, báo với mẹ là anh "bỏ bữa để đối phó". Mẹ cắt cơm tối, cả nhà ăn trước mặt anh nhiều tuần | đói hai tuần, rồi bữa tối | Cái thân hình đã trả lời thay anh; bằng chứng của mình không ai cân |
 | A4 · Đếm bánh (nhịp, *Sợ*, giữ) | Tết lớp 2, 1/2012 | Họ nội | Như đã đăng; thêm một câu: bác Hùng "thằng ni có tiếng rồi" (cái nhãn ngồi cùng mâm) | xấu hổ | "Ngài lớn nói thì nghe" |
 | A5 · Hàng bà Lựu (cuối) | 2/2012 | Người lạ ngoài chợ; "nhà ấy có" | Bà Lựu thối thiếu. Anh đếm hai lần, **không nói gì** (áp dụng bài học), cầm tiền về, tự lấy tiền mừng tuổi bù vào. Mẹ đếm, đủ, khen: "biết điều, không như hồi trước"; bà Lựu cho cái kẹo vì "thằng ni ngoan, không nhiều chuyện" | tiền mừng tuổi của mình | Im thì được khen; đếm trong đầu |
 
@@ -210,7 +210,7 @@ Ngây thơ: *người lớn biết thì sẽ giúp.* Cơ chế: nỗi đau bị 
 
 | Lá | Thời gian | Thành phần, logic | Sự việc, lựa chọn của anh | Giá | Phán quyết |
 | --- | --- | --- | --- | --- | --- |
-| B1 · Tiền ăn sáng | 3/2012 | Bạn lớn tuổi; "nhà mi giàu" | Cường và hai đứa lớp 5 chặn ở đường tắt sau trường, lấy tiền ăn sáng nhiều tuần: "nhà mi giàu, nộp thuế". Anh nhịn đói đến trưa | đói; tiền | (chưa) |
+| B1 · Tiền ăn sáng | 3/2012 | Bạn lớn tuổi; "nhà mi giàu" | Cường và hai đứa lớp 5 chặn ở đường tắt sau trường, lấy tiền ăn sáng: "nhà mi giàu, nộp thuế". **Tự diễn giải:** đổi đường thì chúng chờ ở đường khác; giấu tiền trong giày thì chúng lục cặp không thấy. Hôm bị chặn, Cường hỏi tiền đâu; anh nghĩ một câu trả lời quá lâu (**chậm**) và cúi nhìn xuống chân. Chúng lột giày, lấy tiền, ném giày lên mái nhà kho | tiền; đôi giày; đi chân đất về | Chỗ giấu của mình bị đọc ra trước khi mình kịp nói |
 | B2 · Kể với mẹ (cược vỡ) | 4/2012 | Mẹ; bố, thể diện | Anh kể. Mẹ: "đưa tiền cho người ta là mi ngu". Bố sang nhà Cường, không mắng ai: ông có chức không chấp trẻ con. Hôm sau bố mẹ Cường mang giỏ cam sang xin lỗi **bố**; bố bắt anh bưng nước, cười "trẻ con có chi mô" | đứng bưng nước | Chuyện của anh thành chuyện của bố |
 | B3 · Cô Vân | 4/2012 | Đội; thi đua | Anh lên phòng Đội kể. Cô Vân: "ngoài cổng trường không phải việc của trường; em là con chú X thì phải biết làm gương, đừng làm to" | (không) | Trường cần hồ sơ sạch |
 | B4 · Thằng Ty | 4/2012 | Xóm; "nhà ấy sướng" | Cùng tuần, Cường đánh Ty chảy máu mũi; cả xóm kéo sang nhà Cường đòi lẽ, mẹ Ty được cho gạo. Anh đứng ở cổng; bà hàng xóm: "mi thì sướng rồi, bố mi lo hết" | (không) | Đau của nhà có thì không tính |
@@ -228,7 +228,7 @@ Ngây thơ: *thứ mình yêu là tốt.* Cơ chế: thứ mình yêu thành cá
 | C1 · Tranh "Ước mơ của em" | 3/2013 | Đội; thi đua | Cuộc thi vẽ của Đội. Anh vẽ tinh vân con cua và mình đứng cạnh kính thiên văn. Cô Vân chấm: "vẽ chi đen xì, ước mơ phải có ích cho xã hội"; tranh treo ở cuối hành lang cùng mấy bức bị loại. Bọn lớp trên thấy, đặt tên "thằng sao béo" | cái tên | Thứ mình yêu không phải ước mơ |
 | C2 · Mâm giỗ | 3/2013 | Họ nội; thể diện | Chị Quyên kể chuyện cái tên; mẹ thêm: "đọc sao với trăng mà Tiếng Việt sáu điểm"; bác Hùng: "ngắm sao thì ra đồng mà ngắm"; cả mâm cười | (không) | Yêu thứ vô ích là chuyện để cười |
 | C3 · Ông đi | 4/2013 | (vắng) | Hiệu sách đóng cửa; ông mang cuốn gốc đi công tác ([[OBJ-002]]). Anh đứng trước cửa cuốn ba buổi chiều | người nghe duy nhất | (không ai thay chỗ) |
-| C4 · Xe rác (cuối) | 4/2013 | Mẹ; lao công; trẻ con xóm | Mẹ bắt **anh tự tay** mang bản photo ra xe rác đầu ngõ, trước bọn trẻ đang hô "sao béo". Chị lao công: "giấy ni bán ve chai được đó". Anh vứt, không khóc (áp dụng bài học của chặng A, B); giấu lại ba tờ pơ-luya trong hộp bút (chi tiết đã đăng). Cuối kỳ Tiếng Việt lên tám; mẹ khen ở mâm: "bỏ cái của nợ đi là học lên liền" | bản photo | Bỏ thứ mình yêu thì được khen; muốn giữ thì giấu |
+| C4 · Xe rác (cuối) | 4/2013 | Mẹ; lao công; trẻ con xóm | Mẹ bắt **anh tự tay** mang bản photo ra xe rác đầu ngõ, trước bọn trẻ đang hô "sao béo". **Tự diễn giải (đúng, lần đầu):** vứt nhanh, không khóc thì mẹ yên lòng, sẽ không lục hộp bút; ba tờ pơ-luya là của mình vẽ, không phải của sách. Anh vứt, không khóc, giấu ba tờ pơ-luya trong hộp bút (chi tiết đã đăng); mẹ không lục. Chị lao công: "giấy ni bán ve chai được đó". Cuối kỳ Tiếng Việt lên tám; mẹ khen ở mâm: "bỏ cái của nợ đi là học lên liền" | bản photo | Bỏ thứ mình yêu thì được khen; muốn giữ thì giấu (diễn giải đúng đầu tiên dạy anh cách giấu) |
 
 #### Chặng D · [[B.thuyen-033]] · lớp 4: đúng mà vẫn bị phạt; cái đúng cần chỗ cao
 
@@ -260,7 +260,7 @@ Ngây thơ: *cố thì được khen.* Cơ chế: cố gắng thật bị đo b�
 | E0 · Bài toán một tháng (cược) | 10/2014 | Thầy Lộc | Anh tự giải một bài khó suốt một tháng; thầy chấm mười, khen trước lớp | (không) | Cố thì được khen |
 | E1 · Violympic | 1–3/2015 | Mẹ; họ nội | Anh tự luyện giải Toán qua mạng ở quán net, vào vòng huyện. Mẹ: "thi trên máy là chơi game"; cùng tháng anh Nam được giải Văn huyện, mẹ kể ở mâm, giấy của Nam được chụp ảnh | (không) | Thứ không có trên thước của mẹ thì không phải thành tích |
 | E2 · Facebook | 3/2015 | Mạng xã hội | Mẹ đăng ảnh giấy khen của Nam và Khánh, khen cả hai; dưới ảnh cả nhà có anh, một người họ bình luận về cân nặng; mẹ thả tim | (không) | Cái được khoe là cái đo được |
-| E3 · Lá số (cuối, [[OBJ-001]]) | 4/2015 | Thầy tử vi; số mệnh | Như [[OBJ-001]] (mâm giỗ cười "thằng ni mà phú à"). Thêm giá: theo lời thầy "văn tinh", mẹ cho anh nghỉ lớp của thầy Lộc để học thêm Văn. Anh không xin lại; cuối năm Văn tám điểm, mẹ đăng Facebook lần đầu ảnh giấy khen của anh | lớp Toán | Mình chưa chạm vạch; đây là một bài toán |
+| E3 · Lá số (cuối, [[OBJ-001]]) | 4/2015 | Thầy tử vi; số mệnh; người quen của bố | Như [[OBJ-001]] (mâm giỗ cười "thằng ni mà phú à"). Theo lời thầy "văn tinh", mẹ cho anh nghỉ lớp thầy Lộc để học thêm Văn. **Tự diễn giải:** mẹ cần thấy điểm Văn, không cần biết anh học gì thêm; Văn lên thì Toán là chuyện của mình. Anh học Văn đủ để lên tám, và lấy tiền ăn sáng ra quán net luyện Toán. Chủ quán là người quen của bố, kể lại; mẹ thu tiền ăn sáng, khóa máy tính ở nhà. Cuối năm Văn tám điểm, mẹ đăng Facebook lần đầu ảnh giấy khen của anh | lớp Toán; tiền ăn sáng; máy tính | Mình chưa chạm vạch; đây là một bài toán |
 
 #### Kiểm
 
@@ -268,6 +268,7 @@ Ngây thơ: *cố thì được khen.* Cơ chế: cố gắng thật bị đo b�
 - **Nhãn đi qua các tầng:** "nói điêu" (họ → xóm → trường), "sao béo" (Đội → trẻ con → mâm giỗ), "gian lận" (lớp → học bạ → mâm giỗ).
 - **Lá cuối được thưởng:** A5 (khen biết điều), B5 (khen biết tự lo), C4 (khen học lên), D4 (hạnh kiểm Tốt), E3 (ảnh lần đầu lên Facebook).
 - **Bố mẹ là người thường:** phạt theo luật nhà; xã hội đứng về phía họ (hướng 19). Không bỏ đói kéo dài, không tra tấn.
+- **[[PAST]] R5 (không chịu trận, 28/11):** mỗi lá có nhịp tự diễn giải trước hành động. Kiểu *sai*: A1, A3, D1; kiểu *chậm*: B1, D2; diễn giải đúng mà vẫn mất hoặc chỉ cứu được một phần: C4, E3; lá cuối A5, B5, D4 là lựa chọn im có lý do riêng. Nhịp 004 miễn (`seen: khong`).
 - **Bạn cùng lứa:** đơn giản, không mưu (hướng 21): Hòe, Cường, lớp trưởng làm đau vì lợi, vì sợ, vì vui.
 - **Chưa kiểm:** các chương đã đăng ngoài *Sợ*, *Tiếc nuối*; khớp với [[FAM.T]] (chức danh của bố, câu 11); mật độ (khoảng hai mươi sáu lá); vị trí lên trang trong chuỗi interlude (câu 10).
 
@@ -364,6 +365,8 @@ Tác giả trả lời các câu chặn:
 - **Lá 5b (tác giả 28/11):** "Cho lớp trưởng xem bài xong cả 2 bài bị thu"; thay bản tố quay cóp. Câu chữ lá là đề xuất của Claude.
 
 - **Đề xuất sự kiện (tác giả 28/11):** xóa mọi đề xuất sự kiện cho các Q; viết lại cho Q1 (mục *Q1 · Đề xuất sự kiện*). Giữ: hướng của tác giả, khuôn, bản đồ giọng xã hội, xương sống niềm tin, danh sách neo, quyết định.
+
+- **[[PAST]] R5 `locked 28/11` (tác giả):** "không phải nằm im chịu trận và làm theo luật ngay từ đầu; cân nhắc hành động sau khi bản thân tự diễn giải; theo luật hay lời người khác hay không cũng theo sự tự diễn giải đó; ban đầu có thể fail vì overthinking không làm kịp hoặc suy luận sai." Ghi ở cấp PAST. Kèm: lăng kính mở cho cấp 1 nhưng vẫn sợ khi dùng sai, vì chưa nhận thức được góc nhìn chủ quan của người xung quanh ([[FN.thuyen.lang-kinh]]); duyệt nguyên đề xuất hai tốc độ ([[FN.thuyen.adhd]]), ngoại lệ C7, cân với hướng 19. Năm lá A1, A3, B1, C4, E3 sửa theo R5.
 
 ## questions
 

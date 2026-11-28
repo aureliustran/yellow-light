@@ -63,6 +63,7 @@ Phần đã có chỗ khác: suy diễn sai là nấc `ngo-nhan` của niềm ti
 
 ## fails
 
+- Ở PAST, hành động theo diễn giải là bắt buộc, không tùy chọn ([[PAST]] R5, 28/11).
 - Suy diễn không có dữ kiện cụ thể, hoặc sai không hợp tuổi (trẻ con sai kiểu người lớn).
 - Người kể sửa suy diễn bằng lời bình; sự thật phải lộ qua sự việc, vật, hoặc POV khác.
 - Suy diễn sai mà nhân vật không hành động theo: thành suy nghĩ thừa.

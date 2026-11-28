@@ -5763,6 +5763,11 @@
    "type": "link"
   },
   {
+   "s": "TEC.interiority.self-inference",
+   "t": "PAST",
+   "type": "link"
+  },
+  {
    "s": "TEC.intimacy.gaze",
    "t": "LAW.intimacy.limits",
    "type": "link"
@@ -6354,6 +6359,11 @@
   },
   {
    "s": "PROP-003",
+   "t": "PAST",
+   "type": "link"
+  },
+  {
+   "s": "PROP-003",
    "t": "FAM.T",
    "type": "link"
   },
@@ -6369,17 +6379,22 @@
   },
   {
    "s": "PROP-003",
-   "t": "PAST",
-   "type": "link"
-  },
-  {
-   "s": "PROP-003",
    "t": "CH.thuyen",
    "type": "link"
   },
   {
    "s": "PROP-003",
    "t": "PAST.T.Q2",
+   "type": "link"
+  },
+  {
+   "s": "PROP-003",
+   "t": "FN.thuyen.lang-kinh",
+   "type": "link"
+  },
+  {
+   "s": "PROP-003",
+   "t": "FN.thuyen.adhd",
    "type": "link"
   },
   {
@@ -8549,7 +8564,22 @@
   },
   {
    "s": "PAST",
+   "t": "TEC.interiority.self-inference",
+   "type": "link"
+  },
+  {
+   "s": "PAST",
+   "t": "FN.thuyen.adhd",
+   "type": "link"
+  },
+  {
+   "s": "PAST",
    "t": "CH.thuyen.beliefs",
+   "type": "link"
+  },
+  {
+   "s": "PAST",
+   "t": "B.thuyen-004",
    "type": "link"
   },
   {
@@ -12683,6 +12713,11 @@
    "type": "parent"
   },
   {
+   "s": "FN.thuyen.adhd",
+   "t": "PAST",
+   "type": "link"
+  },
+  {
    "s": "FN.thuyen.cai-goi",
    "t": "CH.thuyen.mechanics",
    "type": "parent"
@@ -12845,6 +12880,11 @@
   {
    "s": "FN.thuyen.lang-kinh",
    "t": "TEC.interiority.ideal-self",
+   "type": "link"
+  },
+  {
+   "s": "FN.thuyen.lang-kinh",
+   "t": "PAST",
    "type": "link"
   },
   {

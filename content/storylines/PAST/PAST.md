@@ -3,7 +3,7 @@ id: PAST
 kind: node
 parent: "[[TREE]]"
 status: agreed
-updated: 2026-11-10
+updated: 2026-11-28
 participants: []
 axes: [AX2, AX3, AX4, AX7, AX9]
 weight: {OPEN: SSS, P1: A, P2: B, BREAK: A, AFTER: S}
@@ -50,9 +50,9 @@ Một neo quá khứ (một lá tình tiết của node con) có năm trường:
 
 Trong khuôn lá ([[SCH.event]]): sự kiện → `event`; niềm tin xuất ra → `beliefs`; nấc, trục → `level`, `axis`; cầu bằng vật và móc hiện tại → ghi chú trong thân lá.
 
-## laws `locked 26/10, 30/10`
+## laws `locked 26/10, 30/10, 28/11`
 
-Bốn luật kể quá khứ, áp cho mọi node con.
+Năm luật kể quá khứ, áp cho mọi node con (R5 thêm 28/11).
 
 ### PAST.R1
 Không có neo nào không xuất niềm tin.
@@ -69,6 +69,14 @@ Mảnh hồi tưởng được chèn khi hiện tại chạm niềm tin của n�
    **`locked 30/10` Chuỗi hồi tưởng.** Đơn vị được chèn là **chuỗi hồi tưởng**, không phải từng mảnh lẻ. Một chuỗi là các mảnh (interlude) liền nhau của cùng một quãng, kể theo thứ tự thời gian quá khứ. Cả chuỗi được chèn vào khi hiện tại chạm niềm tin gốc của chuỗi; bên trong chuỗi, các mảnh nối nhau mà không cần tác nhân riêng, và không xen chương hiện tại vào giữa. Mỗi mảnh vẫn mở bằng một câu anh viết dở và có một khung hiện tại ngắn ở đầu, cuối (đêm này, đêm sau anh mở file viết tiếp). Áp dụng: quãng 1 và quãng 2 của Thuyên là **một chuỗi mười ba interlude** (cấp 2 → hết cấp 3: *Sợ*, *Tiếc nuối*, *Nhục nhã*, *Hả hê*, *Trống rỗng*, *Hoan hỉ*, *Hiếu thắng*, *Kiêu hãnh*, *Tủi hổ*, *Hụt hẫng*, *Biết ơn*, *Hy vọng*, *Phẫn uất*), chèn ngay sau đêm sân sau summit, tác nhân là đêm kiểm kê *kẻ cực mạnh mà người ta nể, quý, không còn sợ* → *Vậy còn thằng bé ấy?* (B.thuyen-024, B.thuyen-029, H9). Quãng 1 trả lời *thằng bé ấy là ai*, quãng 2 trả lời *làm sao nó thành kẻ mạnh*. Tác nhân cũ của tám interlude quãng 2 thành nhịp vang trong GĐ1, không còn là điểm chèn.
 
    **`locked 30/10` Luật khung.** Khung hiện tại của chuỗi chỉ chứa nhịp của QK và SL. Không đưa tình tiết của các mạch đang ở mức cao hơn trong giai đoạn kế (ROM.TN, THR.LAB lên SS+ ở GĐ1): móc của các mạch ấy chỉ được để treo, không được đẩy tới. Chuỗi đứng ngoài dòng thời gian: mỗi mảnh ghi *Đêm thứ N*, không ghi ngày lịch, không đếm ngược theo mốc của mạch khác. Chuỗi dài thì giữa chuỗi có một khung dày (QK/SL) để người đọc không mất cảm giác hiện tại.
+
+### PAST.R5 `locked 28/11`
+**Không chịu trận** (tác giả 28/11). Nhân vật của quá khứ, ngay từ quãng đầu, không nằm im chịu trận và không làm theo luật ngay từ đầu: anh cân nhắc hành động sau khi tự diễn giải tình huống; theo luật, theo lời người khác hay không cũng theo sự tự diễn giải ấy. Khi anh làm theo, đó là lựa chọn có lý do riêng, không phải phục tùng. Vòng của một lá: dữ kiện → tự diễn giải → cân nhắc → hành động → kết quả → niềm tin.
+
+- **Thất bại hợp lệ** (nhiều ở quãng đầu): *chậm*, nghĩ quá nhiều nên cửa đóng trước khi kịp làm; *sai*, suy luận sai, sai hợp tuổi (bảng lệch nhận thức của [[TEC.interiority.self-inference]]).
+- **Hai tốc độ** (Thuyên, [[FN.thuyen.adhd]]): cược thấp hoặc đang hứng thú thì bật ra quá nhanh (nói leo); cược cao trước người lớn, trước đám đông thì đứng hình vì nghĩ quá nhiều.
+- **Ngoại lệ:** diễn giải không chạm nhu cầu được thương (cụm C7 của [[CH.thuyen.beliefs]], [[B.thuyen-004]]: `seen: khong`); luật áp cho diễn giải về người khác và về luật lệ.
+- **Cân với hướng 19:** cái sai của đứa trẻ chỉ mở cửa cho chuyện xảy ra; phán quyết của người lớn vẫn có trước khi họ nghe, và cái giá luôn lớn hơn lỗi.
 
 ## beliefs
 

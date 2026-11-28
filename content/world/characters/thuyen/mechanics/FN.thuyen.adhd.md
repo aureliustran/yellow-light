@@ -2,7 +2,7 @@
 id: FN.thuyen.adhd
 kind: function
 status: agreed
-updated: 2026-11-13
+updated: 2026-11-28
 parent: "[[CH.thuyen.mechanics]]"
 type: innate
 aliases: [fn.thuyen.adhd, ADHD]
@@ -29,6 +29,7 @@ render    luật viết dưới; DV-001 ("chịu cố thì được" thuộc b�
 - **Không ngồi yên được** `locked 10/11`: hiệu ứng tâm lý bẩm sinh, không phải niềm tin; trong đầu anh không có lời nào cho nó (`seen: khong`). Ngồi yên gây khó chịu thực sự trong cơ thể; anh lấp đầy khoảng trống bằng công việc kế tiếp. Tiên đề 3–4 của hệ giá trị ("sửa xong mới được đứng yên", "mông lung cũng là khuyết") là lời giải thích khoác lên nó về sau. Gần với Pascal, *Pensées*: *"Tout le malheur des hommes vient d'une seule chose, qui est de ne savoir pas demeurer en repos, dans une chambre."* Trên trang: tay tự tìm việc; buổi chiều Chủ nhật không ngồi yên được (`_archive/nguon-v2/M-he-gia-tri.md` §5).
 - **Bố mẹ không biết** `locked 01/11`; không người lớn nào nghi, kể cả thầy cô; không có thuốc trong QK.T.
 - **Luật viết** (`proposed`; cách viết biểu hiện `agreed 01/11`): trong QK.T không gọi tên (người lớn dùng chữ của họ: *ngu, lì, đầu óc để mô*); hiện bằng thân thể và nhịp câu; không biến thành lời giải thích cho mọi thứ; không lãng mạn hóa, không bệnh án hóa; giỏi không đều là mấu chốt; sang chấn và ADHD cùng có, không cảnh nào gợi "biết sớm thì không bị đánh".
+- **Hai tốc độ** `agreed 28/11` (tác giả, [[PAST]] R5): cược thấp hoặc đang hứng thú thì bật ra quá nhanh (nói leo, câu vặn); cược cao trước người lớn, trước đám đông thì đứng hình vì nghĩ quá nhiều, cửa đóng trước khi kịp làm. Hai tốc độ đứng cạnh nhau như chỗ mất và chỗ được.
 - **Viết từ bên trong đứa trẻ:** thế giới kéo nó đi (tiếng quạt, con thạch sùng); khoảng hở giữa ý định và tay; nhịp câu theo đầu óc.
 - Hồi phục: chưa chốt, không thuộc file này.
 
