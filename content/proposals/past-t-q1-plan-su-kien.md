@@ -80,13 +80,13 @@ Luật nhà ở *Sợ* là khuôn bề mặt: vài dòng có số và một dòn
 | 1 · hành vi | chặng 0, cái cổng | khóc thì ra ngoài; nín thì được vào | không thấy người, chỉ thấy luật lệ của cái cổng |
 | 2 · luật | chặng A, B | các dòng không có số | nghĩ luật là của người trước mặt |
 | 3 · người trước mặt | chặng C, D | động cơ của người đang phạt mình | quy động cơ về mình (*mẹ ghét mình*); không thấy tầng trên |
-| 4 · một tầng lên | chặng E | mẹ khoe vì họ so; mẹ tin thầy vì mẹ lo; cô xử vì cô sợ sổ | trúng một nửa: thấy sức ép, vẫn mù với tình cảm người ta dành cho mình (C7) |
+| 4 · một tầng lên | chặng E | mẹ khoe vì họ so; mẹ tin thầy vì mẹ lo; cô xử vì cô sợ sổ | trúng một nửa: thấy sức ép; tình cảm người ta dành cho mình không kêu thành tiếng nên không thành dữ kiện (C7) |
 
 **Vòng lặp của ván:** dữ kiện → dự đoán (mô hình là niềm tin và độ sâu đang có) → nước đi ([[PAST]] R5) → kết quả → cập nhật → mô hình của ván sau. Anh thua vì dữ liệu ít (*chậm*, *lệch*) và vì đọc người ở bậc thấp hơn chỗ nguyên do thật nằm.
 
 **Không ai cân sự thật** ([[LAW.truth.thuyen]] C2): mỗi người cân thứ đang ép lên chính họ (thể diện, vai vế, hồ sơ, chữ ký, chỉ tiêu, một bữa ăn). Từ quãng 2 anh dùng chính chuỗi sức ép ấy làm bàn cờ (C3: kéo tầng trên để đẩy tầng dưới).
 
-**Va với canon, chờ tác giả:** [[FN.thuyen.lang-kinh]] ghi lăng kính "khách quan với lập luận, mù với lòng người" (cơ chế `locked 04/11`). Đề xuất đọc cho khớp: anh đọc được **động cơ** (lợi, sợ, sức ép từ tầng trên), mù với **tình cảm** (thương, ghét không vì lợi hại), nhất là tình cảm dành cho mình.
+**Lăng kính** (tác giả 28/11, đã ghi vào [[FN.thuyen.lang-kinh]]): lăng kính khách quan, không mù; chỉ thiếu dữ kiện mới làm nó lệch. Vì vậy mọi lần anh đọc lệch ở Q1 đều phải chỉ ra được dữ kiện nào thiếu: tầng ép phía trên chưa lộ ra, tuổi còn nhỏ nên chưa đủ ván, hoặc tình cảm không kêu thành tiếng.
 
 ### 2. Bản đồ cả quãng (theo thời gian)
 

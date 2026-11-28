@@ -17,7 +17,7 @@ sources:
 
 Nhân vật tự dựng một lời giải thích từ dữ kiện thiếu: về động cơ người khác ("bố không muốn biết"), về chính mình ("mình nhìn sai"), hay về điều sắp tới. **Kịch tính đến từ khoảng hở** giữa điều nhân vật suy ra và điều người đọc thấy; người kể không chỉ ra khoảng hở ấy.
 
-Phần đã có chỗ khác: suy diễn sai là nấc `ngo-nhan` của niềm tin, sinh ở trường `reflect` → `belief-out` của lá (vòng ở [[docs/framework/model|model]]); lăng kính (soi lập luận, thường đúng) khác suy diễn (đoán lòng người, thường sai): [[FN.thuyen.lang-kinh]]; giọng trần tục: [[CH.thuyen.voice]] `narration` 3; điểm neo cụ thể: các lá PAST.T.
+Phần đã có chỗ khác: suy diễn sai là nấc `ngo-nhan` của niềm tin, sinh ở trường `reflect` → `belief-out` của lá (vòng ở [[docs/framework/model|model]]); lăng kính (soi lập luận và người, khách quan, chỉ lệch khi thiếu dữ kiện, `locked 28/11`) khác suy diễn (lấp chỗ thiếu dữ kiện bằng phỏng đoán, thường sai): [[FN.thuyen.lang-kinh]]; giọng trần tục: [[CH.thuyen.voice]] `narration` 3; điểm neo cụ thể: các lá PAST.T.
 
 ## steps
 
