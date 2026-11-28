@@ -395,6 +395,8 @@ Tác giả trả lời các câu chặn:
 
 - **Lăng kính (tác giả 28/11):** "Lăng kính khách quan không có mù. Chỉ có thiếu dữ kiện mới làm lăng kính lệch." Ghi vào [[FN.thuyen.lang-kinh]], thay "mù với lòng người" (04/11).
 
+- **Bỏ luật, nguyên tắc (tác giả 28/11):** "Bỏ về luật, nguyên tắc. Chỉ có sự thật do anh đọc ra, dùng làm công cụ." Bản bàn cờ bằng mười bộ luật không viết bỏ; [[PROP-025]] mục 1b viết lại thành sự thật anh đọc ra về từng người.
+
 ## questions
 
 1. ~~Năm node con (mức vừa) hay một node với G1–G5 (mức nhẹ)?~~ đã chốt 28/11: mức vừa.
