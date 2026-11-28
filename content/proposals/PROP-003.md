@@ -206,7 +206,7 @@ Kiểm: mỗi nhịp có cảm xúc bộc lộ thật → người lớn bận t
 
 #### Chặng A · [[B.thuyen-001]] · lớp 1–2: người ta kết luận trước khi mình mở lời
 
-Ngây thơ: *nói đúng thì người ta tin.* Cơ chế: lời bị trừ giá vì người nói là anh; nhãn "nói điêu" đi từ họ sang xóm sang trường.
+Ngây thơ: *nói ra sự thật thì người ta tin.* Cơ chế: lời bị trừ giá vì người nói là anh; nhãn "nói điêu" đi từ họ sang xóm sang trường.
 
 | Lá | Thời gian | Thành phần, logic | Sự việc, lựa chọn của anh | Giá | Phán quyết |
 | --- | --- | --- | --- | --- | --- |
@@ -245,7 +245,7 @@ Ngây thơ: *thứ mình yêu là tốt.* Cơ chế: thứ mình yêu thành cá
 | C3 · Ông đi | 4/2013 | (vắng) | Hiệu sách đóng cửa; ông mang cuốn gốc đi công tác ([[OBJ-002]]). Anh đứng trước cửa cuốn ba buổi chiều | người nghe duy nhất | (không ai thay chỗ) |
 | C4 · Xe rác (cuối) | 4/2013 | Mẹ; lao công; trẻ con xóm | Mẹ bắt **anh tự tay** mang bản photo ra xe rác đầu ngõ, trước bọn trẻ đang hô "sao béo". **Tự diễn giải (đúng, lần đầu):** vứt nhanh, không khóc thì mẹ yên lòng, sẽ không lục hộp bút; ba tờ pơ-luya là của mình vẽ, không phải của sách. Anh vứt, không khóc, giấu ba tờ pơ-luya trong hộp bút (chi tiết đã đăng); mẹ không lục. Chị lao công: "giấy ni bán ve chai được đó". Cuối kỳ Tiếng Việt lên tám; mẹ khen ở mâm: "bỏ cái của nợ đi là học lên liền" | bản photo | Bỏ thứ mình yêu thì được khen; muốn giữ thì giấu (diễn giải đúng đầu tiên dạy anh cách giấu) |
 
-#### Chặng D · [[B.thuyen-033]] · lớp 4: đúng mà vẫn bị phạt; cái đúng cần chỗ cao
+#### Chặng D · [[B.thuyen-033]] · lớp 4: sự thật có bằng chứng vẫn bị phạt; cần chỗ cao
 
 Đầu vào: 001 (lời mình không được tin, nên phải có bằng chứng). Cơ chế: có bằng chứng vẫn thua chỗ đứng; dê tế thần trên mảnh thật.
 
@@ -253,7 +253,7 @@ Ngây thơ: *thứ mình yêu là tốt.* Cơ chế: thứ mình yêu thành cá
 | --- | --- | --- | --- | --- | --- |
 | D1 · Phích vỡ (neo trong 033) | 9/2013 | Mẹ; luật nhà | Khánh (bốn tuổi) làm vỡ phích; anh đưa bằng chứng (ruột phích chỗ em đứng, nước dưới chân em). Mẹ **không nhìn**: "lớn mà để em làm vỡ", phạt thêm vì "đổ cho em", "nói leo"; sáng ra đứng nhận lỗi trước bàn thờ | năm cộng ba roi | Bằng chứng của đứa thấp không ai nhìn |
 | D2 · Cho xem bài (tác giả 28/11; `PAT.scapegoat-true-fragment`) | 11/2013 | Trường; ban giám hiệu; bạn cùng lứa | Dụ: lớp trưởng (con cô hiệu phó) hay cho anh vào đội đá cầu; giờ kiểm tra Toán quay xuống xin xem câu cuối. Mảnh thật: anh nghiêng bài. Cô thu cả hai. Lớp trưởng nói trước, chắc giọng: "bạn cứ nghiêng sang, con không xem" (phản xạ, không mưu). Anh đưa tờ nháp và cách giải riêng mà bài kia chép nguyên; cô: "giống nhau thì ai chép ai cô biết mô"; anh nói tiếp: "còn cãi". Cả hai không điểm; lớp trưởng được làm lại "vì chưa vi phạm lần nào"; anh không, sổ ghi "gian lận" | không điểm; mời phụ huynh | Cùng việc, cùng bằng chứng, chỗ đứng quyết định |
-| D3 · Ông Quế | 12/2013 | Người dựa vào chức bố | Ông Quế kể sai chuyện họp xã (anh có mặt, nhớ đúng); anh cải chính. Bố: "người lớn nói chuyện, chen vô chi". Ông Quế cười, xoa đầu, dúi kẹo: "thằng ni giống bố, cãi hay" | (không) | Lời đúng của mình là hỗn |
+| D3 · Ông Quế | 12/2013 | Người dựa vào chức bố | Ông Quế kể sai chuyện họp xã (anh có mặt, nhớ rõ); anh cải chính. Bố: "người lớn nói chuyện, chen vô chi". Ông Quế cười, xoa đầu, dúi kẹo: "thằng ni giống bố, cãi hay" | (không) | Lời đúng của mình là hỗn |
 | D4 · Lễ tổng kết (cuối) | 5/2014 | Trường; họ nội | Hạnh kiểm Khá vì "gian lận", mất giấy khen; lễ tổng kết không gọi tên anh, mẹ ngồi hàng phụ huynh. Giỗ, cô Hoa: "học được mà hạnh kiểm khá". Anh không giải thích với ai. Học kỳ sau anh không nói một câu nào trong lớp ngoài trả bài; hạnh kiểm Tốt trở lại, cô chủ nhiệm nhận xét "em đã ngoan hơn" | giấy khen; dòng học bạ | Im thì yên, kể cả khi đúng |
 
 #### Nhịp lặp · [[B.thuyen-004]] · lớp 4: cái tử tế không được ghi nhận
@@ -388,6 +388,8 @@ Tác giả trả lời các câu chặn:
 - **Kế hoạch sự kiện Q1 (tác giả 28/11: "từ đấy, plan event cho Q1"):** [[PROP-025]] (`proposed`).
 
 - **Nội dung sách làm giá trị trừu tượng (tác giả 28/11):** khái niệm và ý nghĩa phải nối với một giá trị hiện sinh, như bài văn. Trong năm trang Claude đề xuất, **chỉ duyệt trang 1** (ngôi sao đã chết → [[AX1]]), vì nó nối chương 0. Ghi ở [[OBJ-002#pages]]. Bốn trang còn lại không duyệt.
+
+- **Sự thật (tác giả 28/11):** "đừng dùng từ lẽ phải, đúng, công lý. dùng từ sự thật, và về sau thuyên coi sự thật như 1 công cụ hơn là tham số cho cán cân công lý." Không duyệt hình tượng (trang Galileo, Sao Diêm Vương); giữ quan niệm, làm thành luật: [[LAW.truth.thuyen]] (căn cứ [[ART.0]] điều 0.10, câu chữ `proposed`).
 
 ## questions
 

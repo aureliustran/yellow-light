@@ -2,7 +2,7 @@
 id: ART.0
 kind: constitution
 status: locked
-updated: 2026-11-13
+updated: 2026-11-28
 axis: none
 aliases: [hiến pháp chương 0, chương nền]
 sources:
@@ -91,3 +91,10 @@ Căn cứ cho các luật không sinh từ một trục: hình thức, khối hi
 - **applies-to:** mọi tình tiết có cảnh thân mật
 - **status:** `proposed 13/11` (câu chữ do Claude soạn, chờ tác giả)
 
+### ART.0.10 · Sự thật
+
+- **statement:** Quan hệ của Thuyên với sự thật được nói bằng chữ *sự thật*, không bằng lẽ phải, cái đúng hay công lý. Từ cú vỡ của quãng 1 trở đi, anh coi sự thật là một công cụ hơn là một tham số trên cán cân công lý.
+- **source:** tác giả 28/11 (phiên PAST.T Q1): "đừng dùng từ lẽ phải, đúng, công lý. dùng từ sự thật, và về sau thuyên coi sự thật như 1 công cụ hơn là tham số cho cán cân công lý"; "giữ quan niệm về sự thật… có thể làm thành LAW". Nối hướng 19/11 ([[PROP-003]]): nửa sự thật là phong cách của anh.
+- **forbids:** khung công lý (lẽ phải, cái đúng, công lý) quanh nội tâm, niềm tin và thiết kế của Thuyên; một Thuyên từ quãng 2 trở đi còn chờ sự thật được đem ra cân
+- **applies-to:** mọi tình tiết có Thuyên; mọi văn bản thiết kế về Thuyên
+- **status:** ý `locked 28/11` (tác giả); câu chữ `proposed 28/11` (Claude soạn, chờ tác giả)

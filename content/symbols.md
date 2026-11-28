@@ -2,7 +2,7 @@
 
 Sinh bởi `npm run canon:check`. Không sửa tay. Mã → file → một câu. Mã viết trong backtick để file này không tạo cạnh trong đồ thị.
 
-Có phần đầu (frontmatter): 355 file. Chưa chuyển sang khuôn mới (legacy): 109 file.
+Có phần đầu (frontmatter): 356 file. Chưa chuyển sang khuôn mới (legacy): 109 file.
 
 | Mã | Loại | Trạng thái | File | Tóm tắt |
 | --- | --- | --- | --- | --- |
@@ -138,6 +138,7 @@ Có phần đầu (frontmatter): 355 file. Chưa chuyển sang khuôn mới (leg
 | `LAW.places.real-fiction` | `law` | `locked` | `rules/places/LAW.places.real-fiction.md` | Thuộc [[LAW.default]], phần **cứng**: không node nào bỏ được; luật riêng chỉ làm cụ thể thêm. |
 | `LAW.pov.narrator-knowledge` | `law` | `proposed` | `rules/pov/LAW.pov.narrator-knowledge.md` | Thuộc [[LAW.default]], phần **mềm**: node hoặc luật hẹp hơn thay được bằng `supersedes`, kèm lý do. Basis ART.0.7 đang `proposed`. |
 | `LAW.swearing.levels` | `law` | `proposed` | `rules/swearing/LAW.swearing.levels.md` | Thuộc [[LAW.default]], phần **mềm**: node hoặc luật hẹp hơn thay được bằng `supersedes`, kèm lý do. Basis ART.0.8 đang `proposed`. Cách d… |
+| `LAW.truth.thuyen` | `law` | `proposed` | `rules/truth/LAW.truth.thuyen.md` | Ý `locked 28/11` (tác giả); câu chữ các điều `proposed` (Claude soạn). Hình tượng Claude đề xuất cùng phiên (các trang sách: Galileo, Sao… |
 | `LAW.under-18.base` | `law` | `locked` | `rules/under-18/LAW.under-18.base.md` | Thuộc [[LAW.default]], phần **cứng**: không node nào bỏ được; luật riêng chỉ làm cụ thể thêm |
 | `OBJ-001` | `object` | `agreed` | `world/objects/OBJ-001.md` | **Trạng thái:** các yếu tố lá số tác giả nêu là `locked 19/11`; phần đọc trong truyện và các yếu tố Claude suy ra là `proposed`. |
 | `OBJ-002` | `object` | `agreed` | `world/objects/OBJ-002.md` | **Trạng thái:** ý tưởng và bài văn `locked 22/11` (tác giả); phần đọc trong truyện và cảnh `proposed`. |
