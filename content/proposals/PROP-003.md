@@ -189,6 +189,19 @@ Tác giả 28/11: xóa mọi đề xuất sự kiện cũ của Q1–Q5 (chữ c
 
 **Người mới** (tên đã tránh trùng canon): ông Bính (buôn gỗ, hay nhờ việc bố) và thằng Hòe (cháu ông, hơn anh một tuổi); chị Quyên (chị họ bên nội); cô Thu (chủ nhiệm lớp 2, nhà cùng xóm); cô Lài (y tế trường); bà Lựu (tạp hóa đầu chợ huyện); Cường (lớp 5, xóm bên) và bố mẹ Cường; thằng Ty (nhà nghèo cuối xóm); cô Vân (tổng phụ trách Đội); lớp trưởng lớp 4 (con cô hiệu phó); ông Quế (cán bộ xã, hay đến nhà); thầy Lộc (dạy Toán lớp 5). Lịch: anh sinh 2004; lớp 1 = 2010–11, lớp 2 = 2011–12 (Tết 23/1/2012), lớp 3 = 2012–13, lớp 4 = 2013–14, lớp 5 = 2014–15.
 
+#### Chặng 0 · mầm non (2007–2010): gốc của tự diễn giải
+
+Tác giả 28/11: sự tự diễn giải có thể khởi đầu từ các sự kiện bộc lộ cảm xúc mà không ai quan tâm; tự quan sát từ bé ([[PAST]] R5, mục *Gốc*). Đây là **nhịp mầm**, không phải neo: không xuất niềm tin đánh số (cảm xúc thuộc C7, `seen: khong` với nhu cầu), mà xuất một thói quen: không ai đáp thì tự đọc người lớn, tự đoán, tự làm. Nó nuôi khả năng đọc người bẩm sinh của [[FN.thuyen.lang-kinh]] và là lý do ở chặng A anh đã có diễn giải riêng trước khi hành động. Giọng: [[CH.thuyen.voice]] mầm non – lớp 5 (tràn ra cơ thể; đoán nguyên nhân kiểu trẻ con rồi ngủ thiếp đi). Lời kể không tả hành vi quan sát: hiện bằng kết luận và việc anh làm.
+
+| Nhịp | Thời gian | Cảm xúc bộc lộ | Không ai quan tâm (ai, vì sao theo logic của họ) | Anh tự quan sát, tự diễn giải | Anh làm gì | Mất gì |
+| --- | --- | --- | --- | --- | --- | --- |
+| 0a · Con dế | hè 2008, gần 4 tuổi | sướng: bắt được con dế đầu tiên, chạy vào khoe | bố đang tiếp người nhờ việc; mẹ rót nước, "ra ngoài chơi" (khách là việc của bố) | khách cười thì bố cười; khách về thì bố mệt; có một lúc giữa hai cái ấy người lớn nghe được | đứng ngoài hiên chờ đúng lúc ấy | lúc khách về, con dế đã chết trong lòng bàn tay |
+| 0b · Em ra đời | 2009, 5 tuổi | sợ, ghen: khóc đòi mẹ bế như bế em | cả nhà xoay quanh em; bà ngoại: "lớn rồi mà còn đòi"; khách đến thăm em, khen em, không ai nhìn anh | em khóc thì mẹ chạy tới; mình khóc thì bị bảo lớn rồi; vậy khóc chỉ có tác dụng với em bé | thôi khóc trước mặt người lớn; khóc thì vào buồng | chỗ trong lòng mẹ |
+| 0c · Chiều không ai đón | 2009–10, mầm non lớn | sợ: lớp về hết, chỉ còn anh | mẹ bận em, đón muộn; cô trông lớp dỗ một câu rồi nghe điện thoại (hết giờ làm) | đếm xe máy qua cổng; tiếng xe mẹ khác các xe khác, nghe ra từ đầu ngõ; đếm thì thời gian đi nhanh | đếm, không khóc; lần sau tự đứng ra cổng trước khi mẹ tới | (thói quen đếm: gốc của motif đếm ở *Sợ*) |
+| 0d · Thiệp 8/3 | 3/2010 | tự hào: thiệp tự vẽ tặng mẹ ở lớp mầm non | mẹ cảm ơn, để lên nóc tủ lạnh; tuần sau thiệp nằm trong sọt rác cùng giấy gói quà khách tặng (dọn nhà đón khách) | thứ mẹ giữ là thứ có chữ của cô giáo, có dấu đỏ (giấy khen chị họ trong tủ kính); thứ mình làm thì không | vào lớp 1, anh muốn có một tờ có dấu đỏ | tấm thiệp (mầm của [[B.thuyen-024]] `ngo-nhan` lớp 1, cầu sang tủ kính ở *Sợ*) |
+
+Kiểm: mỗi nhịp có cảm xúc bộc lộ thật → người lớn bận theo logic bình thường của họ (hướng 19: không ai ác) → anh tự quan sát, tự kết luận kiểu trẻ con → hành động theo kết luận (R5) → mất một thứ nhỏ. Đến lớp 1, khi anh xin "Mẹ ôm con" ở cái cổng, đó là lần anh **bỏ** thói quen tự đọc để thử lại cách cũ, và bị đẩy ra: cái cổng thành chỗ thói quen ấy khóa lại.
+
 #### Chặng A · [[B.thuyen-001]] · lớp 1–2: người ta kết luận trước khi mình mở lời
 
 Ngây thơ: *nói đúng thì người ta tin.* Cơ chế: lời bị trừ giá vì người nói là anh; nhãn "nói điêu" đi từ họ sang xóm sang trường.
@@ -367,6 +380,8 @@ Tác giả trả lời các câu chặn:
 - **Đề xuất sự kiện (tác giả 28/11):** xóa mọi đề xuất sự kiện cho các Q; viết lại cho Q1 (mục *Q1 · Đề xuất sự kiện*). Giữ: hướng của tác giả, khuôn, bản đồ giọng xã hội, xương sống niềm tin, danh sách neo, quyết định.
 
 - **[[PAST]] R5 `locked 28/11` (tác giả):** "không phải nằm im chịu trận và làm theo luật ngay từ đầu; cân nhắc hành động sau khi bản thân tự diễn giải; theo luật hay lời người khác hay không cũng theo sự tự diễn giải đó; ban đầu có thể fail vì overthinking không làm kịp hoặc suy luận sai." Ghi ở cấp PAST. Kèm: lăng kính mở cho cấp 1 nhưng vẫn sợ khi dùng sai, vì chưa nhận thức được góc nhìn chủ quan của người xung quanh ([[FN.thuyen.lang-kinh]]); duyệt nguyên đề xuất hai tốc độ ([[FN.thuyen.adhd]]), ngoại lệ C7, cân với hướng 19. Năm lá A1, A3, B1, C4, E3 sửa theo R5.
+
+- **Gốc tự diễn giải (tác giả 28/11):** "sự tự diễn giải có thể khởi đầu từ các sự kiện bộc lộ cảm xúc nhưng không ai quan tâm, tự quan sát từ bé." Ghi vào [[PAST]] R5 (mục *Gốc*); thêm Chặng 0 · mầm non (`proposed`).
 
 ## questions
 

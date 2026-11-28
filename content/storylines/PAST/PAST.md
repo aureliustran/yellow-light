@@ -73,6 +73,7 @@ Mảnh hồi tưởng được chèn khi hiện tại chạm niềm tin của n�
 ### PAST.R5 `locked 28/11`
 **Không chịu trận** (tác giả 28/11). Nhân vật của quá khứ, ngay từ quãng đầu, không nằm im chịu trận và không làm theo luật ngay từ đầu: anh cân nhắc hành động sau khi tự diễn giải tình huống; theo luật, theo lời người khác hay không cũng theo sự tự diễn giải ấy. Khi anh làm theo, đó là lựa chọn có lý do riêng, không phải phục tùng. Vòng của một lá: dữ kiện → tự diễn giải → cân nhắc → hành động → kết quả → niềm tin.
 
+- **Gốc** (tác giả 28/11): sự tự diễn giải có thể khởi đầu từ những lần bộc lộ cảm xúc mà không ai quan tâm; đứa trẻ tự quan sát từ bé. Không ai đáp, nên nó tự đọc người lớn để đoán lúc nào được nghe, rồi tự trả lời câu hỏi của mình. Lời kể vẫn không tả hành vi quan sát ([[FN.thuyen.lang-kinh]] `locked 19/10`): hiện bằng kết luận và hành động.
 - **Thất bại hợp lệ** (nhiều ở quãng đầu): *chậm*, nghĩ quá nhiều nên cửa đóng trước khi kịp làm; *sai*, suy luận sai, sai hợp tuổi (bảng lệch nhận thức của [[TEC.interiority.self-inference]]).
 - **Hai tốc độ** (Thuyên, [[FN.thuyen.adhd]]): cược thấp hoặc đang hứng thú thì bật ra quá nhanh (nói leo); cược cao trước người lớn, trước đám đông thì đứng hình vì nghĩ quá nhiều.
 - **Ngoại lệ:** diễn giải không chạm nhu cầu được thương (cụm C7 của [[CH.thuyen.beliefs]], [[B.thuyen-004]]: `seen: khong`); luật áp cho diễn giải về người khác và về luật lệ.
