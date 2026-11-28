@@ -364,9 +364,9 @@ Sửa cảnh đã đăng: *Tiếc nuối* (05c) đang cho anh **mua** cuốn sá
 | Lá | Thời gian | Thành phần, logic | Sự việc, lựa chọn của anh | Giá | Phán quyết |
 | --- | --- | --- | --- | --- | --- |
 | a · Phích vỡ (neo, sửa) | 9/2013 | Mẹ; bà nội hoặc cô Hoa | Khánh làm vỡ phích; anh đưa bằng chứng (ruột phích chỗ em đứng, nước dưới chân em). **Sửa:** mẹ không nhìn bằng chứng ("mi lớn mà để em làm vỡ") rồi phạt thêm vì "đổ cho em", "nói leo". Bỏ bản mẹ tin bằng chứng mà vẫn phạt: bản ấy cho người đọc đứng về phía mẹ, làm lá nhẹ đi | năm roi cộng ba; đứng nhận lỗi trước bàn thờ | Bằng chứng của đứa thấp không ai nhìn |
-| b · Lớp trưởng quay cóp | 11/2013 | Trường; ban giám hiệu, thi đua | Anh thấy lớp trưởng (con cô hiệu phó) chép tài liệu trong giờ kiểm tra, giữ lại tờ tài liệu làm bằng chứng, nộp cô Nguyệt. Cô xử: anh "mách lẻo, làm mất đoàn kết", đứng góc lớp; lớp trưởng không sao | đứng góc lớp một tiết | Cùng bằng chứng, vị thế người bị tố quyết định |
+| b · Cho xem bài (tác giả 28/11 thay bản "tố quay cóp"; khuôn `PAT.scapegoat-true-fragment`) | 11/2013 | Trường; ban giám hiệu, thi đua; bạn cùng lứa | **Dụ:** lớp trưởng (con cô hiệu phó) hay cho anh vào đội đá cầu giờ ra chơi; giờ kiểm tra Toán cậu quay xuống xin xem câu cuối. **Mảnh thật:** anh nghiêng bài sang. **Hậu quả:** cô Nguyệt thấy, thu cả hai bài. **Chậm:** lớp trưởng nói trước, chắc giọng: "Bạn Thuyên cứ nghiêng sang, con không xem" (phản xạ tự vệ, không mưu: hướng 21, đề xuất). Anh đưa bằng chứng: tờ nháp có lời giải, và cách làm anh tự nghĩ ra mà bài lớp trưởng chép nguyên. Cô: "giống nhau thì ai chép ai cô biết mô"; anh giải thích thêm, "còn cãi". **Đóng sổ:** cô hiệu phó cho cả hai không điểm; lớp trưởng được kiểm tra lại "vì em chưa vi phạm lần nào"; anh không, mời phụ huynh, sổ ghi "gian lận" | không điểm; mời phụ huynh; sổ ghi gian lận | Cùng việc, cùng bằng chứng, chỗ đứng quyết định ai được làm lại; lời giải thích đọc thành chối |
 | c · Ông Quế | 12/2013 | Người dựa vào chức bố | Ông Quế đến nhà nhờ việc, kể sai chuyện trong xóm; anh cải chính đúng; bố quát "người lớn nói chuyện, chen vô chi"; ông Quế cười, xoa đầu, dúi kẹo | (không) | Lời đúng của mình là hỗn; lời sai của người có thế là chuyện |
-| d · Học bạ (cuối) | 5/2014 | Trường; họ nội | Học kỳ II, hạnh kiểm của anh xếp **Khá** vì "thiếu đoàn kết" (vụ lớp trưởng), mất giấy khen học sinh tiên tiến; ở giỗ cô Hoa: "học được mà hạnh kiểm khá". Lần này anh không giải thích với ai | mất giấy khen, dòng trong học bạ | Muốn bình yên thì im, kể cả khi đúng |
+| d · Học bạ (cuối) | 5/2014 | Trường; họ nội | Học kỳ II, hạnh kiểm của anh xếp **Khá** vì "gian lận" (lá b); ở nhà mẹ: "cho chép cũng là gian", mất giấy khen học sinh tiên tiến; ở giỗ cô Hoa: "học được mà hạnh kiểm khá". Lần này anh không giải thích với ai | mất giấy khen, dòng trong học bạ | Muốn bình yên thì im, kể cả khi đúng |
 
 #### Chặng 6 · [[B.thuyen-004]] · lớp 4: cái tử tế đến từ người luôn gây vấn đề thì không được ghi nhận
 
@@ -401,7 +401,7 @@ Niềm tin ngây thơ: *cố thì được khen.*
 
 #### Kiểm (bước 7)
 
-- **Đồng ca:** mỗi chặng có ít nhất ba thành phần ngoài nhà: 1 (y tế, xóm, họ nội), 2 (trường, y tế, họ nội, chợ), 3 (trường, bố mẹ kẻ bắt nạt, ban giám hiệu, xóm, bạn cùng lứa), 4 (người lạ, trường, họ nội, lao công), 5 (trường, người dựa vào chức bố, họ nội), 7 (thầy, họ nội, mạng xã hội, thầy tử vi).
+- **Đồng ca:** mỗi chặng có ít nhất ba thành phần ngoài nhà: 1 (y tế, xóm, họ nội), 2 (trường, y tế, họ nội, chợ), 3 (trường, bố mẹ kẻ bắt nạt, ban giám hiệu, xóm, bạn cùng lứa), 4 (người lạ, trường, họ nội, lao công), 5 (trường, ban giám hiệu, bạn cùng lứa, người dựa vào chức bố, họ nội), 7 (thầy, họ nội, mạng xã hội, thầy tử vi).
 - **Cược trước vỡ:** chặng 1, 2, 4, 7 có nhịp cược; chặng 3 dùng chính lá a (anh tin cô sẽ giúp); chặng 5 nhận đầu vào từ 001.
 - **Lá cuối:** người ngoài nhà, có giá vật chất hoặc thân thể, anh áp dụng bài học và được thưởng hoặc chỉ đau một lần: 1d, 2d, 3e, 4d, 5d, 7d.
 - **Bố mẹ là người thường:** phạt theo luật nhà; xã hội đứng về phía họ (hướng 19).
@@ -528,6 +528,9 @@ Tác giả trả lời các câu chặn:
   - **`locked 28/11` (tác giả): "Gộp vào 001".** Không tạo niềm tin C3 mới; ba lá Q1-10…12 thuộc chặng nâng cấp của 001. Còn chờ: câu chữ chặng mới của 001 (trình trước khi ghi, file `locked`).
 
 - **Mở rộng Q1 (tác giả 28/11):** lá cũ bị giữ trong phạm vi người và sự việc cũ; cần thay đổi, mở rộng lượng người và sự việc; **cho phép sửa ở mức cao nhất, kể cả cảnh đã đăng**. Bản dựng lại: mục *Q1 dựng lại* (`proposed`).
+
+- **Phạm vi (tác giả 28/11):** "Không duyệt Q2–Q5. Tập trung vào Q1." Các node [[PAST.T.Q2]]…[[PAST.T.Q5]] và mục Q2–Q5 ở trên giữ `proposed`, không làm tiếp cho tới khi tác giả mở lại.
+- **Lá 5b (tác giả 28/11):** "Cho lớp trưởng xem bài xong cả 2 bài bị thu"; thay bản tố quay cóp. Câu chữ lá là đề xuất của Claude.
 
 ## questions
 
