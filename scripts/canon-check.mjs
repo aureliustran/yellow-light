@@ -598,7 +598,7 @@ function writeSymbols() {
 // ---------- view: graph.json + graph.html ----------
 const LAYERS = {
   docs: 'spec', guidelines: 'spec',
-  config: 'foundation', schemas: 'foundation', core: 'core', rules: 'rules', lib: 'lib', world: 'world',
+  config: 'foundation', schemas: 'foundation', core: 'core', rules: 'rules', lib: 'lib', engine: 'engine', world: 'world',
   storylines: 'storylines', plans: 'plans', canon: 'canon', proposals: 'proposals', 'de-xuat': 'proposals',
   audits: 'audits', assets: 'assets', kho: 'assets', tuyen: 'storylines',
 };

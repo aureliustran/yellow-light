@@ -2,7 +2,7 @@
 id: GUIDE.task.add-event
 kind: guide
 status: draft
-updated: 2026-11-10
+updated: 2026-12-01
 sources:
   - "[[docs/framework/storylines|docs/framework/storylines.md]]"
   - "[[schemas/event|schemas/event.md]]"
@@ -10,9 +10,10 @@ sources:
 # Task: add or change an event
 
 ## Input
-What happens; the node it belongs to; the goal it serves.
+What happens, or the effect wanted; the node it belongs to; the goal it serves.
 
 ## Steps
+0. **Not designed yet** (only an effect, or raw material from the author) → run a generator through the service ([workflow](../../../docs/framework/workflow.md)); file only the chosen candidate, report the dropped ones.
 1. Find the owner node (`content/guidelines/placement.md`, row 15). One node only; other nodes refer to the event by id.
 2. Pick the next free id `<node>-NNN`.
 3. **Check it against the page:** grep `content/posts/vercel/` for the participants around the date. Anything the published chapters contradict (people who have not met yet, no way to contact each other, wrong time of day) → write the event `proposed`, open a `Q-`, and report it.

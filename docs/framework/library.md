@@ -22,6 +22,8 @@ sources:
 
 A form that must always hold (compound words, natural dialogue, present scenes never summarised, common transitions) stays a style with `force: bat-buoc`; it is not promoted to a law.
 
+A style is context injected into generators ([workflow](workflow.md)): it shapes beats, and its dials and fails judge the prose. It is not a list to tick.
+
 ## One kind, three grains
 
 | `grain` | Id | Is |

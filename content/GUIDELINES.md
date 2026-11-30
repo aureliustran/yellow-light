@@ -22,8 +22,10 @@ Read this first in every session. It says how to work on the story. For what the
 5. **Never edit generated content** (`<!-- SINH -->` blocks, `_views/`, `symbols.md`). Change the source and re-run the tooling.
 6. **Chapter text is the author's.** Do not touch published chapters except in a writing task that asks for it; then change only what the task names.
 7. **Story text in Vietnamese, conventions in English.**
-8. **Published chapters win.** Before adding anything that happens on a date, check the published chapters around that date (`content/posts/vercel/`): what they show outranks any plan or request. A clash becomes a `Q-`, and the new thing stays proposed.
+8. **Published chapters win.** Before adding anything that happens on a date, check the published chapters around that date (`content/posts/vercel/`): what they show outranks any plan or request. A clash becomes a `Q-`, and the new thing stays proposed. They are also tools: call back, invert or raise what they show.
 9. **Before you say "done":** run `npm run canon:check`; no new errors. Checks still `planned` are yours to do by reading.
+10. **Toolkit, not checklist.** Every entity, every published chapter and every idea or reference the author gives you is a tool, not a condition. Entities offer operators; generators (`GEN.<effect>`, in `engine/`) combine them into an event; laws and style are injected context; criteria are the postconditions of the operators you used. Work through the service in [workflow.md](../docs/framework/workflow.md): effect first → generate more candidates than you need, some from no input → judge by postconditions → keep, upgrade, merge, invert or drop → report what you dropped and why. Mapping inputs one to one, keeping everything, or pouring the author's words into a template is the failure this rule stops. When the author corrects you, change the work, not a scoring table.
+    *Tác giả, 30/11:* "framework là cung cấp toolkit, không phải mỗi criteria"
 
 ## Contents
 
@@ -62,7 +64,7 @@ Most of the story still lives in old files. Until a folder exists in its new for
 | Anything else with no folder yet (blueprint, law, technique, register) | a file in `content/proposals/`: a blueprint as `proposals/BP.<edition>.<nn>.md` with the blueprint schema's header and sections (fields that point to entities that do not exist yet, like `edition: [[ED.v2]]`, are written as plain text: `edition: v2`) |
 | Referring to events that have no id yet | node code + old row id or a short description (`RM.TN · "Nhi hỏi anh ở summit"`) |
 | Registers | `R0`–`R10` as `lib/registers/REG.*` (aliases); full rules still in `content/rules/registers.md` |
-| Laws | `content/rules/` (laws) and `content/lib/` (styles); old sources still flat: `content/01c-rules-thanh-phan.md`, `content/01d-rules-thoai-than-mat.md` (`01-rules-viet` fully migrated, archived at `_archive/nguon-v2/01-rules-viet.md`) |
+| Laws | `content/rules/` (laws) and `content/lib/` (styles); old sources fully migrated and archived in `_archive/nguon-v2/`: `01-rules-viet`, `01c-rules-thanh-phan`, `01d-rules-thoai-than-mat` |
 | Checks marked `planned` in `docs/framework/tooling.md` | not run by `canon:check` yet: do them by reading, and say so in your report. No resolved blocks or write-kits are generated yet |
 | Proposals | `content/proposals/<descriptive-name>.md`; frontmatter `kind: proposal` with `id: PROP-NNN` (next free number: grep `PROP-`); once merged into canon, move to `proposals/_merged/` with `merged-into` |
 | Lookup tables | `content/storage/STO.<name>.md` (Hà Tĩnh dictionary `STO.ha-tinh`, display blocks `STO.display-blocks`) |

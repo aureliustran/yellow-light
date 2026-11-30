@@ -31,3 +31,13 @@ Which events, register and POV a chapter carries is owned by its blueprint, not 
 
 1. A `page` chapter is first in the priority order (`config/statuses.md`): when canon contradicts it, fix canon or open a `Q-`; never edit the chapter silently.
 2. Cross-posts (`XP.<site>.<nnn>`) are files in `posts/<domain>/`; their rules are in that folder's `convert.md`.
+
+## Operators `agreed 01/12`
+
+Used by generators ([workflow](../../docs/framework/workflow.md)). The `post` is the criterion of this tool.
+
+| Operator | Does | pre | post |
+| --- | --- | --- | --- |
+| `Callback(ctx) Beat` | a moment of this chapter returns | published before `ctx.Date` | honours what the page showed |
+| `Invert(ctx) Beat` | the moment returns turned around | as `Callback` | says what is turned; never a silent contradiction of the page |
+| `Raise(ctx) Beat` | the moment returns at a higher stake | as `Callback` | says what is raised |

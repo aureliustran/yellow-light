@@ -1,0 +1,40 @@
+---
+id: SCH.generator
+kind: schema
+entity: generator
+status: proposed
+updated: 2026-12-01
+required: [id, kind, status, updated, effect]
+aliases: [schema.generator]
+sources:
+  - "[[PROP-025]]"
+  - "[[docs/framework/workflow|docs/framework/workflow.md]]"
+---
+# schema · generator
+
+A typed function that produces an event for one **effect**, by calling operators of the entities passed to it. Run by the service in [[docs/framework/workflow|workflow]]; never called to fill a template.
+
+**Location:** `engine/GEN.<effect>.md`. **Id:** `GEN.<effect>` (the effect as a verb or noun, English, lower case: `GEN.reveal`, `GEN.embed`).
+
+**Layer:** `engine/` depends on L0 only. A generator names kinds (`B`, `FN`, `OBJ`, `SEC`, `POST`, `Ref`), never instances, and holds no story facts.
+
+## Header
+
+| Field | Meaning |
+| --- | --- |
+| `effect` | what the reader should feel or learn, one line |
+| `params` | parameter list with kinds, e.g. `learner CH, sec SEC, via OBJ` |
+
+## Sections
+
+- `signature`: the function signature in a code block.
+- `pre`: conditions for a valid call; a failed one is an error and goes to `dropped`.
+- `body`: operator and combinator calls, in a code block; each `slot:` comment names the operators the service may swap.
+- `post`: the generator's own criteria, on top of the posts of the operators it calls.
+- `log`: runs, candidates the author kept, the slot that produced them. `none` until the first run.
+
+## Rules
+
+1. Laws and style are context (`Ctx`), never parameters. A style change inside the event is an `override` with a reason.
+2. Operators are defined in the schema of their kind (`## Operators`), not inside a generator.
+3. A new generator is `proposed` until the author keeps one of its candidates.

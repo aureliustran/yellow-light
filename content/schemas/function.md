@@ -58,3 +58,12 @@ The case a method answers is its `in`. A method points to its value; the value's
 4. Everything in `uses` must exist (`LAW.check.resolve`).
 5. Devices of the character's inner machinery (old `TB-`, now `DV-NNN`) are functions or parts of functions here, not library entries.
 6. An action in an event may be built from several functions, innate and method together; the event's `calls` lists them all.
+
+## Operators `agreed 01/12`
+
+Used by generators ([workflow](../../docs/framework/workflow.md)). The `post` is the criterion of this tool.
+
+| Operator | Does | pre | post |
+| --- | --- | --- | --- |
+| `Call(ctx, trigger) Beat` | the character acts through this function | `in` matches the trigger; `when` holds in `StateIn` | `in`, `when`, `body`, `out` all run in the scene |
+| `Misfire(ctx, trigger) Beat` | the function is called and fails | as `Call` | it breaks at exactly one point, and the beat says where |

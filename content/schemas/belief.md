@@ -71,3 +71,11 @@ Frontmatter (`id`, `kind: belief`, `status`, `updated`, `character: [[CH.<id>]]`
 **Mirrors** `agreed 10/11`: a contrast between two characters' beliefs lives in the `mirror` section of their relationship node (e.g. [[ROM.TN]]), never inside either character's beliefs. A belief describes only its own side and does not link to the mirror; the mirror links to the beliefs.
 
 A belief shared by several characters still has **one** owning character; others `uses` it.
+
+## Operators `agreed 01/12`
+
+Used by generators ([workflow](../../docs/framework/workflow.md)). The `post` is the criterion of this tool.
+
+| Operator | Does | pre | post |
+| --- | --- | --- | --- |
+| `Turn(ctx, situation) Beat` | a wound or a result turns into this conclusion, in a new situation | formed before `ctx.Date` | all three present: half true, what it covers, what it costs |

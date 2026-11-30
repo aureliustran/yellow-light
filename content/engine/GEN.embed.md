@@ -1,0 +1,66 @@
+---
+id: GEN.embed
+kind: generator
+status: proposed
+updated: 2026-12-01
+effect: "a classic incident from another work, with its depth and human weight, lives inside the story with our people and our words"
+params: "ref Ref, cast []CH, belief B, fn FN, obj ...OBJ"
+sources:
+  - "[[PROP-025]]"
+  - "tác giả 01/12: dùng một tình tiết kinh điển gây ấn tượng ở truyện khác, về chiều sâu và giá trị nhân sinh, để sinh một tình tiết tương tự; cơ chế phải lấy được cả style; bản chất giống embed tình tiết vào truyện hơn sinh tình tiết mới"
+---
+# GEN.embed
+
+Trial generator. Embeds an incident from another work: keeps its mechanism **and** its style, rebinds its roles to our characters and objects, writes it in our words. Like vendoring a component with an adapter. The `Ref` operators (`Extract`, `Cast`, `MatchStyle`) are defined in [[docs/framework/workflow|workflow › Reference]].
+
+## signature
+
+```go
+func embed(ctx Ctx, ref Ref, cast []CH, belief B, fn FN, obj ...OBJ) (Event, []Gap, error)
+```
+
+## pre
+
+- `ref` is a summary in our own words: no quoted dialogue or prose from the source.
+- Everyone in `cast` is present at `ctx.Date`; `belief` is formed; `fn` belongs to someone in `cast`.
+
+## body
+
+```go
+mech, rs := ref.Extract()
+if mech.Reveal == "" { return Event{}, nil, ErrNoDepth }   // shock without saying anything about people: drop
+
+bind, err := ref.Cast(ctx, mech.Roles, cast)              // slot: different role bindings
+if err != nil { return Event{}, nil, err }
+
+st, gaps := ref.MatchStyle(ctx, rs)                       // the source's style becomes the event's style
+ctx = ctx.WithStyle(st, "embed " + ref.ID)                // an override with a reason; laws still filter
+
+beats := []Beat{}
+for _, b := range rs.Shape {                              // rebuild on the source's own beats
+    beat, err := b.Seat(ctx, bind, belief, fn, obj)       // each beat calls the operators of its bearer
+    if err != nil { return Event{}, gaps, err }
+    beats = append(beats, beat)
+}
+turn, err := belief.Turn(ctx, beats[len(beats)-1])        // the source's Reveal reaches the reader through our belief
+if err != nil { return Event{}, gaps, err }
+return compose(ctx, append(beats, turn)), gaps, nil
+```
+
+`Push` and `Invert` are not default slots: embedding is faithful first. The service tries them only when the faithful version does not fit `StateIn`.
+
+## post
+
+- **Mechanism kept:** every role borne; pressure → choice → cost; `mech.Reveal` still reaches the reader.
+- **Style kept:** scene beats follow `Shape`; register and moves follow `MatchStyle`; every `Gap` is reported, not filled with an existing style for convenience.
+- **Our words:** no dialogue or sentence of the source; names, settings and objects are the story's own.
+- **Human value** comes through the characters' choice and belief, not through a lesson.
+- Fits `StateIn` and the published chapters; every law passes (a source style overrides style only, never a law).
+
+**Extra output `[]Gap`:** source style the library lacks, each a new PAT or TEC, `proposed`. Each run may enrich `lib/`.
+
+**Service:** `ref` is a material, so `enumerate` runs over several reference incidents and several role bindings. An incident that fails `ErrNoDepth`, cannot be cast, or whose style clashes with a law goes to `dropped` with a reason.
+
+## log
+
+none
