@@ -93,6 +93,8 @@ Lần đầu anh dùng một sự thật đọc ra mà nước đi thành là c�
 
 ### 2. Bản đồ cả quãng (theo thời gian)
 
+**Trạng thái:** bản 1/12 tác giả **không duyệt** (1/12); hướng tiếp: đi sâu vào nhân vật phụ (bắt đầu từ bố mẹ).
+
 Viết lại 1/12 theo cách bộ công cụ (tác giả 30/11: "framework là cung cấp toolkit… bản chất vẫn là tool với guidelines chứa criterias"; "viết lại các cảnh Q1 theo cách bộ công cụ"). Mỗi thứ có sẵn (lá cũ, chương đã đăng, ý tác giả, học liệu) qua một phép: **giữ**, **nâng**, **ghép**, **đảo**, **hạ** (thành nén), **loại**; cộng các lá **mới** Claude tự sinh. Cột *Lên trang*: **cảnh**, **nén** (một đoạn hoặc một câu trong cảnh khác), **nhịp** (vài dòng), **đã đăng**.
 
 | # | Chặng | Lá | Thời gian | Lên trang | `belief-out` | Phép |

@@ -397,6 +397,8 @@ Tác giả trả lời các câu chặn:
 
 - **Bỏ luật, nguyên tắc (tác giả 28/11):** "Bỏ về luật, nguyên tắc. Chỉ có sự thật do anh đọc ra, dùng làm công cụ." Bản bàn cờ bằng mười bộ luật không viết bỏ; [[PROP-025]] mục 1b viết lại thành sự thật anh đọc ra về từng người.
 
+- **Bản viết lại theo bộ công cụ (tác giả 1/12):** [[PROP-025]] bản 1/12 **không duyệt**. Tác giả: khả năng cần đi sâu vào các nhân vật phụ trong PAST.T; trước mắt tác giả đề xuất một số bệnh tâm lý cho bố mẹ Thuyên.
+
 ## questions
 
 1. ~~Năm node con (mức vừa) hay một node với G1–G5 (mức nhẹ)?~~ đã chốt 28/11: mức vừa.
