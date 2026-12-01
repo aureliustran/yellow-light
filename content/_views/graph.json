@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28",
+ "generated": "2026-12-01",
  "phases": [
   "OPEN",
   "P1",
@@ -6694,17 +6694,17 @@
   },
   {
    "s": "PROP-025",
-   "t": "B.thuyen-024",
-   "type": "link"
-  },
-  {
-   "s": "PROP-025",
    "t": "FN.thuyen.cai-goi",
    "type": "link"
   },
   {
    "s": "PROP-025",
    "t": "B.thuyen-001",
+   "type": "link"
+  },
+  {
+   "s": "PROP-025",
+   "t": "B.thuyen-024",
    "type": "link"
   },
   {
@@ -6724,32 +6724,12 @@
   },
   {
    "s": "PROP-025",
-   "t": "B.thuyen-026",
-   "type": "link"
-  },
-  {
-   "s": "PROP-025",
-   "t": "AX1",
-   "type": "link"
-  },
-  {
-   "s": "PROP-025",
    "t": "OBJ-002",
    "type": "link"
   },
   {
    "s": "PROP-025",
    "t": "FN.thuyen.hai-to-nhap",
-   "type": "link"
-  },
-  {
-   "s": "PROP-025",
-   "t": "B.thuyen-018",
-   "type": "link"
-  },
-  {
-   "s": "PROP-025",
-   "t": "B.thuyen-021",
    "type": "link"
   },
   {
@@ -6774,12 +6754,12 @@
   },
   {
    "s": "PROP-025",
-   "t": "GUIDE.main",
+   "t": "FAM.T",
    "type": "link"
   },
   {
    "s": "PROP-025",
-   "t": "FAM.T",
+   "t": "B.thuyen-026",
    "type": "link"
   },
   {

@@ -2,7 +2,7 @@
 id: PROP-025
 kind: proposal
 status: proposed
-updated: 2026-11-28
+updated: 2026-12-01
 by: PAST
 aliases: ["past-t-q1-plan-su-kien", "plan sự kiện Q1"]
 touches: ["[[PAST.T.Q1]]", "[[PROP-003]]", "[[CH.thuyen.beliefs]]", "[[CH.thuyen.values]]"]
@@ -18,7 +18,7 @@ Kế hoạch dựng từ bản đề xuất sự kiện Q1 ([[PROP-003]]) và kh
 
 ## summary
 
-Q1 phục vụ [[PAST.T.Q1]] G1 ("Lời không có giá, không có đường kêu cứu"). Năm chặng niềm tin theo xương sống `locked 28/11` (001 → 001 nâng cấp → 002 → 033 → 024), một nhịp lặp 004, và một chặng mầm (chặng 0) sinh thói quen tự diễn giải. Ba mươi mốt sự kiện, trong đó **mười hai cảnh mới** lên trang đầy đủ, bốn cảnh đã đăng giữ, phần còn lại nén thành một đoạn hoặc một câu trong cảnh khác.
+Q1 phục vụ [[PAST.T.Q1]] G1 ("Lời không có giá, không có đường kêu cứu"). Năm chặng niềm tin theo xương sống `locked 28/11` (001 → 001 nâng cấp → 002 → 033 → 024), một nhịp lặp 004, và một chặng mầm (chặng 0) sinh thói quen tự diễn giải. Bản 1/12 viết theo cách bộ công cụ: hai mươi bảy lá, **mười ba cảnh** và một nhịp lên trang đầy đủ, bốn cảnh đã đăng giữ, phần còn lại nén; ba lá mới (tờ giấy khen tự làm, bản kiểm điểm, dạy em khóc), sáu lá loại (mục 2).
 
 Bốn chỉnh so với [[PROP-003]], cho gọn và liền:
 
@@ -83,7 +83,7 @@ Thuyên không học luật. Anh đọc ra **sự thật về từng người**:
 | 2 · người trước mặt | chặng A–D | người ấy muốn gì, sợ gì | tầng trên chưa lộ ra; anh quy nguyên do về mình (*mẹ ghét mình*) |
 | 3 · một tầng lên | chặng E | mẹ khoe vì họ so; mẹ tin thầy vì mẹ lo | tình cảm người ta dành cho mình không kêu thành tiếng (C7) |
 
-Lần đầu anh dùng một sự thật đọc ra mà nước đi thành (E3: đưa mẹ điểm Văn, mẹ đăng ảnh) là cuối Q1: công cụ chạy được, và cái anh nhận lại là một tấm ảnh trên trang của mẹ.
+Lần đầu anh dùng một sự thật đọc ra mà nước đi thành là cảnh 9 (tờ giấy khen tự làm: không ai đọc kỹ); lần đầu trước đám đông là cảnh 21 (bản kiểm điểm); cuối Q1 (cảnh 27) công cụ chạy được với mẹ, và cái anh nhận lại là một tấm ảnh trên trang của mẹ.
 
 **Hai thứ sự thật ở Q1** (đọc cho khớp [[LAW.truth.thuyen]], `proposed`): sự thật anh **nói ra** để được xét (phong bì, đếm bánh, phích vỡ) là quả cân, và nó vỡ (C2); sự thật anh **đọc ra** về người khác là công cụ, và nó lớn dần qua Q1 (luật này). Từ Q2, cả hai thành một: sự thật nào cũng là công cụ (C3).
 
@@ -93,254 +93,187 @@ Lần đầu anh dùng một sự thật đọc ra mà nước đi thành (E3: �
 
 ### 2. Bản đồ cả quãng (theo thời gian)
 
-Cột *Lên trang*: **cảnh** (cảnh đầy đủ), **nén** (một đoạn hoặc một câu trong cảnh khác), **đã đăng** (giữ hoặc sửa nhẹ). Id dự kiến `PAST.T.Q1-NNN` cấp khi tác giả duyệt.
+Viết lại 1/12 theo cách bộ công cụ (tác giả 30/11: "framework là cung cấp toolkit… bản chất vẫn là tool với guidelines chứa criterias"; "viết lại các cảnh Q1 theo cách bộ công cụ"). Mỗi thứ có sẵn (lá cũ, chương đã đăng, ý tác giả, học liệu) qua một phép: **giữ**, **nâng**, **ghép**, **đảo**, **hạ** (thành nén), **loại**; cộng các lá **mới** Claude tự sinh. Cột *Lên trang*: **cảnh**, **nén** (một đoạn hoặc một câu trong cảnh khác), **nhịp** (vài dòng), **đã đăng**.
 
-| # | Chặng | Lá | Thời gian | Lên trang | `belief-out` |
-| --- | --- | --- | --- | --- | --- |
-| 1 | 0 | Con dế | hè 2008 | nén | (mầm: thói quen tự đọc) |
-| 2 | 0 | Em ra đời | 2009 | nén | (mầm) |
-| 3 | 0 | Chiều không ai đón | 2009–10 | **cảnh** | (mầm: motif đếm) |
-| 4 | 0 | Thiệp 8/3 | 3/2010 | nén | [[B.thuyen-024]] mầm |
-| 5 | C7 | Cái cổng | 11/2010 | đã đăng (*Sợ*) | (C7; [[FN.thuyen.cai-goi]] lần đầu) |
-| 6 | A | Cái ví (cược) | 4/2011 | nén | (cược NV-1) |
-| 7 | C7 | Xe đạp | hè 2011 | đã đăng (*Sợ*) | (C7; mầm 026) |
-| 8 | A | Phong bì ở tiệc mừng thọ | 8/2011 | **cảnh** | [[B.thuyen-001]] (new) |
-| 9 | A | Sổ liên lạc ("nói điêu") | 9–10/2011 | nén | [[B.thuyen-001]] (xác nhận) |
-| 10 | A | Khám sức khỏe | 10/2011 | nén | [[B.thuyen-001]] (xác nhận) |
-| 11 | A | Đếm bánh | Tết 1/2012 | đã đăng (*Sợ*) | [[B.thuyen-001]] (xác nhận) |
-| 12 | A | Hàng bà Lựu | 2/2012 | **cảnh** | [[B.thuyen-001]] (đóng) |
-| 13 | B | Tiền ăn sáng | 3/2012 | **cảnh** (ngắn) | (cược NV-2) |
-| 14 | B | Kể với mẹ, giỏ cam | 4/2012 | **cảnh** | [[B.thuyen-001]] (upgrade) |
-| 15 | B | Cô Vân | 4/2012 | nén | [[B.thuyen-001]] (upgrade) |
-| 16 | B | Thằng Ty | 4/2012 | nén | [[B.thuyen-001]] (upgrade) |
-| 17 | B | Cái mương | 5/2012 | **cảnh** | [[B.thuyen-001]] (upgrade, đóng) |
-| 18 | C7 | Sao Hôm | hè 2012 | đã đăng (*Sợ*) | (kỷ niệm đẹp duy nhất với bố) |
-| 19 | C | Ông kỹ sư; ông bảo photo rồi đi | sau Tết 2013, vài tuần | chờ tác giả (câu 12 của [[PROP-003]]) | (cược NV-3) |
-| 20 | C | Tranh "Ước mơ của em" | 3/2013, trong mười hai ngày | **cảnh** | [[B.thuyen-002]] (mầm) |
-| 21 | C | Mâm giỗ | 3/2013, trong mười hai ngày | nén | [[B.thuyen-002]] |
-| 22 | C | (gộp vào 19: ông đi trước khi bản photo về nhà) | — | — | — |
-| 23 | C | Xe rác | 3/2013, ngày thứ mười hai | **cảnh** (viết lại *Tiếc nuối*) | [[B.thuyen-002]] (new) |
-| 24 | D | Phích vỡ | 9/2013 | **cảnh** | [[B.thuyen-033]] (new) |
-| 25 | D | Cho xem bài | 11/2013 | **cảnh** | [[B.thuyen-033]] |
-| 26 | D | Ông Bính ở nhà | 12/2013 | nén | [[B.thuyen-033]] |
-| 27 | D | Lễ tổng kết, học bạ | 5/2014 | nén | [[B.thuyen-033]] (đóng) |
-| 28 | 004 | Giày, cá kho, áo ấm | 9/2013–5/2014 | nhịp trong 24, 25, 27 | [[B.thuyen-004]] (new) |
-| 29 | E | Bài toán một tháng (cược) | 10/2014 | nén | (cược NV-4) |
-| 30 | E | Violympic | 1–3/2015 | **cảnh** | [[B.thuyen-024]] |
-| 31 | E | Facebook | 3/2015 | nén | [[B.thuyen-024]] |
-| 32 | E | Lá số, quán net | 4/2015 | **cảnh** | [[B.thuyen-024]] (kết tinh) |
+| # | Chặng | Lá | Thời gian | Lên trang | `belief-out` | Phép |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | 0 | Con dế | hè 2008 | nén (câu mở cảnh 3) | mầm | hạ |
+| 2 | 0 | Em ra đời | 2009 | nén (một câu trong cảnh 3) | mầm | hạ |
+| 3 | 0 | Chiều không ai đón | 2009–10 | **cảnh** | mầm: đếm; đọc việc người ta làm | giữ |
+| 4 | C7 | Cái cổng | 11/2010 | đã đăng (*Sợ*) | C7; [[FN.thuyen.cai-goi]] lần đầu | giữ |
+| 5 | C7 | Xe đạp | hè 2011 | đã đăng (*Sợ*) | C7; mầm 026 | giữ |
+| 6 | A | Phong bì ở tiệc mừng thọ | 8/2011 | **cảnh** | [[B.thuyen-001]] (new) | nâng |
+| 7 | A | Sổ liên lạc | 9–10/2011 | nén | [[B.thuyen-001]] | giữ |
+| 8 | A | Đếm bánh | Tết 1/2012 | đã đăng (*Sợ*) | [[B.thuyen-001]] | giữ |
+| 9 | A | Tờ giấy khen tự làm | 2/2012 | **cảnh** | [[B.thuyen-024]] (mầm); công cụ đầu tiên | **mới** |
+| 10 | A | Hàng bà Lựu | 2/2012 | **cảnh** | [[B.thuyen-001]] (đóng) | nâng |
+| 11 | B | Tiền ăn sáng | 3/2012 | nén (mở cảnh 12) | — | hạ |
+| 12 | B | Kể với mẹ, giỏ cam | 4/2012 | **cảnh** | [[B.thuyen-001]] (upgrade) | nâng |
+| 13 | B | Cô Vân; thằng Ty | 4/2012 | nén | [[B.thuyen-001]] (upgrade) | ghép |
+| 14 | B | Cái mương | 5/2012 | **cảnh** | [[B.thuyen-001]] (upgrade, đóng) | nâng |
+| 15 | C7 | Sao Hôm | hè 2012 | đã đăng (*Sợ*) | kỷ niệm đẹp duy nhất với bố | giữ |
+| 16 | C | Ông kỹ sư | sau Tết 2013 | chờ tác giả (câu 12 của [[PROP-003]]) | cược NV-3 | giữ |
+| 17 | C | Mười hai ngày | 3/2013 | **cảnh** (viết lại *Tiếc nuối*) | [[B.thuyen-002]] (mầm) | nâng, ghép |
+| 18 | C | Xe rác | 3/2013, ngày thứ mười hai | **cảnh** (viết lại *Tiếc nuối*) | [[B.thuyen-002]] (new) | giữ |
+| 19 | D | Phích vỡ | 9/2013 | **cảnh** | [[B.thuyen-033]] (new) | đảo |
+| 20 | D | Cho xem bài | 11/2013 | **cảnh** | [[B.thuyen-033]] | nâng |
+| 21 | D | Bản kiểm điểm | 11/2013 | **cảnh** | [[B.thuyen-033]] (đóng); công cụ công khai đầu tiên | **mới** |
+| 22 | D | Dạy em khóc không thành tiếng | 3/2014 | **nhịp** | C7 (không đánh số) | **mới** |
+| 23 | D | Học bạ, giỗ | 5/2014 | nén | [[B.thuyen-033]] | hạ |
+| 24 | 004 | Giày, cá kho, áo ấm | 9/2013–5/2014 | nhịp trong 19, 20, 23 | [[B.thuyen-004]] (new) | giữ |
+| 25 | E | Bài toán một tháng | 10/2014 | nén (mở cảnh 26) | cược NV-4 | hạ |
+| 26 | E | Violympic và tủ kính | 1–3/2015 | **cảnh** | [[B.thuyen-024]] | nâng |
+| 27 | E | Lá số, quán net, tấm ảnh | 4/2015 | **cảnh** | [[B.thuyen-024]] (kết tinh) | ghép |
 
-[[B.thuyen-026]] không hình thành ở Q1 trong kế hoạch này (mầm ở xe đạp); lá hình thành của nó (ba lần xin người nghe, bài toán không ai chỉ) chưa đặt lịch: cần tác giả chọn có đưa vào Q1 không.
+**Đã loại (1/12):**
 
-### 3. Từng chặng
-
-Mỗi cảnh: vòng của lá, mục đích, kỹ thuật, R5. Lá nén chỉ ghi một dòng và chỗ nén vào.
-
-#### Chặng 0 · mầm non: gốc của tự diễn giải
-
-**Mục đích của chặng:** sinh thói quen tự đọc người lớn, tự đoán, tự làm (R5 mục *Gốc*); cho người đọc thấy vì sao ở lớp 1 đứa trẻ đã có diễn giải riêng. Đọc lại cái cổng: lời xin "Mẹ ôm con" là lần anh bỏ thói quen tự đọc để thử lại cách cũ, và bị đẩy ra.
-
-**Cảnh 3 · Chiều không ai đón**
-
-| Trường | Nội dung |
+| Lá | Lý do |
 | --- | --- |
-| `values` | NV-0 |
-| `event` | Lớp mầm non lớn về hết; anh khóc; cô trông lớp dỗ một câu rồi nghe điện thoại. Anh đếm xe máy qua cổng, nhận ra xe mẹ từ đầu ngõ trước khi xe tới. |
-| `outcome` | Mẹ đến muộn bốn mươi phút, bế em, bảo anh tự trèo lên xe; không hỏi vì sao mắt anh đỏ. |
-| `reflect` | Đếm thì thời gian đi nhanh; tiếng xe mẹ khác các xe khác. Lần sau anh tự đứng ra cổng trước. |
-| `belief-out` | (mầm, không đánh số) |
-| Mục đích | Gốc của motif đếm (*Sợ*: bốn bài, mười hai lần ngã, mười một cái bánh) và của khả năng đọc người. |
-| Kỹ thuật | Cảm xúc nằm ở việc làm (học liệu: *Không ai biết*); ngôi ba giới hạn trong ý thức đứa trẻ (*What Maisie Knew*): người đọc hiểu mẹ bận em trước khi anh hiểu. |
-| R5 | tự diễn giải trúng, hành động theo: thói quen sinh ra từ đây. |
+| Cái ví (cược của chặng A) | cùng nhịp "đếm khớp" với đếm bánh và bà Lựu, lại cùng cái chợ; cược của chặng A đã có ở cảnh 3 (đọc trúng tiếng xe mẹ) |
+| Khám sức khỏe | lặp nhịp "không ai tin" lần thứ ba trong một chặng; giá thân thể chuyển sang cảnh 12 (mất tiền ăn sáng) |
+| Thiệp 8/3 | việc của nó (thứ mẹ giữ là thứ có dấu đỏ) được cảnh 9 làm mạnh hơn |
+| Ông đi (riêng) | gộp vào 16 (ràng buộc mười hai ngày) |
+| Facebook (riêng) | không có lựa chọn của anh; ghép vào cảnh 27 |
+| Tranh treo cuối hành lang (vật mang nhãn) | cảnh 17 dùng bức tranh làm nguyên do mẹ biết bản photo; nhãn "sao béo" thừa |
+| Các trang sách Galileo, Sao Diêm Vương, bốn trang thiên văn khác | tác giả không duyệt (28/11) |
 
-**Nén:** 1 · con dế (một đoạn mở cảnh 3 hoặc mở interlude chặng A); 2 · em ra đời (một câu trong cảnh 3: mẹ bế em); 4 · thiệp 8/3 (một câu cạnh tủ kính ở *Sợ*: "thứ mẹ giữ là thứ có dấu đỏ").
+### 3. Từng cảnh
 
-#### Chặng A · [[B.thuyen-001]] · lời bị trừ giá
+Mỗi cảnh: **hiệu quả** cần đạt → **công cụ** chọn và cách dùng → **phương án** đã sinh → **lõi** (dự đoán → nước đi → kết quả → cập nhật) → **đánh giá** bằng tiêu chí của chính các công cụ → **đã loại**. Lá nén ghi một dòng.
 
-**Mục đích của chặng:** hình thành 001 (lời mình không được tin; người lớn có kết luận trước khi mình mở lời) và **cơ chế nhãn đi qua các tầng**; giới thiệu thể diện của bố trước họ hàng và người nhờ việc (ông Bính) làm thứ nặng hơn lời con.
+Công cụ dùng chung: niềm tin (tiêu chí: đủ *đúng một nửa / che / giá*); [[FN.thuyen.lang-kinh]] (tiêu chí: đọc lệch thì chỉ ra được dữ kiện thiếu); [[PAST]] R5 (tiêu chí: tự diễn giải trước hành động; *chậm*, *sai*, *trúng*); [[LAW.truth.thuyen]] (tiêu chí: không khung công lý; sự thật nói ra là quả cân, sự thật đọc ra là công cụ); `PAT.pain-salt` (tiêu chí: muối là việc của người vô cảm, đứng sau nhịp trong anh); sự thật đọc ra về từng người (mục 1b); trục thương (tiêu chí: muốn một thứ nhỏ cụ thể; hy vọng dâng lên trong cảnh; tự trách; thân thể; anh vui vì phần thưởng ở chỗ người đọc thấy giá).
 
-**Cảnh 8 · Phong bì ở tiệc mừng thọ** (lá hình thành)
+#### Cảnh 3 · Chiều không ai đón (chặng 0)
 
-| Trường | Nội dung |
-| --- | --- |
-| `values` | NV-1 |
-| `event` | Tiệc mừng thọ bà nội ở quê. Anh thấy thằng Hòe (cháu ông Bính) rút một phong bì trên mâm lễ. Tự diễn giải (*sai*): nói riêng với bố thì bố bảo trẻ con nói bậy; nói trước mâm thì nhiều người làm chứng. Anh nói to trước mâm. |
-| `outcome` | Ông Bính cười "trẻ con nói bậy"; không ai bảo Hòe lộn túi. Bố bắt anh khoanh tay xin lỗi ông Bính trước cả họ; tối bố đánh vì "làm bố mất mặt với người ta". Chị Quyên kể lại cho đám trẻ trong họ. |
-| `reflect` | *Người lớn không lắng nghe để kiểm chứng; họ đã có kết luận trước khi mình mở lời.* (độc thoại `ngo-nhan` lớp 1–2 có sẵn của 001) |
-| `belief-out` | [[B.thuyen-001]] (new) |
-| Mục đích | Lá hình thành của 001; gieo ông Bính (trở lại ở D3, nhịp 004), chị Quyên (người mang nhãn, trở lại ở C2). |
-| Kỹ thuật | Dàn cảnh công khai, người có quyền nói thành lời (*Jane Eyre*: cái ghế trước cả trường); đồng ca theo thứ tự: ông Bính (khách) → bố (thể diện) → họ (cười) → chị Quyên (mang đi). `PAT.pain-salt`: muối là mâm tiếp tục, ai đó rót thêm rượu mừng bà. |
-| R5 | *sai*: diễn giải "nhiều người làm chứng thì được tin" là chính lựa chọn bị trả giá. |
+- **Hiệu quả:** gốc của thói quen tự đọc: không ai đáp, nên đứa trẻ tự đọc việc người ta làm và tự xoay xở; gốc của motif đếm.
+- **Công cụ:** trục thương (muốn: mẹ đến); R5 (gốc); lăng kính bậc 1 (đọc việc); *Sợ* (motif đếm: bốn bài, mười hai lần ngã) để gọi ngược.
+- **Phương án:** (a) chờ, khóc, cô dỗ; (b) chờ, đếm xe, nhận ra tiếng xe mẹ; (c) tự đi bộ về và lạc.
+- **Lõi (b):** lớp về hết; anh khóc, cô trông lớp dỗ một câu rồi nghe điện thoại → anh đếm xe máy qua cổng, nhận ra tiếng xe mẹ từ đầu ngõ trước khi xe tới (đọc trúng) → mẹ đến muộn, bế em, bảo anh tự trèo lên xe, không hỏi vì sao mắt đỏ → lần sau anh tự đứng ra cổng trước. Câu mở: con dế chết trong tay lúc chờ khách của bố về (nén 1). Một câu: mẹ bế em (nén 2).
+- **Đánh giá:** đọc trúng vì đủ dữ kiện (tiếng xe); trục thương có đủ (muốn mẹ, hy vọng lúc nghe tiếng xe, thân thể: mắt đỏ, một mình: đếm); không xuất niềm tin đánh số (C7).
+- **Đã loại:** (c) quá kịch, kéo sang chuyện an toàn trẻ em; con dế làm cảnh riêng (một câu là đủ).
 
-**Cảnh 12 · Hàng bà Lựu** (lá cuối)
+#### Cảnh 6 · Phong bì ở tiệc mừng thọ (chặng A, lá hình thành 001)
 
-| Trường | Nội dung |
-| --- | --- |
-| `values` | *đếm trong đầu đáng hơn nói ra* (cần tạo, từ 001) |
-| `event` | Mẹ sai đi mua nước mắm; bà Lựu thối thiếu năm nghìn. Anh đếm hai lần. Tự diễn giải: nói ra thì thành chuyện như phong bì; im và bù bằng tiền mừng tuổi thì không ai biết. Anh im, về lấy tiền mừng tuổi bù vào. |
-| `outcome` | Mẹ đếm, đủ, khen: "biết điều, không như hồi trước"; lần sau bà Lựu cho cái kẹo vì "thằng ni ngoan, không nhiều chuyện". |
-| `reflect` | Câu đã đăng "Lần sau, anh vẫn đếm. Anh đếm trong đầu." có thêm nghĩa: đếm vẫn khớp, chỉ không còn nói. |
-| `belief-out` | [[B.thuyen-001]] (đóng chặng) |
-| Mục đích | Đóng 001 bằng phần thưởng; trả lại cái ví (cảnh 6) như một vòng: cùng một cái chợ, lần trước nói thật được khen, lần này im được khen. |
-| Kỹ thuật | Phần thưởng cho bài học sai (*Cà Rốt*: câu cuối của mẹ là cú đóng); mẩu ngắn, khô, không bình. |
-| R5 | lựa chọn im có lý do riêng (tính được cái giá), không phải phục tùng. |
+- **Hiệu quả:** 001 hình thành: người lớn có kết luận trước khi anh mở lời; và người anh muốn bảo vệ lại đứng về phía kết luận ấy.
+- **Công cụ:** [[B.thuyen-001]]; sự thật đọc ra (bố nghe khách hơn nghe con; ông Bính cần bố, bố cần ông); trục thương; *Sợ* (bà nội xoa lưng như xoa mèo, cảnh Sao Hôm) để nâng; [[B.thuyen-004]] (cái tử tế đến sai lúc) gieo sớm.
+- **Phương án:** (a) anh nói vì muốn được tin (bản cũ); (b) anh nói để **giữ phong bì mừng thọ của bà**; (c) anh lén lấy lại phong bì từ túi Hòe.
+- **Lõi (b):** anh thấy thằng Hòe rút một phong bì trên mâm lễ của bà → dự đoán (*sai*): nói trước mâm thì nhiều người làm chứng → nói to → ông Bính cười "trẻ con nói bậy"; bố bắt anh khoanh tay xin lỗi; **bà nội cũng nói "thôi, trẻ con"** để giữ êm cho khách của con trai → tối bố đánh vì làm bố mất mặt; khuya bà vào, xoa lưng, không nói gì về phong bì → cập nhật: lời mình không được nghe, kể cả khi mình nói vì người khác.
+- **Đánh giá:** 001 đủ ba phần (đúng một nửa: người lớn kết luận trước; che: bà không nghi lời anh, bà chọn giữ hòa khí; giá: anh thôi nói ra cái mình thấy); lăng kính lệch có dữ kiện thiếu (ông Bính cần bố, bà cần êm); muối: mâm tiếp tục, ai đó rót rượu mừng bà; cái tử tế của bà đến đúng lúc mà sai chỗ (gieo 004).
+- **Đã loại:** (a) yếu, mong muốn trừu tượng; (c) đưa anh vào thế lấy cắp, mất cái giá của lời nói.
 
-**Nén:** 6 · cái ví (một đoạn, mở interlude chặng A hoặc đặt ngay trước cảnh 8 làm cược); 9 · sổ liên lạc (một đoạn: cô Thu ghi "em hay nói không thật" vào sổ liên lạc, mẹ ký mà không hỏi; vật mang nhãn); 10 · khám sức khỏe (một đoạn: hai tuần bỏ ăn sáng, cô không cân lại, mẹ cắt cơm tối; R5 *sai*); 11 · đếm bánh (đã đăng; thêm một câu của bác Hùng "thằng ni có tiếng rồi" nếu tác giả duyệt sửa *Sợ*).
+#### Cảnh 9 · Tờ giấy khen tự làm (chặng A, mới)
 
-#### Chặng B · [[B.thuyen-001]] nâng cấp · kêu cứu
+- **Hiệu quả:** lần đầu anh dùng một sự thật đọc ra làm công cụ, và nó chạy; cái thắng rỗng: không ai đọc kỹ.
+- **Công cụ:** *Sợ* (tờ tiên tiến lùi vào trong; "Mẹ ơi, khi mô thì tờ của con được ra ngoài lại?" / "Có tờ mới thì ra.") để **gọi tiếp**; sự thật đọc ra (mẹ nhìn dấu đỏ, không đọc chữ); [[B.thuyen-024]] (mầm); R5.
+- **Phương án:** (a) anh cố học để có tờ thật năm sau; (b) anh tự làm "tờ mới": khắc con dấu bằng củ khoai, tô mực đỏ, chép mẫu chữ từ tờ cũ, đặt vào hàng ngoài cùng; (c) anh đổi chỗ hai tờ.
+- **Lõi (b):** câu của mẹ "có tờ mới thì ra" → dự đoán (*trúng*): mẹ không đọc chữ, chỉ nhìn dấu đỏ → anh làm tờ mới, đặt ra hàng ngoài → không ai phát hiện; tờ giả đứng ở hàng ngoài cùng; khách đến, mẹ chỉ tủ kính → cập nhật: thứ đứng ở chỗ mẹ đi qua là thấy không cần thật, chỉ cần khớp mắt nhìn.
+- **Đánh giá:** lăng kính trúng (đủ dữ kiện: ba tháng nhìn mẹ lau tủ kính); [[LAW.truth.thuyen]]: sự thật đọc ra là công cụ; trục thương (muốn: tờ của mình ở hàng ngoài; anh sướng mỗi lần mẹ chỉ tủ kính cho khách; người đọc thấy giá: không ai từng đọc tờ nào của anh); không phải "đạt hết quá sớm": cái anh thắng là một tờ giả. Độ tin được (con dấu khoai qua mắt người lớn) cần tác giả xét.
+- **Đã loại:** (a) bị động; (c) không có lựa chọn đủ táo bạo.
 
-**Mục đích của chặng:** nâng 001 thành "kêu thì nỗi đau đổi chủ và bị trả đũa; nhà có thì không được đau" (quyết định 28/11 "Gộp vào 001"); đặt gia cảnh làm lý do kép: lý do anh bị bắt nạt và lý do không ai thương.
+#### Cảnh 10 · Hàng bà Lựu (chặng A, lá cuối)
 
-**Cảnh 13 · Tiền ăn sáng** (ngắn)
+- **Hiệu quả:** đóng 001 bằng phần thưởng cho bài học sai; anh tự trả tiền cho lỗi của người lớn và vui vì được khen.
+- **Công cụ:** [[B.thuyen-001]] (đóng); sự thật đọc ra (bà biết mình thối thiếu); trục thương; *Sợ* (câu đã đăng "Lần sau, anh vẫn đếm. Anh đếm trong đầu.") để gọi tiếp; học liệu: phần thưởng đóng niềm tin (*Cà Rốt*).
+- **Phương án:** (a) im, mang tiền thiếu về, bị mắng; (b) im, tự bù bằng tiền mừng tuổi; (c) đòi lại, bà mắng, mẹ bắt xin lỗi.
+- **Lõi (b):** bà thối thiếu năm nghìn; anh đếm hai lần → dự đoán: nói ra thì thành chuyện như phong bì; mang thiếu về thì bị mắng mất tiền → lén bỏ tiền mừng tuổi của mình vào → mẹ đếm, đủ, khen "biết điều" → anh sướng cả buổi tối; cái kẹo bà Lựu cho vì "không nhiều chuyện", anh để dành cho Khánh.
+- **Đánh giá:** 001 đóng (giá: anh trả bằng tiền của mình để im); lựa chọn im có lý do riêng (R5); trục thương đủ (anh vui, người đọc thấy giá); muối: kẹo để dành cho em.
+- **Đã loại:** (a) không có lựa chọn; (c) lặp phong bì.
 
-| Trường | Nội dung |
-| --- | --- |
-| `values` | NV-2 (chưa dùng: anh tự xử trước) |
-| `event` | Cường và hai đứa lớp 5 chặn ở đường tắt: "nhà mi giàu, nộp thuế". Tự diễn giải: đổi đường thì chúng chờ đường khác; giấu tiền trong giày. Hôm bị hỏi tiền đâu, anh nghĩ một câu trả lời quá lâu và cúi nhìn xuống chân. |
-| `outcome` | Chúng lột giày, lấy tiền, ném giày lên mái nhà kho; anh đi chân đất về. |
-| `reflect` | Tự xử không được; người lớn biết thì sẽ giúp (đẩy sang cảnh 14). |
-| `belief-out` | (cược NV-2) |
-| Mục đích | Cho thấy anh đã thử tự xử trước khi kêu (R5); đặt "nhà mi giàu" làm logic của bọn trẻ. |
-| Kỹ thuật | R5 kiểu *chậm*: khoảng nghĩ kéo dài một câu, cửa đóng trong câu kế; nhịp câu theo đầu óc (giọng mầm non – lớp 5). |
-| R5 | *chậm*. |
+**Nén 7 · Sổ liên lạc:** chị Quyên kể chuyện phong bì ở xóm; trẻ con gọi anh "thằng nói điêu"; anh báo mất hộp bút, cô ghi vào sổ liên lạc "em hay nói không thật", mẹ ký không đọc (vật mang nhãn; mẹ không đọc chữ, nối cảnh 9).
 
-**Cảnh 14 · Kể với mẹ, giỏ cam**
+#### Cảnh 12 · Kể với mẹ, giỏ cam (chặng B)
 
-| Trường | Nội dung |
-| --- | --- |
-| `values` | NV-2 |
-| `event` | Anh kể với mẹ. Mẹ: "đưa tiền cho người ta là mi ngu". Bố sang nhà Cường, không mắng ai. Hôm sau bố mẹ Cường mang giỏ cam sang xin lỗi bố. |
-| `outcome` | Bố bắt anh bưng nước, cười "trẻ con có chi mô"; không ai hỏi anh. |
-| `reflect` | Chuyện của mình thành chuyện của bố; người lớn xin lỗi người lớn. |
-| `belief-out` | [[B.thuyen-001]] (upgrade) |
-| Mục đích | Trung tâm của chặng: kêu cứu đúng như niềm tin ngây thơ dạy, và người lớn "giúp" theo logic của họ (thể diện, quan hệ với ông có chức). |
-| Kỹ thuật | Đứa trẻ bưng khay nước đứng giữa những người lớn đang nói về mình như không có mình (*What Maisie Knew*); muối: bố mời thêm nước, khen cam ngọt. |
-| R5 | lựa chọn kể là của anh, sau khi tự xử thất bại. |
+- **Hiệu quả:** kêu cứu đúng như niềm tin ngây thơ dạy; người lớn "giúp" theo logic của họ, và cái giúp lấy mất của anh thêm một thứ.
+- **Công cụ:** [[B.thuyen-001]] (upgrade); sự thật đọc ra (bố không mắng nhà Cường vì cần giữ tiếng); trục thương (thân thể: đói); bản đồ giọng xã hội (bố mẹ kẻ bắt nạt).
+- **Phương án:** (a) kể, bố đánh (mẫu thử cũ); (b) kể, giỏ cam, anh bưng nước; (c) kể, giỏ cam, và mẹ cắt luôn tiền ăn sáng "để khỏi nộp".
+- **Lõi (b + c):** mở bằng nén 11 (Cường trấn tiền ăn sáng; anh giấu tiền trong giày, bị hỏi thì nghĩ quá lâu và nhìn xuống chân: *chậm*; đi chân đất về) → dự đoán: người lớn biết thì sẽ giúp → kể với mẹ → bố sang nhà Cường, không mắng ai; hôm sau bố mẹ Cường mang giỏ cam sang xin lỗi bố; bố bắt anh bưng nước, cười "trẻ con có chi mô" → mẹ: "từ mai khỏi đưa tiền ăn sáng, để mi khỏi nộp" → cập nhật: kêu thì mình mất thêm.
+- **Đánh giá:** 001 nâng cấp đủ ba phần (đúng một nửa: người lớn có nghe, nhưng câu trả lời có sẵn; che: bố mẹ tưởng đã giải quyết xong; giá: anh nhịn đói đến trưa suốt mùa ấy); muối: bố khen cam ngọt; trục thương: đói là thân thể.
+- **Đã loại:** (a) mẫu thử cũ chỉ còn làm mẫu giọng.
 
-**Cảnh 17 · Cái mương** (lá cuối)
+**Nén 13 · Cô Vân; thằng Ty:** cô Vân: "em là con chú X thì phải biết làm gương, đừng làm to"; cùng tuần Cường đánh Ty chảy máu mũi, cả xóm sang nhà Cường, mang gạo cho mẹ Ty; bà hàng xóm với anh: "mi thì sướng rồi, bố mi lo hết".
 
-| Trường | Nội dung |
-| --- | --- |
-| `values` | *tự chịu đáng hơn kể* (cần tạo, từ 001 nâng cấp) |
-| `event` | Cường trả đũa vì "mách bố": đẩy anh xuống mương, ném cặp theo, xé áo đồng phục. Tự diễn giải: kể thì lần sau nặng hơn; nói trượt chân thì chỉ bị phạt vì cái áo. Anh nói trượt chân. |
-| `outcome` | Năm roi vì làm rách áo, ướt sách; phơi sách trên mái tôn. Mẹ khen với khách: "lớn rồi, biết tự lo, không mè nheo". |
-| `reflect` | Độc thoại nâng cấp đề xuất: *Người lớn có nghe. Nhưng câu trả lời có sẵn trước khi mình kể: thằng ni sướng, bố làm to, thì đau chi mà kêu. Kêu thì người làm mình đau đổi thành người khác, và đau gấp đôi. Nhà mình có, nên mình không được đau.* (file `locked`, trình trước khi ghi) |
-| `belief-out` | [[B.thuyen-001]] (upgrade, đóng chặng) |
-| Mục đích | Đóng chặng bằng phần thưởng cho việc không kể; giá vật chất và thân thể. |
-| Kỹ thuật | Phần thưởng đóng niềm tin (*Cà Rốt*); muối: sách phơi trên mái tôn như đồ giặt, khách khen nhà có con ngoan. |
-| R5 | lựa chọn nói dối có lý do riêng. |
+#### Cảnh 14 · Cái mương (chặng B, lá cuối)
 
-**Nén:** 15 · cô Vân (một đoạn: "em là con chú X thì phải biết làm gương, đừng làm to"; học liệu *Dáng hình thanh âm*: trường cần xong chuyện); 16 · thằng Ty (một đoạn đứng ở cổng: cả xóm sang nhà Cường cho Ty; "mi thì sướng rồi, bố mi lo hết"; đồng ca *Jagten*).
+- **Hiệu quả:** đóng chặng: không kể thì chỉ đau một lần; và chi tiết đã đăng có lai lịch.
+- **Công cụ:** [[B.thuyen-001]] (đóng nâng cấp); *Tiếc nuối* (hộp bút sắt siêu nhân "tróc sơn, móp một góc", còn ở hiện tại) để **gọi ngược**; phần thưởng đóng niềm tin; trục thương.
+- **Phương án:** (a) bị đẩy xuống mương, nói trượt chân; (b) như (a), và hộp bút móp một góc lúc rơi; (c) anh trả đũa Cường.
+- **Lõi (b):** Cường trả đũa vì "mách bố": đẩy anh xuống mương, ném cặp theo → dự đoán: kể thì lần sau nặng hơn; nói trượt chân thì chỉ bị phạt vì cái áo → nói trượt chân → năm roi vì làm rách áo, ướt sách; phơi sách trên mái tôn; mẹ khen với khách "lớn rồi, biết tự lo" → anh lau cái hộp bút, góc móp không gò lại được.
+- **Đánh giá:** độc thoại nâng cấp của 001 (đề xuất, trình trước khi ghi vì file `locked`): *Người lớn có nghe. Nhưng câu trả lời có sẵn trước khi mình kể: thằng ni sướng, bố làm to, thì đau chi mà kêu. Kêu thì người làm mình đau đổi thành người khác, và đau gấp đôi. Nhà mình có, nên mình không được đau.*; lựa chọn nói dối có lý do; vật đã đăng có thêm một nghĩa.
+- **Đã loại:** (c) thuộc Q2 (anh chưa có ai đứng dưới mình).
 
-#### Chặng C · [[B.thuyen-002]] · thứ mình yêu
+#### Cảnh 17 · Mười hai ngày (chặng C; viết lại *Tiếc nuối*)
 
-**Ràng buộc đã đăng:** cuốn sách "sống được mười hai ngày" (*Tiếc nuối*; gối nói "Mười hai ngày. Con đọc được mười hai ngày."), anh biết câu ngôi sao đã chết "từ năm tám tuổi" (chương 0; sinh 8/5/2004, nên trước 8/5/2013). Vì vậy: ông bảo photo rồi đi trước; từ lúc bản photo về nhà đến xe rác đúng mười hai ngày; tranh và mâm giỗ nằm trong mười hai ngày ấy (sửa 28/11). **Trang sách dùng:** chỉ trang 1 (ngôi sao đã chết, [[AX1]], [[OBJ-002#pages]]), tác giả duyệt 28/11.
+- **Hiệu quả:** niềm vui trọn của mười hai ngày, và cách nó lộ ra.
+- **Công cụ:** [[OBJ-002]] (`locked 22/11`: không bán, photo, ông đi); [[OBJ-002#pages]] trang 1 (ngôi sao đã chết, `locked 28/11`); *Tiếc nuối* (đã đăng: anh tính lịch họp tổ dân phố của mẹ để đọc lén; đọc dưới gầm bàn; con thạch sùng; ba tờ pơ-luya; "Mười hai ngày. Con đọc được mười hai ngày.") để giữ; sự thật đọc ra (lịch của mẹ); R5.
+- **Phương án:** (a) mẹ tình cờ thấy bản photo; (b) anh mang bản photo đến trường để vẽ tranh "Ước mơ của em" cho cuộc thi của Đội; cô Vân chê "vẽ chi đen xì", gọi điện cho mẹ vì "em đọc linh tinh trong giờ"; (c) Khánh xé một trang.
+- **Lõi (b):** những ngày đọc lén theo lịch của mẹ (giữ chữ đã đăng, đổi cuốn sách thành bản photo) → dự đoán (*sai*): vẽ đúng thứ mình yêu nhất thì cô chấm cao → anh vẽ tinh vân con cua và mình đứng cạnh kính thiên văn → cô Vân chê, gọi điện cho mẹ → mẹ lục cặp, thấy bản photo.
+- **Đánh giá:** trang 1 dùng đúng chỗ (nửa anh giữ: thứ đã mất vẫn còn đang tới); lựa chọn của anh là nguyên do lộ (R5), không phải tình cờ; ràng buộc mười hai ngày giữ.
+- **Đã loại:** (a) tình cờ, không có lựa chọn; (c) đổ lỗi cho Khánh, lặp chặng D.
 
-**Mục đích của chặng:** hình thành 002 (thứ vô ích thì bị vứt; người yêu nó phải tự tay vứt) theo khung [[OBJ-002]] (`locked 22/11`); diễn giải đúng đầu tiên (giấu) xuất hiện và chính nó dạy anh cách giữ.
+#### Cảnh 18 · Xe rác (chặng C, lá cuối)
 
-**Cảnh 20 · Tranh "Ước mơ của em"**
+- **Hiệu quả:** neo của 002: tự tay vứt thứ mình yêu; diễn giải trúng đầu tiên trước mẹ dạy anh cách giấu.
+- **Công cụ:** [[B.thuyen-002]]; [[OBJ-002]] (bản photo vào xe rác, `locked`); *Tiếc nuối* (ba tờ pơ-luya trong hộp bút; cuối chương, cuốn sách nằm ở bãi rác, màu nhòe ra) để gọi tiếp; sự thật đọc ra (mẹ cần thấy anh không khóc); phần thưởng đóng niềm tin.
+- **Lõi:** mẹ bắt anh tự tay mang bản photo ra xe rác đầu ngõ → dự đoán (*trúng*): vứt nhanh, không khóc thì mẹ không lục hộp bút → vứt, không khóc, giữ ba tờ pơ-luya → chị lao công: "giấy ni bán ve chai được đó" → cuối kỳ Tiếng Việt lên tám, mẹ khen ở mâm "bỏ cái của nợ đi là học lên liền" → đêm, cái gối: "Mười hai ngày." (đã đăng). Ảnh bãi rác của *Tiếc nuối* viết lại: bản photo xám; màu chỉ còn trong trí nhớ anh.
+- **Đánh giá:** 002 đủ ba phần (đúng một nửa: thứ không đem lại điểm thì người lớn vứt; che: không ai hỏi anh yêu nó vì sao; giá: anh giấu mọi thứ mình yêu từ đây); muối: chị lao công, lời khen ở mâm.
 
-| Trường | Nội dung |
-| --- | --- |
-| `values` | NV-3 |
-| `event` | Cuộc thi vẽ của Đội. Tự diễn giải: ước mơ là thứ mình yêu nhất, vẽ đúng nó thì thắng. Anh vẽ tinh vân con cua và mình đứng cạnh kính thiên văn. |
-| `outcome` | Cô Vân chấm: "vẽ chi đen xì, ước mơ phải có ích cho xã hội"; tranh treo cuối hành lang cùng mấy bức bị loại. Bọn lớp trên đặt tên "thằng sao béo". |
-| `reflect` | Thứ mình yêu không phải ước mơ; ước mơ là thứ người lớn chấm được. |
-| `belief-out` | [[B.thuyen-002]] (mầm) |
-| Mục đích | Biến thứ mình yêu thành cái cớ làm nhục (thân hình ghép với vũ trụ); vật mang nhãn: bức tranh treo ở chỗ ai đi qua cũng thấy. |
-| Kỹ thuật | Một vật hai nghĩa (*Những cú đấm bất tận*: ngọn nến); thứ mình yêu bị cả cộng đồng đo là vô ích (*Billy Elliot*). |
-| R5 | *sai*: "vẽ đúng thứ mình yêu thì thắng". |
+#### Cảnh 19 · Phích vỡ (chặng D, đảo)
 
-**Cảnh 23 · Xe rác** (lá cuối; viết lại phần mua sách của *Tiếc nuối*)
+- **Hiệu quả:** sự thật có bằng chứng vẫn thua; người thắng lại là đứa bé nhất, và nó không ác.
+- **Công cụ:** [[B.thuyen-033]] (neo `locked`); [[LAW.truth.thuyen]] C2 (quả cân vỡ); sự thật đọc ra (mẹ tin đứa nhỏ vì nó nhỏ); [[AX9]] (người ta làm đau rồi quên) để gieo; nhịp 004.
+- **Phương án:** (a) mẹ không nhìn bằng chứng (bản trước); (b) Khánh bốn tuổi nói "anh làm"; (c) bố làm vỡ.
+- **Lõi (b):** Khánh làm vỡ phích → dự đoán (*sai*): lời mình không được tin, nhưng bằng chứng thì ai cũng thấy → anh chỉ ruột phích chỗ em đứng, nước dưới chân em → Khánh khóc, nói "anh làm" → mẹ tin đứa nhỏ, phạt anh thêm vì "đổ cho em" → sáng đứng nhận lỗi trước bàn thờ, Khánh liếc rồi xem tivi; ba ngày sau Khánh đã quên → sáng hôm sau bố đặt đôi giày mới ở chân giường (nhịp 004).
+- **Đánh giá:** 033 đủ ba phần; [[LAW.truth.thuyen]]: tên của cái vỡ là "sự thật không nặng ký"; muối: tivi; đứa nhỏ quên (gieo AX9; ở summit Khánh 15 tuổi không nhớ gì).
+- **Đã loại:** (a) giữ làm nền (mẹ vẫn không nhìn bằng chứng); (c) bố có mặt làm loãng.
 
-| Trường | Nội dung |
-| --- | --- |
-| `values` | NV-3 bị ép đổi; lựa chọn mới: *giấu đáng hơn khoe* |
-| `event` | Mẹ bắt anh tự tay mang bản photo ra xe rác đầu ngõ, trước bọn trẻ hô "sao béo". Tự diễn giải (*trúng*, lần đầu): vứt nhanh, không khóc thì mẹ không lục hộp bút; ba tờ pơ-luya là mình vẽ, không phải của sách. |
-| `outcome` | Anh vứt, không khóc, giữ ba tờ pơ-luya; mẹ không lục. Chị lao công: "giấy ni bán ve chai được đó". Cuối kỳ Tiếng Việt lên tám; mẹ khen ở mâm: "bỏ cái của nợ đi là học lên liền". |
-| `reflect` | Độc thoại `ngo-nhan` lớp 3 có sẵn của 002. |
-| `belief-out` | [[B.thuyen-002]] (new) |
-| Mục đích | Neo của 002; mở đường cho [[FN.thuyen.hai-to-nhap]] (giấu) và cho [[B.thuyen-018]] về sau (cất "cho sau này"). |
-| Kỹ thuật | Giấu và đánh đổi để giữ thứ mình yêu (*Billy Elliot*); phần thưởng đóng niềm tin (*Cà Rốt*). Giữ chi tiết đã đăng: hộp bút, ba tờ pơ-luya, con thạch sùng, ngôi sao đã chết. |
-| R5 | *trúng*, mà vẫn mất. |
+#### Nhịp 22 · Dạy em khóc không thành tiếng (chặng D, mới)
 
-**Nén:** 19 · ông kỹ sư, ông bảo photo rồi đi (chờ tác giả: câu 12 của [[PROP-003]]; các cuộc hội thoại "mang trọng lượng nặng", bản phác của Claude không được duyệt 22/11); 21 · mâm giỗ (một đoạn: chị Quyên kể cái tên, mẹ "đọc sao với trăng mà Tiếng Việt sáu điểm", bác Hùng "ngắm sao thì ra đồng mà ngắm"; học liệu *Những ngày thơ ấu*: lời ngọt mà độc, đứa trẻ không cho ai thấy cái họ muốn thấy) (22 gộp vào 19: một câu, cửa cuốn hiệu sách ba buổi chiều, đặt trước khi bản photo về nhà).
+- **Hiệu quả:** thứ dịu dàng duy nhất anh trao được cho em là kỹ thuật đã làm anh đau; sau cả việc em đổ lỗi cho anh.
+- **Công cụ:** *Sợ* (cái cổng: nín thở, đếm đến mười, thở ra thật chậm) để **truyền lại**; C7 (cảm xúc, không nhận thức); [[AX9]] (truyền lại); [[PAST.T]] R5 (giáp nói, cần giấu).
+- **Lõi:** lần đầu Khánh bị phạt roi, anh ghé tai em: nín thở, đếm đến mười, thở ra thật chậm → Khánh làm theo → mẹ khen "ngoan hơn anh nó".
+- **Đánh giá:** không độc thoại nhận thức; người kể không gọi tên; người đọc thấy cả hai mặt.
 
-#### Chặng D · [[B.thuyen-033]] · sự thật có bằng chứng vẫn thua chỗ đứng
+#### Cảnh 20 · Cho xem bài (chặng D, nâng)
 
-**Mục đích của chặng:** hình thành 033 (sự thật không tự thắng; cần chỗ cao; câu chữ của 033 đang `locked` với chữ "lẽ phải", chờ đổi theo [[LAW.truth.thuyen]]). Đầu vào là 001: anh đã biết lời mình không được tin, nên lần này mang bằng chứng; bằng chứng cũng thua.
+- **Hiệu quả:** dê tế thần trên mảnh thật, và sự thật anh làm ra bị trả lại cho anh dưới tên người khác.
+- **Công cụ:** `PAT.scapegoat-true-fragment` (năm nhịp); [[B.thuyen-033]]; sự thật đọc ra (lớp trưởng cần câu cuối; dữ kiện thiếu: nó sợ mẹ nó hơn cần điểm); R5 *chậm*; ý tác giả 28/11 (cho xem bài, cả hai bài bị thu).
+- **Phương án:** (a) bản 28/11 (cả hai không điểm, lớp trưởng được làm lại); (b) như (a), và bài làm lại của lớp trưởng được cô đọc to trước lớp "có cách giải hay", mà đó là cách giải anh tự nghĩ.
+- **Lõi (b):** dụ: lớp trưởng cho anh vào đội đá cầu → mảnh thật: anh nghiêng bài → cô thu cả hai → chậm: lớp trưởng nói trước "bạn cứ nghiêng sang, con không xem"; anh đưa tờ nháp, cô "giống nhau thì ai chép ai cô biết mô", anh nói tiếp, "còn cãi" → cả hai không điểm; lớp trưởng được làm lại; tuần sau cô đọc to bài làm lại "cách giải hay", anh nghe cách giải của mình dưới tên người khác.
+- **Đánh giá:** 033 (sự thật có bằng chứng thua chỗ đứng); muối: cả lớp vỗ tay cho lớp trưởng; lăng kính *chậm* có dữ kiện thiếu.
 
-**Cảnh 24 · Phích vỡ** (neo trong 033)
+#### Cảnh 21 · Bản kiểm điểm (chặng D, lá cuối, mới)
 
-| Trường | Nội dung |
-| --- | --- |
-| `values` | [[B.thuyen-001]] cầm lái: *có bằng chứng đáng hơn chỉ nói* (cần tạo) |
-| `event` | Khánh (bốn tuổi) làm vỡ phích. Tự diễn giải (*sai*): lời mình không được tin, nhưng bằng chứng thì ai cũng thấy. Anh chỉ ruột phích chỗ em đứng, nước dưới chân em. |
-| `outcome` | Mẹ không nhìn: "lớn mà để em làm vỡ"; phạt thêm vì "đổ cho em", "nói leo"; sáng ra đứng nhận lỗi trước bàn thờ, Khánh liếc rồi xem tivi. Sáng hôm sau bố đặt đôi giày mới ở chân giường, không nói gì (nhịp 004). |
-| `reflect` | Độc thoại `ngo-nhan` lớp 4 có sẵn của 033. |
-| `belief-out` | [[B.thuyen-033]] (new) |
-| Mục đích | Neo của 033; mở nhịp 004. |
-| Kỹ thuật | Âm bản của niềm tin (`TEC.event.belief-negative`): sự kiện đánh đúng vào lời hứa của niềm tin cũ; `PAT.pain-salt`. |
-| R5 | *sai*. |
+- **Hiệu quả:** lần đầu anh dùng sự thật đọc ra làm công cụ trước đám đông, và thắng; người đọc thấy cái giá.
+- **Công cụ:** sự thật đọc ra (cô cần lớp yên, hồ sơ sạch; mẹ ký không đọc, nối nén 7 và cảnh 9); [[LAW.truth.thuyen]] (sự thật nói ra đã vỡ ở cảnh 20, sự thật đọc ra thành công cụ); [[FN.thuyen.hai-to-nhap]] (mầm: người chấm chỉ thấy một bản); `PAT.pain-salt`.
+- **Phương án:** (a) anh viết thật, bị trả lại viết lại; (b) anh viết đúng thứ cô cần nghe, được khen; (c) anh không viết.
+- **Lõi (b):** phải viết bản kiểm điểm vì "gian lận" → dự đoán (*trúng*): cô cần lớp yên, không cần chuyện thật → anh viết trọn vẹn: nhận lỗi, hứa tu dưỡng, cảm ơn thầy cô → mẹ ký không đọc → cô khen "viết kiểm điểm hay nhất trường", đọc trước lớp, giữ làm mẫu cho học sinh khác.
+- **Đánh giá:** hai lần đọc to trước lớp, cách nhau một tuần: bài thật của anh mang tên người khác (cảnh 20); lời nhận lỗi không thật của anh mang tên anh và được giữ làm mẫu (cảnh này). 033 đóng (giá: hoãn nói thật, đưa bản khớp barem); muối: các bạn chép bản kiểm điểm của anh.
+- **Đã loại:** (a) bị động; (c) không có nước đi.
 
-**Cảnh 25 · Cho xem bài** (tác giả 28/11; `PAT.scapegoat-true-fragment`)
+**Nén 23 · Học bạ, giỗ:** hạnh kiểm học kỳ I xếp Khá; cô Hoa ở giỗ "học được mà hạnh kiểm khá"; mẹ mua áo ấm (nhịp 004). Học kỳ II anh im, hạnh kiểm Tốt trở lại.
 
-| Trường | Nội dung |
-| --- | --- |
-| `values` | NV ngây thơ về bạn bè (muốn được vào đội đá cầu) thắng *có bằng chứng đáng hơn chỉ nói* |
-| `event` | Dụ: lớp trưởng (con cô hiệu phó) hay cho anh vào đội đá cầu. Mảnh thật: giờ kiểm tra Toán, anh nghiêng bài cho cậu xem câu cuối. Cô thu cả hai bài. |
-| `outcome` | Chậm: lớp trưởng nói trước, chắc giọng (phản xạ, không mưu); anh còn đang nghĩ. Anh đưa tờ nháp và cách giải riêng; "giống nhau thì ai chép ai cô biết mô"; anh nói tiếp, "còn cãi". Cả hai không điểm; lớp trưởng được làm lại; anh không, mời phụ huynh, sổ ghi "gian lận". Họp phụ huynh, cô chủ nhiệm: "mẹ lo cho em rứa mà em…" (nhịp 004: cá kho). |
-| `reflect` | Cùng việc, cùng bằng chứng, chỗ đứng quyết định ai được làm lại. |
-| `belief-out` | [[B.thuyen-033]] |
-| Mục đích | Mảnh thật làm phán quyết kín không cãi được; nối với hướng 21 (bạn cùng lứa đơn giản). |
-| Kỹ thuật | Năm nhịp dê tế thần; người có vị thế được tin (*Chuộc tội*); mỗi lời giải thích đọc thành chối (*Jagten*). |
-| R5 | *chậm*. |
+#### Nhịp 24 · cái tử tế bị dùng làm bằng chứng ([[B.thuyen-004]])
 
-**Nén:** 26 · ông Bính ở nhà (một đoạn: ông kể sai chuyện họp xã, anh cải chính, bố "người lớn nói chuyện, chen vô chi", ông xoa đầu "thằng ni giống bố, cãi hay", khen đôi giày "bố thương nhất nhà"); 27 · lễ tổng kết, học bạ (một đoạn: hạnh kiểm Khá vì "gian lận", không được gọi tên, cô Hoa ở giỗ "học được mà hạnh kiểm khá", mẹ mua áo ấm và cô Hoa "bố mạ thương rứa còn đòi chi"; học kỳ sau anh im, hạnh kiểm Tốt, "em đã ngoan hơn"; vật mang nhãn: học bạ).
+- **Hiệu quả:** 004 bằng tích lũy: mỗi cái tử tế đến ngay sau một lần bị phạt oan, và một người ngoài dùng chính nó chống anh.
+- **Công cụ:** [[B.thuyen-004]] (`seen: khong`); học liệu *Người đua diều* (đồ thay bàn tay); ông Bính (gộp ông Quế).
+- **Ba nhịp:** giày mới sau cảnh 19, ông Bính khen "bố thương nhất nhà" (kèm nén 26 cũ: ông kể sai chuyện họp xã, anh cải chính, bố mắng "chen vô chi"); cá kho sau cảnh 20, cô chủ nhiệm ở họp phụ huynh "mẹ lo cho em rứa mà em…"; áo ấm ở nén 23, cô Hoa "bố mạ thương rứa còn đòi chi".
+- **Đánh giá:** người kể không gọi tên cái tử tế, không xác nhận cái uất; miễn R5 (C7).
 
-#### Nhịp 004 · cái tử tế bị dùng làm bằng chứng
+#### Cảnh 26 · Violympic và tủ kính (chặng E, nâng)
 
-**Mục đích:** hình thành [[B.thuyen-004]] (`seen: khong`) bằng tích lũy: ba lần, mỗi lần một cái tử tế đến ngay sau một lần bị phạt oan, và một người ngoài dùng chính nó làm bằng chứng chống anh. Ghi nhận cái tử tế tức là chấp nhận phán quyết.
+- **Hiệu quả:** cố gắng thật, kết quả thật, vẫn ngoài thước; và tờ giả ba năm trước vẫn đứng ở hàng ngoài.
+- **Công cụ:** [[B.thuyen-024]]; cảnh 9 (tờ giấy khen tự làm) để **trả**; *Sợ* (tủ kính); hộp bút (cảnh 14, *Tiếc nuối*); sự thật đọc ra (mẹ đo bằng thước của họ); Nam làm đối chứng (hướng 27/10 mục 14).
+- **Phương án:** (a) bản trước (giấy nằm dưới đĩa bánh); (b) như (a), rồi anh đứng trước tủ kính: tờ giả vẫn ở hàng ngoài, dấu khoai đã phai, chưa ai đọc.
+- **Lõi (b):** mở bằng nén 25 (bài toán một tháng, thầy Lộc chấm mười: cược) → anh tự luyện ở quán net, vào vòng huyện → dự đoán (*sai*): giải huyện là giải thật, mẹ sẽ đặt vào tủ kính → mẹ: "thi trên máy là chơi game"; cùng tháng giải Văn của anh Nam được kể ở mâm → tối anh đứng trước tủ kính: tờ giả vẫn ở hàng ngoài; anh cất tờ Violympic vào hộp bút, cạnh ba tờ pơ-luya.
+- **Đánh giá:** 024 (đúng một nửa: công nhận đi theo thước của người cầm); vật đã đăng thêm nghĩa (tủ kính giữ thứ giả, hộp bút giữ thứ thật); trục thương (muốn: một tờ thật ở hàng ngoài).
+- **Đã loại:** (a) giữ làm nền.
 
-| Sau cảnh | Cái tử tế | Người dùng nó |
-| --- | --- | --- |
-| 24 | giày mới ở chân giường | ông Bính: "bố thương nhất nhà" (26) |
-| 25 | mẹ gỡ khúc giữa cá kho | cô chủ nhiệm ở họp phụ huynh |
-| 27 | áo ấm mới | cô Hoa ở giỗ |
+#### Cảnh 27 · Lá số, quán net, tấm ảnh (chặng E, lá cuối)
 
-**Kỹ thuật:** đồ thay bàn tay, người ngoài khen bố mẹ thương con (*Người đua diều*); người kể không gọi tên cái tử tế, không xác nhận cái uất; anh thấy việc, không có độc thoại nhận thức. **R5:** miễn (C7).
-
-#### Chặng E · [[B.thuyen-024]] kết tinh · thước của người khác
-
-**Mục đích của chặng:** kết tinh 024 (công nhận thuộc về đứa khớp thước); cái cố gắng thật của anh không nằm trên thước của mẹ; đóng Q1 bằng "đây là một bài toán", cửa sang Q2 (cái cân của mình, [[B.thuyen-021]]).
-
-**Cảnh 30 · Violympic**
-
-| Trường | Nội dung |
-| --- | --- |
-| `values` | NV-4 |
-| `event` | Anh tự luyện giải Toán qua mạng ở quán net, vào vòng huyện. Tự diễn giải (*sai*): giải huyện là giải thật, mẹ sẽ đặt giấy vào tủ kính như giấy của chị họ. Anh mang giấy về, đặt lên bàn uống nước lúc mẹ đang tiếp họ. |
-| `outcome` | Mẹ: "thi trên máy là chơi game". Cùng tháng anh Nam được giải Văn huyện; mẹ kể ở mâm, chụp ảnh giấy của Nam. Giấy của anh nằm dưới đĩa bánh hết buổi. |
-| `reflect` | Độc thoại `ngo-nhan` lớp 4–5 có sẵn của 024 bắt đầu thành hình. |
-| `belief-out` | [[B.thuyen-024]] |
-| Mục đích | Cố gắng thật, kết quả thật, và vẫn ngoài thước; Nam làm đối chứng (hướng 27/10 mục 14). Trả lại thiệp 8/3 (cảnh 4) và tủ kính (*Sợ*): thứ có dấu đỏ của cô giáo, nhưng phải đúng loại dấu. |
-| Kỹ thuật | So sánh con nhà mình với con nhà người ta ngay trên mâm (*Sky Castle*); vật mang cảm xúc: tờ giấy dưới đĩa bánh (*Người đua diều*). |
-| R5 | *sai*: "giải thật thì mẹ nhận". |
-
-**Cảnh 32 · Lá số, quán net** (lá cuối; [[OBJ-001]])
-
-| Trường | Nội dung |
-| --- | --- |
-| `values` | NV-4 đổi thành *chạm vạch của người cầm thước đáng hơn cố theo ý mình* |
-| `event` | Như [[OBJ-001]] (mâm giỗ cười "thằng ni mà phú à"). Theo lời thầy "văn tinh", mẹ cho anh nghỉ lớp thầy Lộc để học thêm Văn. Tự diễn giải (*đúng* một nửa): mẹ cần thấy điểm Văn, không cần biết anh học gì thêm. Anh học Văn đủ để lên tám, lấy tiền ăn sáng ra quán net luyện Toán. |
-| `outcome` | Chủ quán là người quen của bố, kể lại; mẹ thu tiền ăn sáng, khóa máy tính. Cuối năm Văn tám điểm; mẹ đăng Facebook lần đầu ảnh giấy khen của anh. |
-| `reflect` | *Mình chưa chạm vạch; đây là một bài toán, và bài toán thì có lời giải.* (024 lớp 4–5) |
-| `belief-out` | [[B.thuyen-024]] (kết tinh) |
-| Mục đích | Kết tinh 024 bằng phần thưởng (ảnh lên Facebook) cho việc khớp thước; cái giá là thứ anh giỏi nhất; người quen của bố là tầng mang tin (nhãn đi qua các tầng). Cửa sang Q2. |
-| Kỹ thuật | Giấu và đánh đổi (*Billy Elliot*); phần thưởng đóng niềm tin (*Cà Rốt*); lời phán đọc to trước họ hàng, mỗi người nghe phần của mình ([[OBJ-001]]). |
-| R5 | *trúng một nửa*, vẫn mất. |
-
-**Nén:** 29 · bài toán một tháng (một đoạn cược, đầu cảnh 30); 31 · Facebook (một đoạn: mẹ đăng ảnh giấy khen của Nam và Khánh; dưới ảnh cả nhà có anh, một người họ bình luận về cân nặng; mẹ thả tim).
+- **Hiệu quả:** kết tinh 024 bằng phần thưởng cho việc khớp thước; cửa sang Q2.
+- **Công cụ:** [[OBJ-001]] (`locked 19/11`); sự thật đọc ra bậc 3 (mẹ tin thầy vì mẹ lo; mẹ khoe vì họ chấm mẹ); R5 *trúng một nửa*; ghép Facebook.
+- **Lõi:** mâm giỗ cười "thằng ni mà phú à" ([[OBJ-001]]); theo lời thầy "văn tinh", mẹ cho anh nghỉ lớp thầy Lộc để học thêm Văn → dự đoán: mẹ cần thấy điểm Văn, không cần biết anh học gì thêm → học Văn đủ để lên tám; lấy tiền ăn sáng ra quán net luyện Toán → chủ quán là người quen của bố, kể lại; mẹ khóa máy tính → cuối năm Văn tám điểm; mẹ đăng Facebook lần đầu ảnh giấy khen của anh, họ hàng vào khen mẹ → cập nhật: *Mình chưa chạm vạch; đây là một bài toán, và bài toán thì có lời giải.* (024 lớp 4–5).
+- **Đánh giá:** 024 kết tinh; nước đi dùng sự thật đọc ra thành một nửa; người quen của bố mang tin (sức ép đi qua các tầng); trục thương (thứ anh nhận lại là tấm ảnh trên trang của mẹ, và lời khen dành cho mẹ).
 
 ### 4. Tiêu thụ ở hiện tại ([[PAST]] R2)
 
@@ -361,17 +294,18 @@ Chưa xếp: chuỗi mười ba interlude `locked 30/10` theo quãng cũ, chờ 
 
 ### 6. Kiểm
 
-- **Vòng của lá:** mười hai cảnh có đủ `values`, `event`, `outcome`, `reflect`, `belief-out`; lá nén ghi một dòng và chỗ nén vào.
-- **R5:** *sai*: 8, 10, 20, 24, 30; *chậm*: 13, 25; *trúng mà vẫn mất*: 3, 23, 32; lựa chọn im hoặc nói dối có lý do: 12, 17; nhịp 004 miễn.
-- **Đồng ca và nhãn:** mỗi chặng ít nhất ba thành phần ngoài nhà; ba nhãn có vật mang: sổ liên lạc, tranh cuối hành lang, học bạ.
-- **Người lặp lại:** ông Bính (8, 26, nhịp 004), chị Quyên (8, 21), cô Vân (15, 20), bà Lựu (6, 12), bác Hùng, cô Hoa.
-- **Lịch:** Khánh sinh 2009 ([[CH.thuyen]]): bốn tuổi ở phích vỡ; Sao Hôm hè lớp 2 (2012) đứng sau chặng B, là kỷ niệm đẹp sau chuỗi kêu cứu.
-- **Chưa kiểm:** các chương đã đăng ngoài *Sợ*, *Tiếc nuối* (theo luật 8 của [[GUIDE.main]]; tác giả 28/11 cho sửa cả cảnh đã đăng); chức danh của bố ([[FAM.T]], câu 11 của [[PROP-003]]); học liệu chưa đối chiếu nguyên tác.
+- **Phép trên đồ có sẵn:** giữ 9, nâng 8, đảo 1, ghép 3, hạ 5, loại 6; mới 3 (mục 2).
+- **R5:** *sai*: 6, 17, 19, 26; *chậm*: 12 (nén 11), 20; *trúng*: 3, 9, 18, 21; *trúng một nửa*: 27; lựa chọn im hoặc nói dối có lý do: 10, 14; nhịp 22 và 24 miễn (C7).
+- **Công cụ công khai đầu tiên:** cảnh 9 (lén), cảnh 21 (trước lớp); khớp [[LAW.truth.thuyen]] (sự thật nói ra vỡ ở 6, 19, 20; sự thật đọc ra thành công cụ ở 9, 21, 27).
+- **Chương đã đăng được gọi lại:** "Có tờ mới thì ra" (9); "Lần sau, anh vẫn đếm. Anh đếm trong đầu." (10); hộp bút móp một góc (14, 26); ba tờ pơ-luya, mười hai ngày (17, 18); nín thở, đếm đến mười (22); tủ kính (9, 26).
+- **Người lặp lại:** ông Bính (6, nhịp 24), chị Quyên (6, nén 7), cô Vân (nén 13, 17), bà Lựu (10), Khánh (2, 10, 19, 22), bác Hùng, cô Hoa.
+- **Lịch:** Khánh sinh 2009 ([[CH.thuyen]]): bốn tuổi ở phích vỡ; năm tuổi ở nhịp 22; Sao Hôm hè 2012 sau chặng B; chặng C trong mười hai ngày, trước 8/5/2013.
+- **Chưa kiểm:** các chương đã đăng ngoài *Sợ*, *Tiếc nuối*; chức danh của bố ([[FAM.T]]); độ tin được của con dấu khoai (cảnh 9).
 
 ## questions
 
-1. Duyệt mật độ: mười hai cảnh mới, còn lại nén.
-2. Duyệt bốn chỉnh: gộp ông Quế vào ông Bính; vật mang nhãn; mẫu thử "Roi thứ sáu" chỉ giữ làm mẫu giọng.
-3. Năm value ngây thơ và bốn value sinh sau chặng: tạo file `proposed` không?
+1. Duyệt bản 1/12: các phép trên đồ có sẵn (mục 2: giữ, nâng, đảo, ghép, hạ, loại) và ba lá mới (cảnh 9, 21, nhịp 22).
+2. Mật độ: mười ba cảnh và một nhịp.
+3. Năm value ngây thơ và các value sinh sau chặng: tạo file `proposed` không?
 4. [[B.thuyen-026]]: đưa lá hình thành vào Q1 (lớp 3–5) hay để quãng sau?
-5. Sau khi duyệt: tạo file lá `PAST.T.Q1-NNN` (cảnh trước, nén sau) và trình câu chữ cho hai chỗ `locked` của [[B.thuyen-001]] (`origin`, chặng nâng cấp).
+5. Sau khi duyệt: tạo file lá `PAST.T.Q1-NNN` và trình câu chữ cho các chỗ `locked` ([[B.thuyen-001]] `origin` và chặng nâng cấp; [[B.thuyen-033]] chữ "lẽ phải" theo [[LAW.truth.thuyen]]).
