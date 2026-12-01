@@ -1,7 +1,7 @@
 ---
 id: PROP-029
 kind: proposal
-status: proposed
+status: agreed
 updated: 2026-12-01
 by: arch
 aliases: [thuật toán mặc định, enumerate select, bước 2 PROP-025]
@@ -149,6 +149,8 @@ Ngân sách là trần cho chi phí, không phải sàn: phễu ra 2 ứng viên
 
 ## recommendation
 
+**Tác giả 01/12: duyệt A, áp luôn.** Đã làm cùng ngày: mục Service của [[SPEC.workflow]]; `generated-by` trong [[SCH.event]] và ba lá [[FAM.T-001]], [[ROM.TN-003]], [[THR.LAB-001]]; `LAW.check.generated-by` trong `canon-check.mjs` và `docs/framework/tooling.md`; `Hearsay` trong [[OP]]; slot của [[GEN.embed]]; bước 3 của playbook `propose-options`. Câu 2–4 dưới đây chưa được trả lời riêng: áp theo bản đề xuất (thứ tự S3 như viết, thay thế là cái khác nhiều nhất, `Hearsay` làm luôn); đổi được bất cứ lúc nào.
+
 **A.** Áp ngay cho `GEN.embed` (đã có dữ liệu), `GEN.reveal` dùng chung khi chạy lần đầu. Khi duyệt: viết mục `Service` của workflow.md theo phần design (bỏ dòng "The algorithm is not defined yet"), thêm `generated-by` vào schema event (tùy chọn), check warning trong `canon-check.mjs`, `Hearsay` vào [[OP]]; sửa ba lá thay dòng "Sinh bởi".
 
 ## impact
@@ -159,7 +161,7 @@ Ngân sách là trần cho chi phí, không phải sàn: phễu ra 2 ứng viên
 
 ## questions
 
-1. Duyệt mức A?
+1. ~~Duyệt mức A?~~ Tác giả 01/12: **duyệt A, áp luôn**.
 2. Tiêu chí S3: thứ tự 1 → 4 đúng ý chưa? (Có thể tác giả muốn "nối" đứng trên "trả mạch có sẵn".)
 3. Phương án thay thế: "khác nhiều nhất" (S5) hay "hạng hai"?
 4. Làm luôn `Hearsay` trong lần sửa này, hay tách?

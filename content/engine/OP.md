@@ -5,6 +5,7 @@ status: proposed
 updated: 2026-12-01
 sources:
   - "[[PROP-025]]"
+  - "[[PROP-029]] (Hearsay, từ [[PROP-028]] câu 3)"
   - "tác giả 01/12: entities are models (static factors), tools are engine that create things; operator vào engine"
 ---
 # OP · Operators
@@ -26,6 +27,7 @@ Generators ([[GEN.reveal]], [[GEN.embed]]) call operators; a generator need not 
 | `Recur` | `Recur(ctx, o OBJ, at Beat) Beat` | the object appears again | `o` exists at `ctx.Date`, in the hands of someone present | it adds exactly one meaning not carried before |
 | `Leak` | `Leak(ctx, s SEC, to CH, via Beat) Beat` | part of the truth reaches `to` | `to` does not know `s` at `ctx.Date` | shows which part `to` now knows and which part is wrong or missing; disclosure laws pass |
 | `Reveal` | `Reveal(ctx, s SEC, to CH) Beat` | the whole truth reaches `to` | as `Leak` | `changes` records `to` as a holder; disclosure laws pass |
+| `Hearsay` | `Hearsay(ctx, fact Beat, via CH, to CH) Beat` | a fact reaches `to` through a third person `via`, true as an event and wrong in meaning, and feeds `to`'s judgement | `via` could know `fact` at `ctx.Date`; `to` did not witness it | `to` takes the wrong meaning and the beat shows where it diverges from the fact; the narrator does not correct it |
 | `Callback` | `Callback(ctx, p POST, moment) Beat` | a moment of a published chapter returns | `p` published before `ctx.Date` | honours what the page showed |
 | `Invert` | `Invert(ctx, p POST, moment) Beat` | the moment returns turned around | as `Callback` | says what is turned; never a silent contradiction of the page |
 | `Raise` | `Raise(ctx, p POST, moment) Beat` | the moment returns at a higher stake | as `Callback` | says what is raised |

@@ -5,6 +5,7 @@ status: agreed
 updated: 2026-12-01
 sources:
   - "[[PROP-025]]"
+  - "[[PROP-029]]"
   - "tác giả 30/11: \"framework là cung cấp toolkit, không phải mỗi criteria (khi sử dụng công cụ có tiêu chuẩn để đánh giá kết quả, bản chất vẫn là tool với guidelines chứa criterias)\""
 ---
 # Workflow: operators, generators, service
@@ -73,7 +74,7 @@ type Beat struct {
 
 ## Operators
 
-The smallest tools: functions in [[OP]] that take models and return a `Beat`, with `pre` and `post`. Grouped by input: one model (`Turn`, `Call`, `Misfire`, `Recur`, `Leak`, `Reveal`, `Callback`, `Invert`, `Raise`), a reference `Ref` (`Extract`, `Cast`, `MatchStyle`), and beats (combinators `Collide`, `Merge`, `Push`, `Transpose`). Style and law have no operators: they are context.
+The smallest tools: functions in [[OP]] that take models and return a `Beat`, with `pre` and `post`. Grouped by input: one model (`Turn`, `Call`, `Misfire`, `Recur`, `Leak`, `Reveal`, `Hearsay`, `Callback`, `Invert`, `Raise`), a reference `Ref` (`Extract`, `Cast`, `MatchStyle`), and beats (combinators `Collide`, `Merge`, `Push`, `Transpose`). Style and law have no operators: they are context.
 
 ## Generators
 
@@ -92,27 +93,75 @@ Laws and style are **context, not parameters**: a generator is shaped by them bu
 
 Current generators: [[GEN.reveal]] (sample), [[GEN.embed]] (trial).
 
-## Service
+## Service `agreed 01/12`
+
+Default algorithm ([[PROP-029]], drawn from the three trial runs of [[GEN.embed]]). The numbers are defaults read from generator logs, never quotas.
 
 ```go
-func run(ctx Ctx, gen Generator, materials []Material, slots int) ([]Event, []Drop, Trace) {
-    var cands []Event
-    var dropped []Drop
-    for args := range enumerate(ctx, gen.Params, materials) {   // from state-in, materials, and your own
-        for _, variant := range gen.Slots(args) {
-            e, err := gen.Call(ctx, args, variant)
-            if err != nil { dropped = append(dropped, Drop{args, variant, err}); continue }
-            cands = append(cands, e)
-        }
+func run(ctx Ctx, req Request) ([]Event, []Drop, Trace) {
+    gens, gaps := dispatch(ctx, req.Effect)
+    var cands []Cand; var dropped []Drop
+    for _, gen := range gens {
+        c, d := enumerate(ctx, gen, req.Materials)
+        cands, dropped = append(cands, c...), append(dropped, d...)
     }
-    chosen, more := select(cands, slots, gen.Post)   // keep · upgrade · merge · invert · drop
-    return chosen, append(dropped, more...), trace(cands, chosen)
+    chosen, more := select(ctx, cands, req.Slots)
+    return chosen, append(append(dropped, more...), gaps...), trace(cands, chosen)
 }
 ```
 
-**The algorithm is not defined yet** `agreed 01/12`. `enumerate` and `select` are interfaces: input, output, and the duty to report `dropped` and `trace`. How sets are enumerated, how many candidates, how they are scored and how many rounds will be a separate proposal after the first trial run. Until then only two things hold: more candidates than slots, and some candidates carrying parameters no input suggested. No number is fixed.
+One round by default. A second round only when the author rejects every candidate: the correction changes parameters, slots or the generator (rule 4 below), then the service runs again.
 
-**Trace**, one row per candidate, written into the proposal the service produces:
+### dispatch
+
+Match the request's effect against the `effect` of each generator; run every match, preferring generators whose candidates the author kept on nodes of the same kind (log). No match → a `Gap{generator}` in `dropped`: propose a new `GEN` (`proposed`) once the same effect comes up in a second request; never write the event by hand without saying so. A missing operator inside a generator is reported the same way.
+
+### enumerate: a funnel, cheap filters first
+
+| Step | Does | On failure |
+| --- | --- | --- |
+| **E1 seed** | parameters from three sources, each tagged: **state** (open threads in `StateIn`: formed beliefs not yet turned, secrets not fully known, objects due to recur, published chapters in callback range), **material** (the author's, after splitting off decisions), **own** (at least one set no input suggested) | — |
+| **E2 typecheck** | kinds match the signature; cheap `pre` (dates, presence, formed, not known) | `dropped`: which `pre` |
+| **E3 castFilter** | try `Cast` on the node's people **before** deep work. A set that fails keeps its usable moves in a `moves` pool | `dropped`: which role has no bearer; kept moves noted |
+| **E4 deepen** | the costly operators (`Extract`, `MatchStyle`) on survivors only | `ErrNoDepth`, style against a law → `dropped` |
+| **E5 dedupe** | sets with the same `Shape` or mechanism: keep the one that fits `StateIn` better; the other is merged into it | `dropped`: "merged into X" |
+| **E6 callSlots** | each set × the generator's slots. Every generator has **faithful ∥ `Invert`** run in parallel, neither preferred; a move from the pool is tried as a `Merge` slot on the set it fits best | `dropped`: the call's error |
+
+### select
+
+1. **Hard.** Every LAW in `Ctx` and every author decision holds. Failure drops, with the law; no repair.
+2. **Posts.** Operator and generator posts, met or missed. A missed post gets **one repair**: change the slot or parameter that broke it and call again. Still missed → drop, with the post.
+3. **Rank, lexicographic, no score.** Compare on the first criterion; only a tie goes to the next:
+   1. carries the requested **effect** in this phase cell;
+   2. **pays existing threads** rather than opening new ones (more `state` parameters);
+   3. **connects** to other leaves (`causes`, callbacks);
+   4. **changes canon least** (fewer new entities, no status changes, no large events).
+
+   An order, not a list to tick: the trace records which criterion decided.
+4. **Merge up.** Before choosing, try `Merge` of the leader with each loser in the slot: take a loser's beat when it improves the leader without breaking its `Shape`. Two clashing `Shape`s never merge.
+5. **Alternative.** Alongside the choice, keep the surviving candidate **most different** from it (another ref, the other of faithful/`Invert`, another tone), not the runner-up, so the author has a real choice.
+
+Everything else goes to `dropped` with its reason.
+
+### Default budget
+
+| Stage | Default |
+| --- | --- |
+| E1 inputs (refs for `GEN.embed`) | about 12, at least one `own` |
+| after E3–E5 | 3–4 |
+| candidates after E6 | 6–8 |
+| per slot | 1 chosen + 1 alternative |
+| rounds | 1 (+1 when the author rejects all) |
+
+A ceiling on cost, not a floor: two good candidates are presented as two. Each generator's log updates its own numbers.
+
+### generated-by
+
+A chosen event records the call in the optional field `generated-by`: `"GEN.embed(ref: …; slot: …) · [[PROP-NNN]] cN"`. `LAW.check.generated-by` warns when the proposal it points to has no `dropped` and no `trace`/`candidates` section: the check is on the process, not the content.
+
+### Trace
+
+One row per candidate, written into the proposal the service produces:
 
 | Candidate | Generator · slot | Parameters (source: state / material / own) | Posts met, missed | Verdict | Reason |
 | --- | --- | --- | --- | --- | --- |

@@ -16,6 +16,7 @@ fuel: "tự mãn: không ai thay được anh"
 cost: "Hà My mất dòng; Thuyên mất bài học (kết đảo)"
 register: "[[REG.dang]]"
 causes: ["[[ROM.TN-003]]"]
+generated-by: "GEN.embed(ref: Dế Mèn phiêu lưu ký đoạn Dế Choắt; cast: kẻ kiêu ngạo→Thuyên, kẻ yếu→Hà My, kẻ mạnh→khối kinh doanh, chỗ nấp→bản nháp do anh Tuấn ký; slot: Invert ở kết) · [[PROP-028]] c2"
 aliases: [danh sách, dòng ghi chú, Hà My bị gạt]
 sources:
   - "tác giả 01/12: chọn c2 (Hà My) của [[PROP-028]]"
@@ -26,8 +27,6 @@ sources:
 # THR.LAB-001 · Dòng ghi chú
 
 Trò chơi của Thuyên làm một người yếu hơn trả giá thay, và anh không học được gì: anh đếm cái dòng vừa trống. Chọn hướng `locked 01/12` (tác giả: c2); chi tiết beat là đề xuất.
-
-**Sinh bởi:** `GEN.embed(Dế Mèn phiêu lưu ký đoạn Dế Choắt, cast: kẻ kiêu ngạo→Thuyên, kẻ yếu→Hà My, kẻ mạnh→khối kinh doanh, chỗ nấp→bản nháp do anh Tuấn ký; slot: Invert ở kết)`. Field `generated-by` chờ bước 2 của [[PROP-025]].
 
 **Mục tiêu:** chưa nối vào goal của node (THR.LAB chưa có `goals`). **Register:** ô P2 của THR.LAB: R4 mặc định, R8 và R9 có trong ô; R9 ghi ở event vì nhịp 2 và 6 là độc thoại cái tôi độc.
 
@@ -45,5 +44,4 @@ Trò chơi của Thuyên làm một người yếu hơn trả giá thay, và anh
 ## open
 
 - Hà My có mặt ở bản v2 không ([[PROP-028]] câu 2; PROP-021 ghi "chỉ đến ở GĐ2 nếu giữ"). Lá này giả định có.
-- Operator `Hearsay` cho beat 4 ([[PROP-028]] câu 3).
 - Hai gap style: `TEC.mystery.overheard-strike`, `PAT.misdirected-strike`.

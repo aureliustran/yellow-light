@@ -15,6 +15,7 @@ must-hide: "mọi câu gọi tên cái tử tế của mẹ, hoặc nói mẹ th
 fuel: "cây thước di động: thành công của anh vẫn được đo bằng con nhà bác Hùng"
 cost: "bữa giỗ vỡ; anh bỏ đi trong đêm, cầm túi giò nem mà không nhìn; cái Casio ở lại"
 register: "[[REG.dang]]"
+generated-by: "GEN.embed(ref: Death of a Salesman; cast: mẹ→người sống bằng thước, Thuyên→đứa con bị đo, bố→người che, Nam→con nhà người ta; slot: Invert ở lời tự xưng) · [[PROP-026]] c2"
 aliases: [giỗ ông, bữa giỗ, khoe năm mươi triệu]
 sources:
   - "tác giả 01/12: chọn c2 (vỡ) của [[PROP-026]]"
@@ -25,8 +26,6 @@ sources:
 # FAM.T-001 · Bữa giỗ
 
 Đỉnh của sự biến chất trong nhà: anh dùng chính cây thước anh ghét để đánh lại người cầm nó, và đọc sai một tín hiệu thương mà người đọc thấy rõ. Chọn hướng `locked 01/12` (tác giả: c2); chi tiết beat là đề xuất.
-
-**Sinh bởi:** `GEN.embed(Death of a Salesman, cast: mẹ→người sống bằng thước, Thuyên→đứa con bị đo, bố→người che, Nam→con nhà người ta; slot: Invert ở lời tự xưng)`. Field `generated-by` chờ bước 2 của [[PROP-025]].
 
 **Bản nháp:** `claude/ban-nhap/fam-t/gio-ong.md` (`proposed 01/12`, Claude viết thử theo 6 beat).
 

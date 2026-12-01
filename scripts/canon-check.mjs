@@ -334,6 +334,22 @@ law('LAW.check.default-style', () => {
   }
 });
 
+// event sinh từ service: proposal được trỏ tới phải có dropped và trace (hoặc candidates) (workflow.md#generated-by)
+law('LAW.check.generated-by', () => {
+  const has = (it, name) => new RegExp('^##\\s+(?:\\d+\\s*·\\s*)?' + name + '\\b', 'm').test(it.body);
+  for (const it of items) {
+    const g = it.props['generated-by'];
+    if (it.props.kind !== 'event' || !g) continue;
+    const ids = [...g.matchAll(/\[\[(PROP-\d+)[^\]]*\]\]/g)].map((m) => m[1]);
+    if (!ids.length) { add('LAW.check.generated-by', 'warn', it, 1, 'generated-by không trỏ tới proposal nào'); continue; }
+    for (const id of ids) {
+      const pr = resolve(id)[0];
+      if (!pr) continue; // LAW.check.resolve đã báo
+      const miss = [!has(pr, 'dropped') && 'dropped', !(has(pr, 'trace') || has(pr, 'candidates')) && 'trace'].filter(Boolean);
+      if (miss.length) add('LAW.check.generated-by', 'warn', it, 1, `${id} thiếu mục ${miss.join(', ')}`);
+    }
+  }
+});
 law('LAW.check.info-valid', () => {
   // tình tiết dùng một mục info mà ngày của tình tiết chưa tới valid-from của mục: cảnh báo (mục không bị xóa, chờ timeline)
   const sections = new Map(); // 'INFO.x#heading' → valid-from

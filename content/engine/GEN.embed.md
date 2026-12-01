@@ -7,6 +7,7 @@ effect: "a classic incident from another work, with its depth and human weight, 
 params: "ref Ref, cast []CH, belief B, fn FN, obj ...OBJ"
 sources:
   - "[[PROP-025]]"
+  - "[[PROP-029]]"
   - "tác giả 01/12: dùng một tình tiết kinh điển gây ấn tượng ở truyện khác, về chiều sâu và giá trị nhân sinh, để sinh một tình tiết tương tự; cơ chế phải lấy được cả style; bản chất giống embed tình tiết vào truyện hơn sinh tình tiết mới"
 ---
 # GEN.embed
@@ -47,7 +48,7 @@ if err != nil { return Event{}, gaps, err }
 return compose(ctx, append(beats, turn)), gaps, nil
 ```
 
-`Push` and `Invert` are not default slots: embedding is faithful first. The service tries them only when the faithful version does not fit `StateIn`.
+Slots: faithful and `Invert` run in parallel, neither preferred (log runs 1–3: `Invert` won twice, faithful once); `Push` only on request. Moves of refs that fail `Cast` are kept and tried as a `Merge` slot (service step E3, E6).
 
 ## post
 

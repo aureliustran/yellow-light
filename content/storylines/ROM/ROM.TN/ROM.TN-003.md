@@ -14,6 +14,7 @@ must-show: "lời nói dối là một bài Part 3 hoàn chỉnh; nhịp cuối 
 must-hide: "mọi chữ làm lộ SEC-001 (tên, chức danh, tập đoàn của nhà Nhi)"
 fuel: "câu hỏi thật đội lốt bài tập: Nhi hỏi được vì đang ở vai giám khảo"
 cost: "Nhi tin anh, và chính vì tin nên lần đầu cô đo anh bằng cây thước cũ (mầm của breaks)"
+generated-by: "GEN.embed(ref: The Godfather cảnh cuối; cast: người thành thứ mình thề không thành→Thuyên, người hỏi thẳng→Nhi, những người tới tôn→người ở lab, cánh cửa→cửa kính quán học; slot: trung thành) · [[PROP-027]] c1"
 aliases: [cửa kính, người đang thắng, buổi Speaking]
 sources:
   - "tác giả 01/12: chọn c1 (cửa kính) của [[PROP-027]]"
@@ -24,8 +25,6 @@ sources:
 # ROM.TN-003 · Cửa kính
 
 Cú giao nhau của mirror: anh đi lên tới cái ghế đúng lúc Nhi đi ra khỏi lâu đài, và cô là người thấy trước tiên. Chọn hướng `locked 01/12` (tác giả: c1); chi tiết beat là đề xuất.
-
-**Sinh bởi:** `GEN.embed(The Godfather cảnh cuối, cast: người thành thứ mình thề không thành→Thuyên, người hỏi thẳng→Nhi, những người tới tôn→người ở lab, cánh cửa→cửa kính quán học; slot: trung thành)`. Field `generated-by` chờ bước 2 của [[PROP-025]].
 
 **Bản nháp:** `claude/ban-nhap/rom-tn/cua-kinh.md` (`proposed 01/12`, Claude viết thử theo 6 beat).
 

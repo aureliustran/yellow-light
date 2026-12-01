@@ -3,7 +3,7 @@ id: SCH.event
 kind: schema
 entity: event
 status: proposed
-updated: 2026-11-28
+updated: 2026-12-01
 required: [id, kind, parent, status, updated, event]
 required-one-of: [date, span]
 aliases: [SCH.event, schema.event]
@@ -44,6 +44,7 @@ Only what is the event's own, plus explicit deviations from what it inherits.
 | `phase` | `OPEN` … `POST`, when `date`/`span` does not make it plain; used to read the node's level and style per phase | optional |
 | `info` | real-world information the event puts on the page: `[[INFO.humor.meme#six seven]]`; checked against `valid-from` (`LAW.check.info-valid`) | when any |
 | `override` | `[[LAW.…]]: reason` | optional |
+| `generated-by` | the generator call that produced the event, and the proposal that holds its trace: `"GEN.embed(ref: …; slot: …) · [[PROP-026]] c2"` ([workflow](../../docs/framework/workflow.md#generated-by), `agreed 01/12`) | when the event came from the service |
 
 **Loop fields** `locked 13/11`: `values` → `event` (the action) → `outcome` → `reflect` → `belief-out` are one turn of the loop ([[docs/framework/model|model]] *Axis → belief → value*). A PAST event runs the whole turn, because PAST exists to build beliefs. A present-time event needs only `values`; its turn may stay open. They apply to PAST as it is rewritten.
 
