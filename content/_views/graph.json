@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-27",
+ "generated": "2026-12-04",
  "phases": [
   "OPEN",
   "P1",
@@ -23,46 +23,6 @@
    "id": "01-mach-truyen-v2",
    "path": "01-mach-truyen-v2.md",
    "title": "Đèn vàng v2 – Mạch truyện",
-   "layer": "legacy",
-   "kind": "",
-   "status": "",
-   "weight": {},
-   "effective": ""
-  },
-  {
-   "id": "01c-rules-thanh-phan",
-   "path": "01c-rules-thanh-phan.md",
-   "title": "Đèn vàng – Rules thành phần hiển thị",
-   "layer": "legacy",
-   "kind": "",
-   "status": "",
-   "weight": {},
-   "effective": ""
-  },
-  {
-   "id": "01d-rules-thoai-than-mat",
-   "path": "01d-rules-thoai-than-mat.md",
-   "title": "Đèn vàng – Rules thoại và cảnh thân mật (bổ sung)",
-   "layer": "legacy",
-   "kind": "",
-   "status": "",
-   "weight": {},
-   "effective": ""
-  },
-  {
-   "id": "02-hoi-dong-nhi",
-   "path": "02-hoi-dong-nhi.md",
-   "title": "Đèn vàng v2 – Hội đồng quản trị của Nhi",
-   "layer": "legacy",
-   "kind": "",
-   "status": "",
-   "weight": {},
-   "effective": ""
-  },
-  {
-   "id": "04-rui-ro-tuyen-thuyen-nhi",
-   "path": "04-rui-ro-tuyen-thuyen-nhi.md",
-   "title": "Đèn vàng v2 – Tuyến Thuyên – Nhi: rủi ro và phương pháp xử lý",
    "layer": "legacy",
    "kind": "",
    "status": "",
@@ -220,9 +180,29 @@
    "effective": ""
   },
   {
+   "id": "mau-chuoi-cam-xuc-lop6",
+   "path": "assets/samples/mau-chuoi-cam-xuc-lop6.md",
+   "title": "Mẫu: một chuỗi cảm xúc đủ tám mắt xích (lớp 6)",
+   "layer": "assets",
+   "kind": "",
+   "status": "",
+   "weight": {},
+   "effective": ""
+  },
+  {
    "id": "mau-cuon-sach-tinh-van",
    "path": "assets/samples/mau-cuon-sach-tinh-van.md",
    "title": "Mẫu: cuốn sách, tinh vân trong xe rác",
+   "layer": "assets",
+   "kind": "",
+   "status": "",
+   "weight": {},
+   "effective": ""
+  },
+  {
+   "id": "mau-ket-qua-quoc-gia",
+   "path": "assets/samples/mau-ket-qua-quoc-gia.md",
+   "title": "Mẫu: kết quả quốc gia giữa tiết Hóa (nấc 2 → 4 → hạ)",
    "layer": "assets",
    "kind": "",
    "status": "",
@@ -340,6 +320,16 @@
    "effective": ""
   },
   {
+   "id": "AX10",
+   "path": "core/axes/AX10.md",
+   "title": "AX10 · Đường chân trời",
+   "layer": "core",
+   "kind": "axis",
+   "status": "proposed",
+   "weight": {},
+   "effective": ""
+  },
+  {
    "id": "AX2",
    "path": "core/axes/AX2.md",
    "title": "AX2 · Sống hay sống sót",
@@ -450,6 +440,46 @@
    "effective": ""
   },
   {
+   "id": "GEN.embed",
+   "path": "engine/GEN.embed.md",
+   "title": "GEN.embed",
+   "layer": "engine",
+   "kind": "generator",
+   "status": "proposed",
+   "weight": {},
+   "effective": ""
+  },
+  {
+   "id": "GEN.reveal",
+   "path": "engine/GEN.reveal.md",
+   "title": "GEN.reveal",
+   "layer": "engine",
+   "kind": "generator",
+   "status": "proposed",
+   "weight": {},
+   "effective": ""
+  },
+  {
+   "id": "OP",
+   "path": "engine/OP.md",
+   "title": "OP · Operators",
+   "layer": "engine",
+   "kind": "operator",
+   "status": "proposed",
+   "weight": {},
+   "effective": ""
+  },
+  {
+   "id": "REN.prose",
+   "path": "engine/REN.prose.md",
+   "title": "REN.prose",
+   "layer": "engine",
+   "kind": "renderer",
+   "status": "proposed",
+   "weight": {},
+   "effective": ""
+  },
+  {
    "id": "GUIDE.invariants",
    "path": "guidelines/invariants.md",
    "title": "Invariants",
@@ -533,6 +563,16 @@
    "id": "GUIDE.task.crosspost-convert",
    "path": "guidelines/tasks/crosspost-convert.md",
    "title": "Task: convert chapters for a cross-posting site",
+   "layer": "spec",
+   "kind": "guide",
+   "status": "draft",
+   "weight": {},
+   "effective": ""
+  },
+  {
+   "id": "GUIDE.task.harvest-sources",
+   "path": "guidelines/tasks/harvest-sources.md",
+   "title": "Task: harvest words and devices from sources the author gives",
    "layer": "spec",
    "kind": "guide",
    "status": "draft",
@@ -650,6 +690,16 @@
    "effective": "\"OPEN → POST\""
   },
   {
+   "id": "TEC.dialogue.chat",
+   "path": "lib/dialogue/TEC.dialogue.chat.md",
+   "title": "TEC.dialogue.chat · Tin nhắn: emoji và tách tin",
+   "layer": "lib",
+   "kind": "style",
+   "status": "locked",
+   "weight": {},
+   "effective": "\"OPEN → POST\""
+  },
+  {
    "id": "TEC.dialogue.natural",
    "path": "lib/dialogue/TEC.dialogue.natural.md",
    "title": "TEC.dialogue.natural · Thoại tự nhiên",
@@ -760,12 +810,32 @@
    "effective": "OPEN → BREAK"
   },
   {
+   "id": "TEC.interiority.modes",
+   "path": "lib/interiority/TEC.interiority.modes.md",
+   "title": "TEC.interiority.modes · Ba cách đưa nội tâm lên trang",
+   "layer": "lib",
+   "kind": "style",
+   "status": "agreed",
+   "weight": {},
+   "effective": "\"OPEN → POST\""
+  },
+  {
    "id": "TEC.interiority.purposeful-drift",
    "path": "lib/interiority/TEC.interiority.purposeful-drift.md",
    "title": "TEC.interiority.purposeful-drift · Suy nghĩ vu vơ có chủ đích",
    "layer": "lib",
    "kind": "style",
    "status": "locked",
+   "weight": {},
+   "effective": "\"OPEN → POST\""
+  },
+  {
+   "id": "TEC.interiority.self-inference",
+   "path": "lib/interiority/TEC.interiority.self-inference.md",
+   "title": "TEC.interiority.self-inference · Tự suy diễn để tạo kịch tính",
+   "layer": "lib",
+   "kind": "style",
+   "status": "agreed",
    "weight": {},
    "effective": "\"OPEN → POST\""
   },
@@ -1010,6 +1080,16 @@
    "effective": "\"OPEN → AFTER\""
   },
   {
+   "id": "TEC.senses.intensity",
+   "path": "lib/senses/TEC.senses.intensity.md",
+   "title": "TEC.senses.intensity · Viết cảm xúc mạnh bằng giác quan",
+   "layer": "lib",
+   "kind": "style",
+   "status": "agreed",
+   "weight": {},
+   "effective": "\"OPEN → POST\""
+  },
+  {
    "id": "TEC.setting.concrete",
    "path": "lib/setting/TEC.setting.concrete.md",
    "title": "TEC.setting.concrete · Ngoại cảnh sống động",
@@ -1063,36 +1143,6 @@
    "id": "M-cai-nhau-bo-me",
    "path": "M-cai-nhau-bo-me.md",
    "title": "Module: Mạch cãi nhau giữa Thuyên và bố mẹ",
-   "layer": "legacy",
-   "kind": "",
-   "status": "",
-   "weight": {},
-   "effective": ""
-  },
-  {
-   "id": "M-cam-xuc-giac-quan",
-   "path": "M-cam-xuc-giac-quan.md",
-   "title": "Module: Viết cảm xúc mạnh bằng giác quan (màu, nhiệt, độ ẩm, vị…)",
-   "layer": "legacy",
-   "kind": "",
-   "status": "",
-   "weight": {},
-   "effective": ""
-  },
-  {
-   "id": "M-dien-bien-cam-xuc",
-   "path": "M-dien-bien-cam-xuc.md",
-   "title": "Module: Diễn biến cảm xúc và thang hiện sinh của Thuyên (phần mở đầu)",
-   "layer": "legacy",
-   "kind": "",
-   "status": "",
-   "weight": {},
-   "effective": ""
-  },
-  {
-   "id": "M-tu-suy-dien",
-   "path": "M-tu-suy-dien.md",
-   "title": "Module: Tự suy diễn để tạo kịch tính",
    "layer": "legacy",
    "kind": "",
    "status": "",
@@ -1870,6 +1920,36 @@
    "effective": ""
   },
   {
+   "id": "PROP-026",
+   "path": "proposals/fam-t-embed-chay-thu.md",
+   "title": "PROP-026 · Chạy thử GEN.embed trên FAM.T",
+   "layer": "proposals",
+   "kind": "proposal",
+   "status": "proposed",
+   "weight": {},
+   "effective": ""
+  },
+  {
+   "id": "PROP-025",
+   "path": "proposals/framework-toolkit-generators.md",
+   "title": "PROP-025 · Framework là bộ công cụ: toán tử, generator, service",
+   "layer": "proposals",
+   "kind": "proposal",
+   "status": "agreed",
+   "weight": {},
+   "effective": ""
+  },
+  {
+   "id": "PROP-031",
+   "path": "proposals/harvest-bien-phap.md",
+   "title": "PROP-031 · Harvest và biện pháp là operator",
+   "layer": "proposals",
+   "kind": "proposal",
+   "status": "agreed",
+   "weight": {},
+   "effective": ""
+  },
+  {
    "id": "PROP-002",
    "path": "proposals/ho-me-dam-cuoi-chinh-tri.md",
    "title": "PROP-002 · Họ mẹ và đám cưới chính trị",
@@ -1923,6 +2003,16 @@
    "id": "PROP-014",
    "path": "proposals/qk-t-plan-viet-lai-quang-1-v3.md",
    "title": "Plan viết lại QK.T quãng 1 (mầm non → hết cấp 2) và ch.0 · bản 3 (cấu trúc bản 4)",
+   "layer": "proposals",
+   "kind": "proposal",
+   "status": "proposed",
+   "weight": {},
+   "effective": ""
+  },
+  {
+   "id": "PROP-027",
+   "path": "proposals/rom-tn-embed-chay-thu.md",
+   "title": "PROP-027 · Chạy thử GEN.embed lần 2: ROM.TN, cú giao nhau",
    "layer": "proposals",
    "kind": "proposal",
    "status": "proposed",
@@ -1996,6 +2086,36 @@
    "layer": "proposals",
    "kind": "proposal",
    "status": "proposed",
+   "weight": {},
+   "effective": ""
+  },
+  {
+   "id": "PROP-028",
+   "path": "proposals/thr-lab-embed-chay-thu.md",
+   "title": "PROP-028 · Chạy thử GEN.embed lần 3: THR.LAB, ván danh sách (full content)",
+   "layer": "proposals",
+   "kind": "proposal",
+   "status": "proposed",
+   "weight": {},
+   "effective": ""
+  },
+  {
+   "id": "PROP-029",
+   "path": "proposals/thuat-toan-mac-dinh.md",
+   "title": "PROP-029 · Thuật toán mặc định của service: dispatch, enumerate, select",
+   "layer": "proposals",
+   "kind": "proposal",
+   "status": "agreed",
+   "weight": {},
+   "effective": ""
+  },
+  {
+   "id": "PROP-030",
+   "path": "proposals/thuat-toan-tu-phuc-bien-phap.md",
+   "title": "PROP-030 · Thuật toán từ phức và biện pháp nghệ thuật: liên tưởng theo vòng",
+   "layer": "proposals",
+   "kind": "proposal",
+   "status": "agreed",
    "weight": {},
    "effective": ""
   },
@@ -2400,6 +2520,16 @@
    "effective": ""
   },
   {
+   "id": "SCH.generator",
+   "path": "schemas/generator.md",
+   "title": "schema · generator",
+   "layer": "foundation",
+   "kind": "schema",
+   "status": "proposed",
+   "weight": {},
+   "effective": ""
+  },
+  {
    "id": "SCH.goal",
    "path": "schemas/goal.md",
    "title": "schema · goal",
@@ -2470,6 +2600,16 @@
    "effective": ""
   },
   {
+   "id": "SCH.operator",
+   "path": "schemas/operator.md",
+   "title": "schema · operator",
+   "layer": "foundation",
+   "kind": "schema",
+   "status": "proposed",
+   "weight": {},
+   "effective": ""
+  },
+  {
    "id": "SCH.plan",
    "path": "schemas/plan.md",
    "title": "schema · plan (range plan)",
@@ -2493,6 +2633,16 @@
    "id": "SCH.proposal",
    "path": "schemas/proposal.md",
    "title": "schema · proposal",
+   "layer": "foundation",
+   "kind": "schema",
+   "status": "proposed",
+   "weight": {},
+   "effective": ""
+  },
+  {
+   "id": "SCH.renderer",
+   "path": "schemas/renderer.md",
+   "title": "schema · renderer",
    "layer": "foundation",
    "kind": "schema",
    "status": "proposed",
@@ -2590,6 +2740,16 @@
    "effective": ""
   },
   {
+   "id": "STO.tu-phuc",
+   "path": "storage/STO.tu-phuc.md",
+   "title": "STO.tu-phuc · Kho từ phức theo trường liên tưởng",
+   "layer": "legacy",
+   "kind": "store",
+   "status": "proposed",
+   "weight": {},
+   "effective": ""
+  },
+  {
    "id": "FAM",
    "path": "storylines/FAM/FAM.md",
    "title": "FAM · Tuyến gia đình",
@@ -2620,6 +2780,16 @@
     "AFTER": "S",
     "POST": "pending"
    },
+   "effective": ""
+  },
+  {
+   "id": "FAM.T-001",
+   "path": "storylines/FAM/FAM.T/FAM.T-001.md",
+   "title": "FAM.T-001 · Bữa giỗ",
+   "layer": "storylines",
+   "kind": "event",
+   "status": "agreed",
+   "weight": {},
    "effective": ""
   },
   {
@@ -3427,6 +3597,16 @@
    "effective": ""
   },
   {
+   "id": "ROM.TN-003",
+   "path": "storylines/ROM/ROM.TN/ROM.TN-003.md",
+   "title": "ROM.TN-003 · Cửa kính",
+   "layer": "storylines",
+   "kind": "event",
+   "status": "agreed",
+   "weight": {},
+   "effective": ""
+  },
+  {
    "id": "ROM.TN",
    "path": "storylines/ROM/ROM.TN/ROM.TN.md",
    "title": "ROM.TN · Thuyên – Nhi",
@@ -3567,6 +3747,16 @@
     "AFTER": "B",
     "POST": "pending"
    },
+   "effective": ""
+  },
+  {
+   "id": "THR.LAB-001",
+   "path": "storylines/THR/THR.LAB/THR.LAB-001.md",
+   "title": "THR.LAB-001 · Dòng ghi chú",
+   "layer": "storylines",
+   "kind": "event",
+   "status": "agreed",
+   "weight": {},
    "effective": ""
   },
   {
@@ -4761,6 +4951,16 @@
    "effective": ""
   },
   {
+   "id": "SPEC.workflow",
+   "path": "docs/framework/workflow.md",
+   "title": "Workflow: operators, generators, service",
+   "layer": "spec",
+   "kind": "spec",
+   "status": "agreed",
+   "weight": {},
+   "effective": ""
+  },
+  {
    "id": "SPEC.editions",
    "path": "docs/plan-legacy.md",
    "title": "Plan: old story becomes \"Legacy\", v2 comes first; whole-story comments",
@@ -4783,28 +4983,23 @@
  ],
  "edges": [
   {
-   "s": "01c-rules-thanh-phan",
-   "t": "STO.display-blocks",
+   "s": "00-quyet-dinh-v2",
+   "t": "X-018",
    "type": "link"
   },
   {
-   "s": "01c-rules-thanh-phan",
-   "t": "LAW.display.blocks",
+   "s": "00-quyet-dinh-v2",
+   "t": "THR",
    "type": "link"
   },
   {
-   "s": "01d-rules-thoai-than-mat",
-   "t": "TEC.intimacy.scene",
+   "s": "00-quyet-dinh-v2",
+   "t": "SOL.SAN",
    "type": "link"
   },
   {
-   "s": "01d-rules-thoai-than-mat",
-   "t": "LAW.intimacy.limits",
-   "type": "link"
-  },
-  {
-   "s": "01d-rules-thoai-than-mat",
-   "t": "LAW.under-18.base",
+   "s": "05-gala-va-quan-su-bi-mat",
+   "t": "X-009",
    "type": "link"
   },
   {
@@ -4880,6 +5075,21 @@
   {
    "s": "hai-ky-thuat",
    "t": "STO.ha-tinh",
+   "type": "link"
+  },
+  {
+   "s": "mau-chuoi-cam-xuc-lop6",
+   "t": "SPEC.model",
+   "type": "link"
+  },
+  {
+   "s": "mau-chuoi-cam-xuc-lop6",
+   "t": "TEC.interiority.modes",
+   "type": "link"
+  },
+  {
+   "s": "mau-ket-qua-quoc-gia",
+   "t": "TEC.senses.intensity",
    "type": "link"
   },
   {
@@ -5058,6 +5268,136 @@
    "type": "link"
   },
   {
+   "s": "checklist-b4",
+   "t": "X-011-001",
+   "type": "link"
+  },
+  {
+   "s": "checklist-b4",
+   "t": "FN.thuyen.lang-kinh",
+   "type": "link"
+  },
+  {
+   "s": "checklist-b4",
+   "t": "FAM.T",
+   "type": "link"
+  },
+  {
+   "s": "checklist-b4",
+   "t": "FN.thuyen.thieu",
+   "type": "link"
+  },
+  {
+   "s": "checklist-b4",
+   "t": "TEC.dialogue.natural",
+   "type": "link"
+  },
+  {
+   "s": "checklist-b4",
+   "t": "FN.nhi.phan-khang",
+   "type": "link"
+  },
+  {
+   "s": "checklist-b4",
+   "t": "ROM.TD",
+   "type": "link"
+  },
+  {
+   "s": "checklist-b4",
+   "t": "THR.T18",
+   "type": "link"
+  },
+  {
+   "s": "checklist-b4",
+   "t": "THR.LAB",
+   "type": "link"
+  },
+  {
+   "s": "checklist-b4",
+   "t": "TEC.dialogue.chat",
+   "type": "link"
+  },
+  {
+   "s": "checklist-b4",
+   "t": "TEC.interiority.self-inference",
+   "type": "link"
+  },
+  {
+   "s": "checklist-b4",
+   "t": "TEC.interiority.modes",
+   "type": "link"
+  },
+  {
+   "s": "checklist-b4",
+   "t": "TEC.senses.intensity",
+   "type": "link"
+  },
+  {
+   "s": "checklist-b4",
+   "t": "X-018",
+   "type": "link"
+  },
+  {
+   "s": "checklist-b4",
+   "t": "THR",
+   "type": "link"
+  },
+  {
+   "s": "checklist-b4",
+   "t": "SOL.SAN",
+   "type": "link"
+  },
+  {
+   "s": "checklist-b4",
+   "t": "X-011",
+   "type": "link"
+  },
+  {
+   "s": "checklist-b4",
+   "t": "X-009",
+   "type": "link"
+  },
+  {
+   "s": "brief-tinh-cam-thuyen-nhi",
+   "t": "ROM.TN",
+   "type": "link"
+  },
+  {
+   "s": "brief-tinh-cam-thuyen-nhi",
+   "t": "FN.nhi.phan-khang",
+   "type": "link"
+  },
+  {
+   "s": "brief-tinh-cam-thuyen-nhi",
+   "t": "FN.thuyen.diu-dang",
+   "type": "link"
+  },
+  {
+   "s": "cau-hoi",
+   "t": "B.thuyen-036",
+   "type": "link"
+  },
+  {
+   "s": "cau-hoi",
+   "t": "SEC-001",
+   "type": "link"
+  },
+  {
+   "s": "cau-hoi",
+   "t": "FN.thuyen.diu-dang",
+   "type": "link"
+  },
+  {
+   "s": "cau-hoi",
+   "t": "ROM.TN",
+   "type": "link"
+  },
+  {
+   "s": "cau-hoi",
+   "t": "CH.phong",
+   "type": "link"
+  },
+  {
    "s": "cau-hoi",
    "t": "CH.thuyen",
    "type": "link"
@@ -5086,6 +5426,41 @@
    "s": "CFG.statuses",
    "t": "PROP-008",
    "type": "sources"
+  },
+  {
+   "s": "AX10",
+   "t": "AX3",
+   "type": "link"
+  },
+  {
+   "s": "AX10",
+   "t": "B.thuyen-001",
+   "type": "link"
+  },
+  {
+   "s": "AX10",
+   "t": "AX7",
+   "type": "link"
+  },
+  {
+   "s": "AX10",
+   "t": "AX9",
+   "type": "link"
+  },
+  {
+   "s": "AX10",
+   "t": "AX4",
+   "type": "link"
+  },
+  {
+   "s": "AX10",
+   "t": "TEC.lexicon.compound",
+   "type": "link"
+  },
+  {
+   "s": "AX10",
+   "t": "CORE",
+   "type": "link"
   },
   {
    "s": "ART.AX3",
@@ -5125,6 +5500,171 @@
   {
    "s": "CORE",
    "t": "TREE",
+   "type": "link"
+  },
+  {
+   "s": "GEN.embed",
+   "t": "PROP-025",
+   "type": "sources"
+  },
+  {
+   "s": "GEN.embed",
+   "t": "PROP-029",
+   "type": "sources"
+  },
+  {
+   "s": "GEN.embed",
+   "t": "PROP-031",
+   "type": "sources"
+  },
+  {
+   "s": "GEN.embed",
+   "t": "OP",
+   "type": "link"
+  },
+  {
+   "s": "GEN.embed",
+   "t": "PROP-031",
+   "type": "link"
+  },
+  {
+   "s": "GEN.embed",
+   "t": "PROP-026",
+   "type": "link"
+  },
+  {
+   "s": "GEN.embed",
+   "t": "FAM.T-001",
+   "type": "link"
+  },
+  {
+   "s": "GEN.embed",
+   "t": "PROP-027",
+   "type": "link"
+  },
+  {
+   "s": "GEN.embed",
+   "t": "ROM.TN-003",
+   "type": "link"
+  },
+  {
+   "s": "GEN.embed",
+   "t": "PROP-028",
+   "type": "link"
+  },
+  {
+   "s": "GEN.embed",
+   "t": "THR.LAB-001",
+   "type": "link"
+  },
+  {
+   "s": "GEN.reveal",
+   "t": "PROP-025",
+   "type": "sources"
+  },
+  {
+   "s": "GEN.reveal",
+   "t": "OP",
+   "type": "link"
+  },
+  {
+   "s": "OP",
+   "t": "PROP-025",
+   "type": "sources"
+  },
+  {
+   "s": "OP",
+   "t": "PROP-029",
+   "type": "sources"
+  },
+  {
+   "s": "OP",
+   "t": "PROP-028",
+   "type": "sources"
+  },
+  {
+   "s": "OP",
+   "t": "PROP-031",
+   "type": "sources"
+  },
+  {
+   "s": "OP",
+   "t": "SPEC.workflow",
+   "type": "link"
+  },
+  {
+   "s": "OP",
+   "t": "GEN.reveal",
+   "type": "link"
+  },
+  {
+   "s": "OP",
+   "t": "GEN.embed",
+   "type": "link"
+  },
+  {
+   "s": "OP",
+   "t": "REN.prose",
+   "type": "link"
+  },
+  {
+   "s": "OP",
+   "t": "PROP-031",
+   "type": "link"
+  },
+  {
+   "s": "OP",
+   "t": "TEC.narration.color",
+   "type": "link"
+  },
+  {
+   "s": "OP",
+   "t": "STO.tu-phuc",
+   "type": "link"
+  },
+  {
+   "s": "OP",
+   "t": "TEC.lexicon.compound",
+   "type": "link"
+  },
+  {
+   "s": "OP",
+   "t": "STY.default",
+   "type": "link"
+  },
+  {
+   "s": "REN.prose",
+   "t": "PROP-030",
+   "type": "sources"
+  },
+  {
+   "s": "REN.prose",
+   "t": "PROP-031",
+   "type": "sources"
+  },
+  {
+   "s": "REN.prose",
+   "t": "OP",
+   "type": "link"
+  },
+  {
+   "s": "REN.prose",
+   "t": "FAM.T-001",
+   "type": "link"
+  },
+  {
+   "s": "REN.prose",
+   "t": "PROP-030",
+   "type": "link"
+  },
+  {
+   "s": "REN.prose",
+   "t": "TEC.narration.color",
+   "type": "link"
+  },
+  {
+   "s": "REN.prose",
+   "t": "TEC.lexicon.compound",
    "type": "link"
   },
   {
@@ -5203,6 +5743,21 @@
    "type": "link"
   },
   {
+   "s": "GUIDE.task.harvest-sources",
+   "t": "PROP-031",
+   "type": "sources"
+  },
+  {
+   "s": "GUIDE.task.harvest-sources",
+   "t": "OP",
+   "type": "link"
+  },
+  {
+   "s": "GUIDE.task.harvest-sources",
+   "t": "STO.tu-phuc",
+   "type": "link"
+  },
+  {
    "s": "GUIDE.task.plan-chapter",
    "t": "SPEC.blueprints",
    "type": "sources"
@@ -5228,9 +5783,24 @@
    "type": "link"
   },
   {
+   "s": "GUIDE.task.write-scene",
+   "t": "REN.prose",
+   "type": "link"
+  },
+  {
+   "s": "GUIDE.task.write-scene",
+   "t": "OP",
+   "type": "link"
+  },
+  {
    "s": "GUIDE.main",
    "t": "SPEC.framework",
    "type": "sources"
+  },
+  {
+   "s": "GUIDE.main",
+   "t": "OP",
+   "type": "link"
   },
   {
    "s": "INFO.economics",
@@ -5288,8 +5858,63 @@
    "type": "link"
   },
   {
+   "s": "TEC.dialogue.chat",
+   "t": "STO.display-blocks",
+   "type": "link"
+  },
+  {
+   "s": "TEC.dialogue.chat",
+   "t": "SET.nhan-tin",
+   "type": "link"
+  },
+  {
+   "s": "TEC.dialogue.chat",
+   "t": "TEC.dialogue.natural",
+   "type": "link"
+  },
+  {
+   "s": "TEC.dialogue.chat",
+   "t": "CH.thuyen.voice",
+   "type": "link"
+  },
+  {
    "s": "TEC.dialogue.natural",
    "t": "STY.default",
+   "type": "link"
+  },
+  {
+   "s": "TEC.dialogue.natural",
+   "t": "CH.thuyen.voice",
+   "type": "link"
+  },
+  {
+   "s": "TEC.dialogue.natural",
+   "t": "CH.nhi.voice",
+   "type": "link"
+  },
+  {
+   "s": "TEC.dialogue.natural",
+   "t": "CH.vu.voice",
+   "type": "link"
+  },
+  {
+   "s": "TEC.dialogue.natural",
+   "t": "CH.diep-anh",
+   "type": "link"
+  },
+  {
+   "s": "TEC.dialogue.natural",
+   "t": "CH.khai",
+   "type": "link"
+  },
+  {
+   "s": "TEC.dialogue.natural",
+   "t": "LAW.dialect.ha-tinh",
+   "type": "link"
+  },
+  {
+   "s": "TEC.dialogue.natural",
+   "t": "TEC.dialogue.chat",
    "type": "link"
   },
   {
@@ -5438,19 +6063,34 @@
    "type": "link"
   },
   {
+   "s": "TEC.interiority.modes",
+   "t": "REG.noi-tam",
+   "type": "link"
+  },
+  {
    "s": "TEC.interiority.purposeful-drift",
    "t": "STY.default",
+   "type": "link"
+  },
+  {
+   "s": "TEC.interiority.self-inference",
+   "t": "SPEC.model",
+   "type": "link"
+  },
+  {
+   "s": "TEC.interiority.self-inference",
+   "t": "FN.thuyen.lang-kinh",
+   "type": "link"
+  },
+  {
+   "s": "TEC.interiority.self-inference",
+   "t": "CH.thuyen.voice",
    "type": "link"
   },
   {
    "s": "TEC.intimacy.gaze",
    "t": "LAW.intimacy.limits",
    "type": "link"
-  },
-  {
-   "s": "TEC.intimacy.scene",
-   "t": "01d-rules-thoai-than-mat",
-   "type": "sources"
   },
   {
    "s": "TEC.intimacy.scene",
@@ -5465,6 +6105,11 @@
   {
    "s": "TEC.intimacy.scene",
    "t": "REG.than-mat",
+   "type": "link"
+  },
+  {
+   "s": "TEC.intimacy.scene",
+   "t": "TEC.dialogue.natural",
    "type": "link"
   },
   {
@@ -5828,6 +6473,21 @@
    "type": "sources"
   },
   {
+   "s": "TEC.senses.intensity",
+   "t": "TEC.intimacy.scene",
+   "type": "link"
+  },
+  {
+   "s": "TEC.senses.intensity",
+   "t": "TEC.narration.color",
+   "type": "link"
+  },
+  {
+   "s": "TEC.senses.intensity",
+   "t": "LAW.naming.emotion",
+   "type": "link"
+  },
+  {
    "s": "TEC.setting.concrete",
    "t": "STY.default",
    "type": "link"
@@ -5835,6 +6495,11 @@
   {
    "s": "TEC.show.default",
    "t": "STY.default",
+   "type": "link"
+  },
+  {
+   "s": "TEC.structure.chapter-types",
+   "t": "TEC.intimacy.scene",
    "type": "link"
   },
   {
@@ -5915,6 +6580,261 @@
   {
    "s": "TEC.transition.common",
    "t": "STY.default",
+   "type": "link"
+  },
+  {
+   "s": "PROP-026",
+   "t": "GEN.embed",
+   "type": "touches"
+  },
+  {
+   "s": "PROP-026",
+   "t": "FAM.T",
+   "type": "touches"
+  },
+  {
+   "s": "PROP-026",
+   "t": "CH.thuyen",
+   "type": "touches"
+  },
+  {
+   "s": "PROP-026",
+   "t": "B.thuyen-004",
+   "type": "touches"
+  },
+  {
+   "s": "PROP-026",
+   "t": "FN.thuyen.lang-kinh",
+   "type": "touches"
+  },
+  {
+   "s": "PROP-026",
+   "t": "FN.thuyen.thieu",
+   "type": "touches"
+  },
+  {
+   "s": "PROP-026",
+   "t": "PROP-025",
+   "type": "sources"
+  },
+  {
+   "s": "PROP-026",
+   "t": "GEN.embed",
+   "type": "link"
+  },
+  {
+   "s": "PROP-026",
+   "t": "FAM.T",
+   "type": "link"
+  },
+  {
+   "s": "PROP-026",
+   "t": "B.thuyen-004",
+   "type": "link"
+  },
+  {
+   "s": "PROP-026",
+   "t": "FN.thuyen.lang-kinh",
+   "type": "link"
+  },
+  {
+   "s": "PROP-026",
+   "t": "FN.thuyen.thieu",
+   "type": "link"
+  },
+  {
+   "s": "PROP-026",
+   "t": "REG.dang",
+   "type": "link"
+  },
+  {
+   "s": "PROP-026",
+   "t": "TEC.show.default",
+   "type": "link"
+  },
+  {
+   "s": "PROP-026",
+   "t": "B.thuyen-017",
+   "type": "link"
+  },
+  {
+   "s": "PROP-026",
+   "t": "REG.day",
+   "type": "link"
+  },
+  {
+   "s": "PROP-026",
+   "t": "REG.noi-tam",
+   "type": "link"
+  },
+  {
+   "s": "PROP-026",
+   "t": "TEC.interiority.self-inference",
+   "type": "link"
+  },
+  {
+   "s": "PROP-026",
+   "t": "FAM.T-001",
+   "type": "link"
+  },
+  {
+   "s": "PROP-025",
+   "t": "GUIDE.main",
+   "type": "touches"
+  },
+  {
+   "s": "PROP-025",
+   "t": "SPEC.framework",
+   "type": "touches"
+  },
+  {
+   "s": "PROP-025",
+   "t": "SPEC.model",
+   "type": "touches"
+  },
+  {
+   "s": "PROP-025",
+   "t": "SPEC.library",
+   "type": "touches"
+  },
+  {
+   "s": "PROP-025",
+   "t": "SPEC.skills",
+   "type": "touches"
+  },
+  {
+   "s": "PROP-025",
+   "t": "GUIDE.task.propose-options",
+   "type": "touches"
+  },
+  {
+   "s": "PROP-025",
+   "t": "GUIDE.task.add-event",
+   "type": "touches"
+  },
+  {
+   "s": "PROP-025",
+   "t": "GUIDE.task.plan-chapter",
+   "type": "touches"
+  },
+  {
+   "s": "PROP-025",
+   "t": "GUIDE.task.write-scene",
+   "type": "touches"
+  },
+  {
+   "s": "PROP-025",
+   "t": "GUIDE.task.record-decision",
+   "type": "touches"
+  },
+  {
+   "s": "PROP-025",
+   "t": "PROP-029",
+   "type": "link"
+  },
+  {
+   "s": "PROP-025",
+   "t": "SPEC.workflow",
+   "type": "link"
+  },
+  {
+   "s": "PROP-025",
+   "t": "OP",
+   "type": "link"
+  },
+  {
+   "s": "PROP-031",
+   "t": "OP",
+   "type": "touches"
+  },
+  {
+   "s": "PROP-031",
+   "t": "REN.prose",
+   "type": "touches"
+  },
+  {
+   "s": "PROP-031",
+   "t": "GEN.embed",
+   "type": "touches"
+  },
+  {
+   "s": "PROP-031",
+   "t": "TEC.lexicon.compound",
+   "type": "touches"
+  },
+  {
+   "s": "PROP-031",
+   "t": "STY.default",
+   "type": "touches"
+  },
+  {
+   "s": "PROP-031",
+   "t": "SPEC.workflow",
+   "type": "touches"
+  },
+  {
+   "s": "PROP-031",
+   "t": "PROP-030",
+   "type": "sources"
+  },
+  {
+   "s": "PROP-031",
+   "t": "OP",
+   "type": "link"
+  },
+  {
+   "s": "PROP-031",
+   "t": "TEC.lexicon.compound",
+   "type": "link"
+  },
+  {
+   "s": "PROP-031",
+   "t": "STY.default",
+   "type": "link"
+  },
+  {
+   "s": "PROP-031",
+   "t": "REN.prose",
+   "type": "link"
+  },
+  {
+   "s": "PROP-031",
+   "t": "TEC.narration.color",
+   "type": "link"
+  },
+  {
+   "s": "PROP-031",
+   "t": "GEN.embed",
+   "type": "link"
+  },
+  {
+   "s": "PROP-031",
+   "t": "SCH.store",
+   "type": "link"
+  },
+  {
+   "s": "PROP-031",
+   "t": "PROP-029",
+   "type": "link"
+  },
+  {
+   "s": "PROP-031",
+   "t": "STO.tu-phuc",
+   "type": "link"
+  },
+  {
+   "s": "PROP-031",
+   "t": "CH.thuyen.voice",
+   "type": "link"
+  },
+  {
+   "s": "PROP-031",
+   "t": "SPEC.workflow",
+   "type": "link"
+  },
+  {
+   "s": "PROP-031",
+   "t": "PROP-030",
    "type": "link"
   },
   {
@@ -6293,6 +7213,91 @@
    "type": "link"
   },
   {
+   "s": "PROP-027",
+   "t": "GEN.embed",
+   "type": "touches"
+  },
+  {
+   "s": "PROP-027",
+   "t": "ROM.TN",
+   "type": "touches"
+  },
+  {
+   "s": "PROP-027",
+   "t": "CH.thuyen",
+   "type": "touches"
+  },
+  {
+   "s": "PROP-027",
+   "t": "CH.nhi",
+   "type": "touches"
+  },
+  {
+   "s": "PROP-027",
+   "t": "OBJ-002",
+   "type": "touches"
+  },
+  {
+   "s": "PROP-027",
+   "t": "ROM.TN",
+   "type": "sources"
+  },
+  {
+   "s": "PROP-027",
+   "t": "GEN.embed",
+   "type": "sources"
+  },
+  {
+   "s": "PROP-027",
+   "t": "GEN.embed",
+   "type": "link"
+  },
+  {
+   "s": "PROP-027",
+   "t": "ROM.TN",
+   "type": "link"
+  },
+  {
+   "s": "PROP-027",
+   "t": "SEC-001",
+   "type": "link"
+  },
+  {
+   "s": "PROP-027",
+   "t": "ROM.TN-001",
+   "type": "link"
+  },
+  {
+   "s": "PROP-027",
+   "t": "OBJ-002",
+   "type": "link"
+  },
+  {
+   "s": "PROP-027",
+   "t": "FAM.T-001",
+   "type": "link"
+  },
+  {
+   "s": "PROP-027",
+   "t": "B.thuyen-037",
+   "type": "link"
+  },
+  {
+   "s": "PROP-027",
+   "t": "PAT.caught-caring",
+   "type": "link"
+  },
+  {
+   "s": "PROP-027",
+   "t": "ROM.TN-003",
+   "type": "link"
+  },
+  {
+   "s": "PROP-027",
+   "t": "THR.LAB-001",
+   "type": "link"
+  },
+  {
    "s": "PROP-001",
    "t": "SEC-001",
    "type": "touches"
@@ -6325,6 +7330,321 @@
   {
    "s": "PROP-001",
    "t": "SET.nhan-tin",
+   "type": "link"
+  },
+  {
+   "s": "PROP-028",
+   "t": "GEN.embed",
+   "type": "touches"
+  },
+  {
+   "s": "PROP-028",
+   "t": "OP",
+   "type": "touches"
+  },
+  {
+   "s": "PROP-028",
+   "t": "THR.LAB",
+   "type": "touches"
+  },
+  {
+   "s": "PROP-028",
+   "t": "CH.thuyen",
+   "type": "touches"
+  },
+  {
+   "s": "PROP-028",
+   "t": "ROM.TN-003",
+   "type": "touches"
+  },
+  {
+   "s": "PROP-028",
+   "t": "PROP-027",
+   "type": "sources"
+  },
+  {
+   "s": "PROP-028",
+   "t": "GEN.embed",
+   "type": "link"
+  },
+  {
+   "s": "PROP-028",
+   "t": "OP",
+   "type": "link"
+  },
+  {
+   "s": "PROP-028",
+   "t": "THR.LAB",
+   "type": "link"
+  },
+  {
+   "s": "PROP-028",
+   "t": "ROM.TN-003",
+   "type": "link"
+  },
+  {
+   "s": "PROP-028",
+   "t": "THR",
+   "type": "link"
+  },
+  {
+   "s": "PROP-028",
+   "t": "LAW.default",
+   "type": "link"
+  },
+  {
+   "s": "PROP-028",
+   "t": "B.thuyen-031",
+   "type": "link"
+  },
+  {
+   "s": "PROP-028",
+   "t": "B.thuyen-023",
+   "type": "link"
+  },
+  {
+   "s": "PROP-028",
+   "t": "B.thuyen-037",
+   "type": "link"
+  },
+  {
+   "s": "PROP-028",
+   "t": "FN.thuyen.quan-su",
+   "type": "link"
+  },
+  {
+   "s": "PROP-028",
+   "t": "FN.thuyen.lang-kinh",
+   "type": "link"
+  },
+  {
+   "s": "PROP-028",
+   "t": "REG.dang",
+   "type": "link"
+  },
+  {
+   "s": "PROP-028",
+   "t": "REG.dau-tri",
+   "type": "link"
+  },
+  {
+   "s": "PROP-028",
+   "t": "REG.so-cai",
+   "type": "link"
+  },
+  {
+   "s": "PROP-028",
+   "t": "TEC.show.default",
+   "type": "link"
+  },
+  {
+   "s": "PROP-028",
+   "t": "PROP-026",
+   "type": "link"
+  },
+  {
+   "s": "PROP-028",
+   "t": "THR.LAB-001",
+   "type": "link"
+  },
+  {
+   "s": "PROP-028",
+   "t": "PROP-029",
+   "type": "link"
+  },
+  {
+   "s": "PROP-029",
+   "t": "SPEC.workflow",
+   "type": "touches"
+  },
+  {
+   "s": "PROP-029",
+   "t": "OP",
+   "type": "touches"
+  },
+  {
+   "s": "PROP-029",
+   "t": "GEN.embed",
+   "type": "touches"
+  },
+  {
+   "s": "PROP-029",
+   "t": "GEN.reveal",
+   "type": "touches"
+  },
+  {
+   "s": "PROP-029",
+   "t": "PROP-025",
+   "type": "touches"
+  },
+  {
+   "s": "PROP-029",
+   "t": "PROP-025",
+   "type": "sources"
+  },
+  {
+   "s": "PROP-029",
+   "t": "GEN.embed",
+   "type": "sources"
+  },
+  {
+   "s": "PROP-029",
+   "t": "PROP-026",
+   "type": "sources"
+  },
+  {
+   "s": "PROP-029",
+   "t": "PROP-027",
+   "type": "sources"
+  },
+  {
+   "s": "PROP-029",
+   "t": "PROP-028",
+   "type": "sources"
+  },
+  {
+   "s": "PROP-029",
+   "t": "PROP-025",
+   "type": "link"
+  },
+  {
+   "s": "PROP-029",
+   "t": "PROP-028",
+   "type": "link"
+  },
+  {
+   "s": "PROP-029",
+   "t": "SPEC.workflow",
+   "type": "link"
+  },
+  {
+   "s": "PROP-029",
+   "t": "SCH.event",
+   "type": "link"
+  },
+  {
+   "s": "PROP-029",
+   "t": "FAM.T-001",
+   "type": "link"
+  },
+  {
+   "s": "PROP-029",
+   "t": "ROM.TN-003",
+   "type": "link"
+  },
+  {
+   "s": "PROP-029",
+   "t": "THR.LAB-001",
+   "type": "link"
+  },
+  {
+   "s": "PROP-029",
+   "t": "OP",
+   "type": "link"
+  },
+  {
+   "s": "PROP-029",
+   "t": "GEN.embed",
+   "type": "link"
+  },
+  {
+   "s": "PROP-030",
+   "t": "SPEC.workflow",
+   "type": "touches"
+  },
+  {
+   "s": "PROP-030",
+   "t": "OP",
+   "type": "touches"
+  },
+  {
+   "s": "PROP-030",
+   "t": "TEC.lexicon.compound",
+   "type": "touches"
+  },
+  {
+   "s": "PROP-030",
+   "t": "TEC.narration.color",
+   "type": "touches"
+  },
+  {
+   "s": "PROP-030",
+   "t": "CH.thuyen.voice",
+   "type": "touches"
+  },
+  {
+   "s": "PROP-030",
+   "t": "GUIDE.task.write-scene",
+   "type": "touches"
+  },
+  {
+   "s": "PROP-030",
+   "t": "PROP-029",
+   "type": "sources"
+  },
+  {
+   "s": "PROP-030",
+   "t": "TEC.lexicon.compound",
+   "type": "link"
+  },
+  {
+   "s": "PROP-030",
+   "t": "TEC.narration.color",
+   "type": "link"
+  },
+  {
+   "s": "PROP-030",
+   "t": "CH.thuyen.voice",
+   "type": "link"
+  },
+  {
+   "s": "PROP-030",
+   "t": "PROP-029",
+   "type": "link"
+  },
+  {
+   "s": "PROP-030",
+   "t": "STY.default",
+   "type": "link"
+  },
+  {
+   "s": "PROP-030",
+   "t": "OP",
+   "type": "link"
+  },
+  {
+   "s": "PROP-030",
+   "t": "FAM.T-001",
+   "type": "link"
+  },
+  {
+   "s": "PROP-030",
+   "t": "FN.thuyen.thieu",
+   "type": "link"
+  },
+  {
+   "s": "PROP-030",
+   "t": "SCH.renderer",
+   "type": "link"
+  },
+  {
+   "s": "PROP-030",
+   "t": "REN.prose",
+   "type": "link"
+  },
+  {
+   "s": "PROP-030",
+   "t": "SPEC.workflow",
+   "type": "link"
+  },
+  {
+   "s": "PROP-030",
+   "t": "PROP-031",
+   "type": "link"
+  },
+  {
+   "s": "PROP-030",
+   "t": "ROM.TN-003",
    "type": "link"
   },
   {
@@ -6456,11 +7776,6 @@
    "s": "LAW.display.blocks",
    "t": "STO.display-blocks",
    "type": "data"
-  },
-  {
-   "s": "LAW.display.blocks",
-   "t": "01c-rules-thanh-phan",
-   "type": "sources"
   },
   {
    "s": "LAW.display.blocks",
@@ -6823,6 +8138,26 @@
    "type": "link"
   },
   {
+   "s": "SCH.generator",
+   "t": "PROP-025",
+   "type": "sources"
+  },
+  {
+   "s": "SCH.generator",
+   "t": "SPEC.workflow",
+   "type": "sources"
+  },
+  {
+   "s": "SCH.generator",
+   "t": "OP",
+   "type": "link"
+  },
+  {
+   "s": "SCH.generator",
+   "t": "SPEC.workflow",
+   "type": "link"
+  },
+  {
    "s": "SCH.goal",
    "t": "SPEC.storylines",
    "type": "sources"
@@ -6878,6 +8213,16 @@
    "type": "sources"
   },
   {
+   "s": "SCH.operator",
+   "t": "SPEC.workflow",
+   "type": "sources"
+  },
+  {
+   "s": "SCH.operator",
+   "t": "OP",
+   "type": "link"
+  },
+  {
    "s": "SCH.plan",
    "t": "PROP-008",
    "type": "sources"
@@ -6906,6 +8251,31 @@
    "s": "SCH.proposal",
    "t": "PROP-008",
    "type": "sources"
+  },
+  {
+   "s": "SCH.renderer",
+   "t": "PROP-030",
+   "type": "sources"
+  },
+  {
+   "s": "SCH.renderer",
+   "t": "SPEC.workflow",
+   "type": "sources"
+  },
+  {
+   "s": "SCH.renderer",
+   "t": "OP",
+   "type": "link"
+  },
+  {
+   "s": "SCH.renderer",
+   "t": "SCH.generator",
+   "type": "link"
+  },
+  {
+   "s": "SCH.renderer",
+   "t": "TEC.lexicon.compound",
+   "type": "link"
   },
   {
    "s": "SCH.schema",
@@ -6949,17 +8319,52 @@
   },
   {
    "s": "STO.display-blocks",
-   "t": "01c-rules-thanh-phan",
-   "type": "sources"
-  },
-  {
-   "s": "STO.display-blocks",
    "t": "LAW.display.blocks",
    "type": "link"
   },
   {
    "s": "STO.ha-tinh",
    "t": "LAW.dialect.ha-tinh",
+   "type": "link"
+  },
+  {
+   "s": "STO.tu-phuc",
+   "t": "PROP-031",
+   "type": "sources"
+  },
+  {
+   "s": "STO.tu-phuc",
+   "t": "CH.thuyen.voice",
+   "type": "sources"
+  },
+  {
+   "s": "STO.tu-phuc",
+   "t": "SCH.store",
+   "type": "link"
+  },
+  {
+   "s": "STO.tu-phuc",
+   "t": "REN.prose",
+   "type": "link"
+  },
+  {
+   "s": "STO.tu-phuc",
+   "t": "OP",
+   "type": "link"
+  },
+  {
+   "s": "STO.tu-phuc",
+   "t": "STO.ha-tinh",
+   "type": "link"
+  },
+  {
+   "s": "STO.tu-phuc",
+   "t": "CH.thuyen",
+   "type": "link"
+  },
+  {
+   "s": "STO.tu-phuc",
+   "t": "CH.thuyen.voice",
    "type": "link"
   },
   {
@@ -7050,6 +8455,56 @@
   {
    "s": "FAM.N",
    "t": "PROP-002",
+   "type": "link"
+  },
+  {
+   "s": "FAM.T-001",
+   "t": "FAM.T",
+   "type": "parent"
+  },
+  {
+   "s": "FAM.T-001",
+   "t": "CH.thuyen",
+   "type": "participants"
+  },
+  {
+   "s": "FAM.T-001",
+   "t": "FN.thuyen.thieu",
+   "type": "calls"
+  },
+  {
+   "s": "FAM.T-001",
+   "t": "FN.thuyen.lang-kinh",
+   "type": "calls"
+  },
+  {
+   "s": "FAM.T-001",
+   "t": "B.thuyen-004",
+   "type": "beliefs"
+  },
+  {
+   "s": "FAM.T-001",
+   "t": "B.thuyen-017",
+   "type": "beliefs"
+  },
+  {
+   "s": "FAM.T-001",
+   "t": "REG.dang",
+   "type": "register"
+  },
+  {
+   "s": "FAM.T-001",
+   "t": "PROP-026",
+   "type": "generated-by"
+  },
+  {
+   "s": "FAM.T-001",
+   "t": "PROP-026",
+   "type": "sources"
+  },
+  {
+   "s": "FAM.T-001",
+   "t": "PROP-026",
    "type": "link"
   },
   {
@@ -9468,6 +10923,81 @@
    "type": "link"
   },
   {
+   "s": "ROM.TN-003",
+   "t": "ROM.TN",
+   "type": "parent"
+  },
+  {
+   "s": "ROM.TN-003",
+   "t": "CH.thuyen",
+   "type": "participants"
+  },
+  {
+   "s": "ROM.TN-003",
+   "t": "CH.nhi",
+   "type": "participants"
+  },
+  {
+   "s": "ROM.TN-003",
+   "t": "FN.thuyen.hai-to-nhap",
+   "type": "calls"
+  },
+  {
+   "s": "ROM.TN-003",
+   "t": "B.thuyen-037",
+   "type": "beliefs"
+  },
+  {
+   "s": "ROM.TN-003",
+   "t": "B.thuyen-008",
+   "type": "beliefs"
+  },
+  {
+   "s": "ROM.TN-003",
+   "t": "B.nhi-001",
+   "type": "beliefs"
+  },
+  {
+   "s": "ROM.TN-003",
+   "t": "PROP-027",
+   "type": "generated-by"
+  },
+  {
+   "s": "ROM.TN-003",
+   "t": "PROP-027",
+   "type": "sources"
+  },
+  {
+   "s": "ROM.TN-003",
+   "t": "ROM.TN",
+   "type": "sources"
+  },
+  {
+   "s": "ROM.TN-003",
+   "t": "ROM.TN-001",
+   "type": "link"
+  },
+  {
+   "s": "ROM.TN-003",
+   "t": "PAT.caught-caring",
+   "type": "link"
+  },
+  {
+   "s": "ROM.TN-003",
+   "t": "PROP-027",
+   "type": "link"
+  },
+  {
+   "s": "ROM.TN-003",
+   "t": "THR.LAB-001",
+   "type": "link"
+  },
+  {
+   "s": "ROM.TN-003",
+   "t": "ROM.TN",
+   "type": "link"
+  },
+  {
    "s": "ROM.TN",
    "t": "ROM",
    "type": "parent"
@@ -9654,6 +11184,11 @@
   },
   {
    "s": "ROM.TN",
+   "t": "TEC.intimacy.scene",
+   "type": "link"
+  },
+  {
+   "s": "ROM.TN",
    "t": "B.thuyen-017",
    "type": "link"
   },
@@ -9725,6 +11260,11 @@
   {
    "s": "ROM.TN",
    "t": "B.thuyen-002",
+   "type": "link"
+  },
+  {
+   "s": "ROM.TN",
+   "t": "LAW.intimacy.limits",
    "type": "link"
   },
   {
@@ -9968,6 +11508,11 @@
    "type": "sources"
   },
   {
+   "s": "SOL.SAN",
+   "t": "CH.thuyen",
+   "type": "link"
+  },
+  {
    "s": "SOL.VU",
    "t": "SOL",
    "type": "parent"
@@ -10053,6 +11598,81 @@
    "type": "sources"
   },
   {
+   "s": "THR.LAB-001",
+   "t": "THR.LAB",
+   "type": "parent"
+  },
+  {
+   "s": "THR.LAB-001",
+   "t": "CH.thuyen",
+   "type": "participants"
+  },
+  {
+   "s": "THR.LAB-001",
+   "t": "FN.thuyen.lang-kinh",
+   "type": "calls"
+  },
+  {
+   "s": "THR.LAB-001",
+   "t": "FN.thuyen.quan-su",
+   "type": "calls"
+  },
+  {
+   "s": "THR.LAB-001",
+   "t": "B.thuyen-031",
+   "type": "beliefs"
+  },
+  {
+   "s": "THR.LAB-001",
+   "t": "B.thuyen-023",
+   "type": "beliefs"
+  },
+  {
+   "s": "THR.LAB-001",
+   "t": "B.thuyen-037",
+   "type": "beliefs"
+  },
+  {
+   "s": "THR.LAB-001",
+   "t": "REG.dang",
+   "type": "register"
+  },
+  {
+   "s": "THR.LAB-001",
+   "t": "ROM.TN-003",
+   "type": "causes"
+  },
+  {
+   "s": "THR.LAB-001",
+   "t": "PROP-028",
+   "type": "generated-by"
+  },
+  {
+   "s": "THR.LAB-001",
+   "t": "PROP-028",
+   "type": "sources"
+  },
+  {
+   "s": "THR.LAB-001",
+   "t": "ROM.TN-003",
+   "type": "link"
+  },
+  {
+   "s": "THR.LAB-001",
+   "t": "THR",
+   "type": "link"
+  },
+  {
+   "s": "THR.LAB-001",
+   "t": "B.thuyen-037",
+   "type": "link"
+  },
+  {
+   "s": "THR.LAB-001",
+   "t": "PROP-028",
+   "type": "link"
+  },
+  {
    "s": "THR.LAB",
    "t": "THR",
    "type": "parent"
@@ -10096,6 +11716,16 @@
    "s": "THR",
    "t": "PROP-004",
    "type": "sources"
+  },
+  {
+   "s": "THR",
+   "t": "CH.khai",
+   "type": "link"
+  },
+  {
+   "s": "THR",
+   "t": "CH.diep-anh",
+   "type": "link"
   },
   {
    "s": "THR",
@@ -12319,6 +13949,16 @@
   },
   {
    "s": "CH.thuyen.voice",
+   "t": "TEC.dialogue.natural",
+   "type": "link"
+  },
+  {
+   "s": "CH.thuyen.voice",
+   "t": "TEC.dialogue.chat",
+   "type": "link"
+  },
+  {
+   "s": "CH.thuyen.voice",
    "t": "FN.thuyen.phong-kin",
    "type": "link"
   },
@@ -13254,11 +14894,6 @@
   },
   {
    "s": "CH.vu.voice",
-   "t": "02-hoi-dong-nhi",
-   "type": "sources"
-  },
-  {
-   "s": "CH.vu.voice",
    "t": "registers",
    "type": "sources"
   },
@@ -13578,9 +15213,69 @@
    "type": "sources"
   },
   {
-   "s": "00-quyet-dinh-v2",
-   "t": "02-hoi-dong-nhi",
-   "type": "ref"
+   "s": "SPEC.tooling",
+   "t": "STO.display-blocks",
+   "type": "link"
+  },
+  {
+   "s": "SPEC.tooling",
+   "t": "LAW.display.blocks",
+   "type": "link"
+  },
+  {
+   "s": "SPEC.workflow",
+   "t": "PROP-025",
+   "type": "sources"
+  },
+  {
+   "s": "SPEC.workflow",
+   "t": "PROP-029",
+   "type": "sources"
+  },
+  {
+   "s": "SPEC.workflow",
+   "t": "PROP-031",
+   "type": "sources"
+  },
+  {
+   "s": "SPEC.workflow",
+   "t": "GEN.embed",
+   "type": "link"
+  },
+  {
+   "s": "SPEC.workflow",
+   "t": "OP",
+   "type": "link"
+  },
+  {
+   "s": "SPEC.workflow",
+   "t": "GEN.reveal",
+   "type": "link"
+  },
+  {
+   "s": "SPEC.workflow",
+   "t": "REN.prose",
+   "type": "link"
+  },
+  {
+   "s": "SPEC.workflow",
+   "t": "PROP-030",
+   "type": "link"
+  },
+  {
+   "s": "SPEC.workflow",
+   "t": "PROP-031",
+   "type": "link"
+  },
+  {
+   "s": "SPEC.workflow",
+   "t": "STO.tu-phuc",
+   "type": "link"
+  },
+  {
+   "s": "SPEC.workflow",
+   "t": "PROP-029",
+   "type": "link"
   },
   {
    "s": "00-quyet-dinh-v2",
@@ -13600,11 +15295,6 @@
   {
    "s": "05-gala-va-quan-su-bi-mat",
    "t": "brief-tinh-cam-thuyen-nhi",
-   "type": "ref"
-  },
-  {
-   "s": "05-gala-va-quan-su-bi-mat",
-   "t": "04-rui-ro-tuyen-thuyen-nhi",
    "type": "ref"
   },
   {
@@ -13724,11 +15414,6 @@
   },
   {
    "s": "lich-su-hoi-thoai",
-   "t": "01c-rules-thanh-phan",
-   "type": "ref"
-  },
-  {
-   "s": "lich-su-hoi-thoai",
    "t": "posts/legacy/17b-hong-canh-sen",
    "type": "ref"
   },
@@ -13844,11 +15529,6 @@
   },
   {
    "s": "checklist-b4",
-   "t": "02-hoi-dong-nhi",
-   "type": "ref"
-  },
-  {
-   "s": "checklist-b4",
    "t": "00-quyet-dinh-v2",
    "type": "ref"
   },
@@ -13864,22 +15544,12 @@
   },
   {
    "s": "checklist-b4",
-   "t": "M-cam-xuc-giac-quan",
-   "type": "ref"
-  },
-  {
-   "s": "checklist-b4",
-   "t": "M-tu-suy-dien",
-   "type": "ref"
-  },
-  {
-   "s": "checklist-b4",
-   "t": "M-dien-bien-cam-xuc",
-   "type": "ref"
-  },
-  {
-   "s": "checklist-b4",
    "t": "cau-hoi",
+   "type": "ref"
+  },
+  {
+   "s": "checklist-b4",
+   "t": "SPEC.tooling",
    "type": "ref"
   },
   {
@@ -13888,8 +15558,13 @@
    "type": "ref"
   },
   {
-   "s": "brief-tinh-cam-thuyen-nhi",
-   "t": "02-hoi-dong-nhi",
+   "s": "checklist-b4",
+   "t": "mau-chuoi-cam-xuc-lop6",
+   "type": "ref"
+  },
+  {
+   "s": "checklist-b4",
+   "t": "mau-ket-qua-quoc-gia",
    "type": "ref"
   },
   {
@@ -13905,16 +15580,6 @@
   {
    "s": "bible-v2",
    "t": "01-mach-truyen-v2",
-   "type": "ref"
-  },
-  {
-   "s": "bible-v2",
-   "t": "02-hoi-dong-nhi",
-   "type": "ref"
-  },
-  {
-   "s": "bible-v2",
-   "t": "04-rui-ro-tuyen-thuyen-nhi",
    "type": "ref"
   },
   {
@@ -13945,16 +15610,6 @@
   {
    "s": "cau-hoi",
    "t": "01-mach-truyen-v2",
-   "type": "ref"
-  },
-  {
-   "s": "cau-hoi",
-   "t": "02-hoi-dong-nhi",
-   "type": "ref"
-  },
-  {
-   "s": "cau-hoi",
-   "t": "04-rui-ro-tuyen-thuyen-nhi",
    "type": "ref"
   },
   {
@@ -14023,6 +15678,16 @@
    "type": "ref"
   },
   {
+   "s": "AX10",
+   "t": "SCH.axis",
+   "type": "ref"
+  },
+  {
+   "s": "AX10",
+   "t": "CORE",
+   "type": "ref"
+  },
+  {
    "s": "AX2",
    "t": "SCH.axis",
    "type": "ref"
@@ -14070,11 +15735,6 @@
   {
    "s": "AX9",
    "t": "CORE",
-   "type": "ref"
-  },
-  {
-   "s": "ART.0",
-   "t": "01c-rules-thanh-phan",
    "type": "ref"
   },
   {
@@ -14154,11 +15814,6 @@
   },
   {
    "s": "GUIDE.reading",
-   "t": "01c-rules-thanh-phan",
-   "type": "ref"
-  },
-  {
-   "s": "GUIDE.reading",
    "t": "registers",
    "type": "ref"
   },
@@ -14190,6 +15845,11 @@
   {
    "s": "GUIDE.task.add-event",
    "t": "GUIDE.main",
+   "type": "ref"
+  },
+  {
+   "s": "GUIDE.task.add-event",
+   "t": "SPEC.workflow",
    "type": "ref"
   },
   {
@@ -14243,8 +15903,18 @@
    "type": "ref"
   },
   {
+   "s": "GUIDE.task.propose-options",
+   "t": "SPEC.workflow",
+   "type": "ref"
+  },
+  {
    "s": "GUIDE.task.record-decision",
    "t": "bible-v2",
+   "type": "ref"
+  },
+  {
+   "s": "GUIDE.task.record-decision",
+   "t": "SPEC.workflow",
    "type": "ref"
   },
   {
@@ -14260,11 +15930,6 @@
   {
    "s": "GUIDE.task.write-scene",
    "t": "registers",
-   "type": "ref"
-  },
-  {
-   "s": "GUIDE.task.write-scene",
-   "t": "01c-rules-thanh-phan",
    "type": "ref"
   },
   {
@@ -14284,17 +15949,12 @@
   },
   {
    "s": "GUIDE.main",
-   "t": "01c-rules-thanh-phan",
-   "type": "ref"
-  },
-  {
-   "s": "GUIDE.main",
-   "t": "01d-rules-thoai-than-mat",
-   "type": "ref"
-  },
-  {
-   "s": "GUIDE.main",
    "t": "SPEC.tooling",
+   "type": "ref"
+  },
+  {
+   "s": "GUIDE.main",
+   "t": "SPEC.workflow",
    "type": "ref"
   },
   {
@@ -14348,8 +16008,8 @@
    "type": "ref"
   },
   {
-   "s": "TEC.dialogue.natural",
-   "t": "01d-rules-thoai-than-mat",
+   "s": "GUIDE.main",
+   "t": "GUIDE.task.harvest-sources",
    "type": "ref"
   },
   {
@@ -14398,8 +16058,8 @@
    "type": "ref"
   },
   {
-   "s": "TEC.intimacy.scene",
-   "t": "01d-rules-thoai-than-mat",
+   "s": "TEC.interiority.modes",
+   "t": "mau-chuoi-cam-xuc-lop6",
    "type": "ref"
   },
   {
@@ -14493,6 +16153,11 @@
    "type": "ref"
   },
   {
+   "s": "TEC.senses.intensity",
+   "t": "mau-ket-qua-quoc-gia",
+   "type": "ref"
+  },
+  {
    "s": "TEC.show.default",
    "t": "registers",
    "type": "ref"
@@ -14515,6 +16180,116 @@
   {
    "s": "posts/truyennhaong.vn/convert",
    "t": "posts/rookies.vn/convert",
+   "type": "ref"
+  },
+  {
+   "s": "PROP-026",
+   "t": "00-quyet-dinh-v2",
+   "type": "ref"
+  },
+  {
+   "s": "PROP-025",
+   "t": "SPEC.workflow",
+   "type": "ref"
+  },
+  {
+   "s": "PROP-025",
+   "t": "SCH.generator",
+   "type": "ref"
+  },
+  {
+   "s": "PROP-025",
+   "t": "GEN.reveal",
+   "type": "ref"
+  },
+  {
+   "s": "PROP-025",
+   "t": "GEN.embed",
+   "type": "ref"
+  },
+  {
+   "s": "PROP-025",
+   "t": "OP",
+   "type": "ref"
+  },
+  {
+   "s": "PROP-025",
+   "t": "GUIDE.main",
+   "type": "ref"
+  },
+  {
+   "s": "PROP-025",
+   "t": "SPEC.framework",
+   "type": "ref"
+  },
+  {
+   "s": "PROP-025",
+   "t": "SPEC.model",
+   "type": "ref"
+  },
+  {
+   "s": "PROP-025",
+   "t": "SPEC.layout",
+   "type": "ref"
+  },
+  {
+   "s": "PROP-025",
+   "t": "SPEC.ids",
+   "type": "ref"
+  },
+  {
+   "s": "PROP-025",
+   "t": "SPEC.library",
+   "type": "ref"
+  },
+  {
+   "s": "PROP-025",
+   "t": "SPEC.skills",
+   "type": "ref"
+  },
+  {
+   "s": "PROP-025",
+   "t": "GUIDE.task.propose-options",
+   "type": "ref"
+  },
+  {
+   "s": "PROP-025",
+   "t": "GUIDE.task.add-event",
+   "type": "ref"
+  },
+  {
+   "s": "PROP-025",
+   "t": "GUIDE.task.plan-chapter",
+   "type": "ref"
+  },
+  {
+   "s": "PROP-025",
+   "t": "GUIDE.task.write-scene",
+   "type": "ref"
+  },
+  {
+   "s": "PROP-025",
+   "t": "GUIDE.task.record-decision",
+   "type": "ref"
+  },
+  {
+   "s": "PROP-025",
+   "t": "SCH.proposal",
+   "type": "ref"
+  },
+  {
+   "s": "PROP-025",
+   "t": "SCH.plan",
+   "type": "ref"
+  },
+  {
+   "s": "PROP-025",
+   "t": "SCH.event",
+   "type": "ref"
+  },
+  {
+   "s": "PROP-031",
+   "t": "STO.tu-phuc",
    "type": "ref"
   },
   {
@@ -14724,11 +16499,6 @@
   },
   {
    "s": "PROP-008",
-   "t": "04-rui-ro-tuyen-thuyen-nhi",
-   "type": "ref"
-  },
-  {
-   "s": "PROP-008",
    "t": "CFG.levels",
    "type": "ref"
   },
@@ -14745,11 +16515,6 @@
   {
    "s": "PROP-008",
    "t": "CFG.statuses",
-   "type": "ref"
-  },
-  {
-   "s": "PROP-008",
-   "t": "M-dien-bien-cam-xuc",
    "type": "ref"
   },
   {
@@ -14780,16 +16545,6 @@
   {
    "s": "PROP-008",
    "t": "hai-ky-thuat",
-   "type": "ref"
-  },
-  {
-   "s": "PROP-008",
-   "t": "M-cam-xuc-giac-quan",
-   "type": "ref"
-  },
-  {
-   "s": "PROP-008",
-   "t": "M-tu-suy-dien",
    "type": "ref"
   },
   {
@@ -14870,6 +16625,11 @@
   {
    "s": "PROP-014",
    "t": "PROP-013",
+   "type": "ref"
+  },
+  {
+   "s": "PROP-027",
+   "t": "bible-v2",
    "type": "ref"
   },
   {
@@ -15023,6 +16783,41 @@
    "type": "ref"
   },
   {
+   "s": "PROP-028",
+   "t": "PROP-024",
+   "type": "ref"
+  },
+  {
+   "s": "PROP-029",
+   "t": "SPEC.tooling",
+   "type": "ref"
+  },
+  {
+   "s": "PROP-029",
+   "t": "SPEC.workflow",
+   "type": "ref"
+  },
+  {
+   "s": "PROP-030",
+   "t": "REN.prose",
+   "type": "ref"
+  },
+  {
+   "s": "PROP-030",
+   "t": "SPEC.model",
+   "type": "ref"
+  },
+  {
+   "s": "PROP-030",
+   "t": "SPEC.layout",
+   "type": "ref"
+  },
+  {
+   "s": "PROP-030",
+   "t": "SPEC.workflow",
+   "type": "ref"
+  },
+  {
    "s": "PROP-004",
    "t": "PROP-009",
    "type": "ref"
@@ -15040,11 +16835,6 @@
   {
    "s": "PROP-004",
    "t": "brief-tinh-cam-thuyen-nhi",
-   "type": "ref"
-  },
-  {
-   "s": "PROP-004",
-   "t": "02-hoi-dong-nhi",
    "type": "ref"
   },
   {
@@ -15070,11 +16860,6 @@
   {
    "s": "PROP-005",
    "t": "brief-tinh-cam-thuyen-nhi",
-   "type": "ref"
-  },
-  {
-   "s": "PROP-005",
-   "t": "02-hoi-dong-nhi",
    "type": "ref"
   },
   {
@@ -15189,11 +16974,6 @@
   },
   {
    "s": "PROP-016",
-   "t": "02-hoi-dong-nhi",
-   "type": "ref"
-  },
-  {
-   "s": "PROP-016",
    "t": "00-quyet-dinh-v2",
    "type": "ref"
   },
@@ -15245,11 +17025,6 @@
   {
    "s": "PROP-017",
    "t": "PROP-016",
-   "type": "ref"
-  },
-  {
-   "s": "PROP-017",
-   "t": "02-hoi-dong-nhi",
    "type": "ref"
   },
   {
@@ -15439,6 +17214,11 @@
   },
   {
    "s": "SCH.event",
+   "t": "SPEC.workflow",
+   "type": "ref"
+  },
+  {
+   "s": "SCH.event",
    "t": "SPEC.relationships",
    "type": "ref"
   },
@@ -15523,6 +17303,11 @@
    "type": "ref"
   },
   {
+   "s": "SCH.operator",
+   "t": "OP",
+   "type": "ref"
+  },
+  {
    "s": "SCH.preset",
    "t": "STY.default",
    "type": "ref"
@@ -15530,6 +17315,11 @@
   {
    "s": "SCH.preset",
    "t": "LAW.default",
+   "type": "ref"
+  },
+  {
+   "s": "SCH.proposal",
+   "t": "SPEC.workflow",
    "type": "ref"
   },
   {
@@ -15550,11 +17340,6 @@
   {
    "s": "SCH.value",
    "t": "SCH.event",
-   "type": "ref"
-  },
-  {
-   "s": "STO.display-blocks",
-   "t": "01c-rules-thanh-phan",
    "type": "ref"
   },
   {
@@ -15588,6 +17373,11 @@
    "type": "ref"
   },
   {
+   "s": "X-009",
+   "t": "05-gala-va-quan-su-bi-mat",
+   "type": "ref"
+  },
+  {
    "s": "X-011-001",
    "t": "PROP-017",
    "type": "ref"
@@ -15595,6 +17385,16 @@
   {
    "s": "X-011",
    "t": "PROP-017",
+   "type": "ref"
+  },
+  {
+   "s": "X-011",
+   "t": "00-quyet-dinh-v2",
+   "type": "ref"
+  },
+  {
+   "s": "X-018",
+   "t": "00-quyet-dinh-v2",
    "type": "ref"
   },
   {
@@ -15719,11 +17519,6 @@
   },
   {
    "s": "PAST.N",
-   "t": "02-hoi-dong-nhi",
-   "type": "ref"
-  },
-  {
-   "s": "PAST.N",
    "t": "01-mach-truyen-v2",
    "type": "ref"
   },
@@ -15765,11 +17560,6 @@
   {
    "s": "PAST.T",
    "t": "PROP-014",
-   "type": "ref"
-  },
-  {
-   "s": "PAST.T",
-   "t": "01d-rules-thoai-than-mat",
    "type": "ref"
   },
   {
@@ -15844,12 +17634,12 @@
   },
   {
    "s": "ROM.TN",
-   "t": "goi-ten-cam-xuc",
+   "t": "brief-tinh-cam-thuyen-nhi",
    "type": "ref"
   },
   {
    "s": "ROM.TN",
-   "t": "brief-tinh-cam-thuyen-nhi",
+   "t": "goi-ten-cam-xuc",
    "type": "ref"
   },
   {
@@ -15899,11 +17689,6 @@
   },
   {
    "s": "SOL.HD",
-   "t": "02-hoi-dong-nhi",
-   "type": "ref"
-  },
-  {
-   "s": "SOL.HD",
    "t": "00-quyet-dinh-v2",
    "type": "ref"
   },
@@ -15925,6 +17710,11 @@
   {
    "s": "SOL.SAN",
    "t": "PROP-004",
+   "type": "ref"
+  },
+  {
+   "s": "SOL.SAN",
+   "t": "00-quyet-dinh-v2",
    "type": "ref"
   },
   {
@@ -15995,6 +17785,11 @@
   {
    "s": "THR.LM",
    "t": "registers",
+   "type": "ref"
+  },
+  {
+   "s": "THR",
+   "t": "00-quyet-dinh-v2",
    "type": "ref"
   },
   {
@@ -16198,6 +17993,11 @@
    "type": "ref"
   },
   {
+   "s": "SPEC.library",
+   "t": "SPEC.workflow",
+   "type": "ref"
+  },
+  {
    "s": "SPEC.model",
    "t": "AX3",
    "type": "ref"
@@ -16230,6 +18030,26 @@
   {
    "s": "SPEC.model",
    "t": "SCH.preset",
+   "type": "ref"
+  },
+  {
+   "s": "SPEC.model",
+   "t": "OP",
+   "type": "ref"
+  },
+  {
+   "s": "SPEC.model",
+   "t": "SCH.operator",
+   "type": "ref"
+  },
+  {
+   "s": "SPEC.model",
+   "t": "SCH.generator",
+   "type": "ref"
+  },
+  {
+   "s": "SPEC.model",
+   "t": "SCH.renderer",
    "type": "ref"
   },
   {
@@ -16354,12 +18174,22 @@
   },
   {
    "s": "SPEC.model",
+   "t": "SPEC.workflow",
+   "type": "ref"
+  },
+  {
+   "s": "SPEC.model",
    "t": "SPEC.relationships",
    "type": "ref"
   },
   {
    "s": "SPEC.framework",
    "t": "CFG.statuses",
+   "type": "ref"
+  },
+  {
+   "s": "SPEC.framework",
+   "t": "SPEC.workflow",
    "type": "ref"
   },
   {
@@ -16473,6 +18303,11 @@
    "type": "ref"
   },
   {
+   "s": "SPEC.skills",
+   "t": "SPEC.workflow",
+   "type": "ref"
+  },
+  {
    "s": "SPEC.storylines",
    "t": "TREE",
    "type": "ref"
@@ -16504,6 +18339,11 @@
   },
   {
    "s": "SPEC.tooling",
+   "t": "SPEC.workflow",
+   "type": "ref"
+  },
+  {
+   "s": "SPEC.tooling",
    "t": "SPEC.library",
    "type": "ref"
   },
@@ -16520,6 +18360,16 @@
   {
    "s": "SPEC.tooling",
    "t": "SPEC.layout",
+   "type": "ref"
+  },
+  {
+   "s": "SPEC.workflow",
+   "t": "SCH.generator",
+   "type": "ref"
+  },
+  {
+   "s": "SPEC.workflow",
+   "t": "SCH.renderer",
    "type": "ref"
   },
   {

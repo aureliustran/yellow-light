@@ -6,9 +6,9 @@ Oct 25, 2026 · @aureliustran. Bản hợp nhất đầu tiên. Gộp từ sáu 
 | --- | --- | --- | --- |
 | [00] | `00-quyet-dinh-v2.md` | repo `docs/` (bản Project cũ hơn, thiếu chốt 19–20/10) | 20/10 |
 | [01] | `01-mach-truyen-v2.md` | repo `docs/` (như trên) | 20/10 |
-| [HĐ] | `02-hoi-dong-nhi.md` | Project `claude/v2/` | 23/10 |
+| [HĐ] | `_archive/nguon-v2/02-hoi-dong-nhi.md` | Project `claude/v2/` | 23/10 |
 | [KHO] | `_archive/nguon-v2/03-kho-nhi-thich-thuyen.md` | Project `claude/v2/` | 23/10 |
-| [RR] | `04-rui-ro-tuyen-thuyen-nhi.md` | chỉ có ở Project | 24/10 |
+| [RR] | `_archive/nguon-v2/04-rui-ro-tuyen-thuyen-nhi.md` | chỉ có ở Project | 24/10 |
 | [GALA] | `05-gala-va-quan-su-bi-mat.md` | chỉ có ở Project | 25/10 |
 | [BRIEF] | `brief-tinh-cam-thuyen-nhi.md` | chỉ có ở repo `docs/` | 20/10 |
 | [RULES] | `_archive/nguon-v2/01-rules-viet.md` | repo `docs/` (có mục "Dịu dàng không thừa nhận" mới) | 19/10 |
@@ -310,9 +310,9 @@ Giữ khung bản cũ [nguyên liệu]: đuổi việc, blacklist; làm lành v�
 
 | Module | Giữ gì | Trạng thái |
 | --- | --- | --- |
-| `02-hoi-dong-nhi.md` | thẻ ba thành viên, người yêu cũ, đòn mẫu, nhịp theo giai đoạn | đề xuất, chờ duyệt (B3) |
+| `_archive/nguon-v2/02-hoi-dong-nhi.md` | thẻ ba thành viên, người yêu cũ, đòn mẫu, nhịp theo giai đoạn | đề xuất, chờ duyệt (B3) |
 | `_archive/nguon-v2/03-kho-nhi-thich-thuyen.md` | ba gu, chín nấc, kho khuôn A–H, công thức sinh tình tiết | chốt 23/10 một phần |
-| `04-rui-ro-tuyen-thuyen-nhi.md` | rủi ro R1–R7, hai gói | lỗi thời một phần (X3) |
+| `_archive/nguon-v2/04-rui-ro-tuyen-thuyen-nhi.md` | rủi ro R1–R7, hai gói | lỗi thời một phần (X3) |
 | `05-gala-va-quan-su-bi-mat.md` | tất niên ba ngày, gala, quân sư bí mật, bản nháp mẫu điệu nhảy | chốt 24/10 một phần |
 | `brief-tinh-cam-thuyen-nhi.md` (repo) | lịch GĐ1 theo ngày, ngoại khóa, kho dịu dàng, thang gợi, đêm say | đề xuất; cần chèn tất niên, sửa X2 |
 | `Kho bối cảnh và hoàn cảnh romance cho Đèn vàng v2.md` (repo) | kho cảnh trớ trêu, bối cảnh romance | chưa có ở Project |

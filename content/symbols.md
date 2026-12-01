@@ -2,13 +2,14 @@
 
 Sinh bởi `npm run canon:check`. Không sửa tay. Mã → file → một câu. Mã viết trong backtick để file này không tạo cạnh trong đồ thị.
 
-Có phần đầu (frontmatter): 349 file. Chưa chuyển sang khuôn mới (legacy): 113 file.
+Có phần đầu (frontmatter): 374 file. Chưa chuyển sang khuôn mới (legacy): 108 file.
 
 | Mã | Loại | Trạng thái | File | Tóm tắt |
 | --- | --- | --- | --- | --- |
 | `ART.0` | `constitution` | `locked` | `core/constitution/ART.0.md` | Căn cứ cho các luật không sinh từ một trục: hình thức, khối hiển thị, xưng hô, giọng địa phương, ranh dưới 18 tuổi, cấu trúc. **Bản nháp … |
 | `ART.AX3` | `constitution` | `locked` | `core/constitution/ART.AX3.md` | Các điều lấy căn cứ ở **thành tố**, không ở câu gốc. Câu gốc là lời kể, chỉ kể được thước của người khác; nó nằm ở `samples`. Luật giai đ… |
 | `AX1` | `axis` | `locked` | `core/axes/AX1.md` | Trục hiện sinh (mã cũ `H1`). Trạng thái: `locked 10/11` (câu gốc do Claude dựng, chờ lời của tác giả, Q-037). Khuôn và luật dùng: `schema… |
+| `AX10` | `axis` | `proposed` | `core/axes/AX10.md` | Trục hiện sinh mới. Trạng thái: `proposed`; câu gốc tác giả duyệt 28/11, trục chưa `locked`. Khuôn và luật dùng: `schemas/axis.md`. |
 | `AX2` | `axis` | `locked` | `core/axes/AX2.md` | Trục hiện sinh (mã cũ `H2`). Trạng thái: `locked 26/10` (câu gốc và câu trên trang). Khuôn và luật dùng: `schemas/axis.md`. |
 | `AX3` | `axis` | `locked` | `core/axes/AX3.md` | Trục hiện sinh (mã cũ `H3`). Trạng thái: `locked 28/10`; câu gốc viết lại 10/11 (hai câu cuối, rồi luật từ phức). Hiến pháp: `core/consti… |
 | `AX4` | `axis` | `locked` | `core/axes/AX4.md` | Trục hiện sinh (mã cũ `H4`). Trạng thái: `locked 10/11` (tác giả duyệt nguyên trạng; câu gốc chưa trau). Khuôn và luật dùng: `schemas/axi… |
@@ -82,6 +83,7 @@ Có phần đầu (frontmatter): 349 file. Chưa chuyển sang khuôn mới (leg
 | `FAM` | `node` | `proposed` | `storylines/FAM/FAM.md` | Gốc của các node `FAM.*`. Khung (T2, 10/11): chỉ có `weight` và `children`; mọi mục khác chờ chuyển. |
 | `FAM.N` | `node` | `proposed` | `storylines/FAM/FAM.N/FAM.N.md` | Chủ tịch, danh sách mai mối, prom date do hai nhà xếp, Khải là anh, Melbourne dịp Tết, Nhi rời đi để trốn danh sách, hội đồng thật của gi… |
 | `FAM.T` | `node` | `proposed` | `storylines/FAM/FAM.T/FAM.T.md` | Cuộc gọi bốn phút mười hai giây, áo sơ mi trắng, giỗ ông và lời khoe 50 triệu, chiến tranh lạnh, trị liệu gia đình (`proposals/_merged/ca… |
+| `FAM.T-001` | `event` | `agreed` | `storylines/FAM/FAM.T/FAM.T-001.md` | Đỉnh của sự biến chất trong nhà: anh dùng chính cây thước anh ghét để đánh lại người cầm nó, và đọc sai một tín hiệu thương mà người đọc … |
 | `FN.nhi.cam` | `function` | `proposed` | `world/characters/nhi/mechanics/FN.nhi.cam.md` | Thấu cảm là giác quan chủ đạo. Cô cảm nhận được điều người khác che giấu, gọi tên được cảm xúc, nhưng lý giải sai nguyên nhân. |
 | `FN.nhi.cong-cu` | `function` | `locked` | `world/characters/nhi/mechanics/FN.nhi.cong-cu.md` | Lựa chọn công cụ theo hoàn cảnh. **Khéo léo cộng đanh đá thành ranh con**: khéo léo đơn thuần thì ra người ngoan ngoãn, đanh đá đơn thuần… |
 | `FN.nhi.phan-khang` | `function` | `proposed` | `world/characters/nhi/mechanics/FN.nhi.phan-khang.md` | Phản kháng là cơ chế mặc định của cô với Thuyên: bị chê bai thì tranh cãi, được khen ngợi thì gạt đi, bị trêu chọc thì đấm. |
@@ -106,16 +108,19 @@ Có phần đầu (frontmatter): 349 file. Chưa chuyển sang khuôn mới (leg
 | `FN.thuyen.vo-cam` | `function` | `proposed` | `world/characters/thuyen/mechanics/FN.thuyen.vo-cam.md` | Tỏ ra vô cảm để thứ mình chia sẻ không bị dùng làm mình đau. |
 | `FN.vu.lat` | `function` | `proposed` | `world/characters/vu/mechanics/FN.vu.lat.md` | Vũ không tính toán; Vũ nói thẳng. Thuyên đưa ra một cái cớ hợp lý, Vũ lật ngược nó bằng một câu duy nhất. |
 | `FN.vu.thuong-bang-hanh-dong` | `function` | `locked` | `world/characters/vu/mechanics/FN.vu.thuong-bang-hanh-dong.md` | in Vũ thích một cô gái, hoặc thương một người bạn |
+| `GEN.embed` | `generator` | `proposed` | `engine/GEN.embed.md` | Trial generator. Embeds an incident from another work: keeps its mechanism **and** its style, rebinds its roles to our characters and obj… |
+| `GEN.reveal` | `generator` | `proposed` | `engine/GEN.reveal.md` | Sample generator: shows how a generator is written. A secret reaches a character through an object, read with one of the character's func… |
 | `GUIDE.invariants` | `guide` | `draft` | `guidelines/invariants.md` | Rules that always hold. Machine-checked ones name their check (`docs/framework/tooling.md`); the rest are checked by you before saying "d… |
 | `GUIDE.main` | `guide` | `draft` | `GUIDELINES.md` | Read this first in every session. It says how to work on the story. For what the system *is* (entities, ids, inheritance, tooling), look … |
 | `GUIDE.placement` | `guide` | `draft` | `guidelines/placement.md` | Ask the questions in order; the first "yes" decides. Ids: `docs/framework/ids.md`. Fields: the kind's schema. |
 | `GUIDE.reading` | `guide` | `draft` | `guidelines/reading.md` | Tokens are the budget. Every task starts from one entry and follows links; nothing is loaded "to be safe". |
 | `GUIDE.roles-and-status` | `guide` | `draft` | `guidelines/roles-and-status.md` | **When to ask.** Anything that touches canon: ask first (at most four questions at once, each with a recommendation). Anything inside an … |
-| `GUIDE.task.add-event` | `guide` | `draft` | `guidelines/tasks/add-event.md` | What happens; the node it belongs to; the goal it serves. |
+| `GUIDE.task.add-event` | `guide` | `draft` | `guidelines/tasks/add-event.md` | What happens, or the effect wanted; the node it belongs to; the goal it serves. |
 | `GUIDE.task.add-law-or-technique` | `guide` | `draft` | `guidelines/tasks/add-law-or-technique.md` | What may or may not be written (facts, disclosure, limits, names) → **law**. How to write → **style**: a voice bundle (`grain: bundle`, r… |
 | `GUIDE.task.audit` | `guide` | `draft` | `guidelines/tasks/audit.md` | **Trigger:** "rà soát ch.N–M", or before a new phase. |
 | `GUIDE.task.compound-words-sweep` | `guide` | `draft` | `guidelines/tasks/compound-words-sweep.md` | **Trigger:** "rà luật từ phức", "scan and fix từ phức", or after a batch of new design files. |
 | `GUIDE.task.crosspost-convert` | `guide` | `draft` | `guidelines/tasks/crosspost-convert.md` | **Trigger:** "chuyển chương 1–5 cho rookies", "convert chapter 12 for rookies", "làm bản đăng chéo". |
+| `GUIDE.task.harvest-sources` | `guide` | `draft` | `guidelines/tasks/harvest-sources.md` | **Trigger:** the author gives links or names sources ("thu từ trang này", "harvest từ các link sau"). Generators and renderers call `Harv… |
 | `GUIDE.task.plan-chapter` | `guide` | `draft` | `guidelines/tasks/plan-chapter.md` | **Trigger:** "lên plan ch.N", step 1–2 of "viết ch.N–M". |
 | `GUIDE.task.propose-options` | `guide` | `draft` | `guidelines/tasks/propose-options.md` | **Trigger:** "nghĩ cách xử lý …", "có những hướng nào cho …", "dựng kho cho …", "thiết kế sự kiện …". |
 | `GUIDE.task.record-decision` | `guide` | `draft` | `guidelines/tasks/record-decision.md` | **Trigger:** "chốt …", "ok cái này", "chọn phương án 2", an answer to a `Q-`. |
@@ -137,9 +142,10 @@ Có phần đầu (frontmatter): 349 file. Chưa chuyển sang khuôn mới (leg
 | `LAW.places.real-fiction` | `law` | `locked` | `rules/places/LAW.places.real-fiction.md` | Thuộc [[LAW.default]], phần **cứng**: không node nào bỏ được; luật riêng chỉ làm cụ thể thêm. |
 | `LAW.pov.narrator-knowledge` | `law` | `proposed` | `rules/pov/LAW.pov.narrator-knowledge.md` | Thuộc [[LAW.default]], phần **mềm**: node hoặc luật hẹp hơn thay được bằng `supersedes`, kèm lý do. Basis ART.0.7 đang `proposed`. |
 | `LAW.swearing.levels` | `law` | `proposed` | `rules/swearing/LAW.swearing.levels.md` | Thuộc [[LAW.default]], phần **mềm**: node hoặc luật hẹp hơn thay được bằng `supersedes`, kèm lý do. Basis ART.0.8 đang `proposed`. Cách d… |
-| `LAW.under-18.base` | `law` | `locked` | `rules/under-18/LAW.under-18.base.md` | Thuộc [[LAW.default]], phần **cứng**: không node nào bỏ được; luật riêng chỉ làm cụ thể thêm. |
+| `LAW.under-18.base` | `law` | `locked` | `rules/under-18/LAW.under-18.base.md` | Thuộc [[LAW.default]], phần **cứng**: không node nào bỏ được; luật riêng chỉ làm cụ thể thêm |
 | `OBJ-001` | `object` | `agreed` | `world/objects/OBJ-001.md` | **Trạng thái:** các yếu tố lá số tác giả nêu là `locked 19/11`; phần đọc trong truyện và các yếu tố Claude suy ra là `proposed`. |
 | `OBJ-002` | `object` | `agreed` | `world/objects/OBJ-002.md` | **Trạng thái:** ý tưởng và bài văn `locked 22/11` (tác giả); phần đọc trong truyện và cảnh `proposed`. |
+| `OP` | `operator` | `proposed` | `engine/OP.md` | The smallest tools of the engine. An operator takes models as parameters and returns a `Beat` ([[docs/framework/workflow/workflow]]). Mod… |
 | `PAST` | `node` | `agreed` | `storylines/PAST/PAST.md` | Gốc của các node quá khứ. QK phát triển nhân vật qua hồi tưởng. QK không chạy song song với hiện tại; nó là **nhà sản xuất** cho các tuyế… |
 | `PAST.DA` | `node` | `proposed` | `storylines/PAST/PAST.DA/PAST.DA.md` | Nhà giàu thật, ngã năm 14 tuổi, Astrea mua lại; ghế do người khác xếp. Độ mỏng (`_archive/tuyen/qua-khu/README.md` §5). |
 | `PAST.K` | `node` | `proposed` | `storylines/PAST/PAST.K/PAST.K.md` | Động cơ người anh, dùng em gái làm màn khói. Rất mỏng, chỉ phục vụ sau sân bay (Phần 4) (`_archive/tuyen/qua-khu/README.md` §5). |
@@ -213,6 +219,13 @@ Có phần đầu (frontmatter): 349 file. Chưa chuyển sang khuôn mới (leg
 | `PROP-022` | `proposal` | `proposed` | `proposals/th-nguyen-lieu-trien-khai-production.md` | Oct 25, 2026 · @aureliustran. **[nguyên liệu: bản cũ]** Tác giả (25/10, 22:35): phần bản thiết kế hệ thống phân tán để đưa model lên prod… |
 | `PROP-023` | `proposal` | `proposed` | `proposals/th-nguyen-lieu-tu-canon.md` | Oct 25, 2026 · @aureliustran. **[nguyên liệu]** Tác giả (25/10, 22:51): trong bible và canon, những gì lấy được từ truyện cũ, liên quan đ… |
 | `PROP-024` | `proposal` | `proposed` | `proposals/th-tai-cau-truc-lab.md` | Oct 25, 2026 · @aureliustran. **[đề xuất]** Kế hoạch cho session tập trung vào TH. Ý tác giả (25/10, 21:32, nguyên văn ý): TH thật sự rất… |
+| `PROP-025` | `proposal` | `agreed` | `proposals/framework-toolkit-generators.md` | Agent đang dùng framework như một endpoint CRUD: nhận đầu vào của tác giả, ánh xạ một đổi một vào entity, chỉ chạy validator (LAW, tiêu c… |
+| `PROP-026` | `proposal` | `proposed` | `proposals/fam-t-embed-chay-thu.md` | Lần chạy đầu của [[GEN.embed]]: agent đề xuất 12 tình tiết kinh điển, tách cơ chế và style của từng cái, loại 9, và embed 3 cái còn lại v… |
+| `PROP-027` | `proposal` | `proposed` | `proposals/rom-tn-embed-chay-thu.md` | Lần chạy thứ hai của [[GEN.embed]], ở node khác lần đầu để thử độ tổng quát: [[ROM.TN]], giai đoạn P2 (mức SSS), mục `crossing`: anh đi l… |
+| `PROP-028` | `proposal` | `proposed` | `proposals/thr-lab-embed-chay-thu.md` | Lần chạy thứ ba, ghi **đủ giá trị ở mọi bước** của [[GEN.embed]]: model `Ref` đầy đủ, kết quả `Extract`, `Cast`, `MatchStyle` của [[OP]],… |
+| `PROP-029` | `proposal` | `agreed` | `proposals/thuat-toan-mac-dinh.md` | Bước 2 của [[PROP-025]]. Định nghĩa thân của các hàm mà `run` trong [workflow](../../docs/framework/workflow.md) mới chỉ khai báo: `dispa… |
+| `PROP-030` | `proposal` | `agreed` | `proposals/thuat-toan-tu-phuc-bien-phap.md` | Event là dữ liệu thô: chuyện gì xảy ra, ai, giá gì. Câu chữ là **lớp hiển thị** (render) của dữ liệu ấy, và chất liệu để render nằm **ngo… |
+| `PROP-031` | `proposal` | `agreed` | `proposals/harvest-bien-phap.md` | Ba chỗ cho ba loại thứ. **Biện pháp nghệ thuật** là tập đóng, nên là code: mỗi biện pháp một operator trong [[OP]], có chiều sinh và chiề… |
 | `REG.dang` | `style` | `locked` | `lib/registers/REG.dang.md` | Mục của R9 trong thư viện (kind `style`, loại `bundle`). Luật đầy đủ, ma trận và luật chuyển vẫn ở `rules/registers.md` (§1, §2.2) cho tớ… |
 | `REG.dau-tri` | `style` | `agreed` | `lib/registers/REG.dau-tri.md` | Mục của R4 trong thư viện (kind `style`, loại `bundle`). Luật đầy đủ, ma trận và luật chuyển vẫn ở `rules/registers.md` (§1) cho tới khi … |
 | `REG.day` | `style` | `locked` | `lib/registers/REG.day.md` | Mục của R7 trong thư viện (kind `style`, loại `bundle`). Luật đầy đủ, ma trận và luật chuyển vẫn ở `rules/registers.md` (§1, §2.3) cho tớ… |
@@ -224,6 +237,7 @@ Có phần đầu (frontmatter): 349 file. Chưa chuyển sang khuôn mới (leg
 | `REG.noi-tam` | `style` | `locked` | `lib/registers/REG.noi-tam.md` | Người kể khoác trọn giọng nghĩ của nhân vật POV (gián tiếp tự do toàn phần). Cảm xúc và suy nghĩ đi thẳng qua lời kể, thay cho việc dựng … |
 | `REG.so-cai` | `style` | `locked` | `lib/registers/REG.so-cai.md` | Mục của R8 trong thư viện (kind `style`, loại `bundle`). Luật đầy đủ, ma trận và luật chuyển vẫn ở `rules/registers.md` (§1, §2.1) cho tớ… |
 | `REG.than-mat` | `style` | `agreed` | `lib/registers/REG.than-mat.md` | Mục của R3 trong thư viện (kind `style`, loại `bundle`). Luật đầy đủ, ma trận và luật chuyển vẫn ở `rules/registers.md` (§1) cho tới khi … |
+| `REN.prose` | `renderer` | `proposed` | `engine/REN.prose.md` | Renderer of a beat: the event is raw data; this decides the words. It **associates** outward in rings, beyond the event, filters by the P… |
 | `ROM` | `node` | `proposed` | `storylines/ROM/ROM.md` | Gốc của các node quan hệ tình cảm `ROM.<cặp>`. Khung tạo sớm (10/11) để chứa lõi gương của [[ROM.TN]]; phần còn lại chuyển ở B4c. |
 | `ROM.CD` | `node` | `proposed` | `storylines/ROM/ROM.CD/ROM.CD.md` | Tuyến phụ của hội đồng Nhi: Minh Châu (tham mưu, [[SOL.HD]]) và Đức, phó chủ nhiệm CLB của Thuyên, cùng nhóm đề tài với Thuyên (thầy Bình… |
 | `ROM.LT` | `node` | `proposed` | `storylines/ROM/ROM.LT/ROM.LT.md` | Thuyên làm quân sư cho Tùng từ cấp 3: gương nhỏ của quân sư cho Phong; giao `PAST.T` (`proposals/_merged/cay-tuyen.md`). |
@@ -233,6 +247,7 @@ Có phần đầu (frontmatter): 349 file. Chưa chuyển sang khuôn mới (leg
 | `ROM.TN` | `node` | `proposed` | `storylines/ROM/ROM.TN/ROM.TN.md` | **Khung, dựng dở** (T4, 10/11). Đã chuyển hết `_archive/tuyen/romance/thuyen-nhi.md`: lõi gương (`mirror`), register mặc định (`style`), … |
 | `ROM.TN-001` | `event` | `proposed` | `storylines/ROM/ROM.TN/ROM.TN-001.md` | Lúc Phong vắng, Thuyên chọc Nhi với Phong. Hai bên đấu dữ kiện; Thuyên thắng lý bằng chính dữ kiện của Nhi, rồi đổi sang 'mặt tầng 17' và… |
 | `ROM.TN-002` | `event` | `proposed` | `storylines/ROM/ROM.TN/ROM.TN-002.md` | Nhi 'mua thừa' cold brew chanh cho Thuyên, chối là mình biết; Thuyên suy ra cốc là cho anh, trêu 'thèm nhớ'; tuần sau anh 'mua thừa' matc… |
+| `ROM.TN-003` | `event` | `agreed` | `storylines/ROM/ROM.TN/ROM.TN-003.md` | Cú giao nhau của mirror: anh đi lên tới cái ghế đúng lúc Nhi đi ra khỏi lâu đài, và cô là người thấy trước tiên. Chọn hướng `locked 01/12… |
 | `ROM.VA` | `node` | `proposed` | `storylines/ROM/ROM.VA/ROM.VA.md` | Tuyến phụ hài; giao `SOL.HD` (`proposals/_merged/cay-tuyen.md`). **Không còn tùy chọn** `locked 14/11` (tác giả): một trong ba tuyến tình… |
 | `SCH.article` | `schema` | `proposed` | `schemas/article.md` | A constitution article: an invariant split from an axis; phase laws take their basis from it. See [rules-engine](../../docs/framework/rul… |
 | `SCH.axis` | `schema` | `agreed` | `schemas/axis.md` | An existential axis of the story (old `H<n>`). The root holds axes, not mechanisms: how an axis runs lives in the node that carries it, a… |
@@ -244,6 +259,7 @@ Có phần đầu (frontmatter): 349 file. Chưa chuyển sang khuôn mới (leg
 | `SCH.edition` | `schema` | `proposed` | `schemas/edition.md` | One edition of the story (`v1` Legacy, `v2` the main site). **Location:** `plans/ED.<edition>.md`. **Id:** `ED.v2`. |
 | `SCH.event` | `schema` | `proposed` | `schemas/event.md` | The **leaf** of a storyline tree: the unit that decides content (what must be written, when, for which goal, under which laws, how). See … |
 | `SCH.function` | `schema` | `proposed` | `schemas/function.md` | A **mechanism** of one character, written like a function with a signature. An agent reads `in` and `when` to know when to call it, witho… |
+| `SCH.generator` | `schema` | `proposed` | `schemas/generator.md` | A typed function that produces an event for one **effect**, by calling operators ([[OP]]) on the models passed to it. Run by the service … |
 | `SCH.goal` | `schema` | `proposed` | `schemas/goal.md` | A goal of a node, decomposed down the tree. See [storylines](../../docs/framework/storylines.md#node). |
 | `SCH.guide` | `schema` | `proposed` | `schemas/guide.md` | A guideline for agents: how to work. **Location:** `content/GUIDELINES.md` (entry) and `content/guidelines/**`. **Id:** `GUIDE.<name>`; t… |
 | `SCH.info` | `schema` | `locked` | `schemas/info.md` | Info is **real-world information that the story mentions on the page** `locked 13/11`: the memes of Thuyên's time for a humor scene, the … |
@@ -251,10 +267,12 @@ Có phần đầu (frontmatter): 349 file. Chưa chuyển sang khuôn mới (leg
 | `SCH.law` | `schema` | `proposed` | `schemas/law.md` | A law answers **what may or may not be written** `locked 13/11`: facts, disclosure, limits, names. How to write is a style ([schema](styl… |
 | `SCH.node` | `schema` | `proposed` | `schemas/node.md` | A **dynamic** entity: a thread with people and events in time, serving at least one axis. Storylines (`ROM`, `PAST`, …) and `SELF.<id>` a… |
 | `SCH.object` | `schema` | `proposed` | `schemas/object.md` | A meaningful object (recurring, symbolic, or evidence). **Location:** `world/objects/OBJ-NNN.md`, or inline in a setting when minor. **Id… |
+| `SCH.operator` | `schema` | `proposed` | `schemas/operator.md` | The smallest tool of the engine: a function that takes models as parameters and returns a beat. |
 | `SCH.plan` | `schema` | `proposed` | `schemas/plan.md` | A plan for a range of chapters: which nodes are in scope and what is due. It groups blueprints; each chapter's detail is its blueprint (s… |
 | `SCH.post` | `schema` | `proposed` | `schemas/chapter.md` | A chapter as published, in `content/posts/<edition-dir>/`. The chapter file is never renamed or given metadata (the import parser and the… |
 | `SCH.preset` | `schema` | `locked` | `schemas/preset.md` | A preset is a **set** of styles or laws used as the default for every event `locked 13/11`. It is not a new entity: it lists entities. Tw… |
 | `SCH.proposal` | `schema` | `proposed` | `schemas/proposal.md` | An unapproved proposal. **Location:** `content/proposals/<descriptive-name>.md` (folder was `de-xuat/` until 19/11); once merged, `propos… |
+| `SCH.renderer` | `schema` | `proposed` | `schemas/renderer.md` | A typed function that turns a beat of an event (raw data) into prose, by calling the word operators of [[OP]] on associations drawn from … |
 | `SCH.schema` | `schema` | `proposed` | `schemas/schema.md` | A model of one entity kind. **Location:** `content/schemas/<kind>.md`. **Id:** `SCH.<kind>`. |
 | `SCH.secret` | `schema` | `proposed` | `schemas/secret.md` | A secret, tracked as an entity to know **who knows what, when**. **Location:** `world/secrets/SEC-NNN.md`. **Id:** `SEC-NNN`. |
 | `SCH.setting` | `schema` | `proposed` | `schemas/setting.md` | A place, a recurring space. **Location:** `world/settings/SET.<name>.md`. **Id:** `SET.<name>`. Header: `parent` (larger setting, if any). |
@@ -286,10 +304,13 @@ Có phần đầu (frontmatter): 349 file. Chưa chuyển sang khuôn mới (leg
 | `SPEC.skills` | `spec` | `draft` | `docs/framework/skills.md` | Skills carry **method** (how to do a kind of work); the repository carries **facts** (canon, laws, characters, plans). A skill never stor… |
 | `SPEC.storylines` | `spec` | `draft` | `docs/framework/storylines.md` | Fields: `content/schemas/node.md`, `goal.md`, `event.md`, `intersection.md`. |
 | `SPEC.tooling` | `spec` | `draft` | `docs/framework/tooling.md` | `npm run canon:check` (`scripts/canon-check.mjs`, no dependencies) is the rule runner. It reads every entity under `content/` and every p… |
+| `SPEC.workflow` | `spec` | `agreed` | `docs/framework/workflow.md` | How an agent turns a request into events. **Entities are models**: static factors of the story (definitions, state, laws, style, publishe… |
 | `STO.display-blocks` | `store` | `locked` | `storage/STO.display-blocks.md` | Bảng tra: loại tài liệu nhân vật nhìn thấy nguyên văn → khối viết trên trang → giao diện trang đọc dựng. Luật buộc dùng khối: [[LAW.displ… |
 | `STO.ha-tinh` | `store` | `locked` | `storage/STO.ha-tinh.md` | Nov 1, 2026 · @aureliustran. Nguồn: tác giả bổ sung 01/11 `[stated]`; các mục ở §2 rút từ chữ đã có trên trang (ch.2–5, interlude). Khi v… |
+| `STO.tu-phuc` | `store` | `proposed` | `storage/STO.tu-phuc.md` | Bảng tra thuần ([[SCH.store]]): từ phức xếp theo **trường** (`Field` của [[REN.prose]]), không theo vần. Dòng mới đến từ `Harvest` ([[OP]… |
 | `STY.default` | `preset` | `locked` | `lib/STY.default.md` | Tầng trên cùng của style `locked 13/11` (tác giả). Style của tuyến và node **kế thừa** bộ này và chỉ ghi đè phần mềm; event kế thừa style… |
 | `TEC.character.grey` | `style` | `agreed` | `lib/character/TEC.character.grey.md` | Không ai tốt hoàn toàn, và không ai được chữa lành bằng một cảnh duy nhất. |
+| `TEC.dialogue.chat` | `style` | `locked` | `lib/dialogue/TEC.dialogue.chat.md` | Luật chung cho khối `:::chat` ([[STO.display-blocks]]). Kênh nào dùng cho việc gì: [[SET.nhan-tin]]. Viết tắt chỉ trong tin nhắn: [[TEC.d… |
 | `TEC.dialogue.natural` | `style` | `locked` | `lib/dialogue/TEC.dialogue.natural.md` | Lời thoại viết như người nói thật. Thuộc [[STY.default]], luôn bật ở mọi register, kể cả R0; chỉ nới bằng `except` kèm lý do. |
 | `TEC.expertise.layman` | `style` | `locked` | `lib/expertise/TEC.expertise.layman.md` | Người đọc không cần hiểu chuyên môn, chỉ cần hiểu ai được, ai mất, ai bị phản bội. Thuộc [[STY.default]], bật mặc định; register của tuyế… |
 | `TEC.humor.button` | `style` | `proposed` | `lib/humor/TEC.humor.button.md` | Kết nhịp hài bằng hành động, âm thanh, hoặc một người bỏ đi. Thông tin (meme, tiếng lóng) để nhân vật dùng: [[INFO.humor]]. |
@@ -301,7 +322,9 @@ Có phần đầu (frontmatter): 349 file. Chưa chuyển sang khuôn mới (leg
 | `TEC.humor.volley` | `style` | `proposed` | `lib/humor/TEC.humor.volley.md` | Đối đáp hài nhanh, mỗi câu là một nước, và chở theo thứ không ai nói ra. Thông tin (meme, tiếng lóng) để nhân vật dùng: [[INFO.humor]]. |
 | `TEC.humor.want-clash` | `style` | `proposed` | `lib/humor/TEC.humor.want-clash.md` | Rút ra khi so bản Claude (viết theo `assets/kho/hai-ky-thuat.md`) với bản tác giả sửa, hai cảnh mẫu 05/11: [[ROM.TN-001]] (dòng 1–7) và [… |
 | `TEC.interiority.ideal-self` | `style` | `proposed` | `lib/interiority/TEC.interiority.ideal-self.md` | Đưa lực kéo ([[B.thuyen-034]]) lên trang qua lời người kể. Phục vụ register R10 ([[REG.noi-tam]], khối nội tâm, `rules/registers.md` §2.6… |
+| `TEC.interiority.modes` | `style` | `agreed` | `lib/interiority/TEC.interiority.modes.md` | Theo cách chia của Dorrit Cohn (*Transparent Minds*, 1978). Khối nội tâm dày (gián tiếp tự do toàn phần) là register [[REG.noi-tam]]; kỹ … |
 | `TEC.interiority.purposeful-drift` | `style` | `locked` | `lib/interiority/TEC.interiority.purposeful-drift.md` | Ý lan man phải cài cắm điều gì đó về nhân vật hoặc cốt truyện. Thuộc [[STY.default]], bật mặc định; register của tuyến, node hoặc event đ… |
+| `TEC.interiority.self-inference` | `style` | `agreed` | `lib/interiority/TEC.interiority.self-inference.md` | Nhân vật tự dựng một lời giải thích từ dữ kiện thiếu: về động cơ người khác ("bố không muốn biết"), về chính mình ("mình nhìn sai"), hay … |
 | `TEC.intimacy.gaze` | `style` | `agreed` | `lib/intimacy/TEC.intimacy.gaze.md` | Chỉ cho nhân vật trưởng thành ở mạch hiện tại. Người đọc nhìn qua mắt nhân vật đang bị cuốn hút, không phải người kể đứng ngoài liệt kê c… |
 | `TEC.intimacy.scene` | `style` | `agreed` | `lib/intimacy/TEC.intimacy.scene.md` | Truyện có cảnh thân mật và fan service, gắn nhãn 18+ khi đăng. Mục tiêu là kích thích người đọc, nhưng cảnh nào cũng phải làm được việc c… |
 | `TEC.lexicon.compound` | `style` | `locked` | `lib/lexicon/TEC.lexicon.compound.md` | Từ phức (từ ghép Hán Việt, thuần Việt; từ láy) là đa số, từ đơn là thiểu số `locked 10/11`. Thuộc [[STY.default]], luôn bật ở mọi registe… |
@@ -310,6 +333,7 @@ Có phần đầu (frontmatter): 349 file. Chưa chuyển sang khuôn mới (leg
 | `TEC.pace.flashback` | `style` | `locked` | `lib/pace/TEC.pace.flashback.md` | Hồi tưởng nhanh hơn hiện tại, nhưng không phải tóm tắt; chuẩn là pace của ch.2–7. Thuộc [[STY.default]], bật mặc định; register của tuyến… |
 | `TEC.pace.present` | `style` | `locked` | `lib/pace/TEC.pace.present.md` | Mạch kể hiện tại không bao giờ được rush. Thuộc [[STY.default]], luôn bật ở mọi register, kể cả R0; chỉ nới bằng `except` kèm lý do. |
 | `TEC.prose.human` | `style` | `locked` | `lib/prose/TEC.prose.human.md` | Viết giống người, không gọn gàng, logic tuyệt đối như máy. Thuộc [[STY.default]], bật mặc định; register của tuyến, node hoặc event được … |
+| `TEC.senses.intensity` | `style` | `agreed` | `lib/senses/TEC.senses.intensity.md` | Lấy năm nước đi của chương 3107 ([[TEC.intimacy.scene]]) áp cho mọi cảm xúc mạnh: nhục, giận, sợ, sụp, rỗng, vỡ, khinh, thương ập tới, đá… |
 | `TEC.setting.concrete` | `style` | `locked` | `lib/setting/TEC.setting.concrete.md` | Ngoại cảnh cụ thể, có giác quan. Thuộc [[STY.default]], bật mặc định; register của tuyến, node hoặc event được cấm nó (`forbids`). |
 | `TEC.show.default` | `style` | `locked` | `lib/show/TEC.show.default.md` | Người đọc tự cảm nhận qua chi tiết. Thuộc [[STY.default]], bật mặc định; register của tuyến, node hoặc event được cấm nó (`forbids`). |
 | `TEC.structure.chapter-types` | `style` | `agreed` | `lib/structure/TEC.structure.chapter-types.md` | Quy ước đặt tên, mục đích từng loại chương ngoài mạch chính, và cách kể, gọi lại quá khứ. **Đã đối chiếu trang đăng 14/11.** Còn chờ: nội… |
@@ -317,6 +341,7 @@ Có phần đầu (frontmatter): 349 file. Chưa chuyển sang khuôn mới (leg
 | `THR` | `node` | `proposed` | `storylines/THR/THR.md` | Gốc của các node `THR.*`. Khung (T2, 10/11): chỉ có `weight` và `children`; mọi mục khác chờ chuyển. |
 | `THR.DR` | `node` | `proposed` | `storylines/THR/THR.DR/THR.DR.md` | Sinh từ đồ ăn đặt cho Nhi (chốt 23/10), cắm cờ, bị gạt đúng, luận văn Phần Lan, startup Phần 3, Khải nhảy vào Phần 4 (`proposals/_merged/… |
 | `THR.LAB` | `node` | `proposed` | `storylines/THR/THR.LAB/THR.LAB.md` | Lão Tuấn, phe "rắn", hội kỹ sư, Thảo; ván phòng thủ GĐ1, ván tấn công và thủ đoạn chủ động GĐ2; blacklist và bảng giá người ở đáy (`propo… |
+| `THR.LAB-001` | `event` | `agreed` | `storylines/THR/THR.LAB/THR.LAB-001.md` | Trò chơi của Thuyên làm một người yếu hơn trả giá thay, và anh không học được gì: anh đếm cái dòng vừa trống. Chọn hướng `locked 01/12` (… |
 | `THR.LM` | `node` | `proposed` | `storylines/THR/THR.LM/THR.LM.md` | Pilot giao nhận chặng cuối, ghế hứa cho cô, ván cược của Khải (`proposals/_merged/cay-tuyen.md`). |
 | `THR.MO` | `node` | `proposed` | `storylines/THR/THR.MO/THR.MO.md` | Summit (Chủ tịch bảo Khải "để ý nó"), nhận lab, MUN, "dự thính" (`proposals/_merged/cay-tuyen.md`). |
 | `THR.MODEL` | `node` | `proposed` | `storylines/THR/THR.MODEL/THR.MODEL.md` | Có pipeline không có model; quyền xếp hàng đợi; kim bài miễn tử; khảo sát → production → ghế 50 triệu (`proposals/_merged/cay-tuyen.md`). |

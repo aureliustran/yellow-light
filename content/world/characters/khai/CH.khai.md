@@ -2,7 +2,7 @@
 id: CH.khai
 kind: character
 status: proposed
-updated: 2026-11-15
+updated: 2026-11-28
 aliases: [NV.khai, khai, Khải, anh Khải, Lý Quang Khải, Adrian, anh trai Nhi]
 exports: []
 sources:
@@ -30,6 +30,7 @@ Anh trai Nhi, người kế vị Astrea. Người duy nhất trong nhà nghe Nhi
 | gia đình | bố là Chủ tịch Astrea; mẹ họ Tô; em gái [[CH.nhi]] | [[FAM.N]] |
 | ở bàn ăn | nghe bố nói chuyện công ty, hỏi lại một con số; là người quay sang hỏi Nhi "Thế còn em. Tuần này có gì vui?" | `page` (03b) |
 | ở summit | ghế bên trái bố, bảng tên úp; đứng dậy ra ngồi cạnh Nhi ở hàng hai; khẩu trang y tế, vest xám, không cà vạt; nghe Nhi nói "Người đèn vàng đấy anh", gật đầu rất nhẹ | `page` (05b) |
+| âm đệm | gần như không có; câu luôn trọn: dấu hiệu của người không bao giờ hết tính toán. Chưa có gói giọng: dời vào `CH.khai.voice` khi có | `locked 10/10` (`01d` §1) |
 | câu cửa miệng | "Lời đúng đắn thì để dành. Thời điểm cần thiết mới nói ra." | `locked 14/11` (trang 01b, 02b đã sửa) |
 
 ## record

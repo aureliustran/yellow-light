@@ -45,15 +45,15 @@ Nov 1, 2026 · @aureliustran. Nguồn: tác giả bổ sung 01/11 `[stated]`; c�
 
 ## 2. Từ đã dùng trên trang
 
-| Hà Tĩnh | Phổ thông |
-| --- | --- |
-| tau / mi | tao / mày |
-| rứa | thế |
-| chi | gì |
-| mô | đâu, nào |
-| tê | kìa |
-| chơ | chứ | thay "chớ" (chốt 01/11) |
-| vô | vào |
+| Hà Tĩnh  | Phổ thông |                         |
+| -------- | --------- | ----------------------- |
+| tau / mi | tao / mày |                         |
+| rứa      | thế       |                         |
+| chi      | gì        |                         |
+| mô       | đâu, nào  |                         |
+| tê       | kìa       |                         |
+| chơ      | chứ       | thay "chớ" (chốt 01/11) |
+| vô       | vào       |                         |
 
 ## 3. Ghi chú tra chữ
 

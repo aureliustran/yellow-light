@@ -133,7 +133,7 @@ Những dòng của bible §4.1 nói về **cách anh cư xử trong một quan 
 
 | Dòng | Đích |
 | --- | --- |
-| yêu bằng đèn vàng; quân sư cho tình địch; quân sư bí mật; ban đầu không biết Nhi thích mình; dịu dàng không thừa nhận; khuôn E2, E3; sợi "tay"; thang gợi; lỗi lõi trong tình cảm | `ROM.TN` (và `ROM.PN` cho phần Phong) |
+| yêu bằng đèn vàng; quân sư cho tình địch; quân sư bí mật; ban đầu không biết Nhi thích mình; dịu dàng không thừa nhận; khuôn E2, E3; sợi "tay"; thang gợi (đã vào `nac-thich` của ROM.TN 28/11); lỗi lõi trong tình cảm | `ROM.TN` (và `ROM.PN` cho phần Phong) |
 | cợt nhả là lúc anh không tính (với Nhi, Vũ / Diệp Anh, lab) | `voice` của `ROM.TN`, `SOL.VU`, `THR.LAB` |
 | gặp Morpheus ở tất niên và ngưỡng mộ ông | node của tuyến lab, giao điểm gala |
 | đơn vị bún riêu | `SELF.thuyen` (mốc biến chất), cảnh ở `ROM.TN` |
