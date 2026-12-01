@@ -28,6 +28,8 @@ sources:
 
 **Sinh bởi:** `GEN.embed(Death of a Salesman, cast: mẹ→người sống bằng thước, Thuyên→đứa con bị đo, bố→người che, Nam→con nhà người ta; slot: Invert ở lời tự xưng)`. Field `generated-by` chờ bước 2 của [[PROP-025]].
 
+**Bản nháp:** `claude/ban-nhap/fam-t/gio-ong.md` (`proposed 01/12`, Claude viết thử theo 6 beat).
+
 **Mục tiêu:** chưa nối vào goal của node (FAM.T chưa có `goals`).
 
 **Register:** R9 là register *được thêm* ở ô P2 của FAM.T (giỗ ông), nên ghi ở event; không phải override.
