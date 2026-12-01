@@ -213,7 +213,7 @@ Lần 3, 01/12: 12 ref → 4 qua lọc vai → 3 qua `Extract` (1 `ErrNoDepth`);
 
 ## 10 · questions
 
-1. Chọn c2 (Hà My, dòng ghi chú) hay c3 (anh Kiên, điều khoản)?
+1. ~~c2 hay c3?~~ Tác giả 01/12: **c2, Hà My**. Thành lá [[THR.LAB-001]] (`agreed`); c3 vào `dropped`.
 2. Hà My có mặt ở bản v2 không? (PROP-021 ghi: chỉ đến ở GĐ2 nếu giữ.)
 3. Thêm operator `Hearsay` vào [[OP]]?
-4. `causes: [[ROM.TN-003]]` khi lá được tạo: đồng thời trả lời câu 3 của [[PROP-027]].
+4. ~~causes~~ Đã ghi `causes: [[ROM.TN-003]]` trong [[THR.LAB-001]].

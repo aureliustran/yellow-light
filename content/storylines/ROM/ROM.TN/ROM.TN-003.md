@@ -43,6 +43,6 @@ Cú giao nhau của mirror: anh đi lên tới cái ghế đúng lúc Nhi đi ra
 ## open
 
 - SEC-001: POV Nhi ở P2 được nghĩ tới "những bữa cơm trong nhà mình" chưa ([[PROP-027]] câu 2).
-- Việc ở lab (người bị gạt khỏi danh sách) cần một lá ở tuyến lab, rồi ghi `causes` ([[PROP-027]] câu 3).
+- Việc ở lab: [[THR.LAB-001]] (Hà My bị gạt khỏi danh sách), gây ra lá này.
 - Pattern của cảnh: gap `PAT.closing-door` chưa có trong `lib/`.
 - Bảng `events` trong [[ROM.TN]] chưa thêm dòng này (file node đang có thay đổi của phiên khác).
