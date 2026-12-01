@@ -4,7 +4,7 @@ kind: generator
 status: proposed
 updated: 2026-12-01
 effect: "a classic incident from another work, with its depth and human weight, lives inside the story with our people and our words"
-params: "law Laws, st Style, ref Ref, cast []CH, belief B, fn FN, obj ...OBJ"
+params: "ref Ref, cast []CH, belief B, fn FN, obj ...OBJ"
 sources:
   - "[[PROP-025]]"
   - "[[PROP-029]]"
@@ -17,7 +17,7 @@ Trial generator. Embeds an incident from another work: keeps its mechanism **and
 ## signature
 
 ```go
-func embed(ctx Ctx, law Laws, st Style, ref Ref, cast []CH, belief B, fn FN, obj ...OBJ) (Event, []Gap, error)
+func embed(ctx Ctx, ref Ref, cast []CH, belief B, fn FN, obj ...OBJ) (Event, []Gap, error)
 ```
 
 ## pre
@@ -28,25 +28,27 @@ func embed(ctx Ctx, law Laws, st Style, ref Ref, cast []CH, belief B, fn FN, obj
 ## body
 
 ```go
+st := ctx.Style()                                         // extract only what the body reads; laws filter in MatchStyle and compose
+
 mech, rs := Extract(ref)
 if mech.Reveal == "" { return Event{}, nil, ErrNoDepth }   // shock without saying anything about people: drop
 
 bind, err := Cast(ctx, mech.Roles, cast)                  // slot: different role bindings
 if err != nil { return Event{}, nil, err }
 
-src, gaps, err := MatchStyle(ctx, law, rs)                 // the source's style becomes the event's style
+src, gaps, err := MatchStyle(ctx, rs)                      // the source's style becomes the event's style
 if err != nil { return Event{}, gaps, err }                 // a source style that breaks a law: drop
-st = src.Override(st, "embed " + ref.ID)                   // replaces the cell style `st`, with a reason; `law` unchanged
+ctx = ctx.WithStyle(src, "embed " + ref.ID + " over " + st.Reg.ID) // derived context; law unchanged
 
 beats := []Beat{}
 for _, b := range rs.Shape {                              // rebuild on the source's own beats
-    beat, err := seat(ctx, law, st, b, bind, belief, fn, obj)      // each beat calls the operators (Call, Recur…) on its bearer
+    beat, err := seat(ctx, b, bind, belief, fn, obj)      // each beat calls the operators (Call, Recur…) on its bearer
     if err != nil { return Event{}, gaps, err }
     beats = append(beats, beat)
 }
-turn, err := Turn(ctx, law, st, belief, beats[len(beats)-1])      // the source's Reveal reaches the reader through our belief
+turn, err := Turn(ctx, belief, beats[len(beats)-1])      // the source's Reveal reaches the reader through our belief
 if err != nil { return Event{}, gaps, err }
-return compose(ctx, law, st, append(beats, turn)), gaps, nil
+return compose(ctx, append(beats, turn)), gaps, nil
 ```
 
 Slots: faithful and `Invert` run in parallel, neither preferred (log runs 1–3: `Invert` won twice, faithful once); `Push` only on request. Moves of refs that fail `Cast` are kept and tried as a `Merge` slot (service step E3, E6).
