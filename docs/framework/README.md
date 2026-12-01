@@ -37,7 +37,7 @@ Entity definitions (fields, types, per-kind rules) live in [`content/schemas/`](
 | Domain core, ADR base | axes, constitution | `content/core/` |
 | Scoped lint rules, policy | laws | `content/rules/` |
 | Library | style: registers, patterns, techniques | `content/lib/` |
-| Service layer | operators `OP`, generators `GEN` (typed functions over entity kinds) | `content/engine/` |
+| Service layer | operators `OP`, generators `GEN`, renderers `REN` (typed functions over entity kinds) | `content/engine/` |
 | Dimension tables, classes | characters, groups, settings, objects, secrets | `content/world/` |
 | Fact tables | nodes; events as leaf rows | `content/storylines/` |
 | Hyperedge, mediator | intersections (folders with their own id, foreign keys to ≥2 nodes; own events only with an own goal) | `content/storylines/intersections/` |

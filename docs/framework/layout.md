@@ -31,7 +31,7 @@ content/
 ├── core/                  L1 · axes · scales · shared mechanics · constitution/ART.<AX>.md
 ├── rules/<aspect>/        L1.5 · LAW.default.md · LAW.<aspect>.*.md ; rules/check/ structural laws
 ├── lib/                   L1.5 · style: STY.default.md · registers/ · <aspect>/TEC.* · patterns/
-├── engine/                L1.5 · tools: OP.md (operators), GEN.<effect>.md (generators), typed by entity kinds (docs/framework/workflow.md)
+├── engine/                L1.5 · tools: OP.md (operators), GEN.<effect>.md (generators), REN.<target>.md (renderers), typed by entity kinds (docs/framework/workflow.md)
 ├── storage/               L1.5 · STO.<name>.md: pure lookup tables read by laws and styles (dictionary, display blocks)
 ├── info/<domain>/         L2 · INFO.<domain>.md (domain) · INFO.<domain>.<name>.md (leaf): real-world information mentioned on the page
 ├── world/                 L2 · characters/<id>/ · settings/ · objects/ · secrets/

@@ -18,7 +18,7 @@ How entities fit together. Fields of each kind are defined in its schema under `
 | L1 core | `core/` | axes `AX`, shared mechanics, the constitution `ART` | L0 |
 | L1.5 rules | `rules/` | laws `LAW` | L0, L1 |
 | L1.5 library | `lib/` | style: registers `REG`, patterns `PAT`, techniques `TEC`; preset `STY.default` | L0, L1, rules |
-| L1.5 engine | `engine/` | tools: operators `OP` and generators `GEN`, typed by entity kinds (01/12) | L0 (kinds only); instances arrive at call time |
+| L1.5 engine | `engine/` | tools: operators `OP`, generators `GEN` and renderers `REN`, typed by entity kinds (01/12) | L0 (kinds only); instances arrive at call time |
 | L1.5 storage | `storage/` | stores `STO`: lookup tables laws and styles consult (19/11) | L0 |
 | L2 info | `info/` | real-world information mentioned on the page, by domain `INFO` (19/11) | L0–L1.5 |
 | L2 world (static) | `world/` | characters, settings, objects, secrets, beliefs, value systems, functions | L0–L1.5 |
@@ -45,6 +45,7 @@ One line per kind; the schema is the source of truth. Ids follow [ids.md](ids.md
 | preset | `STY.default` · `LAW.default` | file | `schemas/preset.md` |
 | operator | `OP` (one file, a row per operator) | `engine/OP.md` | `schemas/operator.md` |
 | generator | `GEN.<effect>` | `engine/GEN.<effect>.md` | `schemas/generator.md` |
+| renderer | `REN.<target>` | `engine/REN.<target>.md` | `schemas/renderer.md` |
 | store | `STO.<name>` | file, one table per store | `schemas/store.md` |
 | info | `INFO.<domain>` · `INFO.<domain>.<name>` | file (domain, leaf); items are sections | `schemas/info.md` |
 | character | `CH.<name>` | package folder | `schemas/character.md` |

@@ -44,6 +44,17 @@ A reference `Ref` is a model: an incident from another work, summarised in our o
 | `Cast` | `Cast(ctx, roles []Role, cast []CH) Binding` | binds each role to one character or object of ours | every role has exactly one bearer; each bearer has a reason, in `StateIn`, to be there |
 | `MatchStyle` | `MatchStyle(ctx, rs RefStyle) (Style, []Gap, error)` | maps the source style onto `lib/` (Shape → PAT, Grain → REG, Moves → TEC) | what `lib/` lacks is returned as a `Gap` (a new PAT or TEC, `proposed`), never papered over with an existing style; a mapped style that breaks a law in `ctx.Law()` is an error, not an override |
 
+## On words
+
+Used by renderers ([[REN.prose]]): they work on a beat's wording, not on what happens. `Field` and `Image` are resolved into the context (`ctx.Fields()`, `ctx.Images()`) from existing models.
+
+| Operator | Signature | Does | post |
+| --- | --- | --- | --- |
+| `Anchor` | `Anchor(ctx, b Beat) Anchor` | picks the concrete thing, the POV's state and the meaning to carry | a concrete thing exists; the meaning is `b.Meaning`, never invented |
+| `Associate` | `Associate(ctx, a Anchor, ring int) []Assoc` | finds associations in the fields of one ring, by four relations: like, near, again, against | each association records its ring, its source (`Field.Source`) and its relation |
+| `Lexicalize` | `Lexicalize(ctx, a Assoc, d Device) Variant` | writes the sentence, choosing compound words that carry `a`'s field | every compound chosen belongs to the field or has a temperature reason; every single word left has a recorded purpose |
+| `Thread` | `Thread(ctx, v Variant) Image` | records an image that reached the page, or its return | a return adds exactly one meaning, or inverts openly |
+
 ## On beats (combinators)
 
 | Operator | Signature | Does |

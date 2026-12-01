@@ -59,12 +59,16 @@ type Ctx struct {        // resolved by tooling and injected; a generator never 
     StateIn state        // folded from earlier events (SELF, relations, who knows what)
     law     Laws         // resolved rules-for view; read only through Law()
     style   Style        // resolved node-cell style; read only through Style()
+    pov     CH           // renderers: who is associating
+    fields  []Field      // renderers: association fields, resolved from voice lexicon, objects, settings, axes, themes
+    images  []Image      // renderers: images already on the page, with the meanings they carried
 }
 
 func (c Ctx) Law() Laws                              // extract: the first line of a tool that reads laws
 func (c Ctx) Style() Style                           // extract: the first line of a tool that reads style
 func (c Ctx) WithStyle(st Style, src string) Ctx     // derived context: a style variant (service, GEN.embed)
 func (c Ctx) WithOverride(l LAW, reason string) Ctx  // derived context: the only way law changes
+func (c Ctx) POV() CH; func (c Ctx) Fields() []Field; func (c Ctx) Images() []Image   // read by renderers
 
 type Laws []LAW         // the rules-for view at Node, Date; filters in compose
 
@@ -97,7 +101,7 @@ type Beat struct {
 
 ## Operators
 
-The smallest tools: functions in [[OP]] that take models and return a `Beat`, with `pre` and `post`. Grouped by input: one model (`Turn`, `Call`, `Misfire`, `Recur`, `Leak`, `Reveal`, `Hearsay`, `Callback`, `Invert`, `Raise`), a reference `Ref` (`Extract`, `Cast`, `MatchStyle`), and beats (combinators `Collide`, `Merge`, `Push`, `Transpose`). Style and law have no operators of their own: the operators that read them extract them from `ctx`.
+The smallest tools: functions in [[OP]] that take models and return a `Beat`, with `pre` and `post`. Grouped by input: one model (`Turn`, `Call`, `Misfire`, `Recur`, `Leak`, `Reveal`, `Hearsay`, `Callback`, `Invert`, `Raise`), a reference `Ref` (`Extract`, `Cast`, `MatchStyle`), beats (combinators `Collide`, `Merge`, `Push`, `Transpose`), and words (`Anchor`, `Associate`, `Lexicalize`, `Thread`, used by renderers). Style and law have no operators of their own: the operators that read them extract them from `ctx`.
 
 ## Generators
 
@@ -115,6 +119,10 @@ func <effect>(ctx Ctx, <param> <Kind>, ...) (Event, error)   // body starts: law
 A generator that changes style inside the event (as in `GEN.embed`) derives `ctx = ctx.WithStyle(st, reason)` and passes that context on; it never changes `law`.
 
 Current generators: [[GEN.reveal]] (sample), [[GEN.embed]] (trial).
+
+## Renderers `agreed 01/12`
+
+An event is raw data; prose is its view. A renderer `REN.<target>` (schema `schemas/renderer.md`) turns a beat into words: it associates outward in rings beyond the event (scene, the narrator's head, the thread, the story, outside), filters by the POV, lets the relation choose the device, and chooses compound words that carry the association's field. Ratio rules of the style become its postconditions. It reads `law`, `st`, `POV`, `Fields`, `Images` from the context like any tool, and reports a trace (ring, source, relation, device, chosen and alternative variant). Current renderer: [[REN.prose]] ([[PROP-030]]).
 
 ## Service `agreed 01/12`
 

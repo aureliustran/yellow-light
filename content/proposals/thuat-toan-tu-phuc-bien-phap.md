@@ -1,7 +1,7 @@
 ---
 id: PROP-030
 kind: proposal
-status: proposed
+status: agreed
 updated: 2026-12-01
 by: arch
 aliases: [thuật toán từ phức, biện pháp nghệ thuật, liên tưởng, renderer]
@@ -175,6 +175,8 @@ Trace ghi lại vì sao vòng 3 bị để dành: thuật toán làm cho việc 
 
 ## recommendation
 
+**Tác giả 01/12: duyệt B.** Đã làm cùng ngày: kind `renderer` ([[SCH.renderer]]; `ids.md`, `model.md`, `layout.md`, README); [[REN.prose]] (pipeline L1–L7, vòng, liều); mục *On words* trong [[OP]]; `POV`, `Fields`, `Images` trong `Ctx` và mục *Renderers* của [[SPEC.workflow]]; bước 2 của playbook `write-scene`. Câu 2–4 chưa trả lời riêng: giữ như bản đề xuất (năm vòng, một hình ảnh chủ đạo mỗi cảnh, vòng 4 không trích nguyên văn). Còn: chạy thử trên hai bản nháp.
+
 **B, rồi chạy thử.** Chạy `REN.prose` trên hai bản nháp đã có ([[ROM.TN-003]] cửa kính, [[FAM.T-001]] giỗ ông). Mỗi câu quan trọng có trace vòng → biện pháp → từ; tác giả so với bản cũ. Làm C khi một hình ảnh đã quay lại qua ba lá.
 
 **Phạm vi:** `lib/` (nơi có [[TEC.lexicon.compound]], [[TEC.narration.color]]) đang ở phiên khác. Đề xuất này không sửa `lib/`: luật từ phức giữ nguyên chữ; `REN.prose` ghi rằng tỉ lệ là post của nó. Nếu tác giả muốn, thêm một dòng vào `steps` của [[TEC.lexicon.compound]] trỏ tới `REN.prose`, nhưng việc ấy để phiên `lib/` làm.
@@ -187,7 +189,7 @@ Trace ghi lại vì sao vòng 3 bị để dành: thuật toán làm cho việc 
 
 ## questions
 
-1. Mức B?
+1. ~~Mức B?~~ Tác giả 01/12: **duyệt B**.
 2. Năm vòng: có thiếu nguồn nào tác giả muốn agent liên tưởng tới không (ví dụ thời sự 2027, mạng xã hội, ngôn ngữ của lab)?
 3. Liều: "một hình ảnh chủ đạo mỗi cảnh" có quá chặt với R1 hài không?
 4. Vòng 4 (ngoài truyện): có cho phép trích ca dao, tục ngữ nguyên văn không? Đây là văn hóa chung, khác với lời của một tác phẩm.
