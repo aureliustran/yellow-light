@@ -16,11 +16,3 @@ A meaningful object (recurring, symbolic, or evidence). **Location:** `world/obj
 Sections: `identity` (what it is, whose at first) · `meaning` (what it carries; related axis or belief) · `exports`.
 
 Where it appears, changes hands or changes meaning is an **event** (`changes`), not written here.
-
-## Operators `agreed 01/12`
-
-Used by generators ([workflow](../../docs/framework/workflow.md)). The `post` is the criterion of this tool.
-
-| Operator | Does | pre | post |
-| --- | --- | --- | --- |
-| `Recur(ctx, at) Beat` | the object appears again | it exists at `ctx.Date` and is in the hands of someone present | it adds exactly one meaning not carried before |

@@ -12,11 +12,11 @@ sources:
 ---
 # schema · generator
 
-A typed function that produces an event for one **effect**, by calling operators of the entities passed to it. Run by the service in [[docs/framework/workflow|workflow]]; never called to fill a template.
+A typed function that produces an event for one **effect**, by calling operators ([[OP]]) on the models passed to it. Run by the service in [[docs/framework/workflow|workflow]]; never called to fill a template.
 
 **Location:** `engine/GEN.<effect>.md`. **Id:** `GEN.<effect>` (the effect as a verb or noun, English, lower case: `GEN.reveal`, `GEN.embed`).
 
-**Layer:** `engine/` depends on L0 only. A generator names kinds (`B`, `FN`, `OBJ`, `SEC`, `POST`, `Ref`), never instances, and holds no story facts.
+**Layer:** `engine/` depends on L0 only. A generator names kinds of models (`B`, `FN`, `OBJ`, `SEC`, `POST`, `Ref`), never instances, and holds no story facts.
 
 ## Header
 
@@ -36,5 +36,5 @@ A typed function that produces an event for one **effect**, by calling operators
 ## Rules
 
 1. Laws and style are context (`Ctx`), never parameters. A style change inside the event is an `override` with a reason.
-2. Operators are defined in the schema of their kind (`## Operators`), not inside a generator.
+2. Operators are defined in [[OP]], never inside a generator or a model's schema.
 3. A new generator is `proposed` until the author keeps one of its candidates.

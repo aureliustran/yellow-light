@@ -9,7 +9,9 @@ sources:
 ---
 # Workflow: operators, generators, service
 
-How an agent turns a request into events. Entities are **tools**, not conditions: the framework gives them operators, generators combine operators into an event, and a service runs generators, chooses, and reports what it dropped. Criteria are the postconditions of the operators and generators used; they judge the result and never replace the tool.
+How an agent turns a request into events. **Entities are models**: static factors of the story (definitions, state, laws, style, published chapters, references, the author's materials). They do nothing by themselves and are never a checklist. **Tools are the engine** (`engine/`): operators and generators that take models as parameters and create things (beats, events). A service runs generators, chooses, and reports what it dropped. Criteria belong to tools, as postconditions; they judge the result and never replace the tool.
+
+*Tác giả, 01/12:* entities are models (static factors), tools are engine that create things.
 
 In codebase terms the rest of the framework is models, constraints, read models and views; this page is the service layer.
 
@@ -21,7 +23,7 @@ In codebase terms the rest of the framework is models, constraints, read models 
 | state | what *is*, over time | `storylines/` |
 | procedures | how to *produce* the new | `engine/` |
 
-A generator names **kinds**, never instances: `engine/` depends on L0 only. Instances, laws, style and state arrive as parameters and context at call time. Nothing reads `engine/` except playbooks and skills that run the service.
+Operators and generators name **kinds**, never instances: `engine/` depends on L0 only. Models (instances, laws, style, state) arrive as parameters and context at call time. Nothing reads `engine/` except playbooks and skills that run the service.
 
 ## Request lifecycle
 
@@ -35,7 +37,7 @@ author input
  → save       chosen events (proposed); dropped and trace in the proposal
 ```
 
-**Decisions vs materials.** A decision is what the author settled: recorded verbatim (`record-decision`), it becomes a constraint in `Ctx`. A material is an idea, a reference or a suggestion: it is a candidate parameter, which the service may keep, upgrade, merge, invert or drop.
+**Decisions vs materials.** Both are models. A decision is what the author settled: recorded verbatim (`record-decision`), it becomes a constraint in `Ctx`. A material is an idea, a reference or a suggestion: it is a candidate parameter, which the service may keep, upgrade, merge, invert or drop.
 
 ## Context and beats
 
@@ -57,47 +59,21 @@ type Beat struct {
 }
 ```
 
-## Roles of entities
+## Models and tools
 
-| Role | Entities | Codebase analogue |
-| --- | --- | --- |
-| material with operators | belief, function, object, secret, published chapter, reference, author material | domain functions |
-| shaping context (injected) | style: PAT beats, REG dose, TEC moves | config, templates |
-| filtering context (injected) | LAW | constraints, guards |
-| criteria | postconditions of operators and generators | unit tests |
+| Side | What | Role in a run | Codebase analogue |
+| --- | --- | --- | --- |
+| model, parameter | belief, function, object, secret, published chapter, reference, author material | passed to operators | domain model |
+| model, shaping context | style: PAT beats, REG dose, TEC moves | injected in `Ctx`; shapes beats | config, templates |
+| model, filtering context | LAW | injected in `Ctx`; filters in `compose` | constraints, guards |
+| tool | operators [[OP]], generators `GEN.*` | create beats and events | service functions |
+| tool criterion | `post` of an operator or a generator | judges the result | unit tests |
+
+**Two kinds of criteria, two owners.** A **model invariant** says what a model must be (a belief has a half-true part, a cover and a cost); it lives in the model's schema and is checked by `canon:check` or by reading. A **tool postcondition** says what a beat must achieve with that model (the reader sees the three parts without a lesson); it lives in the operator or generator. A post never repeats an invariant.
 
 ## Operators
 
-An operator is a method of a kind and returns a `Beat`. Each kind defines its operators in its schema, section `## Operators`, with `pre` and `post`. The `post` of an operator is the criterion of that tool.
-
-| Kind | Operators | Defined in |
-| --- | --- | --- |
-| belief | `Turn` | `schemas/belief.md` |
-| function | `Call`, `Misfire` | `schemas/function.md` |
-| object | `Recur` | `schemas/object.md` |
-| secret | `Leak`, `Reveal` | `schemas/secret.md` |
-| post (published chapter) | `Callback`, `Invert`, `Raise` | `schemas/chapter.md` |
-| reference `Ref` | `Extract`, `Cast`, `MatchStyle` | below, until an asset schema exists |
-| style, law | none: they are context | |
-
-**Combinators** work on beats and belong to no kind:
-
-| Combinator | Does |
-| --- | --- |
-| `Collide(x, y)` | puts two contradicting things into one choice |
-| `Merge(x, y)` | joins two beats on the same beat of the pattern |
-| `Push(x)` | takes a material further than it was given |
-| `Transpose(x, to)` | moves a beat to another character or time |
-
-### Reference `Ref`
-
-An incident from another work, summarised **in your own words** (no quoted dialogue or prose): source · what happens · roles · the style of the passage · why it lands. Stored as an asset `AST.<name>` or passed in as material.
-
-| Operator | Returns | post |
-| --- | --- | --- |
-| `Extract() (Mechanism, RefStyle)` | `Mechanism {Roles, Pressure, Choice, Cost, Reveal}` and `RefStyle {Shape, Grain, Moves}` | `Reveal` is one sentence about people, not about plot; `Shape` has enough beats to rebuild the scene without reading the source |
-| `Cast(ctx, roles, cast) Binding` | each role bound to one character or object of ours | every role has exactly one bearer; each bearer has a reason, in `StateIn`, to be there |
-| `MatchStyle(ctx, RefStyle) (style, []Gap)` | the source style mapped onto `lib/` (Shape → PAT, Grain → REG, Moves → TEC) | what `lib/` lacks is returned as a `Gap` (a new PAT or TEC, `proposed`), never papered over with an existing style |
+The smallest tools: functions in [[OP]] that take models and return a `Beat`, with `pre` and `post`. Grouped by input: one model (`Turn`, `Call`, `Misfire`, `Recur`, `Leak`, `Reveal`, `Callback`, `Invert`, `Raise`), a reference `Ref` (`Extract`, `Cast`, `MatchStyle`), and beats (combinators `Collide`, `Merge`, `Push`, `Transpose`). Style and law have no operators: they are context.
 
 ## Generators
 
@@ -108,8 +84,8 @@ func <effect>(ctx Ctx, <param> <Kind>, ...) (Event, error)
 ```
 
 - **pre:** conditions for a valid call (a belief already formed, a function's `when` true, a secret not yet known). A failed `pre` is an `error`, and the call goes to `dropped`.
-- **body:** calls operators and combinators, then `compose(ctx, beats)`, where laws filter.
-- **slot:** a place where the service may swap the operator (`belief.Turn | Collide(…)`), so one parameter set can yield several candidates.
+- **body:** calls operators ([[OP]]), then `compose(ctx, beats)`, where laws filter.
+- **slot:** a place where the service may swap the operator (`Turn | Collide`), so one parameter set can yield several candidates.
 - **post:** the generator's own criteria, on top of the posts of the operators it called.
 
 Laws and style are **context, not parameters**: a generator is shaped by them but does not choose them. An event-level style change (as in `GEN.embed`) is an `override` with a reason.
@@ -147,8 +123,9 @@ func run(ctx Ctx, gen Generator, materials []Material, slots int) ([]Event, []Dr
 2. **Decisions are not materials** (above).
 3. **A generator need not call every operator** of its parameters.
 4. **Corrections change the work.** When the author corrects a result, change the generator, its parameters or the choice; do not turn the corrections into a scoring table.
-5. **Checks are on the process, not the content:** a trace exists and `dropped` exists. Content is judged by postconditions, not by new checklists.
+5. **Models are not checklists.** A model is never ticked off; it is passed to a tool or left out, and left-out materials are reported.
+6. **Checks are on the process, not the content:** a trace exists and `dropped` exists. Content is judged by postconditions, not by new checklists.
 
-## Generators are tools too
+## Generators improve too
 
 Each generator has a `log` section: which run, which candidates the author kept, which slot produced them. Parameters and preferred slots are upgraded from the log; a generator whose candidates the author never keeps over several runs is proposed for removal.

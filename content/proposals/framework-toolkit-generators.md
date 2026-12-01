@@ -33,6 +33,8 @@ Agent đang dùng framework như một endpoint CRUD: nhận đầu vào của t
 
 **Tác giả duyệt 01/12, bước 1 đã làm** (01/12): `docs/framework/workflow.md`, `schemas/generator.md`, `engine/GEN.reveal.md`, `engine/GEN.embed.md`, mục `## Operators` trong schema belief, function, object, secret, chapter; rule 10 GUIDELINES; README, model, ids, layout, library, skills; playbook propose-options, add-event, plan-chapter, write-scene, record-decision; `engine` trong `LAYERS` của `canon-check.mjs`. Bước 2 còn mở.
 
+**Sửa 01/12 (tác giả):** "entities are models (static factors), tools are engine that create things"; operator dời từ mục `## Operators` của 5 schema sang [[OP]] (`engine/OP.md`, schema `operator`); tiêu chí tách thành invariant của model (ở schema) và postcondition của tool (ở engine). Các chỗ trong đề xuất này còn gọi entity là tool, hoặc viết toán tử dạng method (`belief.Turn`), là bản trước lần sửa.
+
 **Tác giả trả lời 01/12:** (1) generator ở layer riêng `engine/`; (2) generator chạy thử: dùng một tình tiết kinh điển gây ấn tượng ở truyện khác, về chiều sâu và giá trị nhân sinh, để sinh một tình tiết tương tự; bổ sung cùng ngày: cơ chế phải lấy được cả style, bản chất là embed tình tiết vào truyện (`GEN.embed`); (3) thuật toán chưa được định nghĩa: không khóa con số nào cho `enumerate`, `select`.
 
 ## design

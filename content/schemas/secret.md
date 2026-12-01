@@ -22,12 +22,3 @@ Sections:
 The knowledge ledger is **never written by hand** here. Events declare `changes: SEC-NNN: +[[CH.…]]`; the tooling builds the ledger over time into intersection views. `LAW.check.secret-leak` catches a scene using the secret when someone present does not know it yet.
 
 Candidates: Nhi's identity (Q-001), the secret adviser (`X-005`, old meeting `X-006`), channel K17.
-
-## Operators `agreed 01/12`
-
-Used by generators ([workflow](../../docs/framework/workflow.md)). The `post` is the criterion of this tool.
-
-| Operator | Does | pre | post |
-| --- | --- | --- | --- |
-| `Leak(ctx, to, via) Beat` | part of the truth reaches `to` through `via` | `to` does not know it at `ctx.Date` | says which part `to` now knows and which part is wrong or missing; disclosure laws pass |
-| `Reveal(ctx, to) Beat` | the whole truth reaches `to` | as `Leak` | `changes` records `to` as a holder; disclosure laws pass |

@@ -10,7 +10,7 @@ sources:
 ---
 # GEN.reveal
 
-Sample generator: shows how a generator is written. A secret reaches a character through an object, read with one of the character's functions, and turns a belief.
+Sample generator: shows how a generator is written. A secret reaches a character through an object, read with one of the character's functions, and turns a belief. Operators: [[OP]].
 
 ## signature
 
@@ -27,21 +27,21 @@ func reveal(ctx Ctx, learner CH, sec SEC, via OBJ, lens FN, belief B, echo ...PO
 ## body
 
 ```go
-clue, err := via.Recur(ctx, ctx.Style.Pat.Beat(1))   // the evidence appears, carrying one more meaning
+clue, err := Recur(ctx, via, ctx.Style.Pat.Beat(1))   // the evidence appears, carrying one more meaning
 if err != nil { return Event{}, err }
 
-read, err := lens.Call(ctx, clue)                    // slot: lens.Call | lens.Misfire
+read, err := Call(ctx, lens, clue)                    // slot: Call | Misfire
 if err != nil { return Event{}, err }
 
-leak, err := sec.Leak(ctx, learner, read)            // slot: sec.Leak | sec.Reveal
+leak, err := Leak(ctx, sec, learner, read)            // slot: Leak | Reveal
 if err != nil { return Event{}, err }
 
-turn, err := belief.Turn(ctx, leak)                  // slot: belief.Turn | Collide(belief.Turn, another belief)
+turn, err := Turn(ctx, belief, leak)                  // slot: Turn | Collide(Turn, Turn of another belief)
 if err != nil { return Event{}, err }
 
 beats := []Beat{clue, read, leak, turn}
 for _, p := range echo {                             // optional; each must pass the post of Callback
-    if b, err := p.Callback(ctx); err == nil { beats = append(beats, b) }
+    if b, err := Callback(ctx, p, turn); err == nil { beats = append(beats, b) }
 }
 return compose(ctx, beats)
 ```

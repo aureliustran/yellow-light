@@ -11,7 +11,7 @@ sources:
 ---
 # GEN.embed
 
-Trial generator. Embeds an incident from another work: keeps its mechanism **and** its style, rebinds its roles to our characters and objects, writes it in our words. Like vendoring a component with an adapter. The `Ref` operators (`Extract`, `Cast`, `MatchStyle`) are defined in [[docs/framework/workflow|workflow › Reference]].
+Trial generator. Embeds an incident from another work: keeps its mechanism **and** its style, rebinds its roles to our characters and objects, writes it in our words. Like vendoring a component with an adapter. The `Ref` model and its operators (`Extract`, `Cast`, `MatchStyle`) are in [[OP]].
 
 ## signature
 
@@ -27,22 +27,22 @@ func embed(ctx Ctx, ref Ref, cast []CH, belief B, fn FN, obj ...OBJ) (Event, []G
 ## body
 
 ```go
-mech, rs := ref.Extract()
+mech, rs := Extract(ref)
 if mech.Reveal == "" { return Event{}, nil, ErrNoDepth }   // shock without saying anything about people: drop
 
-bind, err := ref.Cast(ctx, mech.Roles, cast)              // slot: different role bindings
+bind, err := Cast(ctx, mech.Roles, cast)                  // slot: different role bindings
 if err != nil { return Event{}, nil, err }
 
-st, gaps := ref.MatchStyle(ctx, rs)                       // the source's style becomes the event's style
+st, gaps := MatchStyle(ctx, rs)                           // the source's style becomes the event's style
 ctx = ctx.WithStyle(st, "embed " + ref.ID)                // an override with a reason; laws still filter
 
 beats := []Beat{}
 for _, b := range rs.Shape {                              // rebuild on the source's own beats
-    beat, err := b.Seat(ctx, bind, belief, fn, obj)       // each beat calls the operators of its bearer
+    beat, err := seat(ctx, b, bind, belief, fn, obj)      // each beat calls the operators (Call, Recur…) on its bearer
     if err != nil { return Event{}, gaps, err }
     beats = append(beats, beat)
 }
-turn, err := belief.Turn(ctx, beats[len(beats)-1])        // the source's Reveal reaches the reader through our belief
+turn, err := Turn(ctx, belief, beats[len(beats)-1])        // the source's Reveal reaches the reader through our belief
 if err != nil { return Event{}, gaps, err }
 return compose(ctx, append(beats, turn)), gaps, nil
 ```
