@@ -65,4 +65,4 @@ return compose(ctx, append(beats, turn)), gaps, nil
 
 | Lần | Node | Ref giữ / đề xuất | Ứng viên chọn / tổng | Slot sinh ra ứng viên được chọn | Tác giả giữ |
 | --- | --- | --- | --- | --- | --- |
-| 01/12 · [[PROP-026]] | FAM.T | 3 / 12 | 2 (+1 thay thế) / 8 | `Invert` lời tự xưng; `Invert` giá + nước đi gộp | chờ |
+| 01/12 · [[PROP-026]] | FAM.T | 3 / 12 | 2 (+1 thay thế) / 8 | `Invert` lời tự xưng; `Invert` giá + nước đi gộp | c2 → [[FAM.T-001]]; c7 chờ |

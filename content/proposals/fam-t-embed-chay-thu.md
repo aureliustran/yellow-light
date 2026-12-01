@@ -60,7 +60,7 @@ Agent đề xuất 12 tình tiết, tóm tắt bằng lời của mình, không 
 
 | # | Slot | Ref · slot của generator | Tham số (nguồn) | Post | Kết luận | Lý do |
 | --- | --- | --- | --- | --- | --- | --- |
-| c1 | S1 | A · trung thành | mẹ, Thuyên, Khánh làm người chứng (tự nghĩ); món cá gỡ xương (state: B.thuyen-004) | đạt hết | **thay thế** | êm hơn, nhưng không gánh đỉnh biến chất mà ô P2 cần |
+| c1 | S1 | A · trung thành | mẹ, Thuyên, Khánh làm người chứng (tự nghĩ); món cá gỡ xương (state: B.thuyen-004) | đạt hết | loại (tác giả 01/12) | êm hơn, không gánh đỉnh biến chất; món cá được giữ như một beat trong c2 |
 | c2 | S1 | C · `Invert` ở lời tự xưng (khoe thay vì nhận mình chẳng là gì) | mẹ, bố, Thuyên, Nam (material); lăng kính chế độ TÊN LỬA, thước di động (state); con cá đã gỡ xương trong bát (tự nghĩ, nối A) | đạt hết | **chọn** | gánh đỉnh biến chất; nâng chất liệu ch.41 bằng cơ chế đọc sai |
 | c3 | S1 | Merge(A, C) | | style A và C đá nhau | loại | hai Shape, hai Grain trong một cảnh: hỏng post "giữ style" |
 | c4 | S1 | C · trung thành | | `pre` hỏng | loại | ở P2 Thuyên đang ở đỉnh tự mãn, không có lý do nhận mình chẳng là gì |
@@ -135,7 +135,7 @@ Lần chạy 01/12: 12 ref → 3 giữ; 8 ứng viên → 2 chọn, 1 thay thế
 
 ## questions
 
-1. S1: c2 (vỡ, R9) hay c1 (êm, món cá)?
+1. ~~S1: c2 hay c1?~~ Tác giả 01/12: **c2, vỡ**. Thành lá [[FAM.T-001]] (`agreed`); c1 vào `dropped`.
 2. S2: thứ bố bán là chiếc xe (đề xuất), hay một thứ khác của riêng ông?
 3. [[B.thuyen-004]]: cho phép `seen` đổi từ `khong` sang `nua` ở AFTER (bước 6 của c7)? Đây là đổi canon.
 4. Cái Casio của bố thành một object (`OBJ-NNN`)? `world/` ở phiên khác.
