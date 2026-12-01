@@ -21,4 +21,4 @@ The smallest tool of the engine: a function that takes models as parameters and 
 
 1. An operator belongs to the engine, never to a model's schema. A schema holds the model's shape and its invariants; an operator's `post` judges what a beat achieves with the model.
 2. A `post` never repeats a model invariant.
-3. Laws and style are context (`Ctx`), never operator parameters.
+3. Laws and style are parameters (`agreed 01/12`): an operator that returns a beat from a model takes `law Laws, st Style` right after `ctx`, and never changes `law`.

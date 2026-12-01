@@ -9,6 +9,7 @@ touches: ["[[SPEC.workflow]]", "[[OP]]", "[[TEC.lexicon.compound]]", "[[TEC.narr
 sources:
   - "tác giả 01/12: đề xuất thuật toán sử dụng từ phức và biện pháp nghệ thuật; cần có sự liên tưởng, có thể vượt ra phạm vi event (bởi event là dữ liệu raw)"
   - "[[PROP-029]] (khung service: phễu, chọn theo thứ tự, trace)"
+  - "tác giả 01/12: cần Style và law làm parameter"
 ---
 # PROP-030 · Thuật toán từ phức và biện pháp nghệ thuật: liên tưởng theo vòng
 
@@ -64,19 +65,19 @@ Vòng càng xa thì sức nặng càng lớn nhưng càng dễ lộ tay người
 ### Pipeline `REN.prose`
 
 ```go
-func render(ctx Ctx, b Beat) (Prose, Trace) {
+func render(ctx Ctx, law Laws, st Style, b Beat) (Prose, Trace) {
     anchor := Anchor(b)                          // L1: vật cụ thể + trạng thái POV + nghĩa cần chở (b.Meaning)
     var cands []Assoc
     for ring := 0; ring <= 4; ring++ {
-        cands = append(cands, Associate(ctx, anchor, ring)...) // L2: liên tưởng, mỗi cái ghi vòng và nguồn
+        cands = append(cands, Associate(ctx, st, anchor, ring)...) // L2: liên tưởng, mỗi cái ghi vòng và nguồn
     }
-    cands = povGate(ctx, cands)                  // L3: chỉ giữ cái POV nghĩ ra được; luật register lọc
+    cands = povGate(ctx, law, st, cands)         // L3: chỉ giữ cái POV nghĩ ra được; law và luật của st.Reg lọc
     var vs []Variant
     for _, a := range cands {
         dev := Device(a.Relation)                // L4: kiểu quan hệ → biện pháp
-        vs = append(vs, Lexicalize(ctx, a, dev)) // L5: chọn từ phức chở trường của a
+        vs = append(vs, Lexicalize(ctx, st, a, dev)) // L5: chọn từ phức chở trường của a
     }
-    best := pick(ctx, vs)                        // L6: chọn theo thứ tự (dưới); giữ một bản khác vòng
+    best := pick(ctx, law, vs)                      // L6: chọn theo thứ tự (dưới); giữ một bản khác vòng
     ctx.Images.Thread(best)                      // L7: hình ảnh dùng lại phải thêm một nghĩa
     return best.Prose, trace(vs, best)
 }
@@ -122,13 +123,22 @@ Giữ một bản khác vòng làm thay thế khi tác giả soát.
 
 **L7 · Thread (xâu hình ảnh).** Liên tưởng đã lên trang thì thành `Image`. Lần dùng sau phải **thêm đúng một nghĩa** (post của `Recur`) hoặc đảo nghĩa có nói rõ (`Invert`). Đây là chỗ thuật toán vượt khỏi event: hình ảnh sống qua nhiều lá. Ví dụ Casio: ch.5 là món quà bố mua năm anh đỗ chuyên; giỗ ông là thứ anh bỏ lại; buổi trị liệu (c7) là thời gian bố trả lại.
 
+### Style và law là tham số
+
+Theo [workflow](../../docs/framework/workflow.md) (`agreed 01/12`, tác giả: *cần Style và law làm parameter*), `render` nhận `law Laws` và `st Style` như mọi tool khác. Ở tầng câu chữ, hai tham số này quyết định nhiều hơn ở tầng event:
+
+- **`st` định hình liên tưởng.** `st.Tecs` là nguồn của vòng 0 (bảng màu của [[TEC.narration.color]] là một TEC), `st.Reg` cho liều và nhiệt độ từ ở L5 (R8 lạnh, liệt kê; R9 dồn), `st.Pats` cho biết beat nào là beat gánh hiệu quả (nơi được dùng hình ảnh vòng 3).
+- **`st` liệt kê được.** Với câu gánh nghĩa, service có thể render cùng beat với hai style mà ô phase cho phép (ví dụ R1 chua và khối R9 ở FAM.T P2) và so; style ngoài ô là `override` có lý do.
+- **`law` luôn đủ, không đổi.** `law` lọc ở L3 (luật gọi tên, luật register, giọng địa phương) và ở L6; một biện pháp không được thành cửa sau cho điều luật bắt giấu.
+- **[[TEC.lexicon.compound]] là một TEC trong `st`** (thuộc [[STY.default]], luôn bật): `render` đọc nó như tham số, và tỉ lệ của nó là post của L5.
+
 ### Liều (trần, không phải chỉ tiêu)
 
 | Mức | Mặc định |
 | --- | --- |
 | một cảnh | **một hình ảnh chủ đạo** xâu suốt cảnh; các câu còn lại dùng chi tiết hoặc hoán dụ vòng 0 |
 | một đoạn | một trường liên tưởng (không trộn ẩn dụ của hai trường trong một đoạn) |
-| ẩn dụ, so sánh mạnh (vòng 1–4) | R7, R8: 0–1 mỗi cảnh · R1, R2: 2–3 · R9 khối độc thoại: được dồn, một trường |
+| ẩn dụ, so sánh mạnh (vòng 1–4), theo `st.Reg` | R7, R8: 0–1 mỗi cảnh · R1, R2: 2–3 · R9 khối độc thoại: được dồn, một trường |
 | hình ảnh vòng 3 (motif của truyện) | chỉ ở beat gánh hiệu quả của lá |
 
 ### Toán tử mới cho [[OP]], mục "On words"
@@ -136,8 +146,8 @@ Giữ một bản khác vòng làm thay thế khi tác giả soát.
 | Operator | Signature | post |
 | --- | --- | --- |
 | `Anchor` | `Anchor(b Beat) Anchor` | có vật cụ thể; nghĩa phải chở lấy từ `b.Meaning`, không tự đặt |
-| `Associate` | `Associate(ctx, a Anchor, ring int) []Assoc` | mỗi liên tưởng ghi vòng, nguồn (`Field.Source`) và kiểu quan hệ |
-| `Lexicalize` | `Lexicalize(ctx, a Assoc, d Device) Variant` | mỗi từ phức được chọn hoặc thuộc trường của `a`, hoặc có lý do nhiệt độ; mỗi từ đơn có chủ đích được ghi lại |
+| `Associate` | `Associate(ctx, st Style, a Anchor, ring int) []Assoc` | mỗi liên tưởng ghi vòng, nguồn (`Field.Source`) và kiểu quan hệ |
+| `Lexicalize` | `Lexicalize(ctx, st Style, a Assoc, d Device) Variant` | mỗi từ phức được chọn hoặc thuộc trường của `a`, hoặc có lý do nhiệt độ; mỗi từ đơn có chủ đích được ghi lại |
 | `Thread` | `Thread(img Image, v Variant) Image` | lần quay lại thêm đúng một nghĩa, hoặc đảo nghĩa có nói rõ |
 
 ### Ví dụ chạy trên câu R9 của bản nháp giỗ ông

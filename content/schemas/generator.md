@@ -35,6 +35,6 @@ A typed function that produces an event for one **effect**, by calling operators
 
 ## Rules
 
-1. Laws and style are context (`Ctx`), never parameters. A style change inside the event is an `override` with a reason.
+1. Laws and style are parameters (`agreed 01/12`): every signature starts `ctx Ctx, law Laws, st Style`. `law` is always the full rules-for view and is never changed; `st` may vary, and a style outside the node cell is an `override` with a reason.
 2. Operators are defined in [[OP]], never inside a generator or a model's schema.
 3. A new generator is `proposed` until the author keeps one of its candidates.

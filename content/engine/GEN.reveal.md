@@ -4,7 +4,7 @@ kind: generator
 status: proposed
 updated: 2026-12-01
 effect: "a secret reaches someone, and what they do next changes"
-params: "learner CH, sec SEC, via OBJ, lens FN, belief B, echo ...POST"
+params: "law Laws, st Style, learner CH, sec SEC, via OBJ, lens FN, belief B, echo ...POST"
 sources:
   - "[[PROP-025]]"
 ---
@@ -15,7 +15,7 @@ Sample generator: shows how a generator is written. A secret reaches a character
 ## signature
 
 ```go
-func reveal(ctx Ctx, learner CH, sec SEC, via OBJ, lens FN, belief B, echo ...POST) (Event, error)
+func reveal(ctx Ctx, law Laws, st Style, learner CH, sec SEC, via OBJ, lens FN, belief B, echo ...POST) (Event, error)
 ```
 
 ## pre
@@ -27,23 +27,23 @@ func reveal(ctx Ctx, learner CH, sec SEC, via OBJ, lens FN, belief B, echo ...PO
 ## body
 
 ```go
-clue, err := Recur(ctx, via, ctx.Style.Pat.Beat(1))   // the evidence appears, carrying one more meaning
+clue, err := Recur(ctx, law, st, via, st.Pats[0].Beat(1))// the evidence appears, carrying one more meaning
 if err != nil { return Event{}, err }
 
-read, err := Call(ctx, lens, clue)                    // slot: Call | Misfire
+read, err := Call(ctx, law, st, lens, clue)                    // slot: Call | Misfire
 if err != nil { return Event{}, err }
 
-leak, err := Leak(ctx, sec, learner, read)            // slot: Leak | Reveal
+leak, err := Leak(ctx, law, st, sec, learner, read)            // slot: Leak | Reveal
 if err != nil { return Event{}, err }
 
-turn, err := Turn(ctx, belief, leak)                  // slot: Turn | Collide(Turn, Turn of another belief)
+turn, err := Turn(ctx, law, st, belief, leak)                  // slot: Turn | Collide(Turn, Turn of another belief)
 if err != nil { return Event{}, err }
 
 beats := []Beat{clue, read, leak, turn}
 for _, p := range echo {                             // optional; each must pass the post of Callback
-    if b, err := Callback(ctx, p, turn); err == nil { beats = append(beats, b) }
+    if b, err := Callback(ctx, law, st, p, turn); err == nil { beats = append(beats, b) }
 }
-return compose(ctx, beats)
+return compose(ctx, law, st, beats)
 ```
 
 ## post

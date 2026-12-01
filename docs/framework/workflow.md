@@ -6,6 +6,7 @@ updated: 2026-12-01
 sources:
   - "[[PROP-025]]"
   - "[[PROP-029]]"
+  - "tác giả 01/12: cần Style và law làm parameter"
   - "tác giả 30/11: \"framework là cung cấp toolkit, không phải mỗi criteria (khi sử dụng công cụ có tiêu chuẩn để đánh giá kết quả, bản chất vẫn là tool với guidelines chứa criterias)\""
 ---
 # Workflow: operators, generators, service
@@ -32,15 +33,20 @@ Operators and generators name **kinds**, never instances: `engine/` depends on L
 author input
  → route      placement + goal tree: which node, goal, phase
  → handle     split the input into decisions and materials (below)
- → load       Ctx: state-in, laws, resolved style, published chapters around the date
+ → load       Ctx (state-in, published chapters around the date); law (rules-for view); default style (node cell)
  → service    enumerate parameter sets → call the generator → select
  → validate   laws filter inside compose; canon:check after writing
  → save       chosen events (proposed); dropped and trace in the proposal
 ```
 
-**Decisions vs materials.** Both are models. A decision is what the author settled: recorded verbatim (`record-decision`), it becomes a constraint in `Ctx`. A material is an idea, a reference or a suggestion: it is a candidate parameter, which the service may keep, upgrade, merge, invert or drop.
+**Decisions vs materials.** Both are models. A decision is what the author settled: recorded verbatim (`record-decision`), it becomes a constraint bound with `law`, never varied. A material is an idea, a reference or a suggestion: it is a candidate parameter, which the service may keep, upgrade, merge, invert or drop.
 
-## Context and beats
+## Context, parameters, beats
+
+**Style and law are parameters** `agreed 01/12` (tác giả: *cần Style và law làm parameter*). Every operator that reads them and every generator takes them explicitly: `func <effect>(ctx Ctx, law Laws, st Style, …)`. `Ctx` keeps only where, when and the state. Why: the dependency is visible in the signature; the trace records which style and which laws a candidate was built with; and the service can vary style like any other parameter.
+
+- **`law Laws` is always bound.** The service passes the full rules-for view; it never enumerates over laws or leaves one out (`pre` of every generator: `law` equals the view at `ctx.Node`, `ctx.Date`). The only difference allowed is an `override` with a reason, and it shows in the trace.
+- **`st Style` is enumerable.** Its default is the style inherited from the node cell for the phase. The service may try other styles the cell allows, a style from a material or of its own, or one a tool returns (`MatchStyle` in [[GEN.embed]]). A style outside the cell is an `override` with a reason.
 
 ```go
 type Ctx struct {        // resolved by tooling and injected; a generator never looks things up
@@ -48,8 +54,15 @@ type Ctx struct {        // resolved by tooling and injected; a generator never 
     Date    date
     Phase   phase
     StateIn state        // folded from earlier events (SELF, relations, who knows what)
-    Laws    []LAW        // rules-for view: filters in compose
-    Style   style        // resolved REG / PAT / TEC: shapes beats
+}
+
+type Laws []LAW         // parameter: the rules-for view at Node, Date; filters in compose
+
+type Style struct {      // parameter: what shapes beats and words
+    Reg  REG             // register: dose, grain
+    Pats []PAT           // beat shapes
+    Tecs []TEC           // moves
+    Src  string          // where it came from: inherited (node cell) · material · own · ref · override (reason)
 }
 
 type Beat struct {
@@ -65,8 +78,8 @@ type Beat struct {
 | Side | What | Role in a run | Codebase analogue |
 | --- | --- | --- | --- |
 | model, parameter | belief, function, object, secret, published chapter, reference, author material | passed to operators | domain model |
-| model, shaping context | style: PAT beats, REG dose, TEC moves | injected in `Ctx`; shapes beats | config, templates |
-| model, filtering context | LAW | injected in `Ctx`; filters in `compose` | constraints, guards |
+| model, shaping parameter | style: PAT beats, REG dose, TEC moves | parameter `st Style`; shapes beats and words; enumerable | config, templates |
+| model, filtering parameter | LAW | parameter `law Laws`; always bound; filters in `compose` | constraints, guards |
 | tool | operators [[OP]], generators `GEN.*` | create beats and events | service functions |
 | tool criterion | `post` of an operator or a generator | judges the result | unit tests |
 
@@ -74,22 +87,22 @@ type Beat struct {
 
 ## Operators
 
-The smallest tools: functions in [[OP]] that take models and return a `Beat`, with `pre` and `post`. Grouped by input: one model (`Turn`, `Call`, `Misfire`, `Recur`, `Leak`, `Reveal`, `Hearsay`, `Callback`, `Invert`, `Raise`), a reference `Ref` (`Extract`, `Cast`, `MatchStyle`), and beats (combinators `Collide`, `Merge`, `Push`, `Transpose`). Style and law have no operators: they are context.
+The smallest tools: functions in [[OP]] that take models and return a `Beat`, with `pre` and `post`. Grouped by input: one model (`Turn`, `Call`, `Misfire`, `Recur`, `Leak`, `Reveal`, `Hearsay`, `Callback`, `Invert`, `Raise`), a reference `Ref` (`Extract`, `Cast`, `MatchStyle`), and beats (combinators `Collide`, `Merge`, `Push`, `Transpose`). Style and law have no operators of their own: they are parameters of the operators that read them.
 
 ## Generators
 
 A generator `GEN.<effect>` is a typed function: parameters are kinds, the result is an event. It is named by its **effect**, and lives in `engine/GEN.<effect>.md` (schema `schemas/generator.md`).
 
 ```go
-func <effect>(ctx Ctx, <param> <Kind>, ...) (Event, error)
+func <effect>(ctx Ctx, law Laws, st Style, <param> <Kind>, ...) (Event, error)
 ```
 
 - **pre:** conditions for a valid call (a belief already formed, a function's `when` true, a secret not yet known). A failed `pre` is an `error`, and the call goes to `dropped`.
-- **body:** calls operators ([[OP]]), then `compose(ctx, beats)`, where laws filter.
+- **body:** calls operators ([[OP]]), then `compose(ctx, law, st, beats)`, where laws filter.
 - **slot:** a place where the service may swap the operator (`Turn | Collide`), so one parameter set can yield several candidates.
 - **post:** the generator's own criteria, on top of the posts of the operators it called.
 
-Laws and style are **context, not parameters**: a generator is shaped by them but does not choose them. An event-level style change (as in `GEN.embed`) is an `override` with a reason.
+Every generator takes `law` and `st` first, after `ctx` (above). A generator that changes style inside the event (as in `GEN.embed`) passes the new style on and records an `override` with a reason; it never changes `law`.
 
 Current generators: [[GEN.reveal]] (sample), [[GEN.embed]] (trial).
 
@@ -120,16 +133,16 @@ Match the request's effect against the `effect` of each generator; run every mat
 
 | Step | Does | On failure |
 | --- | --- | --- |
-| **E1 seed** | parameters from three sources, each tagged: **state** (open threads in `StateIn`: formed beliefs not yet turned, secrets not fully known, objects due to recur, published chapters in callback range), **material** (the author's, after splitting off decisions), **own** (at least one set no input suggested) | — |
-| **E2 typecheck** | kinds match the signature; cheap `pre` (dates, presence, formed, not known) | `dropped`: which `pre` |
+| **E1 seed** | parameters from three sources, each tagged: **state** (open threads in `StateIn`: formed beliefs not yet turned, secrets not fully known, objects due to recur, published chapters in callback range), **material** (the author's, after splitting off decisions), **own** (at least one set no input suggested). **Style** is seeded the same way: the node cell (state), a style the author named (material), one the agent proposes (own); `law` is bound once, never seeded | — |
+| **E2 typecheck** | kinds match the signature; cheap `pre` (dates, presence, formed, not known); `law` equals the rules-for view; `st` inside the cell or carrying an override reason | `dropped`: which `pre` |
 | **E3 castFilter** | try `Cast` on the node's people **before** deep work. A set that fails keeps its usable moves in a `moves` pool | `dropped`: which role has no bearer; kept moves noted |
 | **E4 deepen** | the costly operators (`Extract`, `MatchStyle`) on survivors only | `ErrNoDepth`, style against a law → `dropped` |
 | **E5 dedupe** | sets with the same `Shape` or mechanism: keep the one that fits `StateIn` better; the other is merged into it | `dropped`: "merged into X" |
-| **E6 callSlots** | each set × the generator's slots. Every generator has **faithful ∥ `Invert`** run in parallel, neither preferred; a move from the pool is tried as a `Merge` slot on the set it fits best | `dropped`: the call's error |
+| **E6 callSlots** | each set × the generator's slots × the seeded styles (the cell style always; another only when it changes the beats, not just the words). Every generator has **faithful ∥ `Invert`** run in parallel, neither preferred; a move from the pool is tried as a `Merge` slot on the set it fits best | `dropped`: the call's error |
 
 ### select
 
-1. **Hard.** Every LAW in `Ctx` and every author decision holds. Failure drops, with the law; no repair.
+1. **Hard.** Every LAW in `law` and every author decision holds. Failure drops, with the law; no repair.
 2. **Posts.** Operator and generator posts, met or missed. A missed post gets **one repair**: change the slot or parameter that broke it and call again. Still missed → drop, with the post.
 3. **Rank, lexicographic, no score.** Compare on the first criterion; only a tie goes to the next:
    1. carries the requested **effect** in this phase cell;
@@ -163,8 +176,8 @@ A chosen event records the call in the optional field `generated-by`: `"GEN.embe
 
 One row per candidate, written into the proposal the service produces:
 
-| Candidate | Generator · slot | Parameters (source: state / material / own) | Posts met, missed | Verdict | Reason |
-| --- | --- | --- | --- | --- | --- |
+| Candidate | Generator · slot | Parameters (source: state / material / own) | Style (source) · law overrides | Posts met, missed | Verdict | Reason |
+| --- | --- | --- | --- | --- | --- | --- |
 
 ## Rules against the checklist
 
