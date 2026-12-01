@@ -7,11 +7,12 @@ effect: "the words carry the beat's meaning without naming it, through an associ
 params: "b Beat"
 sources:
   - "[[PROP-030]]"
+  - "[[PROP-031]] (devices are operators; Harvest)"
   - "tác giả 01/12: thuật toán sử dụng từ phức và biện pháp nghệ thuật; cần có sự liên tưởng, có thể vượt ra phạm vi event (bởi event là dữ liệu raw)"
 ---
 # REN.prose
 
-Renderer of a beat: the event is raw data; this decides the words. It **associates** outward in rings, beyond the event, filters by the POV, lets the kind of relation choose the device, then chooses compound words that carry the association's field. Word operators: [[OP]] *On words*. Rationale, ring examples and a worked run on [[FAM.T-001]]: [[PROP-030]].
+Renderer of a beat: the event is raw data; this decides the words. It **associates** outward in rings, beyond the event, filters by the POV, lets the kind of relation choose the device, then chooses compound words that carry the association's field. Word operators: [[OP]] *On words*; devices: [[OP]] *Devices*; harvest: [[OP]] *On sources*. Rationale, ring examples and a worked run on [[FAM.T-001]]: [[PROP-030]].
 
 Called by the playbook `write-scene` for the sentences that carry a beat's meaning; the rest is written plainly.
 
@@ -54,12 +55,17 @@ cands = povGate(ctx.POV(), law, st, cands)       // keep only what the POV could
 
 var vs []Variant
 for _, a := range cands {
-    dev := Device(a.Relation)                    // like → simile | metaphor; near → metonymy; again → repetition | motif; against → antithesis | understatement
-    vs = append(vs, Lexicalize(ctx, a, dev))     // slot: the four word candidates per content word
+    for _, dev := range DevicesFor(a.Relation) { // slot: every device in [[OP]] Devices whose relation matches, in parallel
+        if !dev.Pre(ctx, a) { continue }         // a failed pre goes to the trace, not to the page
+        vs = append(vs, Lexicalize(ctx, a, dev)) // slot: the four word candidates per content word
+    }
 }
 best, alt := pick(law, vs)                       // lexicographic, below; alt from another ring
 Thread(ctx, best)                                // an image used again adds exactly one meaning
 return best.Prose, trace(vs, best, alt)
+
+// after the author keeps a variant (not inside the render call):
+//   words, usage, hits := Harvest(ctx, kept)     // → STO.tu-phuc, style samples, device samples
 ```
 
 **povGate** drops an association when: it is outside the fields the POV owns (near POV) or outside the story's fields (distant narrator); the POV's age stage lacks it; the voice's `forbidden` excludes it; a register law forbids it (R8: no adjectives of pain or colour; R7: few adjectives); or it would become a back door for something a naming law keeps hidden.
@@ -78,6 +84,7 @@ return best.Prose, trace(vs, best, alt)
 - One field per paragraph; no mixed metaphors.
 - Compound words are the majority of content words in narration and monologue ([[TEC.lexicon.compound]]), as a result of Lexicalize, not as a target; every single word left has a recorded purpose.
 - An image that returns adds exactly one meaning or is inverted openly.
+- The dose below holds, counted with `Recognize` over the rendered scene, not estimated.
 
 ## dose
 

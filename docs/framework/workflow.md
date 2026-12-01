@@ -6,6 +6,7 @@ updated: 2026-12-01
 sources:
   - "[[PROP-025]]"
   - "[[PROP-029]]"
+  - "[[PROP-031]]"
   - "tác giả 01/12: cần Style và law làm parameter"
   - "tác giả 01/12: cân nhắc extract law và style từ context làm parameter, k cần pass parameter vào"
   - "tác giả 30/11: \"framework là cung cấp toolkit, không phải mỗi criteria (khi sử dụng công cụ có tiêu chuẩn để đánh giá kết quả, bản chất vẫn là tool với guidelines chứa criterias)\""
@@ -123,6 +124,8 @@ Current generators: [[GEN.reveal]] (sample), [[GEN.embed]] (trial).
 ## Renderers `agreed 01/12`
 
 An event is raw data; prose is its view. A renderer `REN.<target>` (schema `schemas/renderer.md`) turns a beat into words: it associates outward in rings beyond the event (scene, the narrator's head, the thread, the story, outside), filters by the POV, lets the relation choose the device, and chooses compound words that carry the association's field. Ratio rules of the style become its postconditions. It reads `law`, `st`, `POV`, `Fields`, `Images` from the context like any tool, and reports a trace (ring, source, relation, device, chosen and alternative variant). Current renderer: [[REN.prose]] ([[PROP-030]]).
+
+**Devices and harvest** `agreed 01/12` ([[PROP-031]]). Literary devices are a closed set, so they are operators ([[OP]] *Devices*), each with a make and a recognize direction; a renderer picks them by `relation`. `Harvest` ([[OP]] *On sources*) is not a generator: generators and renderers call it when they read a source (a ref after `Extract`, a kept variant, a published chapter) and report its results as `proposed` side outputs: compound words to [[STO.tu-phuc]], word usage to style, device hits to samples. Sources no tool reads (web pages the author gives) go through the playbook `harvest-sources`.
 
 ## Service `agreed 01/12`
 

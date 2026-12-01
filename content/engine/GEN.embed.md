@@ -8,6 +8,7 @@ params: "ref Ref, cast []CH, belief B, fn FN, obj ...OBJ"
 sources:
   - "[[PROP-025]]"
   - "[[PROP-029]]"
+  - "[[PROP-031]] (Harvest after Extract; Moves typed as []Hit)"
   - "tác giả 01/12: dùng một tình tiết kinh điển gây ấn tượng ở truyện khác, về chiều sâu và giá trị nhân sinh, để sinh một tình tiết tương tự; cơ chế phải lấy được cả style; bản chất giống embed tình tiết vào truyện hơn sinh tình tiết mới"
 ---
 # GEN.embed
@@ -30,7 +31,8 @@ func embed(ctx Ctx, ref Ref, cast []CH, belief B, fn FN, obj ...OBJ) (Event, []G
 ```go
 st := ctx.Style()                                         // extract only what the body reads; laws filter in MatchStyle and compose
 
-mech, rs := Extract(ref)
+mech, rs := Extract(ref)                                  // rs.Moves []Hit, recognized with Recognize
+words, usage, hits := Harvest(ctx, ref)                   // side output, proposed: STO.tu-phuc, style samples, device samples
 if mech.Reveal == "" { return Event{}, nil, ErrNoDepth }   // shock without saying anything about people: drop
 
 bind, err := Cast(ctx, mech.Roles, cast)                  // slot: different role bindings
@@ -60,6 +62,8 @@ Slots: faithful and `Invert` run in parallel, neither preferred (log runs 1–3:
 - **Our words:** no dialogue or sentence of the source; names, settings and objects are the story's own.
 - **Human value** comes through the characters' choice and belief, not through a lesson.
 - Fits `StateIn` and the published chapters; every law passes (a source style overrides style only, never a law).
+
+**Extra output from `Harvest`:** `words`, `usage`, `hits`, reported with the run (dropped words too), reviewed by the author in batches ([[PROP-031]]).
 
 **Extra output `[]Gap`:** source style the library lacks, each a new PAT or TEC, `proposed`. Each run may enrich `lib/`.
 

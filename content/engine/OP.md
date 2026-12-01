@@ -7,6 +7,7 @@ sources:
   - "[[PROP-025]]"
   - "[[PROP-029]] (Hearsay, từ [[PROP-028]] câu 3)"
   - "tác giả 01/12: cần Style và law làm parameter; extract từ context, không pass vào"
+  - "[[PROP-031]] (Devices, On sources; tác giả duyệt B)"
   - "tác giả 01/12: entities are models (static factors), tools are engine that create things; operator vào engine"
 ---
 # OP · Operators
@@ -40,7 +41,7 @@ A reference `Ref` is a model: an incident from another work, summarised in our o
 
 | Operator | Signature | Does | post |
 | --- | --- | --- | --- |
-| `Extract` | `Extract(r Ref) (Mechanism, RefStyle)` | splits the incident into `Mechanism {Roles, Pressure, Choice, Cost, Reveal}` and `RefStyle {Shape, Grain, Moves}` | `Reveal` is one sentence about people, not about plot; `Shape` has enough beats to rebuild the scene without reading the source |
+| `Extract` | `Extract(r Ref) (Mechanism, RefStyle)` | splits the incident into `Mechanism {Roles, Pressure, Choice, Cost, Reveal}` and `RefStyle {Shape, Grain, Moves []Hit}` (`Moves` recognized with `Recognize`) | `Reveal` is one sentence about people, not about plot; `Shape` has enough beats to rebuild the scene without reading the source |
 | `Cast` | `Cast(ctx, roles []Role, cast []CH) Binding` | binds each role to one character or object of ours | every role has exactly one bearer; each bearer has a reason, in `StateIn`, to be there |
 | `MatchStyle` | `MatchStyle(ctx, rs RefStyle) (Style, []Gap, error)` | maps the source style onto `lib/` (Shape → PAT, Grain → REG, Moves → TEC) | what `lib/` lacks is returned as a `Gap` (a new PAT or TEC, `proposed`), never papered over with an existing style; a mapped style that breaks a law in `ctx.Law()` is an error, not an override |
 
@@ -54,6 +55,40 @@ Used by renderers ([[REN.prose]]): they work on a beat's wording, not on what ha
 | `Associate` | `Associate(ctx, a Anchor, ring int) []Assoc` | finds associations in the fields of one ring, by four relations: like, near, again, against | each association records its ring, its source (`Field.Source`) and its relation |
 | `Lexicalize` | `Lexicalize(ctx, a Assoc, d Device) Variant` | writes the sentence, choosing compound words that carry `a`'s field | every compound chosen belongs to the field or has a temperature reason; every single word left has a recorded purpose |
 | `Thread` | `Thread(ctx, v Variant) Image` | records an image that reached the page, or its return | a return adds exactly one meaning, or inverts openly |
+
+## Devices
+
+Literary devices of Vietnamese *ngữ văn*: a closed set, so they are code ([[PROP-031]]). Each row has two directions: **make** (`Simile(ctx, a Assoc) Variant`: an association becomes a sentence) and **recognize** (`RecognizeSimile(text) []Hit`: find this device in a passage). `relation` is the key [[REN.prose]] uses to pick devices: every device whose `relation` matches the association runs as a slot. How *this* story uses a device (dose per register, bans, kept samples) is style, not here.
+
+| Device | relation | Recognize (signs) | pre | post | Risk |
+| --- | --- | --- | --- | --- | --- |
+| `Simile` so sánh | like, said | two terms joined by *như, tựa, giống, hơn, bằng, là* | the terms are of different kinds | the compared term lies in the POV's field | stock comparisons |
+| `Metaphor` ẩn dụ (form, manner, quality, synaesthesia) | like, unsaid | a thing named by another that shares a trait; the compared term is absent | the shared trait is readable | the reader rebuilds the absent term | two fields mixed in one paragraph |
+| `Metonymy` hoán dụ (part–whole, container–content, sign–thing, concrete–abstract) | near | a thing named by what goes with it | the nearness is real in the scene or the thread | it substitutes without losing meaning | low; fits R7, R8 |
+| `Personify` nhân hóa | like (a person) | a thing called, described or speaking as a person | the POV could see it so | the scene does not turn into a fable | clashes with cold registers (R8) |
+| `Repeat` điệp (word, phrase, structure; running, spaced, ring) | again | a word, phrase or structure repeated on purpose | each repeat piles up or shifts meaning | each return weighs more than the last | repetition from a lack of words |
+| `Motif` biểu tượng xuyên chương | again, across leaves | an image in `ctx.Images()` returns | the image is in `ctx.Images()` | adds exactly one meaning (post of `Thread`) | used on a beat that does not carry the effect |
+| `Enumerate` liệt kê | again, same kind | a chain of words or phrases with one function | the items are of one kind | the chain drives to a closing item | a dry list (except R8, where dry is the point) |
+| `Contrast` đối, tương phản | against | two opposed terms side by side, balanced in structure | two opposed things are present | the reader sees the gap without being told | the hand shows when too balanced |
+| `Hyperbole` nói quá | against, raised | a degree far beyond the real | the register allows it (humour, R1) | the reader knows it is too much | clashes with R7, R8 |
+| `Understate` nói giảm, nói tránh | against, lowered | a heavy thing said in light or roundabout words | the heavy thing is present | its weight reaches the reader through what is withheld | turns into plain avoidance |
+| `Pun` chơi chữ | sound | one word or sound carries two meanings at once | both meanings are in the scene | both meanings read | forced |
+| `Rhetorical` câu hỏi tu từ | against, asked to assert | a question that waits for no answer | the POV has the habit | the question answers itself | clashes with Thuyên's `forbidden` (big questions instead of detail) |
+| `Hyperbaton` đảo ngữ | rhythm | parts of the sentence swapped for stress | a part needs stress | stress lands where meant; not archaic | mannered |
+| `Reduplicate` từ láy làm hình | sound | a reduplicative carries the scene's image or sound | a sensory detail is present | the sound matches the state's temperature ([[TEC.narration.color]]) | pile-up of reduplicatives |
+
+(`Hyperbaton` is named so because `Invert` is the published-chapter operator above.)
+
+## On sources
+
+Called by generators and renderers when they read a source; never a generator of its own ([[PROP-031]]). Results are `proposed` side outputs, reviewed by the author in batches, like `[]Gap` of [[GEN.embed]].
+
+| Operator | Signature | Does | post |
+| --- | --- | --- | --- |
+| `Recognize` | `Recognize(ctx, text string) []Hit` | runs the recognize direction of every device | each hit names the device, the span (summarised, not quoted beyond single words) and the relation |
+| `Harvest` | `Harvest(ctx, src Source) (words []WordRow, usage []Sample, hits []Hit)` | reads a source (`Ref`, `POST`, kept `Variant`, `WebPage`) inside the fields of `ctx.Fields()`: compound words → `words`; how a word is used (register, state, device it carries) → `usage`; `Recognize` → `hits` | only words inside a field; every word found in a lookup source of [[STO.tu-phuc]], else `dropped`; samples and hits in our own words, single words only from the source; duplicates merged (own chapter → ref → web) |
+
+Where results go: `words` → [[STO.tu-phuc]]; `usage` → style (`samples` of [[TEC.lexicon.compound]], a new `TEC.lexicon.<name>` after three kept samples of one usage, [[STY.default]] if always on); `hits` → samples of the device's TEC if it has one, else the caller's log. `lib/` receives them as gaps.
 
 ## On beats (combinators)
 

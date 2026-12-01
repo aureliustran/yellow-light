@@ -1,7 +1,7 @@
 ---
 id: PROP-031
 kind: proposal
-status: proposed
+status: agreed
 updated: 2026-12-01
 by: arch
 aliases: [harvest, kho từ phức, biện pháp là operator, nhận diện biện pháp]
@@ -113,6 +113,8 @@ Các con số trên là mặc định, sửa được qua log, như ngân sách 
 
 ## recommendation
 
+**Tác giả 01/12: duyệt B, áp luôn.** Đã làm cùng ngày: [[OP]] mục *Devices* (14 hàng; đảo ngữ tên `Hyperbaton`) và *On sources* (`Recognize`, `Harvest`), `RefStyle.Moves []Hit`; [[REN.prose]] chọn biện pháp theo `relation`, gọi `Harvest` sau khi tác giả giữ, `post` đếm liều bằng `Recognize`; [[GEN.embed]] gọi `Harvest` sau `Extract`; [[STO.tu-phuc]] (bảng nguồn tra, ba trường đầu từ lexicon của [[CH.thuyen.voice]], mọi dòng `tra: chưa`); playbook `harvest-sources` và dòng route trong GUIDELINES; đoạn *Devices and harvest* trong [[SPEC.workflow]]; bước 2 của `write-scene`. Câu 2–4 chưa trả lời riêng: giữ như đề xuất.
+
 **B.** Khi duyệt:
 - [[OP]]: thêm hai mục `Devices` (14 hàng, đổi tên đảo ngữ để không trùng `Invert`) và `On sources` (`Harvest`, `Recognize`);
 - [[REN.prose]]: bỏ hàm `Device`, chọn operator theo `relation`, gọi `Harvest` sau khi tác giả giữ; `post` đếm liều bằng `Recognize`;
@@ -129,7 +131,7 @@ Các con số trên là mặc định, sửa được qua log, như ngân sách 
 
 ## questions
 
-1. Duyệt mức B?
+1. ~~Duyệt mức B?~~ Tác giả 01/12: **duyệt B, áp luôn**.
 2. Danh mục 14 hàng: thêm hay bớt biện pháp nào (ví dụ dòng ý thức, gián cách của văn xuôi hiện đại)?
 3. Ngưỡng nâng cấp, loại bỏ (ba lần giữ, năm lần không chọn) có hợp không?
 4. Nguồn tra từ: có nguồn nào tác giả muốn dùng ngoài Wiktionary, `underthesea`, Hoàng Phê?

@@ -177,6 +177,8 @@ Trace ghi lại vì sao vòng 3 bị để dành: thuật toán làm cho việc 
 
 **Tác giả 01/12: duyệt B.** Đã làm cùng ngày: kind `renderer` ([[SCH.renderer]]; `ids.md`, `model.md`, `layout.md`, README); [[REN.prose]] (pipeline L1–L7, vòng, liều); mục *On words* trong [[OP]]; `POV`, `Fields`, `Images` trong `Ctx` và mục *Renderers* của [[SPEC.workflow]]; bước 2 của playbook `write-scene`. Câu 2–4 chưa trả lời riêng: giữ như bản đề xuất (năm vòng, một hình ảnh chủ đạo mỗi cảnh, vòng 4 không trích nguyên văn). Còn: chạy thử trên hai bản nháp.
 
+**Sửa 01/12 ([[PROP-031]]):** `Device(relation)` thay bằng các operator của mục *Devices* trong [[OP]], chọn theo `relation`; `REN.prose` gọi `Harvest` sau khi tác giả giữ một biến thể.
+
 **B, rồi chạy thử.** Chạy `REN.prose` trên hai bản nháp đã có ([[ROM.TN-003]] cửa kính, [[FAM.T-001]] giỗ ông). Mỗi câu quan trọng có trace vòng → biện pháp → từ; tác giả so với bản cũ. Làm C khi một hình ảnh đã quay lại qua ba lá.
 
 **Phạm vi:** `lib/` (nơi có [[TEC.lexicon.compound]], [[TEC.narration.color]]) đang ở phiên khác. Đề xuất này không sửa `lib/`: luật từ phức giữ nguyên chữ; `REN.prose` ghi rằng tỉ lệ là post của nó. Nếu tác giả muốn, thêm một dòng vào `steps` của [[TEC.lexicon.compound]] trỏ tới `REN.prose`, nhưng việc ấy để phiên `lib/` làm.
