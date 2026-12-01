@@ -27,6 +27,8 @@ Cú giao nhau của mirror: anh đi lên tới cái ghế đúng lúc Nhi đi ra
 
 **Sinh bởi:** `GEN.embed(The Godfather cảnh cuối, cast: người thành thứ mình thề không thành→Thuyên, người hỏi thẳng→Nhi, những người tới tôn→người ở lab, cánh cửa→cửa kính quán học; slot: trung thành)`. Field `generated-by` chờ bước 2 của [[PROP-025]].
 
+**Bản nháp:** `claude/ban-nhap/rom-tn/cua-kinh.md` (`proposed 01/12`, Claude viết thử theo 6 beat).
+
 **Mục tiêu:** chưa nối vào goal của node (ROM.TN chưa có `goals`). **Register:** kế thừa ô P2 (R2, R3 · nốt lạnh); nhịp 6 là nốt lạnh, không phải override.
 
 **Nối:** [[ROM.TN-001]] (lần đầu anh đeo mặt tầng 17 với Nhi) → lá này (mặt tầng 17 không còn chỗ hở) → `breaks` (Nhi đo anh bằng cây thước cũ).
