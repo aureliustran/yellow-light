@@ -116,6 +116,6 @@ Lần 2, 01/12: 12 ref → 4 qua lọc vai → 3 giữ; 6 ứng viên → 1 ch�
 
 ## questions
 
-1. Chọn c1 (cánh cửa kính) hay c2 (đống đồ, cuốn sách còn bọc nilon)?
+1. ~~c1 hay c2?~~ Tác giả 01/12: **c1, cửa kính**. Thành lá [[ROM.TN-003]] (`agreed`); c2 vào `dropped`.
 2. SEC-001: ở P2, POV Nhi được nghĩ tới "những bữa cơm trong nhà mình" (không tên, không chức danh) chưa?
 3. Việc ở lab Nhi nghe được (một người bị gạt khỏi danh sách) cần một lá ở tuyến lab; ghi làm `causes` sau khi tuyến đó có lá?
