@@ -2,7 +2,7 @@
 
 Sinh bởi `npm run canon:check`. Không sửa tay. Mã → file → một câu. Mã viết trong backtick để file này không tạo cạnh trong đồ thị.
 
-Có phần đầu (frontmatter): 357 file. Chưa chuyển sang khuôn mới (legacy): 110 file.
+Có phần đầu (frontmatter): 358 file. Chưa chuyển sang khuôn mới (legacy): 110 file.
 
 | Mã | Loại | Trạng thái | File | Tóm tắt |
 | --- | --- | --- | --- | --- |
@@ -217,6 +217,7 @@ Có phần đầu (frontmatter): 357 file. Chưa chuyển sang khuôn mới (leg
 | `PROP-024` | `proposal` | `proposed` | `proposals/th-tai-cau-truc-lab.md` | Oct 25, 2026 · @aureliustran. **[đề xuất]** Kế hoạch cho session tập trung vào TH. Ý tác giả (25/10, 21:32, nguyên văn ý): TH thật sự rất… |
 | `PROP-025` | `proposal` | `proposed` | `proposals/past-t-q1-plan-su-kien.md` | Kế hoạch dựng từ bản đề xuất sự kiện Q1 ([[PROP-003]]) và kho học liệu: mỗi lá có **vòng của lá** ([[SCH.event]]: `values` → `event` → `o… |
 | `PROP-026` | `proposal` | `proposed` | `proposals/eval-phi-tuyen-past-t.md` | Bài thử nhỏ: hai cụm (cảnh hiện tại khai báo niềm tin → interlude giải thích), kể ngược thứ tự sống (lớp 7 trước, lớp 4 sau), một câu móc… |
+| `PROP-032` | `proposal` | `proposed` | `proposals/past-t-q1-la-niem-tin.md` | Chặng 1 của việc lồng [[PAST.T]] vào các storyline hiện tại (MĐ → GĐ1): danh sách lá của [[PAST.T.Q1]] theo thời gian sống, mỗi lá đi trọ… |
 | `REG.dang` | `style` | `locked` | `lib/registers/REG.dang.md` | Mục của R9 trong thư viện (kind `style`, loại `bundle`). Luật đầy đủ, ma trận và luật chuyển vẫn ở `rules/registers.md` (§1, §2.2) cho tớ… |
 | `REG.dau-tri` | `style` | `agreed` | `lib/registers/REG.dau-tri.md` | Mục của R4 trong thư viện (kind `style`, loại `bundle`). Luật đầy đủ, ma trận và luật chuyển vẫn ở `rules/registers.md` (§1) cho tới khi … |
 | `REG.day` | `style` | `locked` | `lib/registers/REG.day.md` | Mục của R7 trong thư viện (kind `style`, loại `bundle`). Luật đầy đủ, ma trận và luật chuyển vẫn ở `rules/registers.md` (§1, §2.3) cho tớ… |
