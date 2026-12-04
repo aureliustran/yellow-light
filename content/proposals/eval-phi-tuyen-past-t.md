@@ -71,6 +71,13 @@ Có thể viết lồng ghép phi tuyến, **với điều kiện**:
 
 Việc lồng toàn bộ PAST.T vào các storyline khác: tác giả giao cho một session khác (4/12).
 
+## decisions 4/12
+
+- **Điều kiện 1 (tác giả):** viết storylines đầy đủ của PAST.T trước, đủ mọi event, tập trung hơn vào niềm tin và giảm số lượng; sau đó blueprint chèn event PAST.T vào chỗ phù hợp theo thứ tự phi tuyến.
+- **Điều kiện 3 (tác giả):** blueprint đã ghi event nào được viết hoặc đã hoạch định vị trí cụ thể trong truyện (vai `shows`, `mentions`, `recalls` theo từng chương); **không cần sổ riêng**. Người đọc biết gì tới chương N đọc thẳng từ các blueprint 1…N.
+- **Điều kiện 2:** tác giả yêu cầu kiểm entity của event (lá) đã đủ thông tin chưa (kết quả trong hội thoại 4/12).
+- **Điều kiện 4, 5:** tác giả chưa hiểu; Claude giải thích lại (4/12).
+
 ## questions
 
 1. Kết luận trên có đủ để giao việc lồng ghép cho session khác không, hay cần bài thử thứ hai trước?
