@@ -3,7 +3,7 @@ id: SCH.event
 kind: schema
 entity: event
 status: proposed
-updated: 2026-11-28
+updated: 2026-12-04
 required: [id, kind, parent, status, updated, event]
 required-one-of: [date, span]
 aliases: [SCH.event, schema.event]
@@ -39,7 +39,7 @@ Only what is the event's own, plus explicit deviations from what it inherits.
 | `belief-out` | the beliefs the turn produces, a list, each with the operation: `["[[B.thuyen-036]] (new)", "[[B.thuyen-017]] (upgrade)"]` (0-N; 1-N in a PAST event, `locked 28/11`) | required in a PAST event |
 | `fuel` · `cost` | fuel (7 kinds, `core/shared-mechanics`) · price paid | from node level `S` up |
 | `changes` | attributes, relations, secrets that change: `SEC-003: +[[CH.thuyen]]` | when any |
-| `causes` | events in other nodes it causes | when any |
+| `caused-by` | its causes: events or nodes in any storyline, each with the beliefs or values the edge carries: `["[[PAST.T.Q1-021]] (via [[B.thuyen-033]])"]` (0-N, `locked 4/12`; the `causes` side is generated). Network rules: [relationships](../../docs/framework/relationships.md#causal-network-locked-412) | when any |
 | `register` · `uses` | only when different from the style inherited from the owner node (13/11: the node carries it, the event rarely needs it): `[[REG.…]]` · `[[PAT.…]]`, `[[TEC.…]]` | optional |
 | `phase` | `OPEN` … `POST`, when `date`/`span` does not make it plain; used to read the node's level and style per phase | optional |
 | `info` | real-world information the event puts on the page: `[[INFO.humor.meme#six seven]]`; checked against `valid-from` (`LAW.check.info-valid`) | when any |

@@ -40,6 +40,7 @@ Every relation is written on **one side only**, in one field. The other side is 
 | `function.from` (method) | `tactics` of the value (mirrored by hand today; generated later) |
 | `event.calls` | which events call a function |
 | `event.changes` | the knowledge ledger of a secret |
+| `event.caused-by`, `node.caused-by` | `causes` of the cause (view `content/_views/causal.md`) |
 
 Generated reverse lookups live in `_views/` (today: `content/_views/belief-usage.md`) and in the resolved block of an event (planned with `LAW.check.resolved-fresh`).
 
@@ -90,12 +91,13 @@ Read by `canon:check`. One row per declared field. `to` lists kinds separated by
 | event | calls | function | 0-N | 0-N | — | error | machine |
 | event | axis | axis | 0-N | 0-N | — | error | machine |
 | event | participants | character | 0-N | 0-N | — | error | machine |
-| event | causes | event | 0-N | 0-N | — | error | machine |
+| event | caused-by | event / node | 0-N | 0-N | — | error | causal |
 | event | changes | secret / character | 0-N | 0-N | — | error | planned |
 | node | parent | node | 1 | 0-N | — | error | machine |
 | node | participants | character | 1-N | 0-N | — | warn | machine |
 | node | axes | axis | 1-N | 0-N | — | warn | machine |
 | node | beliefs | belief | 0-N | 0-N | participant | error | machine |
+| node | caused-by | event / node | 0-N | 0-N | — | error | causal |
 | intersection | nodes | node | 2-N | 0-N | — | error | machine |
 | belief | character | character | 1 | 0-N | — | error | machine |
 | belief | axis | axis | 1-N | 0-N | — | warn | machine |
@@ -109,6 +111,29 @@ Read by `canon:check`. One row per declared field. `to` lists kinds separated by
 <!-- cardinality:end -->
 
 `belief-out` and `values` in PAST events report as `info` until the PAST rewrite fills the loop fields; then they are raised to `warn`. A `law.basis` link points into a constitution file at the article heading (`[[ART.0#ART.0.3 · Xưng hô]]`), so the target kind is `constitution`. `function.from` is checked by `LAW.check.method-from`; `goal.serves` waits for inline goals to carry fields tooling can read; `blueprint.events` waits for `plans/`.
+
+## Causal network `locked 4/12`
+
+Tác giả 4/12: quan hệ nhân quả giữa node và event là **một mạng lưới có hướng, nhiều-nhiều**: nhiều event cùng là nguyên nhân hoặc kết quả của một event; không quan trọng nó ở node nào, storyline nào; event và node đều nối được. Lợi ích: event ở hiện tại và ở quá khứ nối với nhau qua niềm tin mà mỗi bên thể hiện.
+
+- **Field** `caused-by` (0-N), declared on the **effect** side (an event or a node), pointing to its **causes** (events or nodes, in any storyline). The effect side is chosen because effects are written after their causes exist (PAST is written first; a present scene links back to the leaves that explain it). The `causes` side is generated, never written by hand.
+- **Edge payload** `via`: the beliefs or values the edge carries, written after the target: `caused-by: ["[[PAST.T.Q1-021]] (via [[B.thuyen-033]])", "[[ROM.TN]]"]`. An edge without `via` is allowed (reported as `info`).
+- **Node edges** sketch causality before the leaves exist; event edges refine them.
+- **Suggestions** (generated, `content/_views/causal.md`): every PAST leaf whose `belief-out` holds B × every event outside PAST whose `beliefs` hold B, with no declared edge via B. Declared edges are the chosen subset: they are the map a blueprint uses to place an interlude next to the present scene it explains.
+- **Telling order** is read from blueprints (event roles `shows`, `mentions`, `recalls` per chapter): no separate ledger (tác giả 4/12).
+
+`LAW.check.causal` (in `scripts/canon-check.mjs`):
+
+| Check | Severity |
+| --- | --- |
+| a target is not an event or node; an event causes itself | error |
+| a cause starts after its effect ends (`date` / `span`) | error |
+| a cycle in the network | error |
+| `via` is not a belief or value | error |
+| `via` B is neither produced nor used by the cause (`belief-out`, `beliefs`, `values`), or not used by the effect | warn |
+| an edge has no `via` | info |
+| PAST.R2 by machine: a belief formed in a PAST leaf has no edge via it from PAST to an event or node outside PAST | info |
+| telling order: a recalled event whose causes are not told before it and not marked as a hook | planned (needs blueprints) |
 
 ## Relations without a field
 

@@ -543,6 +543,96 @@ law('LAW.check.cardinality', () => {
   }
 });
 
+// Mạng nhân quả (docs/framework/relationships.md, "Causal network"): `caused-by` khai ở phía kết quả (event hoặc node),
+// trỏ tới nguyên nhân (event hoặc node, bất kể storyline), kèm `via` là niềm tin hoặc value cạnh mang đi:
+//   caused-by: ["[[PAST.T.Q1-021]] (via [[B.thuyen-033]])", "[[ROM.TN]]"]
+// Phía `causes` sinh tự động (view _views/causal.md), không viết tay.
+const CAUSAL_RE = /\[\[([^\]\n|#]+)(?:#[^\]\n|]*)?(?:\|[^\]\n]*)?\]\](?:\s*\(via\s+((?:\[\[[^\]\n]+\]\][\s,]*)+)\))?/g;
+function causalOf(it) {
+  const raw = it.props['caused-by'];
+  if (!raw) return [];
+  const lineOf = (t) => (it.links.find((l) => l.where === 'fm:caused-by' && l.target === t) || { line: 1 }).line;
+  return [...raw.matchAll(CAUSAL_RE)].map((m) => ({ target: m[1].trim(), via: m[2] ? [...m[2].matchAll(/\[\[([^\]\n|#]+)/g)].map((v) => v[1].trim()) : [], line: lineOf(m[1].trim()) }));
+}
+// thời điểm của một event: date hoặc span → {start, end} dạng YYYY-MM-DD để so chuỗi
+function timeOf(it) {
+  const raw = (it.props.date || it.props.span || '').replace(/"/g, '');
+  const ds = [...raw.matchAll(/(\d{4})(?:-(\d{2}))?(?:-(\d{2}))?/g)];
+  if (!ds.length) return null;
+  const fmt = (m, end) => `${m[1]}-${m[2] || (end ? '12' : '01')}-${m[3] || (end ? '31' : '01')}`;
+  return { start: fmt(ds[0], false), end: fmt(ds[ds.length - 1], true) };
+}
+const idsOf = (it, field) => new Set(fieldTargets(it, field).map((t) => (resolve(t.target)[0] || {}).id).filter(Boolean));
+const causalEdges = [];
+law('LAW.check.causal', () => {
+  const L = 'LAW.check.causal';
+  const graph = new Map(); // id kết quả → [item nguyên nhân]
+  for (const it of items) {
+    if (!['event', 'node'].includes(it.props.kind)) continue;
+    for (const e of causalOf(it)) {
+      const c = resolve(e.target)[0];
+      if (!c) continue; // LAW.check.resolve đã báo
+      if (!['event', 'node'].includes(c.props.kind)) { add(L, 'error', it, e.line, `caused-by: [[${e.target}]] là ${c.props.kind || 'không rõ loại'}, cần event / node`); continue; }
+      if (c === it) { add(L, 'error', it, e.line, 'caused-by: không thể tự gây ra chính mình'); continue; }
+      (graph.get(it.id) || graph.set(it.id, []).get(it.id)).push(c);
+      const vias = [];
+      const tc = timeOf(c), te = timeOf(it);
+      if (tc && te && tc.start > te.end) add(L, 'error', it, e.line, `caused-by: [[${c.id}]] (${tc.start}) xảy ra sau ${it.id} (${te.end}); nguyên nhân không được muộn hơn kết quả`);
+      if (!e.via.length) add(L, 'info', it, e.line, `caused-by: [[${c.id}]] chưa ghi via (niềm tin hoặc value cạnh này mang đi)`);
+      for (const v of e.via) {
+        const b = resolve(v)[0];
+        if (!b) continue;
+        if (!['belief', 'value'].includes(b.props.kind)) { add(L, 'error', it, e.line, `via: [[${v}]] là ${b.props.kind || 'không rõ loại'}, cần belief / value`); continue; }
+        vias.push(b.id);
+        const has = (x) => idsOf(x, 'belief-out').has(b.id) || idsOf(x, 'beliefs').has(b.id) || idsOf(x, 'values').has(b.id);
+        if (!has(c)) add(L, 'warn', it, e.line, `via ${b.id}: nguyên nhân ${c.id} không sinh hay dùng ${b.id}`);
+        if (!has(it)) add(L, 'warn', it, e.line, `via ${b.id}: ${it.id} không dùng ${b.id}`);
+      }
+      causalEdges.push({ cause: c, effect: it, via: vias });
+    }
+  }
+  // vòng: mạng nhân quả phải không có chu trình
+  const state = new Map(); // 1 đang thăm, 2 xong
+  const reported = new Set();
+  const visit = (id, stack) => {
+    state.set(id, 1);
+    for (const c of graph.get(id) || []) {
+      if (state.get(c.id) === 1) {
+        const cyc = [...stack.slice(stack.indexOf(c.id)), c.id];
+        const key = [...cyc].sort().join('|');
+        if (!reported.has(key)) { reported.add(key); add(L, 'error', items.find((x) => x.id === id), 1, `vòng nhân quả: ${cyc.join(' ← ')}`); }
+      } else if (!state.get(c.id)) visit(c.id, [...stack, c.id]);
+    }
+    state.set(id, 2);
+  };
+  for (const id of graph.keys()) if (!state.get(id)) visit(id, [id]);
+  // PAST.R2 bằng máy: niềm tin sinh ở PAST cần ít nhất một cạnh via nó, từ PAST tới một event hoặc node ngoài PAST
+  const carried = new Set(causalEdges.filter((x) => isPast(x.cause) && !isPast(x.effect)).flatMap((x) => x.via));
+  const formedInPast = new Map();
+  for (const it of items) if (it.props.kind === 'event' && isPast(it)) for (const id of idsOf(it, 'belief-out')) if (!formedInPast.has(id)) formedInPast.set(id, it);
+  for (const [id, ev] of formedInPast) if (!carried.has(id)) add(L, 'info', ev, 1, `PAST.R2: ${id} sinh ở đây nhưng chưa có cạnh nhân quả via ${id} tới hiện tại`);
+});
+
+// view: cạnh nhân quả đã khai, và gợi ý (lá PAST sinh B × event hiện tại dùng B, chưa có cạnh)
+function writeCausal() {
+  const rows = causalEdges.map((x) => `| \`${x.cause.id}\` | \`${x.effect.id}\` | ${x.via.length ? x.via.map((v) => '`' + v + '`').join(', ') : '—'} |`);
+  const declared = new Set(causalEdges.flatMap((x) => (x.via.length ? x.via : ['']).map((v) => `${x.cause.id}|${x.effect.id}|${v}`)));
+  const formers = new Map(), users = new Map();
+  for (const it of items) {
+    if (it.props.kind !== 'event') continue;
+    if (isPast(it)) for (const b of idsOf(it, 'belief-out')) (formers.get(b) || formers.set(b, []).get(b)).push(it.id);
+    else for (const b of idsOf(it, 'beliefs')) (users.get(b) || users.set(b, []).get(b)).push(it.id);
+  }
+  const sugg = [];
+  for (const [b, fs] of [...formers].sort()) for (const f of fs) for (const u of users.get(b) || []) if (!declared.has(`${f}|${u}|${b}`)) sugg.push(`| \`${f}\` | \`${u}\` | \`${b}\` |`);
+  const out = ['# causal network (SINH)', '', 'Sinh bởi `npm run canon:check` từ trường `caused-by` (khai ở phía kết quả) và `belief-out`, `beliefs` của tình tiết (docs/framework/relationships.md, *Causal network*). Không sửa tay.', '',
+    '## Cạnh đã khai', '', '| Nguyên nhân | Kết quả | via |', '| --- | --- | --- |', ...(rows.length ? rows : ['| — | — | — |']), '',
+    '## Gợi ý', '', 'Lá PAST sinh niềm tin B × tình tiết ngoài PAST dùng B, chưa có cạnh `caused-by` via B. Chọn cặp nào thật sự giải thích cho nhau rồi khai ở phía kết quả.', '',
+    '| Lá PAST (sinh) | Tình tiết (dùng) | Niềm tin |', '| --- | --- | --- |', ...(sugg.length ? sugg : ['| — | — | — |']), ''].join('\n');
+  fs.mkdirSync(path.join(CONTENT, '_views'), { recursive: true });
+  fs.writeFileSync(path.join(CONTENT, '_views', 'causal.md'), out);
+}
+
 // view: niềm tin được node, tình tiết nào dùng (consumed-by) và sinh ra (formed qua belief-out)
 function writeBeliefUsage() {
   const use = new Map();
@@ -640,8 +730,9 @@ function writeGraph() {
 if (WRITE && !ONLY_LAW && !ONLY_TARGET) {
   writeSymbols();
   writeBeliefUsage();
+  writeCausal();
   const g = writeGraph();
-  console.log(`views: symbols.md · _views/graph.json (${g.nodes.length} nút, ${g.edges.length} cạnh) · _views/graph.html`);
+  console.log(`views: symbols.md · _views/causal.md (${causalEdges.length} cạnh nhân quả) · _views/graph.json (${g.nodes.length} nút, ${g.edges.length} cạnh) · _views/graph.html`);
 }
 
 // ---------- báo cáo ----------

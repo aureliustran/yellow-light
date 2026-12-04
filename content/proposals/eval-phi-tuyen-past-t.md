@@ -78,6 +78,8 @@ Việc lồng toàn bộ PAST.T vào các storyline khác: tác giả giao cho m
 - **Điều kiện 2:** tác giả yêu cầu kiểm entity của event (lá) đã đủ thông tin chưa (kết quả trong hội thoại 4/12).
 - **Điều kiện 4, 5:** tác giả chưa hiểu; Claude giải thích lại (4/12).
 
+- **Mạng nhân quả `locked 4/12` (tác giả: "chốt đi, và commit"):** quan hệ nhân quả là mạng có hướng, nhiều-nhiều, giữa event và node bất kể storyline, mang `via` niềm tin. Claude chốt các chỗ còn mở theo đề xuất: tên trường `caused-by`, khai ở phía kết quả (phía `causes` sinh tự động), phép kiểm `LAW.check.causal` (mục *Causal network* của `docs/framework/relationships.md`), view gợi ý `content/_views/causal.md`. Thay trường `causes` cũ (chưa file nào dùng).
+
 ## questions
 
 1. Kết luận trên có đủ để giao việc lồng ghép cho session khác không, hay cần bài thử thứ hai trước?

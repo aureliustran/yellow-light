@@ -78,7 +78,7 @@ Every value has exactly one owner; everywhere else links to it by id. `LAW.check
 | goal of a node | the node; goals of events point up with `serves` |
 | everything inherited by an event | nobody: resolved by tooling, never stored |
 
-A node never reads another node directly. Values cross nodes only through `world/` (static) or an intersection `X.` (dynamic); causality across nodes is the event field `causes`.
+A node never reads another node directly. Values cross nodes only through `world/` (static) or an intersection `X.` (dynamic); causality across nodes is the field `caused-by` (effect side, with `via` beliefs; [relationships](relationships.md#causal-network-locked-412)).
 
 ## Relationships `locked 28/11`
 

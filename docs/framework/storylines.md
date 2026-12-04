@@ -60,7 +60,7 @@ An intersection `X-NNN` is a hyperedge outside the node tree, **defined by forei
 - **Stored:** `nodes`, `share` (which node section is readable through it, and by whom; the only way a node reads another node's definitions, e.g. `FAM.T` relation → `PAST.T`), `goals`, `seed` (old meetings without a goal yet), override, open questions.
 - **Generated:** participating nodes per event; POV; register; level; who knows what before and after (from `changes` on secrets); outcome.
 
-Causality across nodes is the event field `causes`, not an intersection.
+Causality between events and nodes, in any storyline, is the field `caused-by` on the effect side (a directed many-to-many network with `via` beliefs; [relationships](relationships.md#causal-network-locked-412)), not an intersection.
 
 ## Story rules
 

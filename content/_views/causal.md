@@ -1,0 +1,17 @@
+# causal network (SINH)
+
+Sinh bởi `npm run canon:check` từ trường `caused-by` (khai ở phía kết quả) và `belief-out`, `beliefs` của tình tiết (docs/framework/relationships.md, *Causal network*). Không sửa tay.
+
+## Cạnh đã khai
+
+| Nguyên nhân | Kết quả | via |
+| --- | --- | --- |
+| — | — | — |
+
+## Gợi ý
+
+Lá PAST sinh niềm tin B × tình tiết ngoài PAST dùng B, chưa có cạnh `caused-by` via B. Chọn cặp nào thật sự giải thích cho nhau rồi khai ở phía kết quả.
+
+| Lá PAST (sinh) | Tình tiết (dùng) | Niềm tin |
+| --- | --- | --- |
+| — | — | — |
