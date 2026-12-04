@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01",
+ "generated": "2026-12-04",
  "phases": [
   "OPEN",
   "P1",
@@ -253,6 +253,16 @@
    "id": "mau-lop7-cai-den-cung",
    "path": "assets/samples/mau-lop7-cai-den-cung.md",
    "title": "Mẫu: trận cãi đến cùng, cuối lớp 7",
+   "layer": "assets",
+   "kind": "",
+   "status": "",
+   "weight": {},
+   "effective": ""
+  },
+  {
+   "id": "mau-phi-tuyen-033-006",
+   "path": "assets/samples/mau-phi-tuyen-033-006.md",
+   "title": "Mẫu thử: kể phi tuyến, hai cụm (006 trước, 033 sau)",
    "layer": "assets",
    "kind": "",
    "status": "",
@@ -2006,6 +2016,16 @@
    "layer": "proposals",
    "kind": "proposal",
    "status": "agreed",
+   "weight": {},
+   "effective": ""
+  },
+  {
+   "id": "PROP-026",
+   "path": "proposals/eval-phi-tuyen-past-t.md",
+   "title": "PROP-026 · Đánh giá: Claude có viết PAST.T lồng ghép phi tuyến được không",
+   "layer": "proposals",
+   "kind": "proposal",
+   "status": "proposed",
    "weight": {},
    "effective": ""
   },
@@ -4963,6 +4983,16 @@
    "type": "link"
   },
   {
+   "s": "mau-phi-tuyen-033-006",
+   "t": "PROP-025",
+   "type": "link"
+  },
+  {
+   "s": "mau-phi-tuyen-033-006",
+   "t": "PROP-026",
+   "type": "link"
+  },
+  {
    "s": "checklist-b4",
    "t": "CH.thuyen.beliefs",
    "type": "link"
@@ -6556,6 +6586,41 @@
    "s": "PROP-019",
    "t": "X-011",
    "type": "merged-into"
+  },
+  {
+   "s": "PROP-026",
+   "t": "PAST.T",
+   "type": "touches"
+  },
+  {
+   "s": "PROP-026",
+   "t": "PAST",
+   "type": "touches"
+  },
+  {
+   "s": "PROP-026",
+   "t": "mau-phi-tuyen-033-006",
+   "type": "sources"
+  },
+  {
+   "s": "PROP-026",
+   "t": "B.thuyen-033",
+   "type": "link"
+  },
+  {
+   "s": "PROP-026",
+   "t": "B.thuyen-006",
+   "type": "link"
+  },
+  {
+   "s": "PROP-026",
+   "t": "PROP-025",
+   "type": "link"
+  },
+  {
+   "s": "PROP-026",
+   "t": "TEC.interiority.self-inference",
+   "type": "link"
   },
   {
    "s": "PROP-002",
