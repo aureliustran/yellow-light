@@ -2002,7 +2002,7 @@
   {
    "id": "PROP-033",
    "path": "proposals/past-don-vi-ke-thuat-toan.md",
-   "title": "PROP-033 · Đơn vị kể của PAST: mô hình dữ liệu và thuật toán kiểm",
+   "title": "PROP-033 · Đơn vị kể của PAST: model, engine và kiểm",
    "layer": "proposals",
    "kind": "proposal",
    "status": "proposed",
@@ -7039,6 +7039,11 @@
   },
   {
    "s": "PROP-033",
+   "t": "OP",
+   "type": "touches"
+  },
+  {
+   "s": "PROP-033",
    "t": "SCH.event",
    "type": "touches"
   },
@@ -7050,6 +7055,11 @@
   {
    "s": "PROP-033",
    "t": "SCH.belief",
+   "type": "touches"
+  },
+  {
+   "s": "PROP-033",
+   "t": "SCH.generator",
    "type": "touches"
   },
   {
@@ -7059,12 +7069,42 @@
   },
   {
    "s": "PROP-033",
+   "t": "SPEC.workflow",
+   "type": "sources"
+  },
+  {
+   "s": "PROP-033",
+   "t": "OP",
+   "type": "sources"
+  },
+  {
+   "s": "PROP-033",
+   "t": "GEN.reveal",
+   "type": "sources"
+  },
+  {
+   "s": "PROP-033",
+   "t": "GEN.embed",
+   "type": "sources"
+  },
+  {
+   "s": "PROP-033",
+   "t": "SPEC.workflow",
+   "type": "link"
+  },
+  {
+   "s": "PROP-033",
    "t": "SCH.event",
    "type": "link"
   },
   {
    "s": "PROP-033",
-   "t": "SCH.node",
+   "t": "OP",
+   "type": "link"
+  },
+  {
+   "s": "PROP-033",
+   "t": "FN.thuyen.lang-kinh",
    "type": "link"
   },
   {
@@ -7074,7 +7114,27 @@
   },
   {
    "s": "PROP-033",
+   "t": "PROP-026",
+   "type": "link"
+  },
+  {
+   "s": "PROP-033",
    "t": "SCH.belief",
+   "type": "link"
+  },
+  {
+   "s": "PROP-033",
+   "t": "SCH.generator",
+   "type": "link"
+  },
+  {
+   "s": "PROP-033",
+   "t": "GEN.embed",
+   "type": "link"
+  },
+  {
+   "s": "PROP-033",
+   "t": "SCH.node",
    "type": "link"
   },
   {
