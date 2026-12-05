@@ -9,6 +9,8 @@ touches: ["[[PAST.T.Q1]]", "[[PAST.T]]", "[[PAST]]"]
 sources:
   - "tác giả 4/12 ([[PROP-026]] `decisions 4/12`): viết storylines PAST.T đầy đủ trước, tập trung vào niềm tin, giảm số lượng; blueprint chèn sau"
   - "tác giả 5/12 (không duyệt bản 1): \"q1 này là để viết theo mạch tuyến tính, mục đích của q1 viết theo phi tuyến thì focus mạnh hơn tới niềm tin mà nó thể hiện và sự liên kết theo mạch nhân-quả giữa các sự kiện yếu hơn (event sau k bắt buộc mqh này với event trước, nhưng những ràng buộc về mặt logic giữa 2 sự kiện vẫn có. nhân quả là optional). thiết kế theo mạch tuyến tính để đảm bảo sự nhất quán trong past.t, nhưng cách kể phi tuyến thì cần nội dung event khác.\"; duyệt hướng tách hai lớp"
+  - "tác giả 5/12 (bản 2): \"Phần vũ trụ nên để ở phần nhận job ở lab (liên quan đến vệ tinh). can nhắc sự kiện về vũ trụ nên để sớm, bởi vì phần đấy làm base cho nhiều sự kiện ở hiện tại. Nhân-quả của các event past.t với nhau có thể k cần quá mạnh, nhưng tính logic giữa event được kể trong past.t và event ở hiện tại nên có\""
+  - "posts/legacy/13-chuong-10-nguoi-duoc-moi.md (cảnh nhận lời mời của lab, bản cũ); assets/legacy/11-dan-y-phan-1.md (manh mối \"Chọn lab vì dữ liệu vệ tinh, vì những trang tinh vân\")"
   - "[[PROP-003]] (xương sống chuyển tiếp `locked 28/11`; bản Q1 28/11 chưa duyệt, dùng làm chất liệu)"
   - "[[PROP-025]] (bản 1/12 không duyệt; chất liệu)"
   - "chương đã đăng: 00 *Cô tịch*, 03 *Áo sơ mi trắng*, 05 *Sân khấu*, 05b *Sợ*, 05c *Tiếc nuối*; bible §8.2 (lịch GĐ1)"
@@ -34,6 +36,13 @@ Lá thứ tư, *Giỏ cam*, chưa chốt cảnh hiện tại (câu 4).
 
 Lồng phi tuyến vẫn đụng bốn luật `locked` (mục *Mở khóa*, không đổi so với bản 1).
 
+**Sửa theo tác giả 5/12 (bản 2.1):**
+
+1. **Cặp lá ↔ cảnh hiện tại phải nối bằng logic, không chỉ vần.** Hành động ở hiện tại suy ra được từ niềm tin mà lá kể, và không trái dữ kiện của lá. Mỗi cụm có một câu *logic* và một cạnh `caused-by` khai ở event hiện tại, trỏ về lá PAST (kèm `via`). Nhân quả giữa các lá PAST với nhau vẫn để yếu.
+2. **Vũ trụ ghép với cảnh nhận lab** (dữ liệu ảnh vệ tinh), không ghép với arcade.
+3. **Vũ trụ kể sớm**, vì nó là nền của nhiều cảnh hiện tại (bảng *Vũ trụ là nền*). *Tiếc nuối* đã đăng ở Đêm thứ 2, trước cảnh nhận lab, nên giữ chỗ. Thứ tự cụm là interlude trước, cảnh hiện tại sau: người đọc đã biết vì sao anh nói "lương cao nhất".
+4. *Giỏ cam* đổi cặp: bỏ Ngoại khóa 4 (dùng ngược chỉ vần, không suy ra được), chọn một cảnh anh không báo ai ở lab.
+
 ## options
 
 ### Đánh giá bản 1 (tóm tắt, 5/12)
@@ -53,7 +62,7 @@ Lồng phi tuyến vẫn đụng bốn luật `locked` (mục *Mở khóa*, khô
 | --- | --- | --- |
 | P1 | Tự đứng: đọc riêng vẫn hiểu niềm tin; cược, vỡ, kết luận ở trong lá | tác giả 5/12 |
 | P2 | Một niềm tin chủ, đủ vòng `values` → `belief-out` | [[PAST]] R1, [[SCH.event]] |
-| P3 | Vần với một cảnh hiện tại MĐ → GĐ1 khai báo niềm tin ấy bằng hành động | tác giả 4/12; [[PAST]] R2, R3 |
+| P3 | Nối **logic** với một cảnh hiện tại MĐ → GĐ1: hành động ở hiện tại suy ra được từ niềm tin của lá, và không trái dữ kiện của lá; vần thôi thì chưa đủ | tác giả 4/12, 5/12; [[PAST]] R2, R3 |
 | P4 | Không chịu trận: tự diễn giải → hành động; đọc lệch thì chỉ ra dữ kiện thiếu | [[PAST]] R5, [[FN.thuyen.lang-kinh]] |
 | P5 | Sự thật không nặng ký (quả cân vỡ), không khung công lý | [[LAW.truth.thuyen]] C1, C2 |
 | P6 | Có một vật nối được cảnh hiện tại hoặc một cụm khác | luật viết cho cụm ([[PROP-026]]) |
@@ -67,9 +76,10 @@ Cảnh lấy từ chương đã đăng và lịch GĐ1 (bible §8.2). Phần l�
 | --- | --- | --- | --- | --- |
 | [[B.thuyen-001]] | đêm sân sau summit, khung của *Sợ* (đã đăng) | MĐ | **giữ** (đã là cụm) | |
 | | cuộc gọi bốn phút, "Mỗi chữ anh nói ra là một cái gật đầu mà mẹ không thấy" (ch.3) | MĐ | phụ | vần, nhưng cảnh này hợp 004 hơn |
-| [[B.thuyen-001]] nâng cấp (kêu thì bị trả đũa; nhà có thì không được đau) | Ngoại khóa 4 *Trốn nhà đi đêm* (20/12): Nhi, con nhà có, kể chuyện nhà; anh không đáp kiểu "nhà em có thì đau chi" | GĐ1 | **đề xuất** | dùng ngược: anh biết câu ấy làm gì với người nghe |
-| | lab: model hỏng, anh không báo ai, gánh một mình | GĐ1 | dự phòng | THR.LAB chưa có lá |
-| [[B.thuyen-002]] | khung của *Tiếc nuối* (sách bọc nilon, đã đăng); gọi lại ở Ngoại khóa 3 *arcade vũ trụ* (7/12) | MĐ, GĐ1 | **giữ** (đã là cụm) | |
+| [[B.thuyen-001]] nâng cấp (kêu thì bị trả đũa; nhà có thì không được đau) | lab: có người đổ lỗi hay gài anh (manh mối cũ "script không ký tên trong file của Thảo"), anh không báo lão Tuấn hay thầy Bình, tự gỡ một mình | GĐ1 | **đề xuất** | logic: báo lên thì chuyện thành chuyện của người có quyền, rồi quay về anh nặng hơn. Chờ THR.LAB có lá |
+| | Ngoại khóa 4 *Trốn nhà đi đêm* (20/12), dùng ngược | GĐ1 | **loại** (5/12) | chỉ vần: hành vi không suy ra được từ niềm tin |
+| [[B.thuyen-002]] | **nhận lab** (sau summit, trước 28/10): trong tập lời mời anh rút tờ Astrea, ảnh vệ tinh; thầy Bình hỏi "Vì sao?", anh nghĩ tới cuốn sách vũ trụ và trả lời "Lương cao nhất ạ" (cảnh của ch.10 cũ) | MĐ | **đề xuất** (tác giả 5/12) | logic: thứ mình yêu thì giấu, hoặc cho nó một công dụng; ảnh vệ tinh là bầu trời có công dụng ([[B.thuyen-002]] `dien-giai` đại học: biến nó thành sản phẩm) |
+| | khung *Tiếc nuối* (sách bọc nilon, đã đăng); arcade vũ trụ (7/12); [[ROM.TN]] S6, S11, S19 | MĐ, GĐ1 | gọi lại | dùng dữ kiện của lá, không là cụm mới |
 | [[B.thuyen-033]] | lab: sửa lỗi cho chị Thảo, ghi *fix typo*, thầy khen chị (đã thử ở [[PROP-026]]) | GĐ1 (từ Buổi 3, 28/11) | **đề xuất** | vần trọn với lớp trưởng giữ công |
 | | quán lẩu: Phong nói sai con số, anh không cãi ([[PROP-026]]) | GĐ1 | loại cho Q1 | là [[B.thuyen-006]] lớp 7 (Q2) |
 | [[B.thuyen-024]] | summit: "để tràng vỗ tay kéo dài thêm hai giây, đúng như đã tính" (ch.5, đã đăng) | MĐ | **đề xuất** | đưa người ta đúng thứ họ công nhận |
@@ -77,6 +87,20 @@ Cảnh lấy từ chương đã đăng và lịch GĐ1 (bible §8.2). Phần l�
 | [[B.thuyen-004]] | mẹ nhắn "Mac ao so mi trang", anh gõ "Con cảm ơn mẹ", rồi mặc polo lên summit (ch.3, ch.5, đã đăng) | MĐ | **đề xuất** | thấy cái tử tế bằng vật, không nhận |
 | | Tết (30/1–6/2): Nhi đi Melbourne, anh ở lại OT; mẹ gửi đồ ra | GĐ1 | nơi đặt cụm | cần tác giả: mẹ gửi gì |
 | | gương "mẹ Nhi gỡ xương cá" ([[ROM.TN]] `past` `locked 31/10`) | GĐ1 | gọi lại | |
+
+### Vũ trụ là nền (tác giả 5/12: kể sớm)
+
+Các cảnh hiện tại đứng trên dữ kiện của lá *Mười hai ngày*. Lá phải đặt đủ những dữ kiện mà các cảnh ấy dùng tới; các cảnh ấy không được trái lá.
+
+| Cảnh hiện tại | Pha | Dữ kiện từ lá vũ trụ | Trạng thái cảnh |
+| --- | --- | --- | --- |
+| ch.0: ngôi sao đã chết, "cuốn sách sống được mười hai ngày", "từ năm tám tuổi" | (AFTER, kể trước) | trang ngôi sao đã chết ([[OBJ-002]] trang 1); mười hai ngày; tám tuổi | đã đăng |
+| summit: kể Sao Hôm, bỏ câu cuối của bố | MĐ | (Sao Hôm thuộc *Sợ*; vũ trụ là thứ anh mang lên sân khấu) | đã đăng |
+| **nhận lab**: chọn Astrea, ảnh vệ tinh, nói dối bằng lý do lương | MĐ | anh yêu vũ trụ; thứ mình yêu thì giấu hoặc cho công dụng | chưa đăng (ch.10 cũ là chất liệu) |
+| MUN: anh nói về vệ tinh với tư cách chủ tọa | MĐ | như trên; lần đầu cái anh yêu được người ta nghe, vì nó có công dụng | chưa đăng |
+| [[ROM.TN]] Buổi 1, ngoại khóa: học tiếng Anh từ video vũ trụ; "từ mấy ông già đứng giữa sa mạc chỉ lên trời" | MĐ, GĐ1 | vũ trụ là thứ anh tự học (thói quen ấy bắt đầu ở Q2, xem K12) | chưa đăng |
+| arcade vũ trụ (7/12); S11 thủ thỉ về Sao Hôm, tinh vân, "Chuyện nhảm thôi."; S19 Nhi trân trọng thứ bố anh từng vứt | GĐ1 | tinh vân con cua, ba tờ pơ-luya; *bố* là người bắt vứt; "chuyện nhảm" là câu che của 002 | chưa đăng |
+| Tết OT, Thiên Nhãn (ảnh vệ tinh); drone ([[THR.DR]]) | GĐ1, GĐ2 | bầu trời thành sản phẩm | chưa đăng |
 
 ### Ứng viên lá lớp 2 và quyết định
 
@@ -128,6 +152,8 @@ Cảnh lấy từ chương đã đăng và lịch GĐ1 (bible §8.2). Phần l�
 | K9 | Bố mẹ là người thường, phạt theo luật nhà; không lời bào chữa trên trang (hướng 19). Hậu chấn thương của bố mẹ: chưa chốt, chưa dùng |
 | K10 | Mẹ đã thấy Khánh làm vỡ phích: `must-hide` suốt Phần 1 |
 | K11 | Ở mọi interlude Q1 anh biết đúng những gì cột *Trạng thái* ghi tới thời điểm ấy (lăng kính chỉ lệch khi thiếu dữ kiện) |
+| K12 | Sau xe rác, Q1 không có cảnh anh công khai yêu vũ trụ; thói quen học tiếng Anh bằng video vũ trụ trên máy tính "để học tiếng Anh online" ([[ROM.TN]] seed) bắt đầu ở Q2. Q1-006 dùng quán net cho Toán, không trái điều này |
+| K13 | Mọi cảnh hiện tại nhớ về cuốn sách theo canon mới: **bản photo** vào xe rác, ba tờ pơ-luya tinh vân con cua trong hộp bút sắt, người bắt vứt là bố. Cảnh nhận lab của ch.10 cũ ("cuốn sách vũ trụ bìa xanh trong cái bao giấy vụn", "trang tinh vân xé vội… dưới đáy ngăn kéo") phải sửa theo khi viết lại |
 
 ### Lớp 2 · Lá kể
 
@@ -136,13 +162,24 @@ Id đặt khi tạo file, theo thời gian sống: `PAST.T.Q1-001`…`006`. Mỗ
 | Lá | Hàng lớp 1 | Niềm tin chủ | Cảnh hiện tại vần | Trang |
 | --- | --- | --- | --- | --- |
 | Q1-001 *Sợ* | 11/2010 → hè 2012 | 001 | đêm sân sau summit | đã đăng |
-| Q1-002 *Giỏ cam* | 3–6/2012 | 001 nâng cấp | Ngoại khóa 4 *Trốn nhà đi đêm* (đề xuất) | mới |
-| Q1-003 *Mười hai ngày* | 1–3/2013 | 002 | khung *Tiếc nuối*; arcade vũ trụ | đã đăng, sửa phần mua sách |
+| Q1-002 *Giỏ cam* | 3–6/2012 | 001 nâng cấp | lab: không báo ai khi bị gài (GĐ1) | mới |
+| Q1-003 *Mười hai ngày* | 1–3/2013 | 002 | **nhận lab** (MĐ); gọi lại ở MUN, ROM.TN, arcade | đã đăng (Đêm thứ 2, kể sớm), sửa phần mua sách |
 | Q1-004 *Khúc giữa* | 12/2013 | 004 | áo sơ mi trắng (ch.3, ch.5); Tết GĐ1 | mới |
 | Q1-005 *Tờ giấy có chữ ký của mẹ* | 3–5/2014 | 033 | lab: *fix typo* | mới |
 | Q1-006 *Có tờ mới thì ra* | 1–6/2015 | 024 | summit, hai giây vỗ tay; tất niên | mới |
 
 Chỉ có một cạnh nhân quả giữa các lá được giữ: Q1-006 `caused-by` Q1-001 (via [[B.thuyen-024]]), vì câu "Có tờ mới thì ra" ở tủ kính là lời hứa anh cầm suốt ba năm. Đây là cạnh, không phải điều kiện thứ tự kể: Q1-006 tự dựng lại câu ấy ở đoạn mở. Các lá khác chỉ dùng ràng buộc của lớp 1.
+
+**Logic lá ↔ hiện tại** (tác giả 5/12). Cạnh khai ở event hiện tại, trỏ về lá. Khi node hiện tại chưa có lá, khai ở mức node (chặng 2).
+
+| Cảnh hiện tại | `caused-by` | Logic: vì sao hành động suy ra từ lá |
+| --- | --- | --- |
+| đêm sân sau summit (khung *Sợ*) | Q1-001 (via [[B.thuyen-001]]) | đã đăng; cụm sẵn có |
+| lab, bị gài, không báo | Q1-002 (via [[B.thuyen-001]]) | ở lá, kêu lên khiến chuyện thành của bố và roi quay về nặng hơn; ở lab, báo lên lão Tuấn cũng là trao chuyện cho người có quyền. Anh gỡ một mình vì đã tính giá của việc kêu, không vì nhút nhát |
+| nhận lab | Q1-003 (via [[B.thuyen-002]]) | ở lá, thứ vô ích bị bắt vứt và chỉ ba tờ giấu được mới sống; ở hiện tại, anh chọn bầu trời ở dạng có công dụng (ảnh vệ tinh) và giấu lý do thật sau "lương cao nhất". Câu "Đọc cấy ni để mần chi? Thi có ra không?" của bố là câu anh đáp trước khi ai kịp hỏi |
+| áo sơ mi trắng (ch.3, ch.5) | Q1-004 (via [[B.thuyen-004]]) | ở lá, cái tử tế (khúc cá) đến từ người vừa phạt anh vì nói sự thật, nên anh thấy việc mà không nhận; ở hiện tại, anh thấy chiếc áo mẹ dặn, cảm ơn, rồi không mặc |
+| lab, *fix typo* | Q1-005 (via [[B.thuyen-033]]) | ở lá, sự thật có tờ nháp thua chỗ đứng của lớp trưởng; ở hiện tại, anh không giành công khi chưa đủ chỗ đứng, và giữ bản sửa đầy đủ cho ngày anh đủ cao |
+| summit, hai giây vỗ tay; tất niên | Q1-006 (via [[B.thuyen-024]]) | ở lá, tờ được ra hàng ngoài là tờ khớp thước của người cầm; ở hiện tại, anh đưa khán phòng và hội đồng đúng thứ họ chấm, giữ bản thật cho mình |
 
 #### Q1-001 · *Sợ* (đã đăng)
 
@@ -154,11 +191,15 @@ Giữ nguyên. Niềm tin chủ 001: "Mình đếm đúng cũng không ai tin. N
 - **Vỡ:** người lớn tin, và chuyện thành chuyện của bố. Bố mẹ Cường mang giỏ cam sang xin lỗi bố; anh bưng nước; bố cười "trẻ con có chi mô". Một tuần sau, ở cái mương, anh thấy hai bắp chân Cường đầy lằn roi rồi bị đẩy xuống. Anh về nói mình trượt chân; mẹ phạt vì rách áo, khen trước khách "lớn rồi, biết tự lo"; bữa sau mẹ bóc cam trong giỏ cho anh. Nhịp *nhà có*: Cường đánh Ty, cả xóm kéo sang đòi; bà hàng xóm: "mi thì sướng rồi, bố mi lo hết".
 - **Kết luận (đọc khớp, có dữ kiện lằn roi):** *Kêu thì cái roi đi qua lưng nhà khác rồi quay về mình, nặng hơn. Nhà mình có, nên mình không được đau.* (câu chữ chặng nâng cấp của [[B.thuyen-001]], file `locked`: trình trước khi ghi.)
 - **belief-out:** [[B.thuyen-001]] (chặng nâng cấp). **Vật:** giỏ cam. **Dữ kiện có thể lộ ở cụm khác:** không.
-- **Vần hiện tại (đề xuất):** Ngoại khóa 4: Nhi kể chuyện nhà, và anh không trả lời bằng câu người ta từng trả lời anh. Hành vi ấy là lựa chọn, không phải vô tình (luật cụm).
+- **Logic hiện tại (đề xuất, 5/12):** ở lab anh bị gài hoặc bị đổ lỗi, và anh không báo lên, tự gỡ một mình. Cảnh hiện tại phải cho thấy anh đã tính giá của việc báo: đó là lựa chọn, không phải sợ (luật cụm). Ngoại khóa 4 bỏ vì chỉ vần.
 
 #### Q1-003 · *Mười hai ngày* (*Tiếc nuối*, sửa)
 
 Giữ khung đã đăng: mười hai ngày, kể ba người, không ai nghe, xe rác, hai mươi ba bước, tự tay đưa, "con bổ xe", ba tờ pơ-luya, trang ngôi sao đã chết ([[OBJ-002]] trang 1). Sửa phần mua sách theo [[OBJ-002]] `locked 22/11`: ông kỹ sư, bản photo. Hai chỗ đọc lệch, mỗi chỗ một dữ kiện thiếu: xe bố thủng săm (không có tiếng máy); bố xét giấy bằng câu "thi có ra không", không bằng dáng vẻ. **belief-out:** [[B.thuyen-002]].
+
+- **Kể sớm, ghép với nhận lab (tác giả 5/12).** *Tiếc nuối* đã ở Đêm thứ 2, ngay sau summit; cảnh nhận lab đến sau nó trong thứ tự kể. Cụm là interlude trước, cảnh hiện tại sau. Khi thầy Bình hỏi "Vì sao?", người đọc biết câu trả lời thật, còn anh nói "Lương cao nhất ạ".
+- **Dữ kiện lá phải đặt cho các cảnh đứng trên nó** (bảng *Vũ trụ là nền*): trang ngôi sao đã chết; tinh vân con cua và ba tờ pơ-luya; người bắt vứt là bố, và câu "thi có ra không"; mười hai ngày, năm tám tuổi. Không thêm gì về vệ tinh vào lá: nối với lab là việc của cảnh hiện tại (lăng kính đọc ra), không phải lời tiên tri trong quá khứ.
+- **Ông kỹ sư** ([[OBJ-002]] `locked 22/11`) chưa ghi ngành. Nếu ông làm ngành gần bầu trời có công dụng (trắc địa, viễn thám), cảnh nhận lab có thêm một sợi logic; nhưng như thế dễ thành tiện tay quá (câu 4).
 
 #### Q1-004 · *Khúc giữa*
 
@@ -222,7 +263,7 @@ Cách làm giống Q1: lớp 1 từ xương sống `locked 28/11` (mười ba ch
 1. Duyệt hai lớp: bảng lớp 1 cùng mười một ràng buộc, và sáu lá lớp 2?
 2. 001 trên trang: *Sợ* gánh 001 bằng đếm bánh, cái cổng giữ `origin`. Giữ thế, hay đổi `origin` của 001 sang đếm bánh (file `locked`)?
 3. *Khúc giữa* chọn 004 làm niềm tin chủ, còn phích vỡ giữ `origin` của 033 nhưng không kể thành bài học của 033. Đồng ý?
-4. *Giỏ cam* vần với Ngoại khóa 4 (*Trốn nhà đi đêm*), dùng ngược: được không, hay chọn cảnh lab?
+4. Ông kỹ sư ở hiệu sách: để ngành mơ hồ, hay cho ông làm ngành gần bầu trời có công dụng (trắc địa, viễn thám)? *Giỏ cam* ghép với cảnh lab bị gài, không báo: tác giả có cảnh GĐ1 nào cụ thể không (manh mối cũ: script không ký tên trong file của Thảo)?
 5. Cụm *Khúc giữa* đặt ở Tết GĐ1: mẹ gửi gì ra Hà Nội?
 6. Mở khóa bốn luật theo câu chữ trên?
 7. Mẹ đã thấy em làm vỡ phích: giữ làm sự thật giấu? Có lộ ở hồi phục không?
