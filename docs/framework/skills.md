@@ -40,6 +40,7 @@ Not a skill: `compound-words-sweep`, `add-event`, `record-decision`, `sync-bluep
 6. **No story facts inside skills:** no character snapshots, chapter numbers, dates, motif lists. Point to the owner file.
 7. **Style rules** come from `rules/registers.md` §0 (including the compound-words rule, [[TEC.lexicon.compound]]), not from a copy.
 8. **Transitional:** until a folder is migrated, use the old sources listed in the GUIDELINES transitional table.
+9. **Toolkit, not checklist:** a skill that produces story material runs the service in [workflow](workflow.md): generators, more candidates than slots, dropped items reported. It never maps its inputs one to one onto slots.
 
 ## Gaps this map shows
 

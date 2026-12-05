@@ -22,8 +22,10 @@ Read this first in every session. It says how to work on the story. For what the
 5. **Never edit generated content** (`<!-- SINH -->` blocks, `_views/`, `symbols.md`). Change the source and re-run the tooling.
 6. **Chapter text is the author's.** Do not touch published chapters except in a writing task that asks for it; then change only what the task names.
 7. **Story text in Vietnamese, conventions in English.**
-8. **Published chapters win.** Before adding anything that happens on a date, check the published chapters around that date (`content/posts/vercel/`): what they show outranks any plan or request. A clash becomes a `Q-`, and the new thing stays proposed.
+8. **Published chapters win.** Before adding anything that happens on a date, check the published chapters around that date (`content/posts/vercel/`): what they show outranks any plan or request. A clash becomes a `Q-`, and the new thing stays proposed. They are also models the engine can use: call back, invert or raise what they show.
 9. **Before you say "done":** run `npm run canon:check`; no new errors. Checks still `planned` are yours to do by reading.
+10. **Toolkit, not checklist.** Every entity, every published chapter and every idea or reference the author gives you is a **model**: a static factor you pass to a tool or leave out, never a condition to tick. The **tools** are the engine in `engine/`: operators ([[OP]]) and generators (`GEN.<effect>`) that take models and create beats and events. Laws and style are models carried in the context and extracted by the tools that read them (laws always complete; style varied only through a derived context); criteria are the postconditions of the tools you used. Work through the service in [workflow.md](../docs/framework/workflow.md): effect first → generate more candidates than you need, some from no input → judge by postconditions → keep, upgrade, merge, invert or drop → report what you dropped and why. Mapping inputs one to one, keeping everything, or pouring the author's words into a template is the failure this rule stops. When the author corrects you, change the work, not a scoring table.
+    *Tác giả, 30/11:* "framework là cung cấp toolkit, không phải mỗi criteria" · *01/12:* entities are models (static factors), tools are engine that create things.
 
 ## Contents
 
@@ -50,6 +52,7 @@ Read this first in every session. It says how to work on the story. For what the
 | Audit a range of chapters | [tasks/audit.md](guidelines/tasks/audit.md) |
 | Convert chapters for a cross-posting site | [tasks/crosspost-convert.md](guidelines/tasks/crosspost-convert.md) |
 | Sweep design text for the compound-words rule (scan and fix) | [tasks/compound-words-sweep.md](guidelines/tasks/compound-words-sweep.md) |
+| Harvest words and devices from sources the author gives (links) | [tasks/harvest-sources.md](guidelines/tasks/harvest-sources.md) |
 
 ## Transitional mode (until migration B3–B8 is done)
 

@@ -25,6 +25,7 @@ Entity definitions (fields, types, per-kind rules) live in [`content/schemas/`](
 6. **Events are leaves.** An event is the last node of a storyline tree. It declares only what is its own; everything inherited (laws, register, voices, goal chain, state before) is resolved by the tooling into a generated block.
 7. **Blueprints combine events into chapters.** Output is the written chapter; tracing back reads the blueprint, not the chapter.
 8. **Declare little, generate the rest.** Generated content is marked and never edited by hand; `canon:check` enforces it.
+9. **Toolkit, not checklist** `agreed 01/12`. Entities are models (static factors); tools are the engine in `engine/`: operators and generators that take models and create events. Criteria are postconditions of tools that judge the result. See [workflow](workflow.md).
 
 ## Concept map
 
@@ -36,6 +37,7 @@ Entity definitions (fields, types, per-kind rules) live in [`content/schemas/`](
 | Domain core, ADR base | axes, constitution | `content/core/` |
 | Scoped lint rules, policy | laws | `content/rules/` |
 | Library | style: registers, patterns, techniques | `content/lib/` |
+| Service layer | operators `OP`, generators `GEN`, renderers `REN` (typed functions over entity kinds) | `content/engine/` |
 | Dimension tables, classes | characters, groups, settings, objects, secrets | `content/world/` |
 | Fact tables | nodes; events as leaf rows | `content/storylines/` |
 | Hyperedge, mediator | intersections (folders with their own id, foreign keys to ≥2 nodes; own events only with an own goal) | `content/storylines/intersections/` |
@@ -59,6 +61,7 @@ Entity definitions (fields, types, per-kind rules) live in [`content/schemas/`](
 | [rules-engine.md](rules-engine.md) | constitution → law → decree → override, selectors, overlap resolution, phase effect | draft |
 | [library.md](library.md) | style, default style, fallback, R0 alert | agreed |
 | [storylines.md](storylines.md) | trees, nodes, goals, event leaves, inheritance and the resolved block, intersections | draft |
+| [workflow.md](workflow.md) | operators, generators, service: how a request becomes events; entities as models, engine as tools | agreed |
 | [blueprints.md](blueprints.md) | chapter blueprints, scenes, roles, anchors, sync lifecycle, outputs | draft |
 | [tooling.md](tooling.md) | `canon:check` and its laws, generated views, graph page, Obsidian setup | draft |
 | [skills.md](skills.md) | which skill works on which layer, rules for skills, gaps, migration of the old skills | draft |

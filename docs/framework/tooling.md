@@ -40,6 +40,7 @@ sources:
 | `LAW.check.level-parent` | a child node outweighs its parent in a phase | nodes | built |
 | `LAW.check.cardinality` | a link field holds too few or too many targets, a target of the wrong kind, or out of scope (goal of another owner, belief of a non-participant); rows and counts: [relationships](relationships.md#registry) | entities with a registry row | built |
 | `LAW.check.info-valid` | an event uses an info item before its `valid-from` (warning; the item waits for the timeline) | events, `info/` | built |
+| `LAW.check.generated-by` | an event's `generated-by` points to no proposal, or to one without a `dropped` and a `trace`/`candidates` section (warning; [workflow](workflow.md#generated-by)) | events | built |
 | `LAW.check.id-grammar` | an id breaks the grammar or its parent part disagrees with `parent` | all | planned |
 | `LAW.check.id-immutable` | an id changed since the previous commit without an alias | all | planned |
 | `LAW.check.layer` | a reference goes against the layer direction | `world/`, `storylines/`, `rules/`, `core/` | planned |

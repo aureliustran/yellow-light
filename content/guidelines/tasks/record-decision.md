@@ -11,7 +11,7 @@ sources:
 **Trigger:** "chốt …", "ok cái này", "chọn phương án 2", an answer to a `Q-`.
 
 ## Input
-The author's words; the question or proposal they answer.
+The author's words; the question or proposal they answer. Only decisions are recorded verbatim; ideas and references the author gives for design are materials ([workflow](../../../docs/framework/workflow.md)), not decisions.
 
 ## Steps
 1. Write the decision verbatim (the author's meaning, not your paraphrase) as a new `D-NNN` with the date in `canon/` decisions (until migrated: the decision log the author uses, or `canon/bible-v2.md` with the label `` `locked dd/mm` ``).
