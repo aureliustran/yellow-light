@@ -385,19 +385,19 @@ Tác giả trả lời các câu chặn:
 
 - **Gốc tự diễn giải (tác giả 28/11):** "sự tự diễn giải có thể khởi đầu từ các sự kiện bộc lộ cảm xúc nhưng không ai quan tâm, tự quan sát từ bé." Ghi vào [[PAST]] R5 (mục *Gốc*); thêm Chặng 0 · mầm non (`proposed`).
 
-- **Kế hoạch sự kiện Q1 (tác giả 28/11: "từ đấy, plan event cho Q1"):** [[PROP-025]] (`proposed`).
+- **Kế hoạch sự kiện Q1 (tác giả 28/11: "từ đấy, plan event cho Q1"):** [[PROP-034]] (`proposed`).
 
 - **Nội dung sách làm giá trị trừu tượng (tác giả 28/11):** khái niệm và ý nghĩa phải nối với một giá trị hiện sinh, như bài văn. Trong năm trang Claude đề xuất, **chỉ duyệt trang 1** (ngôi sao đã chết → [[AX1]]), vì nó nối chương 0. Ghi ở [[OBJ-002#pages]]. Bốn trang còn lại không duyệt.
 
 - **Sự thật (tác giả 28/11):** "đừng dùng từ lẽ phải, đúng, công lý. dùng từ sự thật, và về sau thuyên coi sự thật như 1 công cụ hơn là tham số cho cán cân công lý." Không duyệt hình tượng (trang Galileo, Sao Diêm Vương); giữ quan niệm, làm thành luật: [[LAW.truth.thuyen]] (căn cứ [[ART.0]] điều 0.10, câu chữ `proposed`).
 
-- **Q1 là cuộc chơi (tác giả 28/11):** "về Q1, có thể viết theo form đọc người từ sớm, sử dụng lăng kính, nhưng dữ liệu quá ít nên đưa ra kết quả như đã thống nhất. Anh phải liên tục predict, outmaneuver bởi vì quyết định và hành động của người khác khiến anh cảm thấy không an toàn, ngoài việc không ai quan tâm ra. Đặt anh vào cuộc chơi từ lúc bé, bắt buộc anh phải chống đối, qua quá trình đấu tranh hình thành niềm tin và tư duy từ niềm tin sớm (trong vòng lặp)." Cách áp vào kế hoạch: chờ duyệt ([[PROP-025]]).
+- **Q1 là cuộc chơi (tác giả 28/11):** "về Q1, có thể viết theo form đọc người từ sớm, sử dụng lăng kính, nhưng dữ liệu quá ít nên đưa ra kết quả như đã thống nhất. Anh phải liên tục predict, outmaneuver bởi vì quyết định và hành động của người khác khiến anh cảm thấy không an toàn, ngoài việc không ai quan tâm ra. Đặt anh vào cuộc chơi từ lúc bé, bắt buộc anh phải chống đối, qua quá trình đấu tranh hình thành niềm tin và tư duy từ niềm tin sớm (trong vòng lặp)." Cách áp vào kế hoạch: chờ duyệt ([[PROP-034]]).
 
 - **Lăng kính (tác giả 28/11):** "Lăng kính khách quan không có mù. Chỉ có thiếu dữ kiện mới làm lăng kính lệch." Ghi vào [[FN.thuyen.lang-kinh]], thay "mù với lòng người" (04/11).
 
-- **Bỏ luật, nguyên tắc (tác giả 28/11):** "Bỏ về luật, nguyên tắc. Chỉ có sự thật do anh đọc ra, dùng làm công cụ." Bản bàn cờ bằng mười bộ luật không viết bỏ; [[PROP-025]] mục 1b viết lại thành sự thật anh đọc ra về từng người.
+- **Bỏ luật, nguyên tắc (tác giả 28/11):** "Bỏ về luật, nguyên tắc. Chỉ có sự thật do anh đọc ra, dùng làm công cụ." Bản bàn cờ bằng mười bộ luật không viết bỏ; [[PROP-034]] mục 1b viết lại thành sự thật anh đọc ra về từng người.
 
-- **Bản viết lại theo bộ công cụ (tác giả 1/12):** [[PROP-025]] bản 1/12 **không duyệt**. Tác giả: khả năng cần đi sâu vào các nhân vật phụ trong PAST.T; trước mắt tác giả đề xuất một số bệnh tâm lý cho bố mẹ Thuyên.
+- **Bản viết lại theo bộ công cụ (tác giả 1/12):** [[PROP-034]] bản 1/12 **không duyệt**. Tác giả: khả năng cần đi sâu vào các nhân vật phụ trong PAST.T; trước mắt tác giả đề xuất một số bệnh tâm lý cho bố mẹ Thuyên.
 
 ## questions
 

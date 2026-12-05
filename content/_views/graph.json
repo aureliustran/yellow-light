@@ -1940,9 +1940,9 @@
    "effective": ""
   },
   {
-   "id": "PROP-026",
+   "id": "PROP-035",
    "path": "proposals/eval-phi-tuyen-past-t.md",
-   "title": "PROP-026 · Đánh giá: Claude có viết PAST.T lồng ghép phi tuyến được không",
+   "title": "PROP-035 · Đánh giá: Claude có viết PAST.T lồng ghép phi tuyến được không",
    "layer": "proposals",
    "kind": "proposal",
    "status": "proposed",
@@ -2020,9 +2020,9 @@
    "effective": ""
   },
   {
-   "id": "PROP-025",
+   "id": "PROP-034",
    "path": "proposals/past-t-q1-plan-su-kien.md",
-   "title": "PROP-025 · Kế hoạch sự kiện Q1 của Thuyên",
+   "title": "PROP-034 · Kế hoạch sự kiện Q1 của Thuyên",
    "layer": "proposals",
    "kind": "proposal",
    "status": "proposed",
@@ -5199,12 +5199,12 @@
   },
   {
    "s": "mau-phi-tuyen-033-006",
-   "t": "PROP-025",
+   "t": "PROP-034",
    "type": "link"
   },
   {
    "s": "mau-phi-tuyen-033-006",
-   "t": "PROP-026",
+   "t": "PROP-035",
    "type": "link"
   },
   {
@@ -6708,37 +6708,37 @@
    "type": "link"
   },
   {
-   "s": "PROP-026",
+   "s": "PROP-035",
    "t": "PAST.T",
    "type": "touches"
   },
   {
-   "s": "PROP-026",
+   "s": "PROP-035",
    "t": "PAST",
    "type": "touches"
   },
   {
-   "s": "PROP-026",
+   "s": "PROP-035",
    "t": "mau-phi-tuyen-033-006",
    "type": "sources"
   },
   {
-   "s": "PROP-026",
+   "s": "PROP-035",
    "t": "B.thuyen-033",
    "type": "link"
   },
   {
-   "s": "PROP-026",
+   "s": "PROP-035",
    "t": "B.thuyen-006",
    "type": "link"
   },
   {
-   "s": "PROP-026",
-   "t": "PROP-025",
+   "s": "PROP-035",
+   "t": "PROP-034",
    "type": "link"
   },
   {
-   "s": "PROP-026",
+   "s": "PROP-035",
    "t": "TEC.interiority.self-inference",
    "type": "link"
   },
@@ -6825,6 +6825,11 @@
   {
    "s": "PROP-026",
    "t": "REG.noi-tam",
+   "type": "link"
+  },
+  {
+   "s": "PROP-026",
+   "t": "TEC.interiority.self-inference",
    "type": "link"
   },
   {
@@ -7114,7 +7119,7 @@
   },
   {
    "s": "PROP-033",
-   "t": "PROP-026",
+   "t": "PROP-035",
    "type": "link"
   },
   {
@@ -7164,7 +7169,7 @@
   },
   {
    "s": "PROP-032",
-   "t": "PROP-026",
+   "t": "PROP-035",
    "type": "sources"
   },
   {
@@ -7174,7 +7179,7 @@
   },
   {
    "s": "PROP-032",
-   "t": "PROP-025",
+   "t": "PROP-034",
    "type": "sources"
   },
   {
@@ -7209,7 +7214,7 @@
   },
   {
    "s": "PROP-032",
-   "t": "PROP-026",
+   "t": "PROP-035",
    "type": "link"
   },
   {
@@ -7219,7 +7224,7 @@
   },
   {
    "s": "PROP-032",
-   "t": "PROP-025",
+   "t": "PROP-034",
    "type": "link"
   },
   {
@@ -7283,172 +7288,172 @@
    "type": "link"
   },
   {
-   "s": "PROP-025",
+   "s": "PROP-034",
    "t": "PAST.T.Q1",
    "type": "touches"
   },
   {
-   "s": "PROP-025",
+   "s": "PROP-034",
    "t": "PROP-003",
    "type": "touches"
   },
   {
-   "s": "PROP-025",
+   "s": "PROP-034",
    "t": "CH.thuyen.beliefs",
    "type": "touches"
   },
   {
-   "s": "PROP-025",
+   "s": "PROP-034",
    "t": "CH.thuyen.values",
    "type": "touches"
   },
   {
-   "s": "PROP-025",
+   "s": "PROP-034",
    "t": "PROP-003",
    "type": "sources"
   },
   {
-   "s": "PROP-025",
+   "s": "PROP-034",
    "t": "hoc-lieu-q1",
    "type": "sources"
   },
   {
-   "s": "PROP-025",
+   "s": "PROP-034",
    "t": "PAST",
    "type": "sources"
   },
   {
-   "s": "PROP-025",
+   "s": "PROP-034",
    "t": "PROP-003",
    "type": "link"
   },
   {
-   "s": "PROP-025",
+   "s": "PROP-034",
    "t": "SCH.event",
    "type": "link"
   },
   {
-   "s": "PROP-025",
+   "s": "PROP-034",
    "t": "PAST",
    "type": "link"
   },
   {
-   "s": "PROP-025",
+   "s": "PROP-034",
    "t": "PAST.T.Q1",
    "type": "link"
   },
   {
-   "s": "PROP-025",
+   "s": "PROP-034",
    "t": "PAST.T",
    "type": "link"
   },
   {
-   "s": "PROP-025",
+   "s": "PROP-034",
    "t": "LAW.harm.pain",
    "type": "link"
   },
   {
-   "s": "PROP-025",
+   "s": "PROP-034",
    "t": "FN.thuyen.lang-kinh",
    "type": "link"
   },
   {
-   "s": "PROP-025",
+   "s": "PROP-034",
    "t": "CH.thuyen.voice",
    "type": "link"
   },
   {
-   "s": "PROP-025",
+   "s": "PROP-034",
    "t": "LAW.truth.thuyen",
    "type": "link"
   },
   {
-   "s": "PROP-025",
+   "s": "PROP-034",
    "t": "V.thuyen-004",
    "type": "link"
   },
   {
-   "s": "PROP-025",
+   "s": "PROP-034",
    "t": "V.thuyen-010",
    "type": "link"
   },
   {
-   "s": "PROP-025",
+   "s": "PROP-034",
    "t": "AX3",
    "type": "link"
   },
   {
-   "s": "PROP-025",
+   "s": "PROP-034",
    "t": "AX9",
    "type": "link"
   },
   {
-   "s": "PROP-025",
+   "s": "PROP-034",
    "t": "FN.thuyen.cai-goi",
    "type": "link"
   },
   {
-   "s": "PROP-025",
+   "s": "PROP-034",
    "t": "B.thuyen-001",
    "type": "link"
   },
   {
-   "s": "PROP-025",
+   "s": "PROP-034",
    "t": "B.thuyen-024",
    "type": "link"
   },
   {
-   "s": "PROP-025",
+   "s": "PROP-034",
    "t": "B.thuyen-002",
    "type": "link"
   },
   {
-   "s": "PROP-025",
+   "s": "PROP-034",
    "t": "B.thuyen-033",
    "type": "link"
   },
   {
-   "s": "PROP-025",
+   "s": "PROP-034",
    "t": "B.thuyen-004",
    "type": "link"
   },
   {
-   "s": "PROP-025",
+   "s": "PROP-034",
    "t": "OBJ-002",
    "type": "link"
   },
   {
-   "s": "PROP-025",
+   "s": "PROP-034",
    "t": "FN.thuyen.hai-to-nhap",
    "type": "link"
   },
   {
-   "s": "PROP-025",
+   "s": "PROP-034",
    "t": "OBJ-001",
    "type": "link"
   },
   {
-   "s": "PROP-025",
+   "s": "PROP-034",
    "t": "FN.thuyen.phong-kin",
    "type": "link"
   },
   {
-   "s": "PROP-025",
+   "s": "PROP-034",
    "t": "FN.thuyen.phuong-trinh",
    "type": "link"
   },
   {
-   "s": "PROP-025",
+   "s": "PROP-034",
    "t": "CH.thuyen",
    "type": "link"
   },
   {
-   "s": "PROP-025",
+   "s": "PROP-034",
    "t": "FAM.T",
    "type": "link"
   },
   {
-   "s": "PROP-025",
+   "s": "PROP-034",
    "t": "B.thuyen-026",
    "type": "link"
   },
@@ -7664,7 +7669,7 @@
   },
   {
    "s": "PROP-003",
-   "t": "PROP-025",
+   "t": "PROP-034",
    "type": "link"
   },
   {
@@ -16798,7 +16803,7 @@
    "type": "ref"
   },
   {
-   "s": "PROP-026",
+   "s": "PROP-035",
    "t": "SPEC.relationships",
    "type": "ref"
   },
@@ -17198,7 +17203,7 @@
    "type": "ref"
   },
   {
-   "s": "PROP-025",
+   "s": "PROP-034",
    "t": "registers",
    "type": "ref"
   },

@@ -1,5 +1,5 @@
 ---
-id: PROP-025
+id: PROP-034
 kind: proposal
 status: proposed
 updated: 2026-12-01
@@ -12,7 +12,7 @@ sources:
   - "[[PAST]] R5 (không chịu trận, `locked 28/11`)"
   - "tác giả 28/11: \"từ đấy, plan event cho Q1\""
 ---
-# PROP-025 · Kế hoạch sự kiện Q1 của Thuyên
+# PROP-034 · Kế hoạch sự kiện Q1 của Thuyên
 
 Kế hoạch dựng từ bản đề xuất sự kiện Q1 ([[PROP-003]]) và kho học liệu: mỗi lá có **vòng của lá** ([[SCH.event]]: `values` → `event` → `outcome` → `reflect` → `belief-out`), **mục đích trong cốt truyện**, **kỹ thuật** mượn từ học liệu, kiểu của [[PAST]] R5, và **cách lên trang** (cảnh, nén, nhịp). Toàn bộ `proposed`; chưa tạo file lá. Phạm vi: Q1 (tác giả 28/11: không duyệt Q2–Q5).
 

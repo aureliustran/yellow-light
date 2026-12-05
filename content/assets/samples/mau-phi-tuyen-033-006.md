@@ -1,6 +1,6 @@
 # Mẫu thử: kể phi tuyến, hai cụm (006 trước, 033 sau)
 
-Dec 4, 2026 · @aureliustran. **Mẫu thử cho bài đánh giá kể phi tuyến, không phải canon.** Các lá quá khứ lấy từ đề xuất chưa duyệt ([[PROP-025]]) và bản nháp *Hai nửa* (`claude/ban-nhap/thu-v5/mau-ch06-hai-nua.md`); các cảnh hiện tại là cảnh giả định cho bài thử (chi tiết của ROM.TN, THR.LAB chưa có lá). Thứ tự dưới đây là **thứ tự kể**: lớp 7 đứng trước lớp 4. Báo cáo đánh giá: [[PROP-026]].
+Dec 4, 2026 · @aureliustran. **Mẫu thử cho bài đánh giá kể phi tuyến, không phải canon.** Các lá quá khứ lấy từ đề xuất chưa duyệt ([[PROP-034]]) và bản nháp *Hai nửa* (`claude/ban-nhap/thu-v5/mau-ch06-hai-nua.md`); các cảnh hiện tại là cảnh giả định cho bài thử (chi tiết của ROM.TN, THR.LAB chưa có lá). Thứ tự dưới đây là **thứ tự kể**: lớp 7 đứng trước lớp 4. Báo cáo đánh giá: [[PROP-035]].
 
 ---
 

@@ -7,13 +7,13 @@ by: PAST
 aliases: ["past-t-q1-la-niem-tin", "lá Q1 theo niềm tin", "Q1 hai lớp"]
 touches: ["[[PAST.T.Q1]]", "[[PAST.T]]", "[[PAST]]"]
 sources:
-  - "tác giả 4/12 ([[PROP-026]] `decisions 4/12`): viết storylines PAST.T đầy đủ trước, tập trung vào niềm tin, giảm số lượng; blueprint chèn sau"
+  - "tác giả 4/12 ([[PROP-035]] `decisions 4/12`): viết storylines PAST.T đầy đủ trước, tập trung vào niềm tin, giảm số lượng; blueprint chèn sau"
   - "tác giả 5/12 (không duyệt bản 1): \"q1 này là để viết theo mạch tuyến tính, mục đích của q1 viết theo phi tuyến thì focus mạnh hơn tới niềm tin mà nó thể hiện và sự liên kết theo mạch nhân-quả giữa các sự kiện yếu hơn (event sau k bắt buộc mqh này với event trước, nhưng những ràng buộc về mặt logic giữa 2 sự kiện vẫn có. nhân quả là optional). thiết kế theo mạch tuyến tính để đảm bảo sự nhất quán trong past.t, nhưng cách kể phi tuyến thì cần nội dung event khác.\"; duyệt hướng tách hai lớp"
   - "tác giả 5/12 (bản 2): \"Phần vũ trụ nên để ở phần nhận job ở lab (liên quan đến vệ tinh). can nhắc sự kiện về vũ trụ nên để sớm, bởi vì phần đấy làm base cho nhiều sự kiện ở hiện tại. Nhân-quả của các event past.t với nhau có thể k cần quá mạnh, nhưng tính logic giữa event được kể trong past.t và event ở hiện tại nên có\""
   - "tác giả 5/12 (bản 2.1): \"chưa ép buộc cần cảnh ở storyline hiện tại để gán với event trong past.t. mục tiêu tối thượng là thiết kể past.t phù hợp và sau đấy trong quá trình phát triển storyline ở hiện tại thì sẽ notify khi … event phù hợp xuất hiện, và lúc link giữa 2 event cần đảm bảo tính logic\"; Claude thêm điều kiện nối và hạn chót kể; tác giả: \"Yes, revise\""
   - "posts/legacy/13-chuong-10-nguoi-duoc-moi.md (cảnh nhận lời mời của lab, bản cũ); assets/legacy/11-dan-y-phan-1.md (manh mối \"Chọn lab vì dữ liệu vệ tinh, vì những trang tinh vân\")"
   - "[[PROP-003]] (xương sống chuyển tiếp `locked 28/11`; bản Q1 28/11 chưa duyệt, dùng làm chất liệu)"
-  - "[[PROP-025]] (bản 1/12 không duyệt; chất liệu)"
+  - "[[PROP-034]] (bản 1/12 không duyệt; chất liệu)"
   - "chương đã đăng: 00 *Cô tịch*, 03 *Áo sơ mi trắng*, 05 *Sân khấu*, 05b *Sợ*, 05c *Tiếc nuối*; bible §8.2 (lịch GĐ1)"
 ---
 # PROP-032 · PAST.T.Q1 hai lớp: tuyến tính để nhất quán, phi tuyến để kể
@@ -68,7 +68,7 @@ Lồng phi tuyến vẫn đụng bốn luật `locked` (mục *Mở khóa*).
 | P3 | Có điều kiện nối và hạn chót kể; điều kiện nối viết sao cho người khai cạnh kiểm được logic | tác giả 5/12 |
 | P4 | Không chịu trận: tự diễn giải → hành động; đọc lệch thì chỉ ra dữ kiện thiếu | [[PAST]] R5, [[FN.thuyen.lang-kinh]] |
 | P5 | Sự thật không nặng ký (quả cân vỡ), không khung công lý | [[LAW.truth.thuyen]] C1, C2 |
-| P6 | Có một vật mà cụm khác hoặc cảnh hiện tại nhặt lại được | luật viết cho cụm ([[PROP-026]]) |
+| P6 | Có một vật mà cụm khác hoặc cảnh hiện tại nhặt lại được | luật viết cho cụm ([[PROP-035]]) |
 | P7 | Không phạm ràng buộc lớp 1; chương đã đăng thắng | GUIDE luật 8 |
 
 ### Ứng viên lá lớp 2 và quyết định
@@ -82,8 +82,8 @@ Lồng phi tuyến vẫn đụng bốn luật `locked` (mục *Mở khóa*).
 | Khúc cá (004) thành lá riêng | **không**; nhịp cuối của *Mi nói đi* | 004 `seen: khong`, không có kết luận nhận thức, nên không tranh bài học với 033 |
 | Cho xem bài + bản kiểm điểm (*Tờ giấy có chữ ký của mẹ*) | **giữ** | Tự đứng; chặng "chỗ đứng" của 033, khác *Mi nói đi* (phát ngôn bị phạt) |
 | Violympic + lá số + hàng ngoài cùng (*Có tờ mới thì ra*) | **gộp một lá** | Một vòng 024: cược, thua, đọc ra thước, đổi, được |
-| Nhịp 004 lặp sau mỗi lá | **loại** | Lỗi giải thích quá tay ([[PROP-026]]) |
-| A0, A1, A2, A3, A5, B3, C1, C2, D3, E0, chặng 0, các lá mới của [[PROP-025]] | **loại** hoặc **đảo sang Q2** | Như bảng ứng viên của bản 1 (`ca529ef`) |
+| Nhịp 004 lặp sau mỗi lá | **loại** | Lỗi giải thích quá tay ([[PROP-035]]) |
+| A0, A1, A2, A3, A5, B3, C1, C2, D3, E0, chặng 0, các lá mới của [[PROP-034]] | **loại** hoặc **đảo sang Q2** | Như bảng ứng viên của bản 1 (`ca529ef`) |
 
 ## recommendation
 
@@ -196,10 +196,10 @@ Giữ khung đã đăng: mười hai ngày, kể ba người, không ai nghe, xe
 - **Vỡ:** cô thu cả hai bài (tác giả 28/11). Lớp trưởng nói trước, chắc giọng: "bạn cứ nghiêng sang, con không xem". Anh đưa tờ nháp có cách giải riêng mà bài kia chép nguyên: sự thật có bằng chứng. "Giống nhau thì ai chép ai cô biết mô"; "còn cãi". Lớp trưởng được làm lại "vì chưa vi phạm lần nào"; học bạ ghi anh "gian lận". Cô bắt viết bản kiểm điểm; anh viết nhận chép bài, câu nào cũng tròn; mẹ ký mà không đọc.
 - **Kết luận (đọc khớp):** lời nói dối trơn tru có chữ ký, sự thật có tờ nháp thì không. *Chỗ đứng nặng hơn sự thật* ([[LAW.truth.thuyen]] C2). Kết bằng hành động: anh gấp bản kiểm điểm làm tư, nộp đúng hạn.
 - **belief-out:** [[B.thuyen-033]] (chặng "cần chỗ cao"; câu chữ `locked` dùng khung "lẽ phải", đổi khi tác giả duyệt).
-- **Vật:** tờ giấy có chữ ký của mẹ (vật nối đã thử ở [[PROP-026]]).
+- **Vật:** tờ giấy có chữ ký của mẹ (vật nối đã thử ở [[PROP-035]]).
 - **link · phải:** anh có sự thật (bằng chứng, công sức) mà để người có chỗ đứng hơn giữ phần được nhận, và cảnh cho thấy đó là nước đi (anh giữ bản thật, chờ đủ cao).
 - **link · không được trái:** anh không tranh công công khai khi chưa có chỗ đứng.
-- **Gợi ý (không ràng buộc):** lab, *fix typo* cho chị Thảo (đã thử ở [[PROP-026]]).
+- **Gợi ý (không ràng buộc):** lab, *fix typo* cho chị Thảo (đã thử ở [[PROP-035]]).
 - **tell-by:** P1.
 
 #### Q1-006 · *Có tờ mới thì ra*

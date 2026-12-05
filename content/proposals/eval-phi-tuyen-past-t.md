@@ -1,5 +1,5 @@
 ---
-id: PROP-026
+id: PROP-035
 kind: proposal
 status: proposed
 updated: 2026-12-04
@@ -10,7 +10,7 @@ sources:
   - "tác giả 4/12: đề xuất lồng PAST.T vào các storyline khác (MĐ → GĐ1), cảnh hiện tại khai báo niềm tin, interlude giải thích; \"m hãy làm phần evaluation này. còn việc xử lý toàn bộ past.t lồng ghép vào storyline khác t nghĩ sẽ để session khác làm\""
   - "[[assets/samples/mau-phi-tuyen-033-006|assets/samples/mau-phi-tuyen-033-006.md]] (văn bản thử)"
 ---
-# PROP-026 · Đánh giá: Claude có viết PAST.T lồng ghép phi tuyến được không
+# PROP-035 · Đánh giá: Claude có viết PAST.T lồng ghép phi tuyến được không
 
 ## summary
 
@@ -28,7 +28,7 @@ Thiết kế bài thử:
 | Thứ tự sống | lớp 4 (cho xem bài, bản kiểm điểm) → lớp 7 (bẻ roi) |
 | Thứ tự kể | cụm 1: cảnh hiện tại (quán lẩu, Phong nói sai con số, anh không cãi, gửi đường dẫn cho Nhi lúc nửa đêm) → interlude lớp 7; cụm 2: cảnh hiện tại (lab, sửa lỗi cho chị Thảo, ghi *fix typo*, thầy khen chị) → interlude lớp 4 |
 | Móc câu | cụm 1: "Anh biết điều đó từ năm lớp bốn, từ một tờ giấy có chữ ký của mẹ." → cụm 2 trả: mẹ ký bản kiểm điểm mà không đọc |
-| Nguồn | lá chưa duyệt của [[PROP-025]]; bản nháp *Hai nửa* (`claude/ban-nhap/thu-v5/mau-ch06-hai-nua.md`); cảnh hiện tại là giả định (ROM.TN, THR.LAB chưa có lá) |
+| Nguồn | lá chưa duyệt của [[PROP-034]]; bản nháp *Hai nửa* (`claude/ban-nhap/thu-v5/mau-ch06-hai-nua.md`); cảnh hiện tại là giả định (ROM.TN, THR.LAB chưa có lá) |
 | Người đọc | một agent mới, chỉ nhận văn bản theo thứ tự kể, trả lời bảy câu (dòng thời gian, móc câu, hồi tưởng có giải thích hiện tại không, cụm sau đổi cách hiểu cụm trước ra sao, chỗ giải thích quá tay, cảm xúc, góp ý) |
 
 ## recommendation
