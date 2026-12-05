@@ -1920,6 +1920,16 @@
    "effective": ""
   },
   {
+   "id": "PROP-033",
+   "path": "proposals/past-don-vi-ke-thuat-toan.md",
+   "title": "PROP-033 · Đơn vị kể của PAST: mô hình dữ liệu và thuật toán kiểm",
+   "layer": "proposals",
+   "kind": "proposal",
+   "status": "proposed",
+   "weight": {},
+   "effective": ""
+  },
+  {
    "id": "PROP-032",
    "path": "proposals/past-t-q1-la-niem-tin.md",
    "title": "PROP-032 · PAST.T.Q1 hai lớp: tuyến tính để nhất quán, phi tuyến để kể",
@@ -6370,6 +6380,66 @@
   {
    "s": "PROP-002",
    "t": "SEC-002",
+   "type": "link"
+  },
+  {
+   "s": "PROP-033",
+   "t": "PAST",
+   "type": "touches"
+  },
+  {
+   "s": "PROP-033",
+   "t": "PAST.T.Q1",
+   "type": "touches"
+  },
+  {
+   "s": "PROP-033",
+   "t": "SCH.event",
+   "type": "touches"
+  },
+  {
+   "s": "PROP-033",
+   "t": "SCH.node",
+   "type": "touches"
+  },
+  {
+   "s": "PROP-033",
+   "t": "SCH.belief",
+   "type": "touches"
+  },
+  {
+   "s": "PROP-033",
+   "t": "PROP-032",
+   "type": "sources"
+  },
+  {
+   "s": "PROP-033",
+   "t": "SCH.event",
+   "type": "link"
+  },
+  {
+   "s": "PROP-033",
+   "t": "SCH.node",
+   "type": "link"
+  },
+  {
+   "s": "PROP-033",
+   "t": "PAST",
+   "type": "link"
+  },
+  {
+   "s": "PROP-033",
+   "t": "SCH.belief",
+   "type": "link"
+  },
+  {
+   "s": "PROP-033",
+   "t": "PROP-032",
+   "type": "link"
+  },
+  {
+   "s": "PROP-033",
+   "t": "PAST.T.Q1",
    "type": "link"
   },
   {
