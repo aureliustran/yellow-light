@@ -2,7 +2,7 @@
 
 Sinh bởi `npm run canon:check`. Không sửa tay. Mã → file → một câu. Mã viết trong backtick để file này không tạo cạnh trong đồ thị.
 
-Có phần đầu (frontmatter): 379 file. Chưa chuyển sang khuôn mới (legacy): 110 file.
+Có phần đầu (frontmatter): 380 file. Chưa chuyển sang khuôn mới (legacy): 110 file.
 
 | Mã | Loại | Trạng thái | File | Tóm tắt |
 | --- | --- | --- | --- | --- |
@@ -231,6 +231,7 @@ Có phần đầu (frontmatter): 379 file. Chưa chuyển sang khuôn mới (leg
 | `PROP-033` | `proposal` | `proposed` | `proposals/past-don-vi-ke-thuat-toan.md` | Bản 2. Bản 1 (`c5d46d1`) viết mọi thứ thành luật kiểm của `canon:check`, vì nhánh khi ấy chưa có engine. Bản này tách theo [[docs/framewo… |
 | `PROP-034` | `proposal` | `proposed` | `proposals/past-t-q1-plan-su-kien.md` | Kế hoạch dựng từ bản đề xuất sự kiện Q1 ([[PROP-003]]) và kho học liệu: mỗi lá có **vòng của lá** ([[SCH.event]]: `values` → `event` → `o… |
 | `PROP-035` | `proposal` | `proposed` | `proposals/eval-phi-tuyen-past-t.md` | Bài thử nhỏ: hai cụm (cảnh hiện tại khai báo niềm tin → interlude giải thích), kể ngược thứ tự sống (lớp 7 trước, lớp 4 sau), một câu móc… |
+| `PROP-036` | `proposal` | `proposed` | `proposals/past-t-q1-don-vi-ke.md` | Dựng [[PAST.T.Q1]] theo mô hình đơn vị kể của [[PROP-033]]: **hai node cụm** (mảnh mờ, kể tuyến tính) và **bảy event cụ thể** ngang hàng … |
 | `REG.dang` | `style` | `locked` | `lib/registers/REG.dang.md` | Mục của R9 trong thư viện (kind `style`, loại `bundle`). Luật đầy đủ, ma trận và luật chuyển vẫn ở `rules/registers.md` (§1, §2.2) cho tớ… |
 | `REG.dau-tri` | `style` | `agreed` | `lib/registers/REG.dau-tri.md` | Mục của R4 trong thư viện (kind `style`, loại `bundle`). Luật đầy đủ, ma trận và luật chuyển vẫn ở `rules/registers.md` (§1) cho tới khi … |
 | `REG.day` | `style` | `locked` | `lib/registers/REG.day.md` | Mục của R7 trong thư viện (kind `style`, loại `bundle`). Luật đầy đủ, ma trận và luật chuyển vẫn ở `rules/registers.md` (§1, §2.3) cho tớ… |

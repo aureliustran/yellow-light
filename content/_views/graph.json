@@ -2010,6 +2010,16 @@
    "effective": ""
   },
   {
+   "id": "PROP-036",
+   "path": "proposals/past-t-q1-don-vi-ke.md",
+   "title": "PROP-036 · Q1 theo đơn vị kể: hai node cụm, bảy event cụ thể, và event pivot",
+   "layer": "proposals",
+   "kind": "proposal",
+   "status": "proposed",
+   "weight": {},
+   "effective": ""
+  },
+  {
    "id": "PROP-032",
    "path": "proposals/past-t-q1-la-niem-tin.md",
    "title": "PROP-032 · PAST.T.Q1 hai lớp: tuyến tính để nhất quán, phi tuyến để kể",
@@ -7150,6 +7160,156 @@
   {
    "s": "PROP-033",
    "t": "PAST.T.Q1",
+   "type": "link"
+  },
+  {
+   "s": "PROP-036",
+   "t": "PAST.T.Q1",
+   "type": "touches"
+  },
+  {
+   "s": "PROP-036",
+   "t": "PAST.T.Q2",
+   "type": "touches"
+  },
+  {
+   "s": "PROP-036",
+   "t": "PAST.T-009",
+   "type": "touches"
+  },
+  {
+   "s": "PROP-036",
+   "t": "B.thuyen-029",
+   "type": "touches"
+  },
+  {
+   "s": "PROP-036",
+   "t": "PROP-033",
+   "type": "sources"
+  },
+  {
+   "s": "PROP-036",
+   "t": "PAST.T.Q1",
+   "type": "sources"
+  },
+  {
+   "s": "PROP-036",
+   "t": "B.thuyen-029",
+   "type": "sources"
+  },
+  {
+   "s": "PROP-036",
+   "t": "PAST",
+   "type": "sources"
+  },
+  {
+   "s": "PROP-036",
+   "t": "PROP-032",
+   "type": "sources"
+  },
+  {
+   "s": "PROP-036",
+   "t": "PROP-034",
+   "type": "sources"
+  },
+  {
+   "s": "PROP-036",
+   "t": "PROP-003",
+   "type": "sources"
+  },
+  {
+   "s": "PROP-036",
+   "t": "PAST.T.Q1",
+   "type": "link"
+  },
+  {
+   "s": "PROP-036",
+   "t": "PROP-033",
+   "type": "link"
+  },
+  {
+   "s": "PROP-036",
+   "t": "PAST.T.Q2",
+   "type": "link"
+  },
+  {
+   "s": "PROP-036",
+   "t": "B.thuyen-038",
+   "type": "link"
+  },
+  {
+   "s": "PROP-036",
+   "t": "B.thuyen-001",
+   "type": "link"
+  },
+  {
+   "s": "PROP-036",
+   "t": "B.thuyen-002",
+   "type": "link"
+  },
+  {
+   "s": "PROP-036",
+   "t": "B.thuyen-033",
+   "type": "link"
+  },
+  {
+   "s": "PROP-036",
+   "t": "B.thuyen-004",
+   "type": "link"
+  },
+  {
+   "s": "PROP-036",
+   "t": "B.thuyen-024",
+   "type": "link"
+  },
+  {
+   "s": "PROP-036",
+   "t": "B.thuyen-029",
+   "type": "link"
+  },
+  {
+   "s": "PROP-036",
+   "t": "PAST.T-009",
+   "type": "link"
+  },
+  {
+   "s": "PROP-036",
+   "t": "PROP-032",
+   "type": "link"
+  },
+  {
+   "s": "PROP-036",
+   "t": "B.thuyen-030",
+   "type": "link"
+  },
+  {
+   "s": "PROP-036",
+   "t": "OBJ-002",
+   "type": "link"
+  },
+  {
+   "s": "PROP-036",
+   "t": "FN.thuyen.cai-goi",
+   "type": "link"
+  },
+  {
+   "s": "PROP-036",
+   "t": "FN.thuyen.lang-kinh",
+   "type": "link"
+  },
+  {
+   "s": "PROP-036",
+   "t": "LAW.truth.thuyen",
+   "type": "link"
+  },
+  {
+   "s": "PROP-036",
+   "t": "OBJ-001",
+   "type": "link"
+  },
+  {
+   "s": "PROP-036",
+   "t": "FAM.T",
    "type": "link"
   },
   {
