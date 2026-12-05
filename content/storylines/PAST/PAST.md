@@ -3,7 +3,7 @@ id: PAST
 kind: node
 parent: "[[TREE]]"
 status: agreed
-updated: 2026-11-28
+updated: 2026-12-05
 participants: []
 axes: [AX2, AX3, AX4, AX7, AX9]
 weight: {OPEN: SSS, P1: A, P2: B, BREAK: A, AFTER: S}
@@ -70,8 +70,10 @@ Mảnh hồi tưởng được chèn khi hiện tại chạm niềm tin của n�
 
    **`locked 30/10` Luật khung.** Khung hiện tại của chuỗi chỉ chứa nhịp của QK và SL. Không đưa tình tiết của các mạch đang ở mức cao hơn trong giai đoạn kế (ROM.TN, THR.LAB lên SS+ ở GĐ1): móc của các mạch ấy chỉ được để treo, không được đẩy tới. Chuỗi đứng ngoài dòng thời gian: mỗi mảnh ghi *Đêm thứ N*, không ghi ngày lịch, không đếm ngược theo mốc của mạch khác. Chuỗi dài thì giữa chuỗi có một khung dày (QK/SL) để người đọc không mất cảm giác hiện tại.
 
-### PAST.R5 `locked 28/11`
-**Không chịu trận** (tác giả 28/11). Nhân vật của quá khứ, ngay từ quãng đầu, không nằm im chịu trận và không làm theo luật ngay từ đầu: anh cân nhắc hành động sau khi tự diễn giải tình huống; theo luật, theo lời người khác hay không cũng theo sự tự diễn giải ấy. Khi anh làm theo, đó là lựa chọn có lý do riêng, không phải phục tùng. Vòng của một lá: dữ kiện → tự diễn giải → cân nhắc → hành động → kết quả → niềm tin.
+### PAST.R5 `locked 28/11, sửa 5/12`
+**Không chịu trận** (tác giả 28/11; pivot, tác giả 5/12). Từ bé, anh tự diễn giải trước khi hành động; khi làm theo, đó là lựa chọn có lý do riêng, không phải phục tùng. Trước lớp 7, lăng kính thiếu dữ kiện về giá của chính anh, nên kết luận thường là **nhường** (im, giấu, tự vứt, giữ trong đầu, nhường phần cho người khác). Đêm bẻ roi ([[PAST.T-009]], [[B.thuyen-029]]) anh thấy hậu quả: nhường thì vẫn đau, cho lợi ích người khác. Từ đó anh **chọn cái đau của mình**. Trên trang, cảnh trước pivot vẫn cho thấy lúc anh tính rồi mới nhường; không có cảnh nằm im chịu. Vòng của một lá: dữ kiện → tự diễn giải → cân nhắc → hành động → kết quả → niềm tin.
+
+- **Bản 28/11 (thay 5/12):** "ngay từ quãng đầu, không nằm im chịu trận và không làm theo luật ngay từ đầu".
 
 - **Gốc** (tác giả 28/11): sự tự diễn giải có thể khởi đầu từ những lần bộc lộ cảm xúc mà không ai quan tâm; đứa trẻ tự quan sát từ bé. Không ai đáp, nên nó tự đọc người lớn để đoán lúc nào được nghe, rồi tự trả lời câu hỏi của mình. Lời kể vẫn không tả hành vi quan sát ([[FN.thuyen.lang-kinh]] `locked 19/10`): hiện bằng kết luận và hành động.
 - **Thất bại hợp lệ** (nhiều ở quãng đầu): *chậm*, nghĩ quá nhiều nên cửa đóng trước khi kịp làm; *sai*, suy luận sai, sai hợp tuổi (bảng lệch nhận thức của [[TEC.interiority.self-inference]]).
