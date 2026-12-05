@@ -6409,6 +6409,11 @@
   },
   {
    "s": "PROP-032",
+   "t": "B.thuyen-004",
+   "type": "link"
+  },
+  {
+   "s": "PROP-032",
    "t": "PAST",
    "type": "link"
   },
@@ -6434,47 +6439,7 @@
   },
   {
    "s": "PROP-032",
-   "t": "B.thuyen-001",
-   "type": "link"
-  },
-  {
-   "s": "PROP-032",
-   "t": "B.thuyen-002",
-   "type": "link"
-  },
-  {
-   "s": "PROP-032",
-   "t": "ROM.TN",
-   "type": "link"
-  },
-  {
-   "s": "PROP-032",
-   "t": "B.thuyen-033",
-   "type": "link"
-  },
-  {
-   "s": "PROP-032",
-   "t": "B.thuyen-006",
-   "type": "link"
-  },
-  {
-   "s": "PROP-032",
-   "t": "B.thuyen-024",
-   "type": "link"
-  },
-  {
-   "s": "PROP-032",
-   "t": "B.thuyen-004",
-   "type": "link"
-  },
-  {
-   "s": "PROP-032",
    "t": "OBJ-002",
-   "type": "link"
-  },
-  {
-   "s": "PROP-032",
-   "t": "THR.DR",
    "type": "link"
   },
   {
@@ -6490,6 +6455,41 @@
   {
    "s": "PROP-032",
    "t": "OBJ-001",
+   "type": "link"
+  },
+  {
+   "s": "PROP-032",
+   "t": "B.thuyen-024",
+   "type": "link"
+  },
+  {
+   "s": "PROP-032",
+   "t": "ROM.TN",
+   "type": "link"
+  },
+  {
+   "s": "PROP-032",
+   "t": "X-011-001",
+   "type": "link"
+  },
+  {
+   "s": "PROP-032",
+   "t": "B.thuyen-001",
+   "type": "link"
+  },
+  {
+   "s": "PROP-032",
+   "t": "B.thuyen-002",
+   "type": "link"
+  },
+  {
+   "s": "PROP-032",
+   "t": "THR.DR",
+   "type": "link"
+  },
+  {
+   "s": "PROP-032",
+   "t": "B.thuyen-033",
    "type": "link"
   },
   {
@@ -15480,6 +15480,11 @@
   {
    "s": "PROP-008",
    "t": "hai",
+   "type": "ref"
+  },
+  {
+   "s": "PROP-032",
+   "t": "SPEC.tooling",
    "type": "ref"
   },
   {
