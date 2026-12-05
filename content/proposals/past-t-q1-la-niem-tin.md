@@ -2,230 +2,227 @@
 id: PROP-032
 kind: proposal
 status: proposed
-updated: 2026-12-04
+updated: 2026-12-05
 by: PAST
-aliases: ["past-t-q1-la-niem-tin", "lá Q1 theo niềm tin"]
+aliases: ["past-t-q1-la-niem-tin", "lá Q1 theo niềm tin", "Q1 hai lớp"]
 touches: ["[[PAST.T.Q1]]", "[[PAST.T]]", "[[PAST]]"]
 sources:
   - "tác giả 4/12 ([[PROP-026]] `decisions 4/12`): viết storylines PAST.T đầy đủ trước, tập trung vào niềm tin, giảm số lượng; blueprint chèn sau"
+  - "tác giả 5/12 (không duyệt bản 1): \"q1 này là để viết theo mạch tuyến tính, mục đích của q1 viết theo phi tuyến thì focus mạnh hơn tới niềm tin mà nó thể hiện và sự liên kết theo mạch nhân-quả giữa các sự kiện yếu hơn (event sau k bắt buộc mqh này với event trước, nhưng những ràng buộc về mặt logic giữa 2 sự kiện vẫn có. nhân quả là optional). thiết kế theo mạch tuyến tính để đảm bảo sự nhất quán trong past.t, nhưng cách kể phi tuyến thì cần nội dung event khác.\"; duyệt hướng tách hai lớp"
   - "[[PROP-003]] (xương sống chuyển tiếp `locked 28/11`; bản Q1 28/11 chưa duyệt, dùng làm chất liệu)"
   - "[[PROP-025]] (bản 1/12 không duyệt; chất liệu)"
-  - "chương đã đăng: 00 *Cô tịch*, 05b *Sợ*, 05c *Tiếc nuối*"
+  - "chương đã đăng: 00 *Cô tịch*, 03 *Áo sơ mi trắng*, 05 *Sân khấu*, 05b *Sợ*, 05c *Tiếc nuối*; bible §8.2 (lịch GĐ1)"
 ---
-# PROP-032 · Lá PAST.T.Q1 theo niềm tin (chặng 1 của việc lồng PAST.T)
+# PROP-032 · PAST.T.Q1 hai lớp: tuyến tính để nhất quán, phi tuyến để kể
 
 ## summary
 
-Chặng 1 của việc lồng [[PAST.T]] vào các storyline hiện tại (MĐ → GĐ1): danh sách lá của [[PAST.T.Q1]] theo thời gian sống, mỗi lá đi trọn một vòng `values` → `event` → `outcome` → `reflect` → `belief-out` và khai `caused-by` (kèm `via`) tới lá trước nó.
+Chặng 1 của việc lồng [[PAST.T]] vào các storyline hiện tại (MĐ → GĐ1), bản 2. Bản 1 (tám lá chuyển tiếp, commit `ca529ef`) tác giả không duyệt 5/12: nó thiết kế để kể tuyến tính, mỗi lá tựa vào lá trước.
 
-**Đề xuất: tám lá** (bản 28/11 của [[PROP-003]] có hai mươi sáu, bản 1/12 của [[PROP-025]] hai mươi bảy). Ba lá đã có trên trang (*Sợ*, *Tiếc nuối*), năm lá mới hoặc viết lại. Gần bốn mươi ứng viên (tính từng nhịp) được cân; ngoài tám lá, phần còn lại bị gộp, đảo sang Q2 hoặc loại; lý do ở mục *options*.
+Bản này tách hai lớp:
 
-Ba điều mới so với hai bản trước:
+- **Lớp 1 · tuyến tính, để nhất quán.** Một bảng theo thời gian sống: sự việc, tuổi, trạng thái vật, nhãn, anh biết gì, niềm tin ở chặng nào; và danh sách **ràng buộc logic** giữa các sự việc. Lớp này không phải là lá, không kể ra trang, không cần nhân quả.
+- **Lớp 2 · nội dung event cho lối kể phi tuyến.** Mỗi lá **tự đứng**: phần cược, chỗ vỡ và kết luận nằm gọn trong một interlude. Mỗi lá có **một niềm tin chủ**, và vần với một **cảnh hiện tại** ở MĐ → GĐ1 khai báo đúng niềm tin ấy. `caused-by` chỉ khai khi thật có nhân quả (tùy chọn); ràng buộc thì lớp 1 giữ.
 
-1. **Một lá là một lần niềm tin đổi.** Một lá không đi kèm một sự kiện riêng. Các nhịp cùng phục vụ một vòng niềm tin (cược, leo thang, muối, lá cuối) gộp vào một lá; nhịp không làm niềm tin đổi thì thành câu trong lá, hoặc bị bỏ.
-2. **Mỗi lần đọc lệch đều chỉ ra dữ kiện thiếu** ([[FN.thuyen.lang-kinh]] `locked 28/11`), và dữ kiện thiếu được dùng làm tình tiết: lằn roi trên chân Cường (Q1-003), xe bố thủng săm (Q1-004), mẹ đã thấy em làm vỡ (Q1-005).
-3. **Trả các móc của chương 0** đang treo: *"Mi nói đi."* và *"cái bể nước… một tháng mười hai nào đó"* (Q1-005), *"cái tủ kính"* (Q1-002 → Q1-008).
+**Đề xuất lớp 2: sáu lá.** Hai lá đã đăng (*Sợ*, *Tiếc nuối*), bốn lá mới: *Giỏ cam*, *Khúc giữa*, *Tờ giấy có chữ ký của mẹ*, *Có tờ mới thì ra*. Ba lá mới vần với cảnh đã đăng hoặc đã có trên lịch GĐ1:
 
-Lồng phi tuyến đụng bốn luật đang `locked`. Đề xuất mở khóa ở mục *Mở khóa*; chưa có lời tác giả thì không viết gì theo hướng mới đè lên chúng.
+- *Khúc giữa* với cuộc gọi của mẹ và chiếc áo sơ mi trắng (ch.3, ch.5);
+- *Tờ giấy có chữ ký của mẹ* với lab sửa lỗi cho chị Thảo;
+- *Có tờ mới thì ra* với hai giây vỗ tay tính sẵn ở summit (ch.5) và bài thử ở tất niên.
+
+Lá thứ tư, *Giỏ cam*, chưa chốt cảnh hiện tại (câu 4).
+
+Lồng phi tuyến vẫn đụng bốn luật `locked` (mục *Mở khóa*, không đổi so với bản 1).
 
 ## options
 
-### Tiêu chí (lấy từ chính các công cụ)
+### Đánh giá bản 1 (tóm tắt, 5/12)
+
+| Bản 1 | Vấn đề khi kể phi tuyến | Bản 2 |
+| --- | --- | --- |
+| Chọn lá để lấp chặng chuyển tiếp của xương sống | Xương sống là công cụ nhất quán, không phải tiêu chí chọn nội dung | Xương sống xuống lớp 1; lớp 2 chọn theo cảnh hiện tại |
+| `caused-by` giữa các lá làm cột sống | Lá sau không bắt buộc liên hệ lá trước | Nhân quả tùy chọn; ràng buộc ghi ở lớp 1 |
+| Lá "upgrade", "kết tinh" | Đòi người đọc đã biết bản gốc | Mỗi lá chứa trọn một vòng niềm tin |
+| Hai niềm tin một lá (Tết: 001 + 024; phích: 033 + 004) | Cảnh hiện tại khai một niềm tin, interlude giải thích hai thì mờ | Một niềm tin chủ mỗi lá |
+| Dữ kiện thiếu trả theo thời gian sống ("đã đủ từ Q1-002") | Kể phi tuyến trả theo thứ tự kể | Mỗi lá ghi dữ kiện nó có thể lộ cho cụm khác |
+| Q1-008 *Hàng ngoài cùng*: lá khép vật | Không tự đứng, khóa thứ tự kể | Gộp vào *Có tờ mới thì ra* |
+
+### Tiêu chí lá lớp 2
 
 | # | Tiêu chí | Nguồn |
 | --- | --- | --- |
-| T1 | Lá làm một niềm tin đổi (sinh, nâng, kết tinh); không thì không thành lá | [[PAST]] R1, [[SCH.event]] (vòng năm trường) |
-| T2 | Có nhịp tự diễn giải → hành động; thất bại là *chậm* hoặc *sai* | [[PAST]] R5 |
-| T3 | Đọc lệch chỉ do thiếu dữ kiện, và chỉ ra được dữ kiện ấy | [[FN.thuyen.lang-kinh]] |
-| T4 | Sự thật vỡ như một quả cân (*sự thật không nặng ký*), không khung công lý | [[LAW.truth.thuyen]] C1, C2 |
-| T5 | Niềm tin được tiêu thụ ở hiện tại MĐ → GĐ1 | [[PAST]] R2 |
-| T6 | Cơ chế khác các lá còn lại; người và tầng xã hội mở rộng | [[PROP-003]] luật dựng chặng 2, 6; tác giả 28/11 |
-| T7 | Khớp chương đã đăng, hoặc sửa có lý do; móc đã đăng được trả | GUIDE luật 8 |
-| T8 | Có một hình ảnh hay vật đủ mạnh để cụm sau mở bằng nó | luật viết cho cụm ([[PROP-026]]) |
+| P1 | Tự đứng: đọc riêng vẫn hiểu niềm tin; cược, vỡ, kết luận ở trong lá | tác giả 5/12 |
+| P2 | Một niềm tin chủ, đủ vòng `values` → `belief-out` | [[PAST]] R1, [[SCH.event]] |
+| P3 | Vần với một cảnh hiện tại MĐ → GĐ1 khai báo niềm tin ấy bằng hành động | tác giả 4/12; [[PAST]] R2, R3 |
+| P4 | Không chịu trận: tự diễn giải → hành động; đọc lệch thì chỉ ra dữ kiện thiếu | [[PAST]] R5, [[FN.thuyen.lang-kinh]] |
+| P5 | Sự thật không nặng ký (quả cân vỡ), không khung công lý | [[LAW.truth.thuyen]] C1, C2 |
+| P6 | Có một vật nối được cảnh hiện tại hoặc một cụm khác | luật viết cho cụm ([[PROP-026]]) |
+| P7 | Không phạm ràng buộc lớp 1; chương đã đăng thắng | GUIDE luật 8 |
 
-### Ứng viên và quyết định
+### Ghép niềm tin ↔ cảnh hiện tại (ứng viên)
 
-Nguồn: [[PROP-003]] (chặng 0, A–E, nhịp 004), [[PROP-025]] (ba lá mới), *Sợ*, *Tiếc nuối*, và ứng viên mới của bản này (đánh dấu ✚).
+Cảnh lấy từ chương đã đăng và lịch GĐ1 (bible §8.2). Phần lớn node hiện tại chưa có lá, nên ghép ở mức cảnh; bản đồ ghép đầy đủ ở chặng 2.
+
+| Niềm tin | Cảnh hiện tại khai báo | Pha | Chọn | Lý do |
+| --- | --- | --- | --- | --- |
+| [[B.thuyen-001]] | đêm sân sau summit, khung của *Sợ* (đã đăng) | MĐ | **giữ** (đã là cụm) | |
+| | cuộc gọi bốn phút, "Mỗi chữ anh nói ra là một cái gật đầu mà mẹ không thấy" (ch.3) | MĐ | phụ | vần, nhưng cảnh này hợp 004 hơn |
+| [[B.thuyen-001]] nâng cấp (kêu thì bị trả đũa; nhà có thì không được đau) | Ngoại khóa 4 *Trốn nhà đi đêm* (20/12): Nhi, con nhà có, kể chuyện nhà; anh không đáp kiểu "nhà em có thì đau chi" | GĐ1 | **đề xuất** | dùng ngược: anh biết câu ấy làm gì với người nghe |
+| | lab: model hỏng, anh không báo ai, gánh một mình | GĐ1 | dự phòng | THR.LAB chưa có lá |
+| [[B.thuyen-002]] | khung của *Tiếc nuối* (sách bọc nilon, đã đăng); gọi lại ở Ngoại khóa 3 *arcade vũ trụ* (7/12) | MĐ, GĐ1 | **giữ** (đã là cụm) | |
+| [[B.thuyen-033]] | lab: sửa lỗi cho chị Thảo, ghi *fix typo*, thầy khen chị (đã thử ở [[PROP-026]]) | GĐ1 (từ Buổi 3, 28/11) | **đề xuất** | vần trọn với lớp trưởng giữ công |
+| | quán lẩu: Phong nói sai con số, anh không cãi ([[PROP-026]]) | GĐ1 | loại cho Q1 | là [[B.thuyen-006]] lớp 7 (Q2) |
+| [[B.thuyen-024]] | summit: "để tràng vỗ tay kéo dài thêm hai giây, đúng như đã tính" (ch.5, đã đăng) | MĐ | **đề xuất** | đưa người ta đúng thứ họ công nhận |
+| | tất niên: bài thử system architect (16–18/1) | GĐ1 | nơi đặt cụm | cảnh khai báo trong GĐ1, gần chỗ chèn |
+| [[B.thuyen-004]] | mẹ nhắn "Mac ao so mi trang", anh gõ "Con cảm ơn mẹ", rồi mặc polo lên summit (ch.3, ch.5, đã đăng) | MĐ | **đề xuất** | thấy cái tử tế bằng vật, không nhận |
+| | Tết (30/1–6/2): Nhi đi Melbourne, anh ở lại OT; mẹ gửi đồ ra | GĐ1 | nơi đặt cụm | cần tác giả: mẹ gửi gì |
+| | gương "mẹ Nhi gỡ xương cá" ([[ROM.TN]] `past` `locked 31/10`) | GĐ1 | gọi lại | |
+
+### Ứng viên lá lớp 2 và quyết định
 
 | Ứng viên | Quyết | Lý do |
 | --- | --- | --- |
-| 0a Con dế · 0b Em ra đời · 0c Chiều không ai đón | **loại** | Không sinh niềm tin đánh số (T1, R1). Gốc tự diễn giải đã có trên trang ở cái cổng (đếm bài karaoke, nín thở đếm mười); motif đếm của 0c *Sợ* đã có |
-| 0d Thiệp 8/3 | **loại** | Mầm 024 trùng tủ kính (đã đăng, T7) |
-| A0 Cái ví (cược) | **loại** | Lá cược chỉ dựng niềm tin ngây thơ; lời kể đã cho thấy nó, nên lá thêm vào không làm niềm tin nào đổi (T1) |
-| A1 Phong bì mừng thọ | **loại** | Muốn dùng thì phải đổi `origin` đang `locked 28/11` của [[B.thuyen-001]] (cái cổng); cái cổng và đếm bánh đã gánh 001 trên trang |
-| A2 Nhãn "nói điêu" | **loại** | Lặp 001 lần thứ ba; cơ chế "nhãn đi qua các tầng" chuyển sang Q1-003 (bà hàng xóm nối nhà Cường với nhà Ty) |
-| A3 Khám sức khỏe | **đảo sang Q2** | Mạnh, nhưng niềm tin của nó là cái vỏ ([[B.thuyen-038]], Q2), không phải 001 |
-| A4 Đếm bánh | **giữ** → Q1-002 | Đã đăng |
-| A5 Hàng bà Lựu | **loại** | Luật "lá cuối được thưởng" đã bỏ 28/11; "đếm trong đầu" đã khép *Sợ* |
-| Tủ kính (*Sợ*) | **gộp** vào Q1-002 | Cùng Tết 2012 với đếm bánh; mầm 024 |
-| Xe đạp (*Sợ*) | **gộp** vào Q1-001 | Nhịp xác nhận, không đổi niềm tin |
-| Sao Hôm (*Sợ*) | **gộp** vào Q1-003 (nhịp) | Không đổi niềm tin; được tiêu thụ ở summit (anh bỏ câu cuối của bố) |
-| B1 Tiền ăn sáng · B2 Kể với mẹ · B5 Cái mương | **gộp** → Q1-003 | Ba nhịp của cùng một vòng (kêu → bị trả đũa) |
-| B3 Cô Vân | **loại** | Thêm một người, không thêm cơ chế |
-| B4 Thằng Ty | **gộp** vào Q1-003 (nhịp) | Giữ nửa "nhà có thì không được đau" của 001 nâng cấp (`locked 28/11`, gộp vào 001) |
-| ✚ Lằn roi trên chân Cường | **giữ** trong Q1-003 | Dữ kiện anh có (T3); vòng roi đi qua nhà khác rồi quay về; đi sâu nhân vật phụ (tác giả 1/12) mà không bào chữa |
-| C0 Ông kỹ sư · C3 Ông đi · C4 Xe rác | **gộp** → Q1-004 | Một vòng 002; khung [[OBJ-002]] `locked 22/11` |
-| C1 Tranh "Ước mơ của em" | **loại** | Trùng tên bài văn lớp 9 (`locked`), dễ lẫn; nhãn "sao béo" lặp cơ chế |
-| C2 Mâm giỗ cười | **loại** | Muối lặp; bố trong *Tiếc nuối* đã là muối |
-| D1 Phích vỡ | **giữ** → Q1-005 | Neo trong 033 (`locked`) |
-| ✚ "Mi nói đi" · bể nước tháng mười hai | **giữ** trong Q1-005 | Trả hai móc chương 0; mời nói rồi phạt vì nói chính là cốt lõi lớp 4 của 033 |
-| ✚ Mẹ đã thấy em làm vỡ | **giữ**, `must-hide` ở Q1-005 | Dữ kiện thiếu của lần đọc lệch; *sự thật không nặng ký* thành chữ: người ta biết mà không cân |
-| Nhịp 004 ba lần (D1, D2, D4) | **giảm còn một** (Q1-005) | 004 `seen: khong`; lặp ba lần dễ thành giải thích quá tay, lỗi đã đo ở [[PROP-026]] |
-| D2 Cho xem bài | **giữ** → Q1-006 | Tác giả 28/11 |
-| D3 Ông Quế | **loại** | "Lời đúng của mình là hỗn" là chặng `ngo-nhan` cấp 2 của 033, thuộc Q2 |
-| D4 Lễ tổng kết · bản kiểm điểm ([[PROP-025]]) | **gộp** vào Q1-006 | Kết quả của cùng một vòng; tờ giấy có chữ ký của mẹ là vật nối cụm ([[PROP-026]]) |
-| Dạy em khóc không thành tiếng ([[PROP-025]]) | **đảo sang Q2** | Là khuôn muối dùng ngược (anh rắc muối cho người khác), thuộc Q2 |
-| Tờ giấy khen tự làm ([[PROP-025]]) | **loại** | Mầm 024 lần thứ ba |
-| E0 Bài toán một tháng (cược) | **loại** | Như A0 |
-| E1 Violympic · E2 Facebook | **gộp** → Q1-007 | Một vòng: cố thật mà không được tính |
-| E3 Lá số | **giữ, sửa** → Q1-008 | Bản [[PROP-003]] cho anh lén học Toán trong lúc học Văn, trái [[B.thuyen-024]] `locked 10/11`: trước lớp 6 anh còn chạy theo vạch của người khác. Sửa: anh theo thước của mẹ thật, và đổi được |
-| ✚ Tủ kính hàng ngoài (Q1-008) | **giữ** | Khép vật của Q1-002: tờ của anh ra hàng ngoài, đổi bằng môn anh thích |
-
-Gần bốn mươi ứng viên: giữ tám lá, đảo hai sang Q2, gộp hoặc loại phần còn lại.
-
-### Mức can thiệp
-
-| Mức | Nội dung | Được | Mất |
-| --- | --- | --- | --- |
-| Nhẹ | Chỉ lá cho các neo `locked` và cảnh đã đăng (năm lá) | Không sửa chương đã đăng | 001 nâng cấp và 024 kết tinh không có lá; xương sống `locked 28/11` hổng hai chặng |
-| **Vừa (đề xuất)** | Tám lá; viết lại phần mua sách của *Tiếc nuối* theo [[OBJ-002]] | Đủ năm chặng xương sống, mỗi chặng một hoặc hai lá | Một lần sửa chương đã đăng (đã được phép 28/11) |
-| Mạnh | Tám lá cộng ba lá "đồng ca" xã hội riêng (cô Vân, ông Quế, y tế) | Rộng tầng xã hội hơn | Quay lại lỗi của hai bản trước: nhiều lá mà niềm tin không đổi |
+| *Sợ* (cái cổng, xe đạp, đếm bánh, tủ kính, Sao Hôm) | **giữ một lá** | Đã đăng, đã là cụm; niềm tin chủ 001 (đếm bánh nói rõ nhất; `origin` cái cổng giữ, `locked 28/11`) |
+| *Tiếc nuối* (sửa phần mua sách theo [[OBJ-002]]) | **giữ** | Tự đứng; 002 |
+| Giỏ cam (tiền ăn sáng → kể → giỏ cam → cái mương) | **giữ** | Tự đứng khi bỏ câu "lần này người lớn tin" (câu ấy cần 001 đã kể); mở bằng cược trong lá: anh có bằng chứng (đi chân đất về), tin là người lớn sẽ giúp |
+| Phích vỡ, kể cho 033 | **loại** ở 033 | Vần yếu với lab (phạt vì nói ≠ người khác giữ công); giữ làm `origin` của 033 ở lớp 1 |
+| Phích vỡ, kể cho 004 (*Khúc giữa*) | **giữ** | Phạt rồi cá kho trong cùng một tối: cái tử tế đến từ người vừa đánh mình, đúng định nghĩa 004 (`locked 14/11`); vần với chiếc áo sơ mi trắng |
+| Cho xem bài + bản kiểm điểm (*Tờ giấy có chữ ký của mẹ*) | **giữ** | Tự đứng; vần với *fix typo* |
+| Violympic (*Có tờ mới thì ra*, phần thua) | **gộp** | Riêng nó chỉ là nửa vòng |
+| Lá số → học Văn → hàng ngoài cùng | **gộp** với Violympic | Cùng một vòng 024: cược, thua, đọc ra thước, đổi, được |
+| Nhịp 004 lặp sau mỗi lá | **loại** | Lỗi giải thích quá tay ([[PROP-026]]) |
+| A0, A1, A2, A3, A5, B3, C1, C2, D3, E0, chặng 0, các lá mới của [[PROP-025]] | **loại** hoặc **đảo sang Q2** | Như bảng ứng viên của bản 1 (commit `ca529ef`); không ứng viên nào vần với cảnh hiện tại tốt hơn sáu lá trên |
 
 ## recommendation
 
-### Bảng lá (thời gian sống)
+### Lớp 1 · Dòng thời gian và ràng buộc (không phải lá)
 
-Niềm tin ngây thơ (đã duyệt 28/11 làm file riêng, chưa tạo) ghi tạm `N1`…`N4`; value đi kèm ghi `VN1`…`VN4`. Tạo cùng lúc với các file lá.
+Đề xuất ghi vào [[PAST.T.Q1]] một mục mới `timeline` (`proposed`). Lá lớp 2 chỉ trỏ tới hàng của nó. Ngày theo lịch `locked 31/10` (anh sinh 2004; lớp 1 = 2010–11).
 
-| Lá | Thời gian | Neo, trang | Tiêu thụ (`beliefs`) | Sinh (`belief-out`) | `caused-by` |
-| --- | --- | --- | --- | --- | --- |
-| Q1-001 Cái cổng | 11/2010, lớp 1 | *Sợ* (đã đăng) | — | 001 (new) | — |
-| Q1-002 Tết mười một cái bánh | 1/2012, Tết lớp 2 | *Sợ* (đã đăng) | N1 | 001 (upgrade), 024 (mầm) | — |
-| Q1-003 Giỏ cam | 3–6/2012, lớp 2 | mới | N2, 001 | 001 (upgrade) | Q1-002 (via 001) |
-| Q1-004 Mười hai ngày | 1–3/2013, lớp 3 | *Tiếc nuối* (sửa phần mua sách) | N3, 001 | 002 (new) | Q1-003 (via 001) |
-| Q1-005 Mi nói đi | 12/2013, lớp 4 | mới (neo phích vỡ) | 001 | 033 (new), 004 (new) | Q1-003 (via 001) |
-| Q1-006 Tờ giấy có chữ ký của mẹ | 3–5/2014, lớp 4 | mới (tác giả 28/11) | 033 | 033 (upgrade) | Q1-005 (via 033) |
-| Q1-007 Có tờ mới thì ra | 1–3/2015, lớp 5 | mới | N4, 024 | 024 (kết tinh) | Q1-002 (via 024) |
-| Q1-008 Hàng ngoài cùng | 4–6/2015, lớp 5 | mới ([[OBJ-001]]) | 024, 002 | 024 (upgrade) | Q1-007 (via 024), Q1-004 (via 002) |
+| Thời gian | Tuổi | Sự việc (kể hay không) | Trạng thái sau (vật, nhãn, người, anh biết) | Niềm tin, chặng |
+| --- | --- | --- | --- | --- |
+| 2009 | 5 | Khánh ra đời | nhà có em; "lớn rồi" | — |
+| 11/2010, lớp 1 | 6 | Cái cổng (*Sợ*) | khóc thì ở ngoài; từ đêm ấy anh khóc không thành tiếng | 001 sinh (`origin` `locked 28/11`) |
+| hè 2011 | 7 | Xe đạp (*Sợ*) | tự đi, không ai giữ | — |
+| 1/2012, Tết lớp 2 | 7 | Đếm bánh; tủ kính: tờ tiên tiến bị đẩy vào trong (*Sợ*) | bố đã mang bánh thứ 12 sang nhà bác Hùng; anh đếm trong đầu; **tủ kính: tờ chị họ ở ngoài** | 001; 024 mầm |
+| 3–6/2012, lớp 2 | 7–8 | Cường lấy tiền; kể; giỏ cam; cái mương; Ty bị đánh | Cường bị bố đánh (lằn roi); nhãn "con nhà có" từ xóm; anh không kể nữa | 001 nâng cấp (gộp "con nhà có điều kiện", `locked 28/11`) |
+| hè 2012 | 8 | Sao Hôm (*Sợ*) | bố từng bị ông nội đánh (người kể không nối) | — |
+| 1–3/2013, lớp 3 | 8 | Ông kỹ sư, bản photo, mười hai ngày, xe rác ([[OBJ-002]]) | ông đi, không quay lại; ba tờ pơ-luya trong hộp bút; **từ trước 3/2013 anh không khóc khi bị đánh** (*Tiếc nuối*) | 002 sinh |
+| 12/2013, lớp 4 | 9 | Phích vỡ: "Mi nói đi"; năm cộng ba roi; bể nước sáng hôm sau; cá kho khúc giữa | **mẹ đã thấy Khánh làm vỡ** (giấu); anh biết giá câu nói là ba roi | 033 sinh (`origin` phích vỡ); 004 sinh |
+| 3–5/2014, lớp 4 | 9–10 | Cho xem bài; bản kiểm điểm mẹ ký không đọc; hạnh kiểm Khá | học bạ ghi "gian lận"; lớp trưởng con cô hiệu phó; **mất giấy khen năm lớp 4** | 033: chỗ đứng quyết định |
+| 1–3/2015, lớp 5 | 10 | Violympic vòng huyện; Nam giải Văn huyện; ảnh Facebook | tờ Violympic không vào tủ kính | 024 kết tinh |
+| 4–6/2015, lớp 5 | 10–11 | Lá số ([[OBJ-001]]); nghỉ Toán thầy Lộc, học Văn; HSG | **tủ kính: tờ của anh ra hàng ngoài**; lần đầu mẹ đăng giấy khen của anh; anh giữ Toán trong đầu | 024 (đổi được, giá là thứ mình thích) |
 
-Cạnh ra khỏi Q1 (khai ở phía kết quả khi Q2 có lá): Q1-008 → lá cô Toán lớp 6 (via 024, sinh [[B.thuyen-021]]); Q1-006 → đêm bẻ roi lớp 7 (via 033, sinh [[B.thuyen-006]]; cặp đã thử ở [[PROP-026]]).
+**Ràng buộc logic** (chặn mâu thuẫn giữa hai sự việc bất kể thứ tự kể):
 
-### Từng lá
+| Mã | Ràng buộc |
+| --- | --- |
+| K1 | Luật nhà (đã đăng): dưới bảy thiếu mấy điểm mấy roi; vỡ đồ năm roi; nói leo ba roi; khóc thì thêm. Mọi cảnh phạt trong Q1 tính theo bảng này |
+| K2 | Từ đêm cái cổng anh không khóc thành tiếng trước người lớn; từ trước 3/2013 không khóc khi bị đánh. Phích vỡ (12/2013): không khóc |
+| K3 | Tủ kính: 2012 → 4/2015 hàng ngoài là tờ của chị họ; không tờ nào của anh ra ngoài trước lá số |
+| K4 | Khánh kém anh năm tuổi; cảnh Khánh làm vỡ đồ sớm nhất từ 2013 |
+| K5 | Lời kể gọi "mẹ" (theo *Sợ*); phương ngữ trong thoại theo `STO.ha-tinh` |
+| K6 | Lớp 1: cái roi rời cái đinh mười một lần; lớp 2: mười chín (*Sợ*). Số khác cho lớp 3–5 không mâu thuẫn hai con số này |
+| K7 | Cuốn sách: bản photo, mười hai ngày, năm tám tuổi (ch.0, *Tiếc nuối*, [[OBJ-002]]); ông kỹ sư không quay lại |
+| K8 | Thầy Lộc dạy Toán lớp 5 tới 4/2015; trước lớp 6, anh chạy theo thước của người khác ([[B.thuyen-024]] `locked 10/11`), không lách |
+| K9 | Bố mẹ là người thường, phạt theo luật nhà; không lời bào chữa trên trang (hướng 19). Hậu chấn thương của bố mẹ: chưa chốt, chưa dùng |
+| K10 | Mẹ đã thấy Khánh làm vỡ phích: `must-hide` suốt Phần 1 |
+| K11 | Ở mọi interlude Q1 anh biết đúng những gì cột *Trạng thái* ghi tới thời điểm ấy (lăng kính chỉ lệch khi thiếu dữ kiện) |
 
-Mỗi lá: vòng năm trường, rồi phần lăng kính (anh đọc gì, đọc lệch chỗ nào, dữ kiện nào thiếu), rồi vật nối và chỗ tiêu thụ. Lời kể không tả hành vi quan sát; tự diễn giải hiện bằng kết luận và việc anh làm.
+### Lớp 2 · Lá kể
 
-#### Q1-001 · Cái cổng (11/2010, lớp 1) · đã đăng
+Id đặt khi tạo file, theo thời gian sống: `PAST.T.Q1-001`…`006`. Mỗi lá trỏ tới hàng lớp 1 của nó; `caused-by` chỉ ghi khi có nhân quả thật.
 
-- **values:** VN0 *Sợ thì nói ra, người lớn sẽ ôm* (nhu cầu C7, không đánh số).
-- **event:** Bị đánh vì chữ "bà"; khóc thành tiếng, xin "Mẹ ôm con"; bị đẩy ra ngoài cổng. Ngoài cổng anh tự tìm cách: nín thở, đếm đến mười, "không có tiếng thì không tính là khóc"; hết bài thứ tư thì gõ cổng ba cái.
-- **outcome:** Được vào, không ai nói gì; roi về chỗ cũ. Nhịp xác nhận: xe đạp (hè 2011), "không ai giữ yên cho mình".
-- **reflect:** "Khóc thì ở ngoài. Nín thì được vô." Đọc khớp sự việc. Phần không đọc được là vì sao mẹ không ôm: không có dữ kiện (luật gia đình `locked 30/10`: không câu nào nói mẹ thương ai hơn).
-- **belief-out:** [[B.thuyen-001]] (new; `origin` `locked 28/11`).
-- **[[PAST]] R5, gốc:** lần bộc lộ cảm xúc không ai đáp, nên đứa trẻ tự đọc và tự làm.
-- **Vật:** cái gối nói "Bốn bài" (chương 0: *Bốn bài.*).
+| Lá | Hàng lớp 1 | Niềm tin chủ | Cảnh hiện tại vần | Trang |
+| --- | --- | --- | --- | --- |
+| Q1-001 *Sợ* | 11/2010 → hè 2012 | 001 | đêm sân sau summit | đã đăng |
+| Q1-002 *Giỏ cam* | 3–6/2012 | 001 nâng cấp | Ngoại khóa 4 *Trốn nhà đi đêm* (đề xuất) | mới |
+| Q1-003 *Mười hai ngày* | 1–3/2013 | 002 | khung *Tiếc nuối*; arcade vũ trụ | đã đăng, sửa phần mua sách |
+| Q1-004 *Khúc giữa* | 12/2013 | 004 | áo sơ mi trắng (ch.3, ch.5); Tết GĐ1 | mới |
+| Q1-005 *Tờ giấy có chữ ký của mẹ* | 3–5/2014 | 033 | lab: *fix typo* | mới |
+| Q1-006 *Có tờ mới thì ra* | 1–6/2015 | 024 | summit, hai giây vỗ tay; tất niên | mới |
 
-#### Q1-002 · Tết mười một cái bánh (1/2012) · đã đăng
+Chỉ có một cạnh nhân quả giữa các lá được giữ: Q1-006 `caused-by` Q1-001 (via [[B.thuyen-024]]), vì câu "Có tờ mới thì ra" ở tủ kính là lời hứa anh cầm suốt ba năm. Đây là cạnh, không phải điều kiện thứ tự kể: Q1-006 tự dựng lại câu ấy ở đoạn mở. Các lá khác chỉ dùng ràng buộc của lớp 1.
 
-- **values:** VN1 *Nói ra điều mình thấy đáng hơn im.* **beliefs:** N1 *Nói ra sự thật thì người ta tin.*
-- **event:** Anh nói "Mười một ạ. Con đếm hai lần" trước cả họ; bị cười, cô Hoa: "thằng ni sướng". Lúc vắng người anh lẻn vào đếm lại và tìm được vệt lạt đỏ của cái bánh bố đã mang sang nhà bác Hùng. Anh không đem bằng chứng ra; anh đếm trong đầu. Cùng Tết: tờ tiên tiến bị tờ học sinh giỏi của chị họ đẩy vào trong tủ kính; "Có tờ mới thì ra."
-- **outcome:** Bằng chứng có thật, và anh chọn không nói nữa.
-- **reflect:** Lần đầu sự thật không nặng ký ([[LAW.truth.thuyen]] C2): bằng chứng nằm trên chiếu mà không ai đếm lại. Tủ kính: anh hiểu "tờ mới" thành *bất kỳ tờ nào*. Dữ kiện thiếu: tờ phải khớp thước của mẹ (Q1-007 trả).
-- **belief-out:** [[B.thuyen-001]] (upgrade: nói sự thật cũng không ai tin), [[B.thuyen-024]] (mầm, `ngo-nhan` lớp 1).
-- **Vật:** vệt lạt đỏ; chữ *tiên* trong tủ kính (chương 0: *cái tủ kính*).
+#### Q1-001 · *Sợ* (đã đăng)
 
-#### Q1-003 · Giỏ cam (3–6/2012, lớp 2) · mới
+Giữ nguyên. Niềm tin chủ 001: "Mình đếm đúng cũng không ai tin. Người lớn nói là đúng." Cái cổng là `origin` (`locked 28/11`), nhưng đọc riêng thì cảnh ấy cho thấy nhu cầu C7 (khóc thì ở ngoài) rõ hơn 001; đếm bánh mới gánh 001 (câu 2). Vật: tủ kính, cái gối "Bốn bài" (ch.0).
 
-- **values:** VN2 *Có chuyện thì kể với người lớn.* **beliefs:** N2 *Người lớn biết thì sẽ giúp*; [[B.thuyen-001]] (lời không đủ, phải có bằng chứng).
-- **event:** Cường (lớp 5, xóm bên) chặn ở đường tắt, lấy tiền ăn sáng: "nhà mi giàu, nộp thuế". Anh giấu tiền trong giày; bị hỏi thì nghĩ câu trả lời quá lâu (*chậm*), chúng lột giày, ném lên mái kho. Anh về chân đất: lần này có bằng chứng, nên anh kể. Bố sang nhà Cường. Hôm sau bố mẹ Cường mang giỏ cam sang xin lỗi bố; anh bưng nước; bố cười "trẻ con có chi mô".
-- **outcome:** Lần này người lớn tin, và chuyện của anh thành chuyện thể diện của bố. Một tuần sau, ở cái mương, anh thấy hai bắp chân Cường đầy lằn roi trước khi Cường đẩy anh xuống, ném cặp theo. Anh về nói mình trượt chân; mẹ phạt vì rách áo, ướt sách, rồi khen trước khách "lớn rồi, biết tự lo". Bữa sau mẹ bóc cam trong giỏ cho anh. Nhịp *nhà có thì không được đau*: Cường đánh thằng Ty chảy máu mũi, cả xóm kéo sang đòi, bà hàng xóm bảo anh "mi thì sướng rồi, bố mi lo hết".
-- **reflect:** Anh có dữ kiện (lằn roi) và đọc khớp: cái roi đi qua lưng nhà khác rồi quay về mình, nặng hơn. *Kêu thì người làm mình đau đổi thành người khác, và đau gấp đôi. Nhà mình có, nên mình không được đau.* (độc thoại chặng nâng cấp của [[PROP-003]], `locked` file: trình câu chữ trước khi ghi.)
-- **belief-out:** [[B.thuyen-001]] (upgrade; gộp "con nhà có điều kiện", `locked 28/11`).
-- **Nhịp Sao Hôm** (hè 2012, *Sợ*): đêm bờ ruộng, bố kể "về muộn là ông nội đánh cho"; đêm ấy anh không đếm gì. Người kể không nối câu ấy với lằn roi của Cường (hướng 19: không bào chữa); người đọc tự nối.
-- **Vật:** giỏ cam.
+#### Q1-002 · *Giỏ cam*
 
-#### Q1-004 · Mười hai ngày (1–3/2013, lớp 3) · viết lại phần mua sách của *Tiếc nuối*
+- **Cược (trong lá):** Cường chặn ở đường tắt: "nhà mi giàu, nộp thuế". Anh giấu tiền trong giày; bị hỏi thì nghĩ câu trả lời quá lâu (*chậm*), chúng lột giày. Anh về chân đất và tính: lời không đủ, nhưng hai bàn chân là bằng chứng; người lớn biết thì sẽ giúp. **values:** *Có chuyện thì kể với người lớn.*
+- **Vỡ:** người lớn tin, và chuyện thành chuyện của bố. Bố mẹ Cường mang giỏ cam sang xin lỗi bố; anh bưng nước; bố cười "trẻ con có chi mô". Một tuần sau, ở cái mương, anh thấy hai bắp chân Cường đầy lằn roi rồi bị đẩy xuống. Anh về nói mình trượt chân; mẹ phạt vì rách áo, khen trước khách "lớn rồi, biết tự lo"; bữa sau mẹ bóc cam trong giỏ cho anh. Nhịp *nhà có*: Cường đánh Ty, cả xóm kéo sang đòi; bà hàng xóm: "mi thì sướng rồi, bố mi lo hết".
+- **Kết luận (đọc khớp, có dữ kiện lằn roi):** *Kêu thì cái roi đi qua lưng nhà khác rồi quay về mình, nặng hơn. Nhà mình có, nên mình không được đau.* (câu chữ chặng nâng cấp của [[B.thuyen-001]], file `locked`: trình trước khi ghi.)
+- **belief-out:** [[B.thuyen-001]] (chặng nâng cấp). **Vật:** giỏ cam. **Dữ kiện có thể lộ ở cụm khác:** không.
+- **Vần hiện tại (đề xuất):** Ngoại khóa 4: Nhi kể chuyện nhà, và anh không trả lời bằng câu người ta từng trả lời anh. Hành vi ấy là lựa chọn, không phải vô tình (luật cụm).
 
-- **values:** VN3 *Thứ mình yêu thì giữ.* **beliefs:** N3 *Thứ mình yêu là tốt*; [[B.thuyen-001]] (chọn lúc người lớn rảnh nhất mới kể).
-- **event:** Theo [[OBJ-002]] `locked 22/11`: đứng đọc ở hiệu sách đầu chợ, những cuộc nói chuyện với ông kỹ sư trông hiệu; ông đi công tác, mang cuốn sách theo, bảo anh photo. Anh tự tính: photo bằng phong bao tập tiêu, giấy photo trông như tài liệu ôn, người lớn không vứt tài liệu; đọc dưới gầm bàn, nghe tiếng xe máy đầu ngõ thì gập. Kể ba người lúc họ rảnh nhất (mẹ, cô, bố), không ai nghe. Ngày thứ mười hai bố về không có tiếng xe.
-- **outcome:** Bố: "Đọc cấy ni để mần chi? Thi có ra không?"; anh tự tay đưa bản photo cho chị gom rác; roi và thắt lưng; nói dối cô "con bổ xe" và không ai hỏi tiếp. Ba tờ pơ-luya sống sót trong hộp bút.
-- **reflect:** Hai chỗ đọc lệch, mỗi chỗ một dữ kiện thiếu: anh không biết xe bố thủng săm (cái chuông báo của anh là tiếng máy); anh tưởng người lớn xét giấy theo dáng vẻ, mà bố xét theo câu "thi có ra không". Phần còn lại đọc khớp: muốn giữ thì giấu.
-- **belief-out:** [[B.thuyen-002]] (new).
-- **Giữ của trang đã đăng:** mười hai ngày, ba người không nghe, xe rác, hai mươi ba bước, tự tay đưa, "con bổ xe", ba tờ pơ-luya, trang ngôi sao đã chết ([[OBJ-002]] trang 1, nối chương 0). **Sửa:** "mua sách bốn mươi lăm nghìn" thành bản photo; thêm ông kỹ sư.
-- **Vật:** ba tờ pơ-luya, hộp bút.
+#### Q1-003 · *Mười hai ngày* (*Tiếc nuối*, sửa)
 
-#### Q1-005 · Mi nói đi (12/2013, lớp 4) · mới, neo phích vỡ
+Giữ khung đã đăng: mười hai ngày, kể ba người, không ai nghe, xe rác, hai mươi ba bước, tự tay đưa, "con bổ xe", ba tờ pơ-luya, trang ngôi sao đã chết ([[OBJ-002]] trang 1). Sửa phần mua sách theo [[OBJ-002]] `locked 22/11`: ông kỹ sư, bản photo. Hai chỗ đọc lệch, mỗi chỗ một dữ kiện thiếu: xe bố thủng săm (không có tiếng máy); bố xét giấy bằng câu "thi có ra không", không bằng dáng vẻ. **belief-out:** [[B.thuyen-002]].
 
-- **values:** VN1 (lần cuối). **beliefs:** [[B.thuyen-001]] (lời không đủ, phải có bằng chứng).
-- **event:** Khánh (bốn tuổi) làm vỡ phích. Mẹ hỏi: "Mi nói đi, ai làm vỡ?" Lời mời nói. Anh tự tính: lời mình không ai tin, nhưng ruột phích thì không nói điêu; anh chỉ chỗ mảnh ruột phích và vũng nước dưới chân em.
-- **outcome:** Năm roi vì "lớn mà để em làm vỡ" (luật nhà: vỡ đồ năm roi), thêm ba vì "đổ cho em" (nói leo ba roi). Sáng ra đứng nhận lỗi trước bàn thờ, rồi vốc nước bể tháng mười hai lên mặt cho đến khi cái buốt chạy lên tận răng. Bữa tối cá kho: mẹ gỡ cho anh khúc giữa ([[B.thuyen-004]]); người kể không gọi tên cái tử tế, không xác nhận cái uất.
-- **reflect:** Anh làm phép tính: năm roi là giá cái phích, ba roi là giá câu nói. *Hình phạt không đến từ việc mình nghĩ sai, mà từ việc mình phát ngôn* (033, `ngo-nhan` lớp 4). Đọc lệch một chỗ: anh tưởng mẹ không tin bằng chứng. Dữ kiện thiếu: **mẹ đã thấy em làm vỡ** (`must-hide` suốt Phần 1; đề xuất lộ ở hồi phục, chờ tác giả). Người ta không cân sự thật ([[LAW.truth.thuyen]] C2; mặt "che" của 033: người ta chưa bao giờ cân).
-- **belief-out:** [[B.thuyen-033]] (new), [[B.thuyen-004]] (new).
-- **Trả móc chương 0:** *"Mi nói đi."*, *"một cái bể nước nào đó, một tháng mười hai nào đó"*. Đổi so với [[PROP-003]]: 9/2013 thành 12/2013 (neo chỉ ghi "lớp 4").
+#### Q1-004 · *Khúc giữa*
 
-#### Q1-006 · Tờ giấy có chữ ký của mẹ (3–5/2014, lớp 4) · mới
+- **Cược:** Khánh làm vỡ phích. Mẹ hỏi: "Mi nói đi, ai làm vỡ?" Lời mời nói. Anh tính: lời mình không ai tin, nhưng mảnh ruột phích thì không nói điêu; anh chỉ chỗ mảnh vỡ và vũng nước dưới chân em.
+- **Vỡ:** năm roi vì "lớn mà để em làm vỡ", ba roi vì "đổ cho em" (K1). Anh không khóc (K2). Sáng ra đứng nhận lỗi trước bàn thờ, vốc nước bể tháng mười hai cho đến khi cái buốt lên tận răng. Tối, cá kho: mẹ gỡ cho anh khúc giữa.
+- **Kết luận:** 004 `seen: khong`, nên không có câu kết nhận thức. Chỉ có việc anh làm: anh ăn khúc giữa, hoặc để nó lại trong bát (chọn khi viết). Người kể không gọi tên cái tử tế, không xác nhận cái uất. Câu đã được kiểm "năm roi là giá cái phích, ba roi là giá câu nói" giữ làm nhịp phụ của 033, không chốt bài học.
+- **belief-out:** [[B.thuyen-004]] (chủ); [[B.thuyen-033]] có `origin` ở hàng này của lớp 1, nhưng lá không kể nó thành bài học.
+- **Vật:** khúc cá; trả hai móc ch.0: *"Mi nói đi."*, *"cái bể nước… một tháng mười hai nào đó"*. **Dữ kiện có thể lộ ở cụm khác:** mẹ đã thấy (K10; lộ ở hồi phục nếu tác giả chọn).
+- **Vần hiện tại:** áo sơ mi trắng: mẹ nhắn, anh gõ "Con cảm ơn mẹ", treo áo lên cái đinh, rồi mặc polo lên summit. Cụm đặt ở GĐ1 thì mở bằng vật nối, ví dụ một món mẹ gửi ra dịp Tết (câu 5).
 
-- **values:** VN4' *Im thì an toàn* (value của 033 vừa sinh). **beliefs:** [[B.thuyen-033]].
-- **event:** Lớp trưởng (con cô hiệu phó) hay cho anh vào đội đá cầu; giờ kiểm tra Toán quay xuống xin xem câu cuối. Anh tính: nghiêng bài không phải là nói, nên không bị phạt, lại được chơi đá cầu (bạn cùng lứa đơn giản, hướng 21). Cô thu cả hai bài (tác giả 28/11). Lớp trưởng nói trước, chắc giọng: "bạn cứ nghiêng sang, con không xem" (phản xạ, không mưu). Anh phá luật im của chính mình một lần vì bằng chứng quá rõ: tờ nháp có cách giải riêng mà bài kia chép nguyên.
-- **outcome:** "Giống nhau thì ai chép ai cô biết mô"; "còn cãi". Lớp trưởng được làm lại "vì chưa vi phạm lần nào"; sổ ghi anh "gian lận"; mời phụ huynh. Cô bắt viết bản kiểm điểm; anh viết nhận lỗi chép bài, câu nào cũng tròn; mẹ ký mà không đọc. Hạnh kiểm Khá, mất giấy khen cuối năm.
-- **reflect:** Cùng việc, cùng bằng chứng, chỗ đứng quyết định. Đọc khớp. Lời nói dối trơn tru được ký nhận, sự thật có bằng chứng thì không: sự thật không nặng ký bằng chỗ đứng.
-- **belief-out:** [[B.thuyen-033]] (upgrade: cái đúng cần chỗ cao; câu chữ `locked` dùng khung "lẽ phải", [[LAW.truth.thuyen]] notes).
-- **Vật:** tờ bản kiểm điểm có chữ ký của mẹ. Đây là vật nối cụm đã thử ở [[PROP-026]] ("Anh biết điều đó từ năm lớp bốn, từ một tờ giấy có chữ ký của mẹ.").
+#### Q1-005 · *Tờ giấy có chữ ký của mẹ*
 
-#### Q1-007 · Có tờ mới thì ra (1–3/2015, lớp 5) · mới
+- **Cược:** lớp trưởng (con cô hiệu phó) hay cho anh vào đội đá cầu; giờ kiểm tra Toán quay xuống xin xem câu cuối. Anh tính: nghiêng bài không phải nói, lại được chơi (bạn cùng lứa đơn giản, hướng 21).
+- **Vỡ:** cô thu cả hai bài (tác giả 28/11). Lớp trưởng nói trước, chắc giọng: "bạn cứ nghiêng sang, con không xem". Anh đưa tờ nháp có cách giải riêng mà bài kia chép nguyên: sự thật có bằng chứng. "Giống nhau thì ai chép ai cô biết mô"; "còn cãi". Lớp trưởng được làm lại "vì chưa vi phạm lần nào"; học bạ ghi anh "gian lận". Cô bắt viết bản kiểm điểm; anh viết nhận chép bài, câu nào cũng tròn; mẹ ký mà không đọc.
+- **Kết luận (đọc khớp):** lời nói dối trơn tru có chữ ký, sự thật có tờ nháp thì không. *Chỗ đứng nặng hơn sự thật* ([[LAW.truth.thuyen]] C2). Kết bằng hành động: anh gấp bản kiểm điểm làm tư, nộp đúng hạn.
+- **belief-out:** [[B.thuyen-033]] (chặng "cần chỗ cao"; câu chữ `locked` dùng khung "lẽ phải", đổi khi tác giả duyệt).
+- **Vật:** tờ giấy có chữ ký của mẹ (vật nối đã thử ở [[PROP-026]]).
+- **Vần hiện tại:** lab: anh sửa lỗi cho chị Thảo, ghi *fix typo*, thầy khen chị. Cảnh hiện tại phải cho thấy *fix typo* là nước đi (luật cụm; lỗi đo ở [[PROP-026]]): ví dụ anh giữ bản sửa đầy đủ trong nhánh riêng.
 
-- **values:** VN4 *Cố hết sức.* **beliefs:** N4 *Cố thì được khen*; [[B.thuyen-024]] (mầm: có tờ mới thì ra).
-- **event:** Anh tự luyện Toán qua mạng ở quán net bằng tiền ăn sáng, vào vòng huyện Violympic; mang tờ giấy chứng nhận về, đặt cạnh tủ kính, chờ.
-- **outcome:** Mẹ: "thi trên máy là chơi game". Cùng tháng anh Nam (con bác Hùng, đối chứng `locked 27/10`) được giải Văn huyện; mẹ chụp ảnh giấy của Nam, kể ở mâm; ảnh cả nhà trên Facebook có một người họ bình luận về cân nặng của anh, mẹ thả tim. Tờ của anh không vào tủ kính.
-- **reflect:** Dữ kiện còn thiếu từ Q1-002 đã đủ: "tờ mới" phải là tờ có trên thước của mẹ. *Mình chưa chạm vạch; đây là một bài toán* (024, `ngo-nhan` lớp 4–5; câu "Đây không phải là bất công" đổi chữ theo [[LAW.truth.thuyen]] C1 khi tác giả duyệt).
-- **belief-out:** [[B.thuyen-024]] (kết tinh). Thay lá cũ [[PAST.T-006]] (mẹ khen Nam).
-- **Vật:** tờ chứng nhận Violympic nằm trong cặp.
+#### Q1-006 · *Có tờ mới thì ra*
 
-#### Q1-008 · Hàng ngoài cùng (4–6/2015, lớp 5) · mới, [[OBJ-001]]
-
-- **values:** VN4. **beliefs:** [[B.thuyen-024]] (bài toán có lời giải), [[B.thuyen-002]] (thứ vô ích thì bỏ).
-- **event:** Mẹ đem lá số đi hỏi thầy; mâm giỗ cười "thằng ni mà phú à" ([[OBJ-001]]). Theo chữ "văn tinh", mẹ cho anh nghỉ lớp Toán của thầy Lộc để học thêm Văn. Anh giải bài toán của Q1-007 theo cách duy nhất anh có trước lớp 6: chạy theo vạch của mẹ. Học Văn thật, bỏ quán net.
-- **outcome:** Văn tám điểm, giấy khen học sinh giỏi. Mẹ đặt tờ của anh vào hàng ngoài cùng tủ kính, đẩy tờ của chị họ vào trong; lần đầu đăng ảnh giấy khen của anh lên Facebook.
-- **reflect:** Lời giải chạy được. Cái giá là môn anh thích; anh trả bằng cách 002 đã dạy: giữ Toán trong đầu, như đã giữ số bánh. Đọc khớp; không có chỗ lệch.
-- **belief-out:** [[B.thuyen-024]] (upgrade: công nhận đổi được, giá tính bằng thứ mình thích).
-- **Vật:** hàng ngoài cùng của tủ kính, khép vật của Q1-002. Mở sang Q2: cô Toán lớp 6 cầm bài giải ngắn nhất lớp lên ([[B.thuyen-034]], [[B.thuyen-021]]): môn anh bỏ là chỗ cái cân của anh được nhìn thấy lần đầu.
+- **Cược:** mở bằng câu ở tủ kính, dựng lại trong lá: "Có tờ mới thì ra." Ba năm không có tờ mới (K3). Anh tự luyện Toán qua mạng ở quán net bằng tiền ăn sáng, vào vòng huyện Violympic, mang tờ chứng nhận về đặt cạnh tủ kính. **values:** *Cố hết sức.*
+- **Vỡ:** mẹ: "thi trên máy là chơi game". Cùng tháng, giấy khen Văn huyện của anh Nam được chụp, kể ở mâm; ảnh cả nhà trên Facebook có người họ bình luận cân nặng của anh, mẹ thả tim. Tờ của anh nằm trong cặp.
+- **Đọc ra thước (dữ kiện vừa đủ):** "tờ mới" là tờ có trên thước của mẹ. *Mình chưa chạm vạch; đây là một bài toán* ([[B.thuyen-024]] `ngo-nhan` lớp 4–5).
+- **Lời giải (trước lớp 6 anh chạy theo vạch, K8):** lá số ([[OBJ-001]]), chữ "văn tinh"; mẹ cho nghỉ Toán thầy Lộc, học Văn. Anh học Văn thật. Cuối năm, tờ học sinh giỏi của anh vào hàng ngoài cùng tủ kính; tờ chị họ lùi vào trong; lần đầu mẹ đăng giấy khen của anh. Anh đứng trước tủ kính, nhìn tờ của mình, và đếm trong đầu các bài Toán của thầy Lộc mà anh còn nhớ.
+- **belief-out:** [[B.thuyen-024]] (kết tinh: công nhận theo thước người cầm, đổi được, giá là thứ mình thích). **caused-by:** Q1-001 (via [[B.thuyen-024]]).
+- **Vật:** hàng ngoài cùng của tủ kính.
+- **Vần hiện tại:** summit, hai giây vỗ tay tính sẵn (đã đăng); cụm đặt ở tất niên, bài thử system architect: anh nộp đúng thứ hội đồng chấm muốn thấy, giữ bản thiết kế thật cho mình.
 
 ### Kiểm (bằng đọc)
 
-- **Xương sống `locked 28/11`:** đủ năm chặng Q1: 001 (Q1-001, 002), 001 nâng cấp (Q1-003), 002 (Q1-004), 033 (Q1-005, 006), 024 (Q1-007, 008); 004 có neo (Q1-005).
-- **[[PAST]] R5:** mỗi lá có nhịp tự diễn giải trước hành động. *Chậm:* Q1-003 (câu trả lời ở đường tắt). *Sai do thiếu dữ kiện:* Q1-002 (tờ mới), Q1-004 (thủng săm, câu "thi có ra không"), Q1-005 (mẹ đã thấy). Các lựa chọn im (Q1-002, Q1-003, Q1-006) đều có lý do riêng của anh.
-- **Hướng 19:** bố mẹ phạt theo luật nhà, xã hội đứng về phía họ; không lời bào chữa (lằn roi của Cường, câu Sao Hôm đều không được người kể nối). Gợi ý hậu chấn thương của bố mẹ (tác giả 4/12, chưa chốt) **chưa dùng**: hai chỗ trên chỉ là dữ kiện, chưa thành bệnh.
-- **Tầng xã hội:** họ nội, xóm (Cường, Ty, bà hàng xóm, bà Tư, chị gom rác), người có học ngoài nhà (ông kỹ sư), trường (cô, lớp trưởng, cô hiệu phó), quán net, mạng xã hội, thầy tử vi.
-- **Tiêu thụ ở hiện tại (R2), theo trường `consumed` của từng niềm tin:** 001 → ROM.TN (dịu dàng không thừa nhận); 002 → ROM.TN × PAST (tinh vân ở arcade), THR.DR (drone); 033 → THR.LAB (sửa lỗi người khác, không tranh công), chuỗi tên lửa; 024 → mọi node; 004 → ROM.TN (dịu dàng là hành động). Pha (MĐ, GĐ1) của từng chỗ tiêu thụ là việc của chặng 2.
-- **`canon:check`:** chưa có file lá, nên `LAW.check.causal` chưa kiểm được các cạnh trên. Thứ tự thời gian của mọi cạnh đã soát bằng tay (nguyên nhân luôn trước kết quả).
+- **Xương sống `locked 28/11`:** đủ năm chặng Q1 ở lớp 1. Lớp 2 kể bốn niềm tin (001, 002, 033, 024) và 004; chặng nâng cấp của 001 có lá riêng.
+- **Tự đứng (P1):** sáu lá đều có cược, vỡ, kết luận trong lá. Q1-006 cần câu tủ kính: lá tự dựng lại câu ấy, không cần *Sợ* kể trước.
+- **R5:** *chậm* ở Q1-002; *sai do thiếu dữ kiện* ở Q1-003 (thủng săm), Q1-004 (mẹ đã thấy). Các lựa chọn im ở Q1-002, Q1-005 có lý do riêng.
+- **Hướng 19:** không lời bào chữa trên trang (K9).
+- **`canon:check`:** lớp 2 chưa có file, nên chưa kiểm được bằng máy.
 
 ### Q2–Q5
 
-Tác giả 28/11 chưa mở lại Q2–Q5. Nếu mở: xương sống `locked 28/11` có mười ba chặng từ Q2 tới Q5. Theo cách làm của bản này, ước khoảng một lá mỗi chặng, cộng neo `locked` (cô Toán, Lâm, đêm bẻ roi, "cục đất", cô bạn mập mờ, 13/3/2021, Vũ). Hai ứng viên đã đảo từ Q1 sang: khám sức khỏe (038 mầm), dạy em khóc không thành tiếng (khuôn muối dùng ngược).
+Cách làm giống Q1: lớp 1 từ xương sống `locked 28/11` (mười ba chặng) và các neo `locked`; lớp 2 chọn lá theo cảnh hiện tại. Chờ tác giả mở lại (quyết định 28/11).
 
 ## Mở khóa (phải có lời tác giả trước chặng 3)
 
-Lồng phi tuyến theo cụm đổi bốn chỗ đang `locked`. Câu chữ đề xuất:
-
 | Luật | Đang `locked` | Đề xuất |
 | --- | --- | --- |
-| [[PAST]] R4, đoạn *Chuỗi hồi tưởng* (30/10) | Đơn vị chèn là chuỗi; không xen chương hiện tại vào giữa | Đoạn đầu của R4 giữ nguyên (mảnh hồi tưởng chèn khi hiện tại chạm niềm tin). Thay đoạn 30/10 bằng: *Đơn vị chèn là **cụm**: một cảnh hiện tại khai báo niềm tin (nhân vật hành động theo nó, lăng kính đọc ra) và một interlude giải thích niềm tin ấy. Thứ tự kể đọc từ blueprint (`shows`, `mentions`, `recalls`), không theo thời gian sống. Giữa hai cụm được có chương hiện tại của mọi mạch. Interlude vẫn đứng ngoài lịch (không ghi ngày lịch) và mở bằng một câu anh viết dở.* |
-| [[PAST]] R4, đoạn *Luật khung* (30/10) | Khung chỉ chứa nhịp QK và SL; móc ROM.TN, THR.LAB chỉ để treo | Bỏ: cảnh khai báo của cụm có thể chính là một nhịp ROM.TN hoặc THR.LAB (cảnh quán lẩu, cảnh lab đã thử ở [[PROP-026]]) |
-| [[PAST.T]] R1 | Interlude quãng 2 cùng chuỗi với quãng 1, chèn một lần sau đêm sân | *Interlude quãng 1 và quãng 2 chèn theo cụm ([[PAST]] R4), bắt đầu từ đêm sân sau summit; *Sợ* và *Tiếc nuối* là hai cụm đầu.* Sửa kèm dòng "lên trang" của [[PAST.T]] G1, G2 |
-| [[PAST.T]] R2 | Cuối quãng 1 có dòng "Ba năm cấp ba, em…" bị xóa | *Cụm quãng 1 **kể sau cùng** có dòng "Ba năm cấp ba, em…" bị xóa* (giữ dấu lỗ hổng, đổi chỗ đặt) |
-| Chuỗi mười ba interlude ([[PROP-003]] câu 10) | Thứ tự *Sợ* → … → *Phẫn uất* | Giải chuỗi; tên cảm xúc của interlude giữ làm tên cụm (tùy tác giả) |
+| [[PAST]] R4, đoạn *Chuỗi hồi tưởng* (30/10) | Đơn vị chèn là chuỗi; không xen chương hiện tại | Đoạn đầu R4 giữ. Thay đoạn 30/10 bằng: *Đơn vị chèn là **cụm**: một cảnh hiện tại khai báo niềm tin (nhân vật hành động theo nó, lăng kính đọc ra) và một interlude giải thích niềm tin ấy. Thứ tự kể đọc từ blueprint (`shows`, `mentions`, `recalls`), không theo thời gian sống. Giữa hai cụm được có chương hiện tại của mọi mạch. Interlude đứng ngoài lịch và mở bằng một câu anh viết dở.* |
+| [[PAST]] R4, đoạn *Luật khung* (30/10) | Khung chỉ chứa nhịp QK và SL | Bỏ: cảnh khai báo của cụm có thể là nhịp ROM.TN hay THR.LAB |
+| [[PAST.T]] R1 | Quãng 2 cùng chuỗi với quãng 1, chèn một lần sau đêm sân | *Interlude quãng 1 và quãng 2 chèn theo cụm ([[PAST]] R4), bắt đầu từ đêm sân sau summit; *Sợ*, *Tiếc nuối* là hai cụm đầu.* Sửa kèm dòng "lên trang" của G1, G2 |
+| [[PAST.T]] R2 | Cuối quãng 1 có dòng "Ba năm cấp ba, em…" bị xóa | *Cụm quãng 1 **kể sau cùng*** có dòng ấy |
+| Chuỗi mười ba interlude ([[PROP-003]] câu 10) | Thứ tự *Sợ* → … → *Phẫn uất* | Giải chuỗi; tên cảm xúc giữ làm tên cụm (tùy tác giả) |
 
 ## impact
 
-- **Sau khi duyệt:** tạo tám file `PAST.T.Q1-001`…`008` (`proposed`), bốn niềm tin ngây thơ `N1`…`N4` và value đi kèm; lá cũ [[PAST.T-001]], [[PAST.T-002]], [[PAST.T-003]], [[PAST.T-004]], [[PAST.T-005]], [[PAST.T-006]] chuyển `superseded` sang id mới; [[PAST.T.Q1]] cập nhật `done-when` và mục `gaps`.
-- **File `locked` cần trình câu chữ:** [[B.thuyen-001]] (chặng nâng cấp, Q1-003); [[B.thuyen-033]], [[B.thuyen-024]] (đổi chữ theo [[LAW.truth.thuyen]] C1); bốn luật ở mục *Mở khóa*.
-- **Chương đã đăng:** *Tiếc nuối*, phần mua sách (theo [[OBJ-002]]). *Sợ*, chương 0: không sửa.
-- **Không đổi:** `origin` của 001 (cái cổng); xương sống; [[OBJ-001]], [[OBJ-002]].
+- **Sau khi duyệt:** mục `timeline` ở [[PAST.T.Q1]] (lớp 1); bốn file lá mới và hai file lá cho cảnh đã đăng (`PAST.T.Q1-001`…`006`, `proposed`); niềm tin ngây thơ và value đi kèm (câu 6 bản 1). Lá cũ [[PAST.T-001]]…[[PAST.T-006]] chuyển `superseded`.
+- **File `locked` cần trình câu chữ:** [[B.thuyen-001]] (chặng nâng cấp); [[B.thuyen-033]], [[B.thuyen-024]] (đổi chữ theo [[LAW.truth.thuyen]] C1); bốn luật ở mục *Mở khóa*.
+- **Chương đã đăng:** *Tiếc nuối*, phần mua sách. Không sửa ch.0, ch.3, ch.5, *Sợ*.
+- **Chặng 2 (bản đồ ghép):** nhận bảng *Ghép niềm tin ↔ cảnh hiện tại* làm đầu vào.
 
 ## questions
 
-1. Duyệt tám lá (mức vừa)? Lá nào giữ, bỏ, đổi?
-2. **Mẹ đã thấy em làm vỡ** (Q1-005): giữ làm sự thật giấu? Có lộ ở hồi phục không?
-3. Lằn roi trên chân Cường và câu Sao Hôm: đủ cho hướng "đi sâu nhân vật phụ" (1/12) mà không thành lời bào chữa? Hay chờ tác giả chốt hậu chấn thương của bố mẹ rồi mới thêm?
-4. Mở khóa [[PAST]] R4 (hai đoạn 30/10), [[PAST.T]] R1, R2, chuỗi mười ba interlude theo câu chữ ở mục *Mở khóa*?
-5. Q2–Q5: mở lại để làm chặng 1 cho đủ PAST.T trước khi sang chặng 2 (bản đồ ghép), hay làm bản đồ ghép cho Q1 trước?
-6. Niềm tin ngây thơ: tên file `B.thuyen-040`…`043` và value đi kèm `V.thuyen-014`…`017`?
+1. Duyệt hai lớp: bảng lớp 1 cùng mười một ràng buộc, và sáu lá lớp 2?
+2. 001 trên trang: *Sợ* gánh 001 bằng đếm bánh, cái cổng giữ `origin`. Giữ thế, hay đổi `origin` của 001 sang đếm bánh (file `locked`)?
+3. *Khúc giữa* chọn 004 làm niềm tin chủ, còn phích vỡ giữ `origin` của 033 nhưng không kể thành bài học của 033. Đồng ý?
+4. *Giỏ cam* vần với Ngoại khóa 4 (*Trốn nhà đi đêm*), dùng ngược: được không, hay chọn cảnh lab?
+5. Cụm *Khúc giữa* đặt ở Tết GĐ1: mẹ gửi gì ra Hà Nội?
+6. Mở khóa bốn luật theo câu chữ trên?
+7. Mẹ đã thấy em làm vỡ phích: giữ làm sự thật giấu? Có lộ ở hồi phục không?

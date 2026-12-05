@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04",
+ "generated": "2026-12-05",
  "phases": [
   "OPEN",
   "P1",
@@ -1922,7 +1922,7 @@
   {
    "id": "PROP-032",
    "path": "proposals/past-t-q1-la-niem-tin.md",
-   "title": "PROP-032 · Lá PAST.T.Q1 theo niềm tin (chặng 1 của việc lồng PAST.T)",
+   "title": "PROP-032 · PAST.T.Q1 hai lớp: tuyến tính để nhất quán, phi tuyến để kể",
    "layer": "proposals",
    "kind": "proposal",
    "status": "proposed",
@@ -6409,32 +6409,17 @@
   },
   {
    "s": "PROP-032",
-   "t": "PAST.T.Q1",
-   "type": "link"
-  },
-  {
-   "s": "PROP-032",
-   "t": "PROP-003",
-   "type": "link"
-  },
-  {
-   "s": "PROP-032",
-   "t": "PROP-025",
-   "type": "link"
-  },
-  {
-   "s": "PROP-032",
-   "t": "FN.thuyen.lang-kinh",
-   "type": "link"
-  },
-  {
-   "s": "PROP-032",
    "t": "PAST",
    "type": "link"
   },
   {
    "s": "PROP-032",
    "t": "SCH.event",
+   "type": "link"
+  },
+  {
+   "s": "PROP-032",
+   "t": "FN.thuyen.lang-kinh",
    "type": "link"
   },
   {
@@ -6454,42 +6439,7 @@
   },
   {
    "s": "PROP-032",
-   "t": "B.thuyen-038",
-   "type": "link"
-  },
-  {
-   "s": "PROP-032",
-   "t": "OBJ-002",
-   "type": "link"
-  },
-  {
-   "s": "PROP-032",
-   "t": "B.thuyen-024",
-   "type": "link"
-  },
-  {
-   "s": "PROP-032",
-   "t": "OBJ-001",
-   "type": "link"
-  },
-  {
-   "s": "PROP-032",
-   "t": "B.thuyen-021",
-   "type": "link"
-  },
-  {
-   "s": "PROP-032",
-   "t": "B.thuyen-006",
-   "type": "link"
-  },
-  {
-   "s": "PROP-032",
    "t": "B.thuyen-002",
-   "type": "link"
-  },
-  {
-   "s": "PROP-032",
-   "t": "B.thuyen-004",
    "type": "link"
   },
   {
@@ -6499,12 +6449,47 @@
   },
   {
    "s": "PROP-032",
-   "t": "PAST.T-006",
+   "t": "B.thuyen-006",
    "type": "link"
   },
   {
    "s": "PROP-032",
-   "t": "B.thuyen-034",
+   "t": "B.thuyen-024",
+   "type": "link"
+  },
+  {
+   "s": "PROP-032",
+   "t": "B.thuyen-004",
+   "type": "link"
+  },
+  {
+   "s": "PROP-032",
+   "t": "ROM.TN",
+   "type": "link"
+  },
+  {
+   "s": "PROP-032",
+   "t": "OBJ-002",
+   "type": "link"
+  },
+  {
+   "s": "PROP-032",
+   "t": "PROP-025",
+   "type": "link"
+  },
+  {
+   "s": "PROP-032",
+   "t": "PAST.T.Q1",
+   "type": "link"
+  },
+  {
+   "s": "PROP-032",
+   "t": "OBJ-001",
+   "type": "link"
+  },
+  {
+   "s": "PROP-032",
+   "t": "PROP-003",
    "type": "link"
   },
   {
@@ -6514,22 +6499,7 @@
   },
   {
    "s": "PROP-032",
-   "t": "PAST.T-002",
-   "type": "link"
-  },
-  {
-   "s": "PROP-032",
-   "t": "PAST.T-003",
-   "type": "link"
-  },
-  {
-   "s": "PROP-032",
-   "t": "PAST.T-004",
-   "type": "link"
-  },
-  {
-   "s": "PROP-032",
-   "t": "PAST.T-005",
+   "t": "PAST.T-006",
    "type": "link"
   },
   {
