@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05",
+ "generated": "2026-12-06",
  "phases": [
   "OPEN",
   "P1",
@@ -2012,7 +2012,7 @@
   {
    "id": "PROP-036",
    "path": "proposals/past-t-q1-don-vi-ke.md",
-   "title": "PROP-036 · Q1 theo đơn vị kể: hai node cụm, bảy event cụ thể, và event pivot",
+   "title": "PROP-036 · Q1 trong bốn đơn vị kể, và event pivot",
    "layer": "proposals",
    "kind": "proposal",
    "status": "proposed",
@@ -7224,22 +7224,22 @@
   },
   {
    "s": "PROP-036",
-   "t": "PROP-033",
-   "type": "link"
-  },
-  {
-   "s": "PROP-036",
    "t": "PAST.T.Q2",
    "type": "link"
   },
   {
    "s": "PROP-036",
-   "t": "B.thuyen-038",
+   "t": "PROP-033",
    "type": "link"
   },
   {
    "s": "PROP-036",
    "t": "B.thuyen-001",
+   "type": "link"
+  },
+  {
+   "s": "PROP-036",
+   "t": "B.thuyen-038",
    "type": "link"
   },
   {
@@ -7250,11 +7250,6 @@
   {
    "s": "PROP-036",
    "t": "B.thuyen-033",
-   "type": "link"
-  },
-  {
-   "s": "PROP-036",
-   "t": "B.thuyen-004",
    "type": "link"
   },
   {
@@ -7289,17 +7284,27 @@
   },
   {
    "s": "PROP-036",
-   "t": "FN.thuyen.cai-goi",
+   "t": "CH.thuyen.voice",
    "type": "link"
   },
   {
    "s": "PROP-036",
-   "t": "FN.thuyen.lang-kinh",
+   "t": "PAST.T-004",
    "type": "link"
   },
   {
    "s": "PROP-036",
    "t": "LAW.truth.thuyen",
+   "type": "link"
+  },
+  {
+   "s": "PROP-036",
+   "t": "B.thuyen-004",
+   "type": "link"
+  },
+  {
+   "s": "PROP-036",
+   "t": "FN.thuyen.cai-goi",
    "type": "link"
   },
   {
