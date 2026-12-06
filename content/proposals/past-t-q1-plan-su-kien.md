@@ -122,7 +122,7 @@ Viết lại 1/12 theo cách bộ công cụ (tác giả 30/11: "framework là c
 | 21 | D | Bản kiểm điểm | 11/2013 | **cảnh** | [[B.thuyen-033]] (đóng); công cụ công khai đầu tiên | **mới** |
 | 22 | D | Dạy em khóc không thành tiếng | 3/2014 | **nhịp** | C7 (không đánh số) | **mới** |
 | 23 | D | Học bạ, giỗ | 5/2014 | nén | [[B.thuyen-033]] | hạ |
-| 24 | 004 | Giày, cá kho, áo ấm | 9/2013–5/2014 | nhịp trong 19, 20, 23 | [[B.thuyen-004]] (new) | giữ |
+| 24 | 004 | Giày, cá kho, áo ấm | 9/2013–5/2014 | nhịp trong 19, 20, 23 | B.thuyen-004 (xóa 6/12) (new) | giữ |
 | 25 | E | Bài toán một tháng | 10/2014 | nén (mở cảnh 26) | cược NV-4 | hạ |
 | 26 | E | Violympic và tủ kính | 1–3/2015 | **cảnh** | [[B.thuyen-024]] | nâng |
 | 27 | E | Lá số, quán net, tấm ảnh | 4/2015 | **cảnh** | [[B.thuyen-024]] (kết tinh) | ghép |
@@ -157,7 +157,7 @@ Công cụ dùng chung: niềm tin (tiêu chí: đủ *đúng một nửa / che 
 #### Cảnh 6 · Phong bì ở tiệc mừng thọ (chặng A, lá hình thành 001)
 
 - **Hiệu quả:** 001 hình thành: người lớn có kết luận trước khi anh mở lời; và người anh muốn bảo vệ lại đứng về phía kết luận ấy.
-- **Công cụ:** [[B.thuyen-001]]; sự thật đọc ra (bố nghe khách hơn nghe con; ông Bính cần bố, bố cần ông); trục thương; *Sợ* (bà nội xoa lưng như xoa mèo, cảnh Sao Hôm) để nâng; [[B.thuyen-004]] (cái tử tế đến sai lúc) gieo sớm.
+- **Công cụ:** [[B.thuyen-001]]; sự thật đọc ra (bố nghe khách hơn nghe con; ông Bính cần bố, bố cần ông); trục thương; *Sợ* (bà nội xoa lưng như xoa mèo, cảnh Sao Hôm) để nâng; B.thuyen-004 (xóa 6/12) (cái tử tế đến sai lúc) gieo sớm.
 - **Phương án:** (a) anh nói vì muốn được tin (bản cũ); (b) anh nói để **giữ phong bì mừng thọ của bà**; (c) anh lén lấy lại phong bì từ túi Hòe.
 - **Lõi (b):** anh thấy thằng Hòe rút một phong bì trên mâm lễ của bà → dự đoán (*sai*): nói trước mâm thì nhiều người làm chứng → nói to → ông Bính cười "trẻ con nói bậy"; bố bắt anh khoanh tay xin lỗi; **bà nội cũng nói "thôi, trẻ con"** để giữ êm cho khách của con trai → tối bố đánh vì làm bố mất mặt; khuya bà vào, xoa lưng, không nói gì về phong bì → cập nhật: lời mình không được nghe, kể cả khi mình nói vì người khác.
 - **Đánh giá:** 001 đủ ba phần (đúng một nửa: người lớn kết luận trước; che: bà không nghi lời anh, bà chọn giữ hòa khí; giá: anh thôi nói ra cái mình thấy); lăng kính lệch có dữ kiện thiếu (ông Bính cần bố, bà cần êm); muối: mâm tiếp tục, ai đó rót rượu mừng bà; cái tử tế của bà đến đúng lúc mà sai chỗ (gieo 004).
@@ -254,10 +254,10 @@ Công cụ dùng chung: niềm tin (tiêu chí: đủ *đúng một nửa / che 
 
 **Nén 23 · Học bạ, giỗ:** hạnh kiểm học kỳ I xếp Khá; cô Hoa ở giỗ "học được mà hạnh kiểm khá"; mẹ mua áo ấm (nhịp 004). Học kỳ II anh im, hạnh kiểm Tốt trở lại.
 
-#### Nhịp 24 · cái tử tế bị dùng làm bằng chứng ([[B.thuyen-004]])
+#### Nhịp 24 · cái tử tế bị dùng làm bằng chứng (B.thuyen-004 (xóa 6/12))
 
 - **Hiệu quả:** 004 bằng tích lũy: mỗi cái tử tế đến ngay sau một lần bị phạt oan, và một người ngoài dùng chính nó chống anh.
-- **Công cụ:** [[B.thuyen-004]] (`seen: khong`); học liệu *Người đua diều* (đồ thay bàn tay); ông Bính (gộp ông Quế).
+- **Công cụ:** B.thuyen-004 (xóa 6/12) (`seen: khong`); học liệu *Người đua diều* (đồ thay bàn tay); ông Bính (gộp ông Quế).
 - **Ba nhịp:** giày mới sau cảnh 19, ông Bính khen "bố thương nhất nhà" (kèm nén 26 cũ: ông kể sai chuyện họp xã, anh cải chính, bố mắng "chen vô chi"); cá kho sau cảnh 20, cô chủ nhiệm ở họp phụ huynh "mẹ lo cho em rứa mà em…"; áo ấm ở nén 23, cô Hoa "bố mạ thương rứa còn đòi chi".
 - **Đánh giá:** người kể không gọi tên cái tử tế, không xác nhận cái uất; miễn R5 (C7).
 
@@ -286,7 +286,7 @@ Từ trường `consumed` của các niềm tin (nguồn cũ, chưa đối chi�
 | [[B.thuyen-001]] | ROM.TN: dịu dàng không thừa nhận; khuôn E2; giáo lý kẻ mạnh của [[FN.thuyen.phong-kin]] |
 | [[B.thuyen-002]] | ROM.TN × PAST: ngoại khóa "tinh vân" ở arcade vũ trụ; THR.DR: drone không có thị trường |
 | [[B.thuyen-033]] | gốc chuỗi tên lửa ([[FN.thuyen.lang-kinh]]); THR.LAB: sửa lỗi người khác, không tranh công |
-| [[B.thuyen-004]] | ROM.TN: dịu dàng là hành động, kèm một câu che |
+| B.thuyen-004 (xóa 6/12) | ROM.TN: dịu dàng là hành động, kèm một câu che |
 | [[B.thuyen-024]] | [[FN.thuyen.phuong-trinh]]; mọi node |
 | chặng 0 (mầm) | motif đếm ở *Sợ*; khả năng đọc người của [[FN.thuyen.lang-kinh]] |
 

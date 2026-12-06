@@ -10,7 +10,6 @@ exports:
   - "[[B.thuyen-001]]"
   - "[[B.thuyen-002]]"
   - "[[world/characters/thuyen/CH.thuyen.beliefs#B.thuyen-003]]"
-  - "[[B.thuyen-004]]"
   - "[[B.thuyen-005]]"
   - "[[B.thuyen-006]]"
   - "[[B.thuyen-007]]"
@@ -23,7 +22,6 @@ exports:
   - "[[B.thuyen-014]]"
   - "[[world/characters/thuyen/CH.thuyen.beliefs#B.thuyen-015]]"
   - "[[B.thuyen-016]]"
-  - "[[B.thuyen-017]]"
   - "[[B.thuyen-018]]"
   - "[[world/characters/thuyen/CH.thuyen.beliefs#B.thuyen-019]]"
   - "[[B.thuyen-020]]"
@@ -64,7 +62,7 @@ Mỗi niềm tin là một mục `### BL-NNN`. Mã cũ `NT-nn` là alias (`NT-24
 
 Trạng thái: `agreed` cho NT-01 … NT-10 (đã lên trang ở bản v2 cũ, nay ở `_archive/`, sẽ kể lại ở interlude quãng 1); còn lại theo nguồn. Mặt kia (`other-face`) chưa có trong nguồn cho phần lớn niềm tin: ghi `none`, điền khi chuyển PAST.T.
 
-**Ranh giới với value** `locked 13/11` (tác giả): niềm tin là kết luận rút ra sau một kết quả, một khẳng định có thể sai, dùng để độc thoại và tự soi. Tiêu chí dùng trước một hành động (cái gì đáng hơn cái gì) là value, nằm ở gói value của nhân vật. Niềm tin không trỏ tới value; value trỏ về niềm tin. Cách đối phó (hàm, tư duy đối phó, hành động) là method: nằm ở `mechanics/`, sinh từ `tactics` của một value và trỏ về value ấy. B.thuyen-004, 005, 011, 020, 025 chỉ còn giữ số. Định nghĩa: `schemas/belief.md`, `schemas/value.md`.
+**Ranh giới với value** `locked 13/11` (tác giả): niềm tin là kết luận rút ra sau một kết quả, một khẳng định có thể sai, dùng để độc thoại và tự soi. Tiêu chí dùng trước một hành động (cái gì đáng hơn cái gì) là value, nằm ở gói value của nhân vật. Niềm tin không trỏ tới value; value trỏ về niềm tin. Cách đối phó (hàm, tư duy đối phó, hành động) là method: nằm ở `mechanics/`, sinh từ `tactics` của một value và trỏ về value ấy. B.thuyen-005, 011, 020, 025 chỉ còn giữ số. B.thuyen-004, 017 xóa 6/12 (tác giả): hành vi, không phải khẳng định; thể hiện qua [[FN.thuyen.gat-tinh-thuong]] và khóa 3 của [[FN.thuyen.cai-goi]], không event hay node nào dựng chúng. Định nghĩa: `schemas/belief.md`, `schemas/value.md`.
 
 **Cụm** `agreed 10/11`: niềm tin gom theo câu hỏi anh tự trả lời, không theo trục. Mỗi cụm có câu hỏi, gốc, trục và một định nghĩa chung; trong cụm, niềm tin xếp theo tuổi. Niềm tin thuộc hai cụm có một cụm chính, cụm kia ghi ở trường `cluster`.
 
@@ -74,7 +72,7 @@ Trạng thái: `agreed` cho NT-01 … NT-10 (đã lên trang ở bản v2 cũ, n
 - **root:** B.thuyen-024
 - **axes:** AX7, AX5
 - **definition:** Giá trị con người được cấp từ bên ngoài, qua sự công nhận; người cấp là người cầm thước. Anh dịch nhu cầu được thương thành nhu cầu được công nhận, và từ cấp 2 giành sự công nhận bằng cái cân của mình. Đây là chỗ của AX5 (định giá): ai có quyền đặt giá cho anh.
-- **members:** [[B.thuyen-024]], [[B.thuyen-004]], [[B.thuyen-017]], [[B.thuyen-023]], [[B.thuyen-036]] (`locked 14/11`: "Nhi không có lý do gì để thích mình", con của 017), [[B.thuyen-038]] (`proposed 15/11`: người ta đối xử với cái vỏ, con của 024)
+- **members:** [[B.thuyen-024]], [[B.thuyen-023]], [[B.thuyen-036]] (`locked 14/11`: "Nhi không có lý do gì để thích mình"; dùng phép tính của [[B.thuyen-010]] từ 6/12, trước đó con của 017), [[B.thuyen-038]] (`proposed 15/11`: người ta đối xử với cái vỏ, con của 024)
 
 ## C2 · Cái cân
 
@@ -121,7 +119,7 @@ Trạng thái: `agreed` cho NT-01 … NT-10 (đã lên trang ở bản v2 cũ, n
 
 - **question:** (anh không hỏi; `seen: khong` suốt Phần 1)
 - **axes:** AX7, AX8
-- **definition:** Nhu cầu được ôm, được nghe khóc, được thừa nhận vì đã cố và đã chịu; nỗi cô độc vì không ai ở lại với phần thật nhất của anh. Đứng riêng, không gắn với thành tích (bỏ phương trình "giỏi thì được thương" 11/11). Nối: tầng không thấy của B.thuyen-024, mặt kia của B.thuyen-024 và B.thuyen-025, khóa 3 của B.thuyen-017; cơ chế: [[FN.thuyen.cai-goi]].
+- **definition:** Nhu cầu được ôm, được nghe khóc, được thừa nhận vì đã cố và đã chịu; nỗi cô độc vì không ai ở lại với phần thật nhất của anh. Đứng riêng, không gắn với thành tích (bỏ phương trình "giỏi thì được thương" 11/11). Nối: tầng không thấy của B.thuyen-024, mặt kia của B.thuyen-024 và B.thuyen-025, khóa 3 (sợ lòng tốt) và [[FN.thuyen.gat-tinh-thuong]]; cơ chế: [[FN.thuyen.cai-goi]].
 
 ### Khuếch đại ở đêm say `locked 11/11`
 

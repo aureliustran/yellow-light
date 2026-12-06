@@ -2,7 +2,7 @@
 
 Sinh bởi `npm run canon:check`. Không sửa tay. Mã → file → một câu. Mã viết trong backtick để file này không tạo cạnh trong đồ thị.
 
-Có phần đầu (frontmatter): 380 file. Chưa chuyển sang khuôn mới (legacy): 110 file.
+Có phần đầu (frontmatter): 378 file. Chưa chuyển sang khuôn mới (legacy): 110 file.
 
 | Mã | Loại | Trạng thái | File | Tóm tắt |
 | --- | --- | --- | --- | --- |
@@ -26,7 +26,6 @@ Có phần đầu (frontmatter): 380 file. Chưa chuyển sang khuôn mới (leg
 | `B.nhi-006` | `belief` | `locked` | `world/characters/nhi/beliefs/B.nhi-006.md` | Cụm: [[CH.nhi.beliefs#C1 · Lâu đài/C1 · Lâu đài]] |
 | `B.thuyen-001` | `belief` | `locked` | `world/characters/thuyen/beliefs/B.thuyen-001.md` | Cụm: [[CH.thuyen.beliefs#C3 · Lời nói/C3 · Lời nói]] |
 | `B.thuyen-002` | `belief` | `locked` | `world/characters/thuyen/beliefs/B.thuyen-002.md` | Cụm: [[CH.thuyen.beliefs#C6 · Thứ mình yêu/C6 · Thứ mình yêu]] |
-| `B.thuyen-004` | `belief` | `locked` | `world/characters/thuyen/beliefs/B.thuyen-004.md` | Cụm: [[CH.thuyen.beliefs#C1 · Công nhận/C1 · Công nhận]] |
 | `B.thuyen-005` | `belief` | `locked` | `world/characters/thuyen/beliefs/B.thuyen-005.md` | Cụm: [[CH.thuyen.beliefs#C2 · Cái cân/C2 · Cái cân]] |
 | `B.thuyen-006` | `belief` | `locked` | `world/characters/thuyen/beliefs/B.thuyen-006.md` | Cụm: [[CH.thuyen.beliefs#C3 · Lời nói/C3 · Lời nói]] |
 | `B.thuyen-007` | `belief` | `locked` | `world/characters/thuyen/beliefs/B.thuyen-007.md` | Cụm: [[CH.thuyen.beliefs#C2 · Cái cân/C2 · Cái cân]] |
@@ -36,7 +35,6 @@ Có phần đầu (frontmatter): 380 file. Chưa chuyển sang khuôn mới (leg
 | `B.thuyen-011` | `belief` | `locked` | `world/characters/thuyen/beliefs/B.thuyen-011.md` | Cụm: [[CH.thuyen.beliefs#C4 · Mặt nạ/C4 · Mặt nạ]] |
 | `B.thuyen-014` | `belief` | `locked` | `world/characters/thuyen/beliefs/B.thuyen-014.md` | Cụm: [[CH.thuyen.beliefs#C4 · Mặt nạ/C4 · Mặt nạ]] |
 | `B.thuyen-016` | `belief` | `locked` | `world/characters/thuyen/beliefs/B.thuyen-016.md` | Cụm: [[CH.thuyen.beliefs#C5 · Sức mạnh/C5 · Sức mạnh]] |
-| `B.thuyen-017` | `belief` | `locked` | `world/characters/thuyen/beliefs/B.thuyen-017.md` | Cụm: [[CH.thuyen.beliefs#C1 · Công nhận/C1 · Công nhận]] |
 | `B.thuyen-018` | `belief` | `locked` | `world/characters/thuyen/beliefs/B.thuyen-018.md` | Cụm: [[CH.thuyen.beliefs#C6 · Thứ mình yêu/C6 · Thứ mình yêu]] |
 | `B.thuyen-020` | `belief` | `locked` | `world/characters/thuyen/beliefs/B.thuyen-020.md` | Cụm: [[CH.thuyen.beliefs#C2 · Cái cân/C2 · Cái cân]] |
 | `B.thuyen-021` | `belief` | `locked` | `world/characters/thuyen/beliefs/B.thuyen-021.md` | Cụm: [[CH.thuyen.beliefs#C2 · Cái cân/C2 · Cái cân]] |
@@ -93,7 +91,7 @@ Có phần đầu (frontmatter): 380 file. Chưa chuyển sang khuôn mới (leg
 | `FN.thuyen.cai-toi` | `function` | `agreed` | `world/characters/thuyen/mechanics/FN.thuyen.cai-toi.md` | Hai cái tôi trên cùng một động cơ áp suất chênh lệch: cái tôi lành (cái cân, cố vì mình) và cái tôi độc (sự công nhận dùng làm tấm khiên … |
 | `FN.thuyen.di-vong` | `function` | `proposed` | `world/characters/thuyen/mechanics/FN.thuyen.di-vong.md` | Không đối đầu với người có quyền; đi đường vòng tới cùng mục tiêu. |
 | `FN.thuyen.diu-dang` | `function` | `proposed` | `world/characters/thuyen/mechanics/FN.thuyen.diu-dang.md` | Quan tâm bằng tay, che bằng miệng. Anh đọc trước nhu cầu của người mình để ý, làm xong trước khi người ấy kịp nói, rồi đậy việc mình làm … |
-| `FN.thuyen.gat-tinh-thuong` | `function` | `proposed` | `world/characters/thuyen/mechanics/FN.thuyen.gat-tinh-thuong.md` | Gán tình thương không gắn với thành tích cho thói quen, sự tiện tay. |
+| `FN.thuyen.gat-tinh-thuong` | `function` | `proposed` | `world/characters/thuyen/mechanics/FN.thuyen.gat-tinh-thuong.md` | Gán tình thương không gắn với thành tích cho thói quen, sự tiện tay; hoặc, ở tuổi nhỏ, để nỗi uất đè nó xuống. Anh không bao giờ thấy nó … |
 | `FN.thuyen.hai-to-nhap` | `function` | `proposed` | `world/characters/thuyen/mechanics/FN.thuyen.hai-to-nhap.md` | Làm hai sản phẩm: một bản để nộp, một bản để giữ. |
 | `FN.thuyen.hoi-chon-loc` | `function` | `proposed` | `world/characters/thuyen/mechanics/FN.thuyen.hoi-chon-loc.md` | Cần biết thì tự tìm trước; phần còn lại thì chọn người và soạn trước chuỗi câu hỏi. |
 | `FN.thuyen.lang-kinh` | `function` | `locked` | `world/characters/thuyen/mechanics/FN.thuyen.lang-kinh.md` | Lăng kính: thu nạp thông tin và phân tích khách quan, kể cả về chính anh, trong vùng do một mục tiêu khoanh lại (việc này có phù hợp với … |

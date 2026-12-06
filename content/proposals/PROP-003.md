@@ -157,7 +157,7 @@ Chỉ giữ sự kiện đã nằm trong định nghĩa của niềm tin `locked
 | --- | --- |
 | Bản photo cuốn sách vũ trụ vào xe rác (cuốn gốc ở hiệu sách, không bán; tác giả 22/11) | [[B.thuyen-002]], [[OBJ-002]] |
 | Phích vỡ: đúng mà vẫn bị phạt | [[B.thuyen-033]] |
-| Mẹ gỡ xương cá | [[B.thuyen-004]] (`locked 14/11`) |
+| Mẹ gỡ xương cá | B.thuyen-004 (xóa 6/12) (`locked 14/11`) |
 | Hơn Lâm về điểm mà vẫn bị chê kém | [[B.thuyen-030]] |
 | Cô Toán và bài giải ngắn nhất (lớp 6) | [[B.thuyen-034]] (`locked 11/11`) |
 | Đêm bẻ roi (lớp 7) | [[B.thuyen-029]] ngộ nhận (`locked 28/10`) |
@@ -256,7 +256,7 @@ Ngây thơ: *thứ mình yêu là tốt.* Cơ chế: thứ mình yêu thành cá
 | D3 · Ông Quế | 12/2013 | Người dựa vào chức bố | Ông Quế kể sai chuyện họp xã (anh có mặt, nhớ rõ); anh cải chính. Bố: "người lớn nói chuyện, chen vô chi". Ông Quế cười, xoa đầu, dúi kẹo: "thằng ni giống bố, cãi hay" | (không) | Lời đúng của mình là hỗn |
 | D4 · Lễ tổng kết (cuối) | 5/2014 | Trường; họ nội | Hạnh kiểm Khá vì "gian lận", mất giấy khen; lễ tổng kết không gọi tên anh, mẹ ngồi hàng phụ huynh. Giỗ, cô Hoa: "học được mà hạnh kiểm khá". Anh không giải thích với ai. Học kỳ sau anh không nói một câu nào trong lớp ngoài trả bài; hạnh kiểm Tốt trở lại, cô chủ nhiệm nhận xét "em đã ngoan hơn" | giấy khen; dòng học bạ | Im thì yên, kể cả khi đúng |
 
-#### Nhịp lặp · [[B.thuyen-004]] · lớp 4: cái tử tế không được ghi nhận
+#### Nhịp lặp · B.thuyen-004 (xóa 6/12) · lớp 4: cái tử tế không được ghi nhận
 
 Không đứng một lá: sau mỗi lá chặng D có một cái tử tế, và một thành phần xã hội dùng chính cái tử tế ấy làm bằng chứng chống anh. Ghi nhận cái tử tế tức là chấp nhận phán quyết. `seen: khong`; người kể không gọi tên cái tử tế, không xác nhận cái uất.
 
@@ -406,7 +406,7 @@ Tác giả trả lời các câu chặn:
 3. Bộ kỹ thuật nội tâm: tạo bảy `TEC.interiority.*` không? Có cần tra lại nguyên tác trước?
 4. Đấu trường của Q2-8 (cấp 2, anh chưa giỏi thể thao).
 5. Kẻ chế giễu sau cú trượt: có mặt người hay tiếng xì xào; anh Long thuộc nhóm nào; Hiếu giữ, bỏ hay đổi vai.
-6. Hướng 28/10 "mẹ thương con theo cách của mẹ" và [[B.thuyen-004]]: ghi đè theo hướng 19 (PAST.T, đề xuất 19/11)?
+6. Hướng 28/10 "mẹ thương con theo cách của mẹ" và B.thuyen-004 (xóa 6/12): ghi đè theo hướng 19 (PAST.T, đề xuất 19/11)?
 7. ~~Chọn lá cho năm chuỗi Q1 (thay bằng câu 9: dựng lại từ xương sống).~~ bỏ 28/11 (đề xuất sự kiện đã xóa).
 8. Vị trí đoạn *Soulless man* (interlude đại học trước ch.5 thì R8 được phép; chỗ khác thì giọng phòng kín).
 9. ~~Duyệt xương sống chuyển tiếp và danh sách neo; niềm tin ngây thơ thành file riêng; cách sửa thứ tự [[B.thuyen-037]]; luật `belief-order`.~~ đã chốt 28/11 (còn lại: câu chữ sửa 037, trình trước khi ghi).

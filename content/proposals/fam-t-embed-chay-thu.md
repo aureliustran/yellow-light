@@ -5,7 +5,7 @@ status: proposed
 updated: 2026-12-01
 by: arch
 aliases: [chạy thử GEN.embed, embed FAM.T]
-touches: ["[[GEN.embed]]", "[[FAM.T]]", "[[CH.thuyen]]", "[[B.thuyen-004]]", "[[FN.thuyen.lang-kinh]]", "[[FN.thuyen.thieu]]"]
+touches: ["[[GEN.embed]]", "[[FAM.T]]", "[[CH.thuyen]]", "B.thuyen-004 (xóa 6/12)", "[[FN.thuyen.lang-kinh]]", "[[FN.thuyen.thieu]]"]
 sources:
   - "[[PROP-025]] bước 2: chạy thử GEN.embed"
   - "tác giả 01/12: chạy thử GEN.embed, agent đề xuất danh sách tình tiết"
@@ -26,7 +26,7 @@ Lần chạy đầu của [[GEN.embed]]: agent đề xuất 12 tình tiết kinh
 - **S1, giỗ ông (P2):** đỉnh của sự biến chất trong nhà. Người đọc thấy tình thương của bố mẹ mà Thuyên không đọc ra, và thấy anh dùng chính cây thước anh ghét để đánh lại.
 - **S2, trị liệu gia đình (AFTER):** cái lăng kính đọc người của anh bị chính bố anh làm sai, và anh phải tự sửa phán xét của mình.
 
-**Ctx** (đọc, không sửa): [[FAM.T]] (R3: không câu nào nói mẹ thương ai hơn; R4: giáp nói, cái cần giấu, mẹ có cái ấm kín, người kể chỉ đặt việc); ô style P2 `R1 chua · R9`, AFTER `R7 → thoại gọi tên`; [[B.thuyen-004]] (`seen: khong`); [[FN.thuyen.lang-kinh]] (khách quan với lập luận, mù với lòng người); [[FN.thuyen.thieu]] (thước di động); quan hệ với Khánh (FAM.T `relation`).
+**Ctx** (đọc, không sửa): [[FAM.T]] (R3: không câu nào nói mẹ thương ai hơn; R4: giáp nói, cái cần giấu, mẹ có cái ấm kín, người kể chỉ đặt việc); ô style P2 `R1 chua · R9`, AFTER `R7 → thoại gọi tên`; B.thuyen-004 (xóa 6/12) (`seen: khong`); [[FN.thuyen.lang-kinh]] (khách quan với lập luận, mù với lòng người); [[FN.thuyen.thieu]] (thước di động); quan hệ với Khánh (FAM.T `relation`).
 
 **Tách đầu vào:**
 
@@ -80,14 +80,14 @@ Agent đề xuất 12 tình tiết, tóm tắt bằng lời của mình, không 
 2. **Bằng chứng.** Anh mở điện thoại: email về ghế nhân sự vận hành, ngày nhận dự tính 16/7. (Gốc: vật làm bằng chứng; ở đây là bằng chứng của thắng, không phải của thua.)
 3. **Lời tự xưng, đảo.** Gốc: người con nói mình chẳng là gì. Ở đây: "Năm mươi triệu một tháng." Rồi câu lấy từ ch.41 cũ: "Giờ mạ đi hỏi xem con nhà bác Hùng được bao nhiêu đi." `fn.Call` [[FN.thuyen.lang-kinh]], chế độ TÊN LỬA: lập luận khách quan có chọn lọc, kéo đối tượng xuống.
 4. **Vỡ ra.** Mẹ đặt bát mạnh, canh sóng ra mâm. Bố đặt đũa: "Mi nói xong chưa?" (giữ từ ch.41).
-5. **Đọc sai** (cốt của gốc). Anh đọc cái đặt bát là mẹ tức vì mất mặt với họ hàng. Người đọc có một dấu hiệu khác, đặt từ đầu bữa và không ai gọi tên: con cá trong bát anh đã được gỡ xương, trước khi anh khoe. "May mà" có thể là nhẹ nhõm, không phải cây thước; người kể không xác nhận bên nào (R3, R4: vết nứt). `belief.Turn` [[B.thuyen-004]], tầng diễn giải: nếu có nghĩ tới con cá, anh gọi nó là thói quen.
+5. **Đọc sai** (cốt của gốc). Anh đọc cái đặt bát là mẹ tức vì mất mặt với họ hàng. Người đọc có một dấu hiệu khác, đặt từ đầu bữa và không ai gọi tên: con cá trong bát anh đã được gỡ xương, trước khi anh khoe. "May mà" có thể là nhẹ nhõm, không phải cây thước; người kể không xác nhận bên nào (R3, R4: vết nứt). `belief.Turn` B.thuyen-004 (xóa 6/12), tầng diễn giải: nếu có nghĩ tới con cá, anh gọi nó là thói quen.
 6. **Hệ quả của cách đọc sai.** Anh gọi nhà xe lấy chuyến giường nằm 20h, nói bằng giọng Hà Nội. Cái Casio của bố để lại trên bàn học. Mẹ ra đầu ngõ dúi túi giò, nem; anh cầm mà không nhìn.
 
 **Post:**
 - **Cơ chế:** đủ vai; sức ép (lời đo) → lựa chọn (khoe) → giá (bữa giỗ vỡ, anh bỏ đi trong đêm); Reveal của gốc tới người đọc từ cả hai phía: mẹ thương bằng cây thước sai, anh nghe bằng vết thương.
 - **Style:** Shape của gốc giữ đủ 6 nhịp. Grain → [[REG.dang]] (R9), đã được phép ở ô P2 nên không cần override. Nước đi "đọc sai một dấu hiệu" đã có trong luật: R4 "vết nứt" + [[TEC.show.default]]. Shape chưa có PAT tương ứng → **Gap 1**.
 - **Chữ là của mình:** không lời nào của Miller; tên, nơi, vật là của Đèn Vàng.
-- **Turn của B.thuyen-004:** đúng một nửa (mẹ vẫn đo, thước di động là thật) · che (tình thương không tính được thì thành nợ, [[B.thuyen-017]]) · giá (anh mang theo túi giò mà không nhìn).
+- **Turn của B.thuyen-004:** đúng một nửa (mẹ vẫn đo, thước di động là thật) · che (tình thương không tính được thì thành nợ, B.thuyen-017 (xóa 6/12)) · giá (anh mang theo túi giò mà không nhìn).
 - **LAW:** R3 (không câu nào nói mẹ thương ai hơn); R4 (giáp nói qua Ngạo; cái tử tế chỉ là việc).
 
 ### S2 · c7: Cái Casio (embed *Lão Hạc*, giá đảo, thêm nước đi của *Chiếc lược ngà*)
@@ -100,7 +100,7 @@ Agent đề xuất 12 tình tiết, tóm tắt bằng lời của mình, không 
 3. **Tin đồn qua người thứ ba.** Khánh nhắn chuyện khác, tiện thể: "Bố đi xe đạp ra chợ, ông bảo tập thể dục."
 4. **Phán xét.** Ngạo: sĩ diện xong lại đến tiếc tiền; anh không trả lời.
 5. **Sự thật thấy tận mắt** (buổi trị liệu, Tết 2028). Bố đặt cái Casio lên bàn: ông mang nó từ nhà ra (nước đi của *Chiếc lược ngà*: vật làm cho người đã từ chối, tới tay sau). Mẹ nói, ở ô AFTER thoại được gọi tên: chiếc xe bố bán từ tháng Tám. Bố không nói vì sao.
-6. **Tự sửa phán xét.** Đoạn nội tâm duy nhất: lăng kính quay lại chính bước 2 và 4, và thấy mình đọc đúng mọi lập luận mà sai về một con người. `belief.Turn` [[B.thuyen-004]]: lần đầu cái tử tế được thấy (đề xuất đổi `seen` từ `khong` sang `nua` ở AFTER).
+6. **Tự sửa phán xét.** Đoạn nội tâm duy nhất: lăng kính quay lại chính bước 2 và 4, và thấy mình đọc đúng mọi lập luận mà sai về một con người. `belief.Turn` B.thuyen-004 (xóa 6/12): lần đầu cái tử tế được thấy (đề xuất đổi `seen` từ `khong` sang `nua` ở AFTER).
 
 **Post:**
 - **Cơ chế:** đủ vai; giá đảo từ cái chết sang chiếc xe và sự đi lại của bố (`Invert` ở giá, vì bản trung thành là một cái chết). Reveal của gốc giữ nguyên.
@@ -137,7 +137,7 @@ Lần chạy 01/12: 12 ref → 3 giữ; 8 ứng viên → 2 chọn, 1 thay thế
 
 1. ~~S1: c2 hay c1?~~ Tác giả 01/12: **c2, vỡ**. Thành lá [[FAM.T-001]] (`agreed`); c1 vào `dropped`.
 2. S2: thứ bố bán là chiếc xe (đề xuất), hay một thứ khác của riêng ông?
-3. [[B.thuyen-004]]: cho phép `seen` đổi từ `khong` sang `nua` ở AFTER (bước 6 của c7)? Đây là đổi canon.
+3. B.thuyen-004 (xóa 6/12): cho phép `seen` đổi từ `khong` sang `nua` ở AFTER (bước 6 của c7)? Đây là đổi canon.
 4. Cái Casio của bố thành một object (`OBJ-NNN`)? `world/` ở phiên khác.
 5. Ba gap style: tạo khi phiên `lib/` rảnh?
 6. Chuyển G (*Tokyo Story*) vào câu hỏi "Vũ có là con nhà khác biết thương người", và I (*Atonement*) cho phiên PAST.T?

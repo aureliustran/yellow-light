@@ -35,7 +35,7 @@ Hai lớp giữ nguyên:
 
 Hai điểm đã cố định, không chờ ghép: lá vũ trụ (*Tiếc nuối*) kể sớm và nối với cảnh nhận lab (tác giả 5/12); *Sợ* đã là một cụm.
 
-Đổi so với bản 2.1: không ép ghép thì phích vỡ trở về làm lá của 033 (*Mi nói đi*, thay *Khúc giữa*). Khúc cá ([[B.thuyen-004]]) thành một nhịp trong lá ấy.
+Đổi so với bản 2.1: không ép ghép thì phích vỡ trở về làm lá của 033 (*Mi nói đi*, thay *Khúc giữa*). Khúc cá (B.thuyen-004 (xóa 6/12)) thành một nhịp trong lá ấy.
 
 Lồng phi tuyến vẫn đụng bốn luật `locked` (mục *Mở khóa*).
 
@@ -183,7 +183,7 @@ Giữ khung đã đăng: mười hai ngày, kể ba người, không ai nghe, xe
 - **Vỡ:** năm roi vì "lớn mà để em làm vỡ", ba roi vì "đổ cho em" (K1). Anh không khóc (K2). Sáng ra đứng nhận lỗi trước bàn thờ, vốc nước bể tháng mười hai cho đến khi cái buốt lên tận răng.
 - **Kết luận:** anh làm phép tính: năm roi là giá cái phích, ba roi là giá câu nói. *Hình phạt không đến từ việc mình nghĩ sai, mà từ việc mình phát ngôn* ([[B.thuyen-033]] `ngo-nhan` lớp 4). Đọc lệch một chỗ: anh tưởng mẹ không tin bằng chứng. Dữ kiện thiếu: mẹ đã thấy (K10). Người ta không cân sự thật ([[LAW.truth.thuyen]] C2).
 - **Nhịp cuối, 004:** tối, cá kho, mẹ gỡ cho anh khúc giữa. Người kể không gọi tên cái tử tế, không xác nhận cái uất; không có câu kết nhận thức (`seen: khong`).
-- **belief-out:** [[B.thuyen-033]] (chủ, `origin`); [[B.thuyen-004]] (nhịp).
+- **belief-out:** [[B.thuyen-033]] (chủ, `origin`); B.thuyen-004 (xóa 6/12) (nhịp).
 - **Vật:** mảnh ruột phích, khúc cá. Trả hai móc ch.0: *"Mi nói đi."*, *"cái bể nước… một tháng mười hai nào đó"*. **Dữ kiện có thể lộ ở cụm khác:** mẹ đã thấy (lộ ở hồi phục nếu tác giả chọn).
 - **link · phải (033):** anh được mời nói thật, và chọn không nói, hoặc chỉ nói khi đã tính được giá. **(004):** một người thân làm cho anh một việc tử tế bằng vật (cá, áo, đồ gửi), và anh thấy việc mà không nhận.
 - **link · không được trái:** K1, K2, K4, K10; trên trang hiện tại không ai nói mẹ đã thấy.

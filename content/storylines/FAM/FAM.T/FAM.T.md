@@ -53,7 +53,7 @@ Không câu nào của người kể (hoặc của mẹ) nói mẹ thương ai h
 ### FAM.T.R4 · Giáp nói, cần giấu `locked 30/10 đêm`
 - **Giáp** (định kiến, cay đắng, khinh về người nhà) được nói, trong giọng đứa trẻ hoặc cái tôi độc (Ngạo); có logic, có chỗ sai (khái quát quá đà); người kể không xác nhận.
 - **Cái cần** (được ôm, được nhìn): quãng 1 gọi tên bằng chữ trẻ con theo đường mất lời; từ quãng 2 chỉ hành vi. Nói giáp, giấu cái cần.
-- Cạnh giáp đặt được một chi tiết người kể thấy mà đứa trẻ không đọc ra (vết nứt). **Mẹ có cái ấm kín** `locked 14/11` (tác giả): mẹ có làm những việc tử tế cho anh (gỡ xương cá); đứa trẻ thấy việc nhưng nỗi uất hận đè lên, nên không ghi nhận ([[B.thuyen-004]], `seen: khong`). Người kể chỉ đặt việc, không gọi tên cái tử tế, không nói mẹ thương ai hơn (R3).
+- Cạnh giáp đặt được một chi tiết người kể thấy mà đứa trẻ không đọc ra (vết nứt). **Mẹ có cái ấm kín** `locked 14/11` (tác giả): mẹ có làm những việc tử tế cho anh (gỡ xương cá); đứa trẻ thấy việc nhưng nỗi uất hận đè lên, nên không ghi nhận ([[FN.thuyen.gat-tinh-thuong]], tầng nhỏ tuổi; trước 6/12 là B.thuyen-004). Người kể chỉ đặt việc, không gọi tên cái tử tế, không nói mẹ thương ai hơn (R3).
 - Trước summit không có giáp nói về nhà: chỉ cảm xúc không chủ. Ở hiện tại giáp hiện qua Ngạo, tếu, không qua tuyên bố.
 - Cấm: người kể đồng tình với giáp; câu nói mẹ thương ai hơn (kể cả trong ngoặc kép); gọi tên "thiếu thốn" từ quãng 2.
 

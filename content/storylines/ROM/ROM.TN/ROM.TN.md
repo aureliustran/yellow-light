@@ -6,7 +6,7 @@ status: proposed
 updated: 2026-11-28
 participants: ["[[CH.thuyen]]", "[[CH.nhi]]"]
 axes: [AX3, AX7, AX1, AX8]
-beliefs: ["[[B.thuyen-030]]", "[[B.thuyen-021]]", "[[B.thuyen-005]]", "[[B.thuyen-034]]", "[[B.thuyen-029]]", "[[B.thuyen-024]]", "[[B.thuyen-001]]", "[[B.thuyen-036]]", "[[B.thuyen-017]]", "[[B.thuyen-014]]", "[[B.nhi-003]]", "[[B.nhi-001]]", "[[B.nhi-006]]"]
+beliefs: ["[[B.thuyen-030]]", "[[B.thuyen-021]]", "[[B.thuyen-005]]", "[[B.thuyen-034]]", "[[B.thuyen-029]]", "[[B.thuyen-024]]", "[[B.thuyen-001]]", "[[B.thuyen-036]]", "[[B.thuyen-014]]", "[[B.nhi-003]]", "[[B.nhi-001]]", "[[B.nhi-006]]"]
 weight: {OPEN: B, P1: SS+, P2: SSS, BREAK: SS+, AFTER: S}
 style: {OPEN: REG.doi-thuong, P1: REG.doi-thuong, BREAK: REG.so-cai, AFTER: REG.day}
 aliases: [RM.TN, tuyến Thuyên – Nhi]
@@ -134,7 +134,7 @@ Mới có một dòng (14/11); phần còn lại chờ B4c.
 
 | Chiều | Giai đoạn | Là gì với nhau | Niềm tin, hàm đang chạy | Trạng thái |
 | --- | --- | --- | --- | --- |
-| Thuyên → Nhi | GĐ1, tới đêm say | thích mà chối bằng lập luận: mọi dấu hiệu cô thích anh được giải thích lại (lịch sự, thói quen, gia sư, đối thủ); ai đem khoảng cách gia thế ra đánh anh (so với Phong, môn đăng hộ đối) thì anh đồng ý, và lấy chính sự đồng ý làm bằng chứng mình không thích. Lời kể không gọi tên "anh thích cô" (`rules/naming/goi-ten-cam-xuc.md` §2) | [[B.thuyen-036]], [[B.thuyen-017]], [[B.thuyen-014]]; khóa 1 của [[FN.thuyen.cai-goi]]; câu đùa, câu mỉa của [[FN.thuyen.teu]] (giọng đùa cho chỗ chối) | `proposed 14/11` |
+| Thuyên → Nhi | GĐ1, tới đêm say | thích mà chối bằng lập luận: mọi dấu hiệu cô thích anh được giải thích lại (lịch sự, thói quen, gia sư, đối thủ); ai đem khoảng cách gia thế ra đánh anh (so với Phong, môn đăng hộ đối) thì anh đồng ý, và lấy chính sự đồng ý làm bằng chứng mình không thích. Lời kể không gọi tên "anh thích cô" (`rules/naming/goi-ten-cam-xuc.md` §2) | [[B.thuyen-036]], [[B.thuyen-014]]; khóa 1, khóa 3 của [[FN.thuyen.cai-goi]]; câu đùa, câu mỉa của [[FN.thuyen.teu]] (giọng đùa cho chỗ chối) | `proposed 14/11` |
 
 ## voice
 

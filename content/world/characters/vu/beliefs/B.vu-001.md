@@ -20,7 +20,7 @@ Cụm: [[CH.vu.beliefs#C1 · Thương|C1 · Thương]]
 - **monologue:**
   - `dien-giai`: *Tao thích ai thì tao mua cho người đó, tao hỏi han người đó, vì tao muốn thế. Người ta có thích lại hay không là chuyện của người ta, không phải một khoản nợ. Tình cảm mà tính toán sòng phẳng thì thành giao dịch mất rồi.*
 - **other-face:** none
-- **axis · step:** AX8, AX3 (phản đề của [[B.thuyen-024]], [[B.thuyen-017]])
+- **axis · step:** AX8, AX3 (phản đề của [[B.thuyen-024]], [[FN.thuyen.gat-tinh-thuong]])
 - **origin:** `needs-decision` (nguồn chỉ ghi là lõi của Vũ)
 - **consumed (nguồn cũ):** Vũ dạy Thuyên thương bằng hành động; Thuyên học thuộc mà không làm
 - **status-note:** `locked 10/11` · alias "Tao thích thì tao mua. Nó có phải trả đâu." (`locked 30/10`)

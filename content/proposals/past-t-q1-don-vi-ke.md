@@ -119,7 +119,7 @@ form(ctx /* tám tuổi, REG.hoi-tuong */, b002, lens=FN.thuyen.lang-kinh, move=
 
 ```go
 form(ctx /* lớp 4 */, b033, lens=FN.thuyen.lang-kinh, move=<nói khi được mời>,
-     pressure=Khánh làm vỡ phích, obj=cái bể nước, pieces=[B.thuyen-004, B.thuyen-029])
+     pressure=Khánh làm vỡ phích, obj=cái bể nước, pieces=[B.thuyen-024, B.thuyen-029])
 ```
 
 #### Cách kể
@@ -146,7 +146,7 @@ Khoảng 1.200–1.800 chữ, một cảnh liền qua một ngày đêm và sán
 ### 4 · `PAST.T.Q1.KIN` · *Hộp bút sắt* (cụm, 3/2013 → 6/2015)
 
 - **arc:** sau cuốn sách, anh sống hai lớp: ngoài là đứa ngoan, trung bình khá, biết nhường; trong là bầu trời giấu trong hộp bút và những cuộc nói chuyện với cái gối. Cụm kết khi lớp ngoài nhận lấy một môn không phải của anh.
-- **belief-out:** [[B.thuyen-033]] `(upgrade)` ở K5; [[B.thuyen-024]] `(new)` ở cảnh kết. Mảnh `(piece)` cho [[B.thuyen-002]], [[B.thuyen-004]], [[B.thuyen-030]], [[B.thuyen-029]], [[B.thuyen-038]], C7.
+- **belief-out:** [[B.thuyen-033]] `(upgrade)` ở K5; [[B.thuyen-024]] `(new)` ở cảnh kết. Mảnh `(piece)` cho [[B.thuyen-002]], [[B.thuyen-030]], [[B.thuyen-029]], [[B.thuyen-038]], C7.
 - **handles:** *hộp bút sắt có ba tờ pơ-luya* ([[OBJ-002]]); *cái gối* (`OBJ` mới, nối [[FN.thuyen.cai-goi]] về sau); *hàng ngoài cùng tủ kính*; *tờ giấy có chữ ký của mẹ*.
 - **Chồng thời gian:** khoảng của cụm chứa *Mi nói đi* (12/2013). Cụm không kể lại cái phích; K2, K5 đứng sau nó trong lớp 1, nên chốt 033 ở K5 là nâng cấp.
 

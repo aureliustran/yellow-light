@@ -78,7 +78,7 @@ Mảnh hồi tưởng được chèn khi hiện tại chạm niềm tin của n�
 - **Gốc** (tác giả 28/11): sự tự diễn giải có thể khởi đầu từ những lần bộc lộ cảm xúc mà không ai quan tâm; đứa trẻ tự quan sát từ bé. Không ai đáp, nên nó tự đọc người lớn để đoán lúc nào được nghe, rồi tự trả lời câu hỏi của mình. Lời kể vẫn không tả hành vi quan sát ([[FN.thuyen.lang-kinh]] `locked 19/10`): hiện bằng kết luận và hành động.
 - **Thất bại hợp lệ** (nhiều ở quãng đầu): *chậm*, nghĩ quá nhiều nên cửa đóng trước khi kịp làm; *sai*, suy luận sai, sai hợp tuổi (bảng lệch nhận thức của [[TEC.interiority.self-inference]]).
 - **Hai tốc độ** (Thuyên, [[FN.thuyen.adhd]]): cược thấp hoặc đang hứng thú thì bật ra quá nhanh (nói leo); cược cao trước người lớn, trước đám đông thì đứng hình vì nghĩ quá nhiều.
-- **Ngoại lệ:** diễn giải không chạm nhu cầu được thương (cụm C7 của [[CH.thuyen.beliefs]], [[B.thuyen-004]]: `seen: khong`); luật áp cho diễn giải về người khác và về luật lệ.
+- **Ngoại lệ:** diễn giải không chạm nhu cầu được thương (cụm C7 của [[CH.thuyen.beliefs]], [[FN.thuyen.gat-tinh-thuong]]: `seen: khong`); luật áp cho diễn giải về người khác và về luật lệ.
 - **Cân với hướng 19:** cái sai của đứa trẻ chỉ mở cửa cho chuyện xảy ra; phán quyết của người lớn vẫn có trước khi họ nghe, và cái giá luôn lớn hơn lỗi.
 
 ## beliefs

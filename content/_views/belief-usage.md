@@ -12,7 +12,6 @@ Sinh bởi `npm run canon:check` từ `beliefs` của node, tình tiết và `be
 | `B.nhi-006` | `ROM.TN` | — | — |  |
 | `B.thuyen-001` | `PAST.T.Q1`, `ROM.TN` | `PAST.T-001` | — |  |
 | `B.thuyen-002` | `PAST.T.Q1` | — | — |  |
-| `B.thuyen-004` | `PAST.T.Q1` | `FAM.T-001`, `PAST.T-005` | — |  |
 | `B.thuyen-005` | `ROM.TN` | — | — |  |
 | `B.thuyen-006` | — | — | — | chờ |
 | `B.thuyen-007` | — | `PAST.T-010` | — |  |
@@ -22,13 +21,12 @@ Sinh bởi `npm run canon:check` từ `beliefs` của node, tình tiết và `be
 | `B.thuyen-011` | — | — | — | chờ |
 | `B.thuyen-014` | `PAST.T.Q2`, `PAST.T.Q3`, `ROM.TN` | — | — |  |
 | `B.thuyen-016` | `PAST.T.Q4` | — | — |  |
-| `B.thuyen-017` | `ROM.TN` | `FAM.T-001`, `PAST.T-019` | — |  |
 | `B.thuyen-018` | `PAST.T.Q4` | `PAST.T-020` | — |  |
 | `B.thuyen-020` | — | — | — | chờ |
 | `B.thuyen-021` | `PAST.T.Q2`, `PAST.T.Q3`, `PAST.T.Q4`, `ROM.TN` | `PAST.T-016` | — |  |
 | `B.thuyen-022` | `PAST.T.Q2`, `PAST.T.Q5` | — | — |  |
 | `B.thuyen-023` | `PAST.T.Q4` | `PAST.T-024`, `THR.LAB-001` | — |  |
-| `B.thuyen-024` | `PAST.T.Q1`, `PAST.T.Q4`, `ROM.TN` | — | — |  |
+| `B.thuyen-024` | `PAST.T.Q1`, `PAST.T.Q4`, `ROM.TN` | `FAM.T-001` | — |  |
 | `B.thuyen-025` | — | — | — | chờ |
 | `B.thuyen-026` | — | — | — | chờ |
 | `B.thuyen-027` | `PAST.T.Q2` | — | — |  |

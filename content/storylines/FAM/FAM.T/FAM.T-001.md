@@ -8,8 +8,8 @@ date: "2027-06-26"
 phase: P2
 event: "Ở mâm giỗ ông, mẹ nói 'may mà con không như thằng Nam'; Thuyên khoe ghế năm mươi triệu và hỏi ngược con nhà bác Hùng được bao nhiêu. Mẹ đặt bát mạnh, bố hỏi 'Mi nói xong chưa?'; anh đọc đó là mẹ tức vì mất mặt, lấy chuyến xe đêm ra Hà Nội, để lại cái Casio của bố."
 participants: ["[[CH.thuyen]]"]
-calls: ["[[FN.thuyen.thieu]]", "[[FN.thuyen.lang-kinh]] (TÊN LỬA)"]
-beliefs: ["[[B.thuyen-004]] (dien-giai)", "[[B.thuyen-017]]"]
+calls: ["[[FN.thuyen.thieu]]", "[[FN.thuyen.lang-kinh]] (TÊN LỬA)", "[[FN.thuyen.gat-tinh-thuong]]"]
+beliefs: ["[[B.thuyen-024]]"]
 must-show: "con cá trong bát anh đã được gỡ xương từ đầu bữa, trước lời khoe; không ai gọi tên nó"
 must-hide: "mọi câu gọi tên cái tử tế của mẹ, hoặc nói mẹ thương ai hơn (FAM.T R3, R4)"
 fuel: "cây thước di động: thành công của anh vẫn được đo bằng con nhà bác Hùng"

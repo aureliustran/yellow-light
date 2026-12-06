@@ -5,7 +5,7 @@ status: proposed
 updated: 2026-11-13
 character: "[[CH.thuyen]]"
 from:
-  - "[[B.thuyen-017]]"
+  - "[[B.thuyen-010]]"
 index: "[[CH.thuyen.values]]"
 ---
 

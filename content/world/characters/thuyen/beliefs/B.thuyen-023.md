@@ -14,7 +14,7 @@ index: "[[CH.thuyen.beliefs]]"
 
 Cụm: [[CH.thuyen.beliefs#C1 · Công nhận|C1 · Công nhận]]
 
-- **definition:** Người ta tìm đến anh vì anh giải quyết được vấn đề của họ, không phải vì muốn hiểu anh; anh chấp nhận, thậm chí ưng như vậy (khớp 017). Về sau anh đối xử với người khác đúng như thế ([[ART.AX3]] .4).
+- **definition:** Người ta tìm đến anh vì anh giải quyết được vấn đề của họ, không phải vì muốn hiểu anh; anh chấp nhận, thậm chí ưng như vậy. Về sau anh đối xử với người khác đúng như thế ([[ART.AX3]] .4).
 - **ref:** `câu` · Kant, *Groundwork* 4:429: *"…never merely as a means to an end, but always at the same time as an end."*
 - **deviation:** Kant đặt một nguyên tắc cho cách đối xử với người; Thuyên dùng nó làm quan sát về cách mình bị đối xử, rồi chọn chấp nhận.
 - **seen:** `thay`

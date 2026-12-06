@@ -36,7 +36,7 @@ Only what is the event's own, plus explicit deviations from what it inherits.
 | `values` | values used to choose in this event: `[[V.thuyen-004]]` | when any; required in a PAST event |
 | `outcome` | the result of the action | required in a PAST event |
 | `reflect` | how the character reads the result, with which tool and inside which limit | required in a PAST event |
-| `belief-out` | the beliefs the turn produces, a list, each with the operation: `["[[B.thuyen-036]] (new)", "[[B.thuyen-017]] (upgrade)"]` (0-N; 1-N in a PAST event, `locked 28/11`) | required in a PAST event |
+| `belief-out` | the beliefs the turn produces, a list, each with the operation: `["[[B.thuyen-036]] (new)", "[[B.thuyen-029]] (upgrade)"]` (0-N; 1-N in a PAST event, `locked 28/11`) | required in a PAST event |
 | `fuel` · `cost` | fuel (7 kinds, `core/shared-mechanics`) · price paid | from node level `S` up |
 | `changes` | attributes, relations, secrets that change: `SEC-003: +[[CH.thuyen]]` | when any |
 | `caused-by` | its causes: events or nodes in any storyline, each with the beliefs or values the edge carries: `["[[PAST.T.Q1-021]] (via [[B.thuyen-033]])"]` (0-N, `locked 4/12`; the `causes` side is generated). Network rules: [relationships](../../docs/framework/relationships.md#causal-network-locked-412) | when any |

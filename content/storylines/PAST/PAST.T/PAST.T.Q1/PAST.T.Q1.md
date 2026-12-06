@@ -6,7 +6,7 @@ status: proposed
 updated: 2026-12-05
 participants: ["[[CH.thuyen]]"]
 axes: [AX3, AX7, AX4]
-beliefs: ["[[B.thuyen-001]]", "[[B.thuyen-002]]", "[[B.thuyen-033]]", "[[B.thuyen-024]]", "[[B.thuyen-004]]"]
+beliefs: ["[[B.thuyen-001]]", "[[B.thuyen-002]]", "[[B.thuyen-033]]", "[[B.thuyen-024]]"]
 aliases: [Q1 · Nạn]
 sources:
   - "[[PROP-003]] (năm quãng, xương sống chuyển tiếp; node con chốt 28/11)"
@@ -26,7 +26,7 @@ Từ một đứa trẻ tin rằng nói đúng thì được tin, người lớn
 
 - **statement:** Phá các niềm tin ngây thơ của đứa trẻ: lời anh không có giá, thứ anh yêu thành cái cớ để làm nhục, kêu cứu thì bị trả đũa nặng hơn; con nhà có điều kiện nên không ai đồng cảm (chặng nâng cấp của [[B.thuyen-001]], chốt 28/11).
 - **serves:** [[PAST.T#^G1]]
-- **done-when:** mỗi chặng Q1 của xương sống chuyển tiếp ([[PROP-003]]) có đúng một lá `belief-out`: [[B.thuyen-001]] (lớp 1–2, nâng cấp lớp 2), [[B.thuyen-002]] (lớp 3), [[B.thuyen-033]] (lớp 4), [[B.thuyen-024]] (lớp 4–5); các neo phích vỡ, mẹ gỡ xương cá ([[B.thuyen-004]]), bản photo vào xe rác, lá số ([[OBJ-001]]) có lá.
+- **done-when:** mỗi chặng Q1 của xương sống chuyển tiếp ([[PROP-003]]) có đúng một lá `belief-out`: [[B.thuyen-001]] (lớp 1–2, nâng cấp lớp 2), [[B.thuyen-002]] (lớp 3), [[B.thuyen-033]] (lớp 4), [[B.thuyen-024]] (lớp 4–5); các neo phích vỡ, mẹ gỡ xương cá ([[FN.thuyen.gat-tinh-thuong]]), bản photo vào xe rác, lá số ([[OBJ-001]]) có lá.
 - **status:** `proposed`
 
 ## baseline `proposed 5/12`

@@ -50,7 +50,7 @@ A node and an event may each use **many beliefs**.
 
 - **Node** `beliefs` (header, 0-N): the beliefs the relation or thread runs on across its phases. They must belong to a participant of the node (scope `participant`); a belief of someone else is reported. The node's `relation` and `mirror` sections explain them in prose; the header is the list tooling reads.
 - **Event** `beliefs` (0-N): the beliefs the event actually consumes, with a stage when it matters: `[[B.thuyen-030]] (dien-giai)`. An event lists only what it uses; it does not repeat the node's list.
-- **Event** `belief-out` (0-N; **1-N in a PAST event**): the beliefs the turn produces, one item each, with the operation: `[[B.thuyen-036]] (new)`, `[[B.thuyen-017]] (upgrade)`. One reflection may upgrade two beliefs at once. Each stage of a belief is still formed by exactly one event.
+- **Event** `belief-out` (0-N; **1-N in a PAST event**): the beliefs the turn produces, one item each, with the operation: `[[B.thuyen-036]] (new)`, `[[B.thuyen-029]] (upgrade)`. One reflection may upgrade two beliefs at once. Each stage of a belief is still formed by exactly one event.
 - **Resolved** (planned, event resolved block): `beliefs-in-play` = the owner node's `beliefs` ∪ the event's `beliefs`. An event belief missing from the node's list is reported as `info`: a candidate to add to the node.
 - **Generated:** a belief's `consumed-by` = every node and event listing it. A belief nobody lists is *waiting* (candidate for planning).
 
