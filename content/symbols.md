@@ -2,7 +2,7 @@
 
 Sinh bởi `npm run canon:check`. Không sửa tay. Mã → file → một câu. Mã viết trong backtick để file này không tạo cạnh trong đồ thị.
 
-Có phần đầu (frontmatter): 378 file. Chưa chuyển sang khuôn mới (legacy): 110 file.
+Có phần đầu (frontmatter): 379 file. Chưa chuyển sang khuôn mới (legacy): 111 file.
 
 | Mã | Loại | Trạng thái | File | Tóm tắt |
 | --- | --- | --- | --- | --- |
@@ -229,7 +229,7 @@ Có phần đầu (frontmatter): 378 file. Chưa chuyển sang khuôn mới (leg
 | `PROP-033` | `proposal` | `proposed` | `proposals/past-don-vi-ke-thuat-toan.md` | Bản 2. Bản 1 (`c5d46d1`) viết mọi thứ thành luật kiểm của `canon:check`, vì nhánh khi ấy chưa có engine. Bản này tách theo [[docs/framewo… |
 | `PROP-034` | `proposal` | `proposed` | `proposals/past-t-q1-plan-su-kien.md` | Kế hoạch dựng từ bản đề xuất sự kiện Q1 ([[PROP-003]]) và kho học liệu: mỗi lá có **vòng của lá** ([[SCH.event]]: `values` → `event` → `o… |
 | `PROP-035` | `proposal` | `proposed` | `proposals/eval-phi-tuyen-past-t.md` | Bài thử nhỏ: hai cụm (cảnh hiện tại khai báo niềm tin → interlude giải thích), kể ngược thứ tự sống (lớp 7 trước, lớp 4 sau), một câu móc… |
-| `PROP-036` | `proposal` | `proposed` | `proposals/past-t-q1-don-vi-ke.md` | Bản 3 (6/12): bỏ *Giỏ cam*, cảnh kết của `NEN` là cảnh đồ chơi *Cái điều khiển*; thêm cách kể cho đơn vị 3, 4. [[PAST.T.Q1]] chỉ có **bốn… |
+| `PROP-036` | `proposal` | `proposed` | `proposals/past-t-q1-don-vi-ke.md` | Bản 4 (7/12). Q1 không sinh niềm tin. Trước pivot lớp 7, anh tính để qua chuyện, không rút ra quy luật; niềm tin phải từ chính anh nghiệm… |
 | `REG.dang` | `style` | `locked` | `lib/registers/REG.dang.md` | Mục của R9 trong thư viện (kind `style`, loại `bundle`). Luật đầy đủ, ma trận và luật chuyển vẫn ở `rules/registers.md` (§1, §2.2) cho tớ… |
 | `REG.dau-tri` | `style` | `agreed` | `lib/registers/REG.dau-tri.md` | Mục của R4 trong thư viện (kind `style`, loại `bundle`). Luật đầy đủ, ma trận và luật chuyển vẫn ở `rules/registers.md` (§1) cho tới khi … |
 | `REG.day` | `style` | `locked` | `lib/registers/REG.day.md` | Mục của R7 trong thư viện (kind `style`, loại `bundle`). Luật đầy đủ, ma trận và luật chuyển vẫn ở `rules/registers.md` (§1, §2.3) cho tớ… |
@@ -327,6 +327,7 @@ Có phần đầu (frontmatter): 378 file. Chưa chuyển sang khuôn mới (leg
 | `TEC.humor.want-clash` | `style` | `proposed` | `lib/humor/TEC.humor.want-clash.md` | Rút ra khi so bản Claude (viết theo `assets/kho/hai-ky-thuat.md`) với bản tác giả sửa, hai cảnh mẫu 05/11: [[ROM.TN-001]] (dòng 1–7) và [… |
 | `TEC.interiority.ideal-self` | `style` | `proposed` | `lib/interiority/TEC.interiority.ideal-self.md` | Đưa lực kéo ([[B.thuyen-034]]) lên trang qua lời người kể. Phục vụ register R10 ([[REG.noi-tam]], khối nội tâm, `rules/registers.md` §2.6… |
 | `TEC.interiority.modes` | `style` | `agreed` | `lib/interiority/TEC.interiority.modes.md` | Theo cách chia của Dorrit Cohn (*Transparent Minds*, 1978). Khối nội tâm dày (gián tiếp tự do toàn phần) là register [[REG.noi-tam]]; kỹ … |
+| `TEC.interiority.nen-hoi-tuong` | `style` | `agreed` | `lib/interiority/TEC.interiority.nen-hoi-tuong.md` | Trước pivot lớp 7, anh chưa tự nghiệm lý: anh tính để qua chuyện, không rút ra quy luật. Vì vậy mảnh của `NEN` chỉ ghi dữ kiện, không có … |
 | `TEC.interiority.purposeful-drift` | `style` | `locked` | `lib/interiority/TEC.interiority.purposeful-drift.md` | Ý lan man phải cài cắm điều gì đó về nhân vật hoặc cốt truyện. Thuộc [[STY.default]], bật mặc định; register của tuyến, node hoặc event đ… |
 | `TEC.interiority.self-inference` | `style` | `agreed` | `lib/interiority/TEC.interiority.self-inference.md` | Nhân vật tự dựng một lời giải thích từ dữ kiện thiếu: về động cơ người khác ("bố không muốn biết"), về chính mình ("mình nhìn sai"), hay … |
 | `TEC.intimacy.gaze` | `style` | `agreed` | `lib/intimacy/TEC.intimacy.gaze.md` | Chỉ cho nhân vật trưởng thành ở mạch hiện tại. Người đọc nhìn qua mắt nhân vật đang bị cuốn hút, không phải người kể đứng ngoài liệt kê c… |

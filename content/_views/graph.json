@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06",
+ "generated": "2026-12-07",
  "phases": [
   "OPEN",
   "P1",
@@ -223,6 +223,16 @@
    "id": "mau-lop7-cai-den-cung",
    "path": "assets/samples/mau-lop7-cai-den-cung.md",
    "title": "Mẫu: trận cãi đến cùng, cuối lớp 7",
+   "layer": "assets",
+   "kind": "",
+   "status": "",
+   "weight": {},
+   "effective": ""
+  },
+  {
+   "id": "mau-nen-q1",
+   "path": "assets/samples/mau-nen-q1.md",
+   "title": "Mẫu: ba mảnh của PAST.T.Q1 NEN",
    "layer": "assets",
    "kind": "",
    "status": "",
@@ -833,6 +843,16 @@
    "id": "TEC.interiority.modes",
    "path": "lib/interiority/TEC.interiority.modes.md",
    "title": "TEC.interiority.modes · Ba cách đưa nội tâm lên trang",
+   "layer": "lib",
+   "kind": "style",
+   "status": "agreed",
+   "weight": {},
+   "effective": "\"OPEN → POST\""
+  },
+  {
+   "id": "TEC.interiority.nen-hoi-tuong",
+   "path": "lib/interiority/TEC.interiority.nen-hoi-tuong.md",
+   "title": "TEC.interiority.nen-hoi-tuong · Khuôn bốn bước của NEN",
    "layer": "lib",
    "kind": "style",
    "status": "agreed",
@@ -2012,7 +2032,7 @@
   {
    "id": "PROP-036",
    "path": "proposals/past-t-q1-don-vi-ke.md",
-   "title": "PROP-036 · Q1 trong bốn đơn vị kể, và event pivot",
+   "title": "PROP-036 · Q1 trong hai điểm nhấn, và pivot",
    "layer": "proposals",
    "kind": "proposal",
    "status": "proposed",
@@ -5188,6 +5208,16 @@
    "type": "link"
   },
   {
+   "s": "mau-nen-q1",
+   "t": "TEC.interiority.nen-hoi-tuong",
+   "type": "link"
+  },
+  {
+   "s": "mau-nen-q1",
+   "t": "PROP-036",
+   "type": "link"
+  },
+  {
    "s": "mau-phi-tuyen-033-006",
    "t": "PROP-034",
    "type": "link"
@@ -6178,6 +6208,46 @@
    "type": "link"
   },
   {
+   "s": "TEC.interiority.nen-hoi-tuong",
+   "t": "PAST.T.Q1",
+   "type": "applies-to"
+  },
+  {
+   "s": "TEC.interiority.nen-hoi-tuong",
+   "t": "LAW.naming.emotion",
+   "type": "link"
+  },
+  {
+   "s": "TEC.interiority.nen-hoi-tuong",
+   "t": "PAST",
+   "type": "link"
+  },
+  {
+   "s": "TEC.interiority.nen-hoi-tuong",
+   "t": "CH.thuyen.voice",
+   "type": "link"
+  },
+  {
+   "s": "TEC.interiority.nen-hoi-tuong",
+   "t": "TEC.interiority.modes",
+   "type": "link"
+  },
+  {
+   "s": "TEC.interiority.nen-hoi-tuong",
+   "t": "REG.hoi-tuong",
+   "type": "link"
+  },
+  {
+   "s": "TEC.interiority.nen-hoi-tuong",
+   "t": "CH.thuyen.beliefs",
+   "type": "link"
+  },
+  {
+   "s": "TEC.interiority.nen-hoi-tuong",
+   "t": "LAW.under-18.base",
+   "type": "link"
+  },
+  {
    "s": "TEC.interiority.purposeful-drift",
    "t": "STY.default",
    "type": "link"
@@ -7149,6 +7219,11 @@
   },
   {
    "s": "PROP-036",
+   "t": "TEC.interiority.nen-hoi-tuong",
+   "type": "touches"
+  },
+  {
+   "s": "PROP-036",
    "t": "PROP-033",
    "type": "sources"
   },
@@ -7156,36 +7231,6 @@
    "s": "PROP-036",
    "t": "PAST.T.Q1",
    "type": "sources"
-  },
-  {
-   "s": "PROP-036",
-   "t": "B.thuyen-029",
-   "type": "sources"
-  },
-  {
-   "s": "PROP-036",
-   "t": "PAST",
-   "type": "sources"
-  },
-  {
-   "s": "PROP-036",
-   "t": "PROP-032",
-   "type": "sources"
-  },
-  {
-   "s": "PROP-036",
-   "t": "PROP-034",
-   "type": "sources"
-  },
-  {
-   "s": "PROP-036",
-   "t": "PROP-003",
-   "type": "sources"
-  },
-  {
-   "s": "PROP-036",
-   "t": "PAST.T.Q1",
-   "type": "link"
   },
   {
    "s": "PROP-036",
@@ -7194,17 +7239,32 @@
   },
   {
    "s": "PROP-036",
-   "t": "PROP-033",
+   "t": "TEC.interiority.nen-hoi-tuong",
+   "type": "link"
+  },
+  {
+   "s": "PROP-036",
+   "t": "OBJ-002",
+   "type": "link"
+  },
+  {
+   "s": "PROP-036",
+   "t": "B.thuyen-006",
+   "type": "link"
+  },
+  {
+   "s": "PROP-036",
+   "t": "B.thuyen-029",
+   "type": "link"
+  },
+  {
+   "s": "PROP-036",
+   "t": "PAST.T.Q1",
    "type": "link"
   },
   {
    "s": "PROP-036",
    "t": "B.thuyen-001",
-   "type": "link"
-  },
-  {
-   "s": "PROP-036",
-   "t": "B.thuyen-038",
    "type": "link"
   },
   {
@@ -7219,62 +7279,12 @@
   },
   {
    "s": "PROP-036",
-   "t": "B.thuyen-024",
-   "type": "link"
-  },
-  {
-   "s": "PROP-036",
-   "t": "B.thuyen-029",
-   "type": "link"
-  },
-  {
-   "s": "PROP-036",
    "t": "PAST.T-009",
    "type": "link"
   },
   {
    "s": "PROP-036",
-   "t": "PROP-032",
-   "type": "link"
-  },
-  {
-   "s": "PROP-036",
-   "t": "B.thuyen-030",
-   "type": "link"
-  },
-  {
-   "s": "PROP-036",
-   "t": "OBJ-002",
-   "type": "link"
-  },
-  {
-   "s": "PROP-036",
-   "t": "CH.thuyen.voice",
-   "type": "link"
-  },
-  {
-   "s": "PROP-036",
-   "t": "PAST.T-004",
-   "type": "link"
-  },
-  {
-   "s": "PROP-036",
-   "t": "LAW.truth.thuyen",
-   "type": "link"
-  },
-  {
-   "s": "PROP-036",
-   "t": "FN.thuyen.cai-goi",
-   "type": "link"
-  },
-  {
-   "s": "PROP-036",
-   "t": "OBJ-001",
-   "type": "link"
-  },
-  {
-   "s": "PROP-036",
-   "t": "FAM.T",
+   "t": "PROP-033",
    "type": "link"
   },
   {
@@ -8490,6 +8500,16 @@
   {
    "s": "goi-ten-cam-xuc",
    "t": "TEC.structure.chapter-types",
+   "type": "link"
+  },
+  {
+   "s": "goi-ten-cam-xuc",
+   "t": "PROP-036",
+   "type": "link"
+  },
+  {
+   "s": "goi-ten-cam-xuc",
+   "t": "TEC.interiority.nen-hoi-tuong",
    "type": "link"
   },
   {
@@ -16708,6 +16728,16 @@
    "type": "ref"
   },
   {
+   "s": "TEC.interiority.nen-hoi-tuong",
+   "t": "goi-ten-cam-xuc",
+   "type": "ref"
+  },
+  {
+   "s": "TEC.interiority.nen-hoi-tuong",
+   "t": "mau-nen-q1",
+   "type": "ref"
+  },
+  {
    "s": "TEC.lexicon.compound",
    "t": "registers",
    "type": "ref"
@@ -17220,6 +17250,16 @@
   {
    "s": "PROP-008",
    "t": "hai",
+   "type": "ref"
+  },
+  {
+   "s": "PROP-036",
+   "t": "mau-nen-q1",
+   "type": "ref"
+  },
+  {
+   "s": "PROP-036",
+   "t": "goi-ten-cam-xuc",
    "type": "ref"
   },
   {
