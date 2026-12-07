@@ -230,6 +230,16 @@
    "effective": ""
   },
   {
+   "id": "mau-muoi-hai-ngay-trang-cuoi",
+   "path": "assets/samples/mau-muoi-hai-ngay-trang-cuoi.md",
+   "title": "Mẫu: Mười hai ngày, trang cuối sách",
+   "layer": "assets",
+   "kind": "",
+   "status": "",
+   "weight": {},
+   "effective": ""
+  },
+  {
    "id": "mau-nen-q1",
    "path": "assets/samples/mau-nen-q1.md",
    "title": "Mẫu: ba mảnh của PAST.T.Q1 NEN",
@@ -5208,6 +5218,16 @@
    "type": "link"
   },
   {
+   "s": "mau-muoi-hai-ngay-trang-cuoi",
+   "t": "OBJ-002",
+   "type": "link"
+  },
+  {
+   "s": "mau-muoi-hai-ngay-trang-cuoi",
+   "t": "PROP-036",
+   "type": "link"
+  },
+  {
    "s": "mau-nen-q1",
    "t": "TEC.interiority.nen-hoi-tuong",
    "type": "link"
@@ -7245,6 +7265,11 @@
   {
    "s": "PROP-036",
    "t": "OBJ-002",
+   "type": "link"
+  },
+  {
+   "s": "PROP-036",
+   "t": "TEC.lexicon.compound",
    "type": "link"
   },
   {
@@ -15664,6 +15689,16 @@
   },
   {
    "s": "OBJ-002",
+   "t": "PROP-036",
+   "type": "link"
+  },
+  {
+   "s": "OBJ-002",
+   "t": "B.thuyen-034",
+   "type": "link"
+  },
+  {
+   "s": "OBJ-002",
    "t": "PAST",
    "type": "link"
   },
@@ -15685,11 +15720,6 @@
   {
    "s": "OBJ-002",
    "t": "OBJ-001",
-   "type": "link"
-  },
-  {
-   "s": "OBJ-002",
-   "t": "B.thuyen-034",
    "type": "link"
   },
   {
@@ -17259,6 +17289,11 @@
   },
   {
    "s": "PROP-036",
+   "t": "mau-muoi-hai-ngay-trang-cuoi",
+   "type": "ref"
+  },
+  {
+   "s": "PROP-036",
    "t": "goi-ten-cam-xuc",
    "type": "ref"
   },
@@ -18640,6 +18675,11 @@
   {
    "s": "OBJ-001",
    "t": "CFG.calendar",
+   "type": "ref"
+  },
+  {
+   "s": "OBJ-002",
+   "t": "mau-muoi-hai-ngay-trang-cuoi",
    "type": "ref"
   },
   {

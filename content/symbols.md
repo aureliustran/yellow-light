@@ -2,7 +2,7 @@
 
 Sinh bởi `npm run canon:check`. Không sửa tay. Mã → file → một câu. Mã viết trong backtick để file này không tạo cạnh trong đồ thị.
 
-Có phần đầu (frontmatter): 379 file. Chưa chuyển sang khuôn mới (legacy): 111 file.
+Có phần đầu (frontmatter): 379 file. Chưa chuyển sang khuôn mới (legacy): 112 file.
 
 | Mã | Loại | Trạng thái | File | Tóm tắt |
 | --- | --- | --- | --- | --- |

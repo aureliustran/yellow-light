@@ -26,7 +26,7 @@ Bản 4 (7/12). Q1 không sinh niềm tin. Trước pivot lớp 7, anh tính đ�
 | # | Đơn vị | Loại | Khoảng | Trạng thái |
 | --- | --- | --- | --- | --- |
 | 1 | `PAST.T.Q1.NEN` | cụm, ba mảnh | 11/2010 → 4/2012 | **chốt 7/12** (tác giả) |
-| 2 | `PAST.T.Q1-001` · *Mười hai ngày* | event riêng | 1–3/2013 | giữ cảnh (cố định bởi cảnh nhận lab); cách kể riêng, chưa bàn |
+| 2 | `PAST.T.Q1-001` · *Mười hai ngày* | event riêng | 1–3/2013 | **chốt 7/12** (tác giả) |
 | — | pivot (lớp 7, đầu [[PAST.T.Q2]]) | event | 2017 | đang bàn (mục dưới) |
 
 **Bỏ so với bản 3:** đơn vị 3 *Mi nói đi* và 4 `KIN` (tác giả 6/12); các mảnh N1–N4, N7, N8 của `NEN` (tác giả 7/12; N8 *Bánh thứ mười hai* bỏ hẳn); tay cầm *cột điện* đổi sang *quả bóng* (tác giả 7/12: "cột điện" không hợp thời; chữ ở 04c đã đăng xử lý sau); ma trận niềm tin × đơn vị.
@@ -50,9 +50,23 @@ Bản 4 (7/12). Q1 không sinh niềm tin. Trước pivot lớp 7, anh tính đ�
 - **Người khác vô hại trên trang:** bọn trẻ vừa khen vừa trêu rồi quên; mẹ bận, không ác (hướng 19).
 - **Không còn trong `NEN`:** mảnh 024 (tủ kính), "nói điêu". 024 vẫn thành chữ ở lớp 9.
 
-### 2 · `PAST.T.Q1-001` · *Mười hai ngày*
+### 2 · `PAST.T.Q1-001` · *Mười hai ngày* `chốt 7/12`
 
-Event riêng, không theo khuôn của `NEN` (tác giả 7/12). Là động lực dịch chuyển của pivot. Cách kể chưa bàn. Cảnh: ông kỹ sư bảo anh photo cuốn sách ([[OBJ-002]]); mười hai ngày; kể với ba người không ai nghe; xe bố thủng săm; "Thi có ra không?"; anh tự đưa bản photo ra xe rác, giữ ba tờ pơ-luya.
+Event riêng, không theo khuôn của `NEN` (tác giả 7/12). Là động lực dịch chuyển của pivot: lần đầu anh có một thứ của mình, một người nghe mình, một kế hoạch thành công; rồi anh tự tay đưa nó đi. Trọng tâm (tác giả 7/12): **nội dung cuốn sách, cách anh hiểu nó, và hội thoại với ông trông hiệu**.
+
+- **engine:** `GEN.form`, slot `Turn` để trống (không sinh niềm tin; 002 bản `ngo-nhan` dời về pivot); `move` = nhường; `obj` = [[OBJ-002]]; `pieces` = 002, 001, 024.
+- **style:** `REG.hoi-tuong`, dựng cảnh (không mảnh), khoảng 2.000–2.500 chữ chưa kể bài đăng; không gọi tên cảm xúc, không kết luận (§4a sửa 7/12); từ phức theo [[TEC.lexicon.compound]].
+
+| Nhịp | Trên trang |
+| --- | --- |
+| 1. Hiệu sách | bốn lần nói chuyện với ông trông hiệu ([[OBJ-002]] mục `talks`); lần 4 là cảnh đọc trang cuối (bài đăng dán vào sách), "Hiểu một nửa ạ", "Cái giá của bầu trời là bao nhiêu tiền?" / "Ông cũng chưa trả xong."; ông bảo đi photo, mang cuốn sách đi; anh trả tiền photo bằng phong bao của mình |
+| 2. Mười hai ngày | đọc lén bản photo theo lịch họp tổ dân phố của mẹ (kế hoạch chạy trơn mười một ngày); con thạch sùng; ba tờ pơ-luya đồ con cua; trong đầu ông kỹ sư vẫn trả lời |
+| 3. Kể ba người | mẹ nhặt rau, cô chấm vở, bố xem thời sự; không ai nghe; đặt sát nhịp 1 để thấy đối lập với ông |
+| 4. Ngày thứ mười hai | xe bố thủng săm, không có tiếng máy; "Thi có ra không?" (cố định bởi cảnh nhận lab); "Đem bỏ đi."; hai mươi ba bước, tự tay đưa; một câu cãi bố soạn đủ trong miệng mà không nói (câu pivot sẽ nói thành tiếng) |
+| 5. Sau đó | trận đòn, ngắn, giữ khoảng cách; sáng sau "con bổ xe", cô không hỏi tiếp; ba tờ pơ-luya còn trong hộp bút |
+
+- **Mẫu:** `assets/samples/mau-muoi-hai-ngay-trang-cuoi.md` (nhịp 1, lần 4).
+- **Thay chương đã đăng:** 05c *Tiếc nuối* (cốt mua sách, có kết luận, gọi tên cảm xúc); giữ các móc: mười hai ngày, tám tuổi, ngôi sao đã chết, lịch họp của mẹ, con thạch sùng, ba tờ pơ-luya, hai mươi ba bước, "con bổ xe".
 
 ### 3 · Pivot (đang bàn, chưa chốt)
 
@@ -65,13 +79,12 @@ Hướng hiện tại, chờ tác giả nắn:
 
 ## impact
 
-- **Đã ghi (7/12):** [[TEC.interiority.nen-hoi-tuong]]; `assets/samples/mau-nen-q1.md`; phạm vi `rules/naming/goi-ten-cam-xuc.md` §4a luật 1 (cảnh có kết luận nhân sinh; mảnh chỉ ghi dữ kiện không gọi tên).
+- **Đã ghi (7/12):** [[TEC.interiority.nen-hoi-tuong]]; [[OBJ-002]] (bài đăng dán cuối sách, mục `talks`); `assets/samples/mau-muoi-hai-ngay-trang-cuoi.md`; `assets/samples/mau-nen-q1.md`; phạm vi `rules/naming/goi-ten-cam-xuc.md` §4a luật 1 (cảnh có kết luận nhân sinh; mảnh chỉ ghi dữ kiện không gọi tên).
 - **Khi pivot chốt:** [[PAST.T.Q1]] (`goals`, `beliefs`: Q1 không còn chốt 001, 002, 033, 024); `origin` của [[B.thuyen-001]] (`locked 28/11`, hiện là cái cổng), [[B.thuyen-002]] (lớp 3), [[B.thuyen-033]] (phích vỡ lớp 4, cảnh không còn); [[PAST.T-009]]; [[PROP-033]] (`Switch`, slot `Turn: none`).
 - **Chương đã đăng:** 04c còn chữ "cột điện"; 05b *Sợ* viết theo §4a cũ (trong quyền xóa 5/12).
 - **Ràng buộc:** K14 (không tiền tiêu vặt) vẫn đề xuất.
 
 ## questions
 
-1. *Mười hai ngày*: kể theo cách nào (event riêng, khác `NEN`)?
-2. Pivot: *Mười hai ngày lần hai* hay *Cái kính tủ*; giữ id [[PAST.T-009]] hay chuyển sang `PAST.T.Q2`?
-3. 04c: đổi chữ "cột điện" khi nào và sang gì?
+1. Pivot: *Mười hai ngày lần hai* hay *Cái kính tủ*; giữ id [[PAST.T-009]] hay chuyển sang `PAST.T.Q2`?
+2. 04c: đổi chữ "cột điện" khi nào và sang gì?
