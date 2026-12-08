@@ -6,6 +6,7 @@ updated: 2026-12-08
 aliases: [tu-dien-ha-tinh, "rules/dialect/tu-dien-ha-tinh", từ điển Hà Tĩnh]
 sources:
   - "tác giả 01/11 (từ bổ sung); chữ đã có trên trang ch.2–5, interlude"
+  - "tác giả 9/12: o, ri, chừ, hè, sên, trốc"
   - "tác giả 9/12: một số chữ đổi dấu (ngã thành nặng hoặc hỏi, danh sách ở §3)"
   - "tác giả 8/12: tê = kia (\"cấy sân tê\"); rờ rờ rựng rựng"
   - "tác giả 13/11 (storage là kho thuần túy; từ điển Hà Tĩnh là điển hình; chuyển từ rules/ 19/11)"
@@ -44,6 +45,11 @@ Nov 1, 2026 · @aureliustran. Nguồn: tác giả bổ sung 01/11 `[stated]`; c�
 | nhác    | lười                              | chốt 01/11                                                                                                                                                                 |
 | tru     | trâu                              | chốt 01/11                                                                                                                                                                 |
 | trốc    | đầu | "trốc như trốc tru" (chốt 9/12) |
+| o       | cô | chốt 9/12 |
+| ri      | thế này | chốt 9/12 |
+| chừ     | bây giờ | chốt 9/12; "dừ thì" vẫn giữ |
+| hè      | nhỉ, nhé | cuối câu, chốt 9/12 |
+| sên     | sên | "mần như cân sên", chốt 9/12 |
 | rờ rờ rựng rựng | linh tinh, vớ vẩn | "suốt ngày mần ba cấy rờ rờ rựng rựng" (chốt 8/12) |
 |         |                                   |                                                                                                                                                                            |
 
