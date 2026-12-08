@@ -20,6 +20,7 @@ Nov 1, 2026 · @aureliustran. **[chốt hướng 01/11; ví dụ lấy từ câu
 - Tối đa một chữ tục trong một câu thoại. Giữa hai câu có chửi phải có câu kể chen. Không dồn.
 - Thuyên không chửi miệng ở lớp "bộ dịch"; chửi của anh nằm trong khối R9. Ngoại lệ có chủ đích: với Vũ (lăng kính tắt), xem §4.
 - Trên site viết đủ chữ, trong `:::chat` viết tắt.
+- Danh mục chữ (loại, mức, kênh, viết tắt, chạm): `storage/STO.chui.md` (08/12). Người kể dùng được chữ chửi trong tự thoại, độc thoại của nhân vật: [[LAW.swearing.levels]] C5.
 
 ## 3. Ranh
 
