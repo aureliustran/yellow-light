@@ -2,10 +2,11 @@
 id: STO.ha-tinh
 kind: store
 status: locked
-updated: 2026-11-19
+updated: 2026-12-08
 aliases: [tu-dien-ha-tinh, "rules/dialect/tu-dien-ha-tinh", từ điển Hà Tĩnh]
 sources:
   - "tác giả 01/11 (từ bổ sung); chữ đã có trên trang ch.2–5, interlude"
+  - "tác giả 8/12: tê = kia (\"cấy sân tê\"); rờ rờ rựng rựng"
   - "tác giả 13/11 (storage là kho thuần túy; từ điển Hà Tĩnh là điển hình; chuyển từ rules/ 19/11)"
 ---
 # STO.ha-tinh · Từ điển giọng Hà Tĩnh (`[[ht: gốc || chuẩn]]`)
@@ -41,6 +42,7 @@ Nov 1, 2026 · @aureliustran. Nguồn: tác giả bổ sung 01/11 `[stated]`; c�
 | ni      | này                               | chốt 01/11                                                                                                                                                                 |
 | nhác    | lười                              | chốt 01/11                                                                                                                                                                 |
 | tru     | trâu                              | chốt 01/11                                                                                                                                                                 |
+| rờ rờ rựng rựng | linh tinh, vớ vẩn | "suốt ngày mần ba cấy rờ rờ rựng rựng" (chốt 8/12) |
 |         |                                   |                                                                                                                                                                            |
 
 ## 2. Từ đã dùng trên trang
@@ -51,7 +53,7 @@ Nov 1, 2026 · @aureliustran. Nguồn: tác giả bổ sung 01/11 `[stated]`; c�
 | rứa      | thế       |                         |
 | chi      | gì        |                         |
 | mô       | đâu, nào  |                         |
-| tê       | kìa       |                         |
+| tê       | kìa, kia  | "cấy sân tê" (cái sân kia), chốt 8/12 |
 | chơ      | chứ       | thay "chớ" (chốt 01/11) |
 | vô       | vào       |                         |
 
