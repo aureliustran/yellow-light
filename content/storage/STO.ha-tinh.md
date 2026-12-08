@@ -6,7 +6,7 @@ updated: 2026-12-08
 aliases: [tu-dien-ha-tinh, "rules/dialect/tu-dien-ha-tinh", từ điển Hà Tĩnh]
 sources:
   - "tác giả 01/11 (từ bổ sung); chữ đã có trên trang ch.2–5, interlude"
-  - "tác giả 9/12: một số chữ đổi dấu (đạ, trự, nhửng, nại)"
+  - "tác giả 9/12: một số chữ đổi dấu (đạ, trự, nhửng, nại, nổi)"
   - "tác giả 8/12: tê = kia (\"cấy sân tê\"); rờ rờ rựng rựng"
   - "tác giả 13/11 (storage là kho thuần túy; từ điển Hà Tĩnh là điển hình; chuyển từ rules/ 19/11)"
 ---
@@ -62,6 +62,6 @@ Nov 1, 2026 · @aureliustran. Nguồn: tác giả bổ sung 01/11 `[stated]`; c�
 
 Luật dùng giọng (giữ nguyên trên trang kèm phụ đề; ai nói giọng nào; bố, mẹ không đổi; chữ tục giữ nguyên; câu giống hệt thì không bọc) ở [[LAW.dialect.ha-tinh]] (chuyển 19/11). Còn lại ở đây là ghi chú cho từng chữ:
 
-- **Một số chữ đổi dấu** (tác giả 9/12; chỉ các chữ trong danh sách, không áp hàng loạt): đã → đạ, chữ → trự, những → nhửng (ngã thành hỏi; trước mắt dùng chữ này), nãy → nại. Ô chuẩn giữ chữ gốc. Áp cho chữ viết từ 9/12; chương đã đăng chưa đổi.
+- **Một số chữ đổi dấu** (tác giả 9/12; chỉ các chữ trong danh sách, không áp hàng loạt): đã → đạ, chữ → trự, những → nhửng (ngã thành hỏi; trước mắt dùng chữ này), nãy → nại, nỗi → nổi ("nông nổi"). Ô chuẩn giữ chữ gốc. Áp cho chữ viết từ 9/12; chương đã đăng chưa đổi.
 - "Rứa" chỉ thay "thế" (không thay "à"): giữ nguyên "à" (chốt 01/11).
 - Tin nhắn chat giữ lối viết tắt: "mi" thay "m", "tau" viết tắt "t".
