@@ -43,4 +43,4 @@ The author browses the vault at the repo root (graph, backlinks, Breadcrumbs). A
 
 ## Transitional
 
-Until a folder is migrated (steps B3–B8 in `proposals/kien-truc-framework.md`), write-kits and resolved blocks do not exist yet. Then use the old sources, by index: `content/README.md`; laws in `rules/`, styles in `lib/` (old source `_archive/nguon-v2/01-rules-viet.md` is archived), still-flat `01c-rules-thanh-phan.md`; registers in `rules/registers.md`; storylines in `_archive/tuyen/`; decisions in `canon/bible-v2.md`. Read the section you need, not the file.
+Until a folder is migrated (steps B3–B8 in `proposals/kien-truc-framework.md`), write-kits and resolved blocks do not exist yet. Then use the old sources, by index: `content/README.md`; laws in `rules/`, styles in `lib/` (old source `_archive/nguon-v2/01-rules-viet.md` is archived), still-flat `_archive/nguon-v2/01c-rules-thanh-phan.md`; registers in `rules/registers.md`; storylines in `_archive/tuyen/`; decisions in `canon/bible-v2.md`. Read the section you need, not the file.

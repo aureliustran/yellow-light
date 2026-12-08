@@ -1,6 +1,6 @@
 {
   "collapse-filter": false,
-  "search": "R10",
+  "search": "B.thuyen-004",
   "showTags": false,
   "showAttachments": false,
   "hideUnresolved": false,
@@ -17,6 +17,6 @@
   "repelStrength": 10,
   "linkStrength": 1,
   "linkDistance": 250,
-  "scale": 0.3052428863453411,
+  "scale": 0.625799252208477,
   "close": false
 }

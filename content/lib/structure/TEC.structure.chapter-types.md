@@ -3,7 +3,7 @@ id: TEC.structure.chapter-types
 kind: style
 grain: move
 status: agreed
-updated: 2026-11-14
+updated: 2026-11-28
 aspect: structure
 force: tuy-chon
 applies-to: "*"
@@ -30,7 +30,8 @@ Quy ước đặt tên, mục đích từng loại chương ngoài mạch chính
 3. **Chỗ kể quá khứ Thuyên** `chốt 28/10` (thay bản cũ "kể trọn ở chương 2–7"): các chương trước summit (ch.2–4; summit là ch.5) chỉ **né**: tác nhân nhỏ ở hiện tại làm cảm xúc ập đến trước ký ức, không kể quá khứ (`rules/naming/goi-ten-cam-xuc.md`); ba interlude đại học đứng trước ch.5; quá khứ lớp nhỏ kể ở **năm interlude quãng 1**, rồi **tám interlude quãng 2**, sau summit (plan v3 §0).
 4. **Kể một lần, gọi lại bằng một dòng:** quá khứ kể đầy đủ một lần; về sau chỉ gọi lại bằng một chi tiết (ở lab nghe tiếng giày sếp: *"Nhanh. Giống tiếng dép của bố."*). Cài chi tiết để gọi lại: cụ thể, giác quan, dễ nhớ.
 5. **Giữ lại hai thứ:** ẩn ý câu nói với Vy (không giải thích) và tên bệnh (chỉ tả hành vi, chẩn đoán ở cuối Phần 1).
-6. **Khung nhẹ ở hiện tại:** tuần soạn bài phát biểu cho summit (ch.2–4) là khung của phần né; bản cũ "mỗi bản nháp kéo ra một mảng ký ức" không còn đúng.
+6. **Chương đặc biệt** `locked 10/10` (chuyển 28/11 từ `01d` §4): tiêu đề chỉ có số (`# Chương 3107`); site hiện nhãn "Chương", tên là số ấy, không chiếm số thứ tự. Chỉ dùng cho những đêm hai POV cần kể cùng một lúc; hiện có một chương: 3107. Cách viết POV theo bàn tay: [[TEC.intimacy.scene]].
+7. **Khung nhẹ ở hiện tại:** tuần soạn bài phát biểu cho summit (ch.2–4) là khung của phần né; bản cũ "mỗi bản nháp kéo ra một mảng ký ức" không còn đúng.
 
 ## dials
 

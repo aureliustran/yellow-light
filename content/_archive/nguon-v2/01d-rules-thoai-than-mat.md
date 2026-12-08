@@ -4,6 +4,9 @@ Oct 10, 2026 · @aureliustran.
 
 Bổ sung cho `_archive/nguon-v2/01-rules-viet.md`, áp dụng cho **cả truyện** (chỉ đạo 10/10). Chỗ nào mâu thuẫn với `_archive/nguon-v2/01-rules-viet.md` thì theo file này. Chương mẫu: **3107** (cảnh thân mật), brief `claude/brief-nang-cap-date-diep-anh.md` mục 2.8–2.9 (date).
 
+
+> **Đã chuyển hết 28/11** (tác giả cho chuyển): §1, §2 → [[TEC.dialogue.natural]] (bước 4, 5, `dials`); âm đệm từng người → [[CH.thuyen.voice]], [[CH.nhi.voice]], [[CH.vu.voice]], [[CH.diep-anh]], [[CH.khai]]; §3 → [[TEC.intimacy.scene]] (19/11); §4 → [[TEC.structure.chapter-types]] bước 6; §5 → [[TEC.dialogue.chat]]. File lưu trữ, chỉ đọc.
+
 ## 1. Thoại thường: âm đệm và chỗ ngắt
 
 Người thật không nói câu nào cũng trọn vẹn. Thoại phải có từ đệm, ngắt quãng, tự sửa.

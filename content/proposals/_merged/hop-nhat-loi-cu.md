@@ -16,7 +16,7 @@ Yêu cầu của tác giả (26/10): đọc lõi của skill và tài liệu cũ
 
 Viết bởi session kiến trúc. Không đụng `content/_archive/tuyen/thriller/`, `content/_archive/tuyen/romance/`, `content/proposals/th-*.md`, `content/proposals/rm-*.md`. Phần thuộc TH hoặc RM chỉ được nêu để chuyển cho phiên ấy.
 
-Đã đọc: `_archive/nguon-v2/kien-truc.md`, `_archive/nguon-v2/quy-trinh.md`, `README.md`, `proposals/_merged/cay-tuyen.md`, `hop-nhat-cay-tuyen.md`, `ngan-sach-tuyen.md`, `rm-handoff.md`, `canon/cau-hoi.md`, `claude/v2/bible-v2.md`, sáu skill `den-vang-*`, thẻ Nhi, `_archive/nguon-v2/M-he-gia-tri.md`, `M-dien-bien-cam-xuc`, `plan-giai-doan-2-hop-nhat.md`, `brief-kieu-ngao-tang-dan.md`, `th-tai-cau-truc-lab.md`, `th-nguyen-lieu-tu-canon.md`.
+Đã đọc: `_archive/nguon-v2/kien-truc.md`, `_archive/nguon-v2/quy-trinh.md`, `README.md`, `proposals/_merged/cay-tuyen.md`, `hop-nhat-cay-tuyen.md`, `ngan-sach-tuyen.md`, `rm-handoff.md`, `canon/cau-hoi.md`, `claude/v2/bible-v2.md`, sáu skill `den-vang-*`, thẻ Nhi, `_archive/nguon-v2/M-he-gia-tri.md`, `_archive/nguon-v2/M-dien-bien-cam-xuc.md`, `plan-giai-doan-2-hop-nhat.md`, `brief-kieu-ngao-tang-dan.md`, `th-tai-cau-truc-lab.md`, `th-nguyen-lieu-tu-canon.md`.
 
 **Chưa đọc:** `proposals/q-001-…`, `_archive/nguon-v2/characters.yaml`, `02-mach-truyen.md` legacy, `_archive/nguon-v2/01-rules-viet.md`, `01c`, `01d`, các chương. Chỗ nào phụ thuộc vào đó thì ghi rõ ở dưới.
 
@@ -55,7 +55,7 @@ Bổ sung cho `cay-tuyen` §8 (không thay). Bảng đầy đủ nằm ở `_arc
 | Lõi cũ | Về đâu | Ghi chú |
 | --- | --- | --- |
 | Thẻ nhân vật (`the-nhan-vat-nhi.md`, `M-he-gia-tri-nhi.md`, `M-he-gia-tri-diep-anh.md`, thẻ Thuyên) | `nhan-vat/<tên>.md` + node chủ | Theo mục 2, dòng 2 và 3 |
-| `_archive/nguon-v2/M-he-gia-tri.md` §1 đến 2, §8; `M-dien-bien-cam-xuc` §3, §5 | `goc.md` | Đã dựng |
+| `_archive/nguon-v2/M-he-gia-tri.md` §1 đến 2, §8; `_archive/nguon-v2/M-dien-bien-cam-xuc.md` §3, §5 | `goc.md` | Đã dựng |
 | Bảy loại nhiên liệu, cơ chế nhờn thuốc (`brief-van-phong-dau-tri` §8) | `goc.md` mục cơ chế biến chất | Phần thuộc thriller (domino, *Quân trắng*, *Quân đen*) để session TH |
 | `brief-kieu-ngao-tang-dan.md`, `plan-giai-doan-2-hop-nhat.md` | `kho/legacy/` + dòng `[nguyên liệu: nguồn]` ở node | Không phải canon; mọi dòng cần tác giả xác nhận còn dùng |
 | Skill `den-vang-van-phong`, `_archive/nguon-v2/01-rules-viet.md`, `01c`, `01d` | `rules/registers.md`, `rules/` | **Chưa đọc rules**; cần đọc trước khi chuyển |

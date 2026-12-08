@@ -1,6 +1,6 @@
 # Brief v2: Mạch tình cảm chính Thuyên – Nhi (Phần 1)
 
-Oct 19, 2026 · @aureliustran. **Trạng thái: [đề xuất]**, chờ duyệt. Dựng trên `00-quyet-dinh-v2.md`, `01-mach-truyen-v2.md`, `02-hoi-dong-nhi.md` và `Kho bối cảnh và hoàn cảnh romance cho Đèn vàng v2.md` (gọi tắt là "kho").
+Oct 19, 2026 · @aureliustran. **Trạng thái: [đề xuất]**, chờ duyệt. Dựng trên `00-quyet-dinh-v2.md`, `01-mach-truyen-v2.md`, `_archive/nguon-v2/02-hoi-dong-nhi.md` và `Kho bối cảnh và hoàn cảnh romance cho Đèn vàng v2.md` (gọi tắt là "kho").
 
 **Lịch:** dùng mốc 2024–2025 theo kế hoạch dời mốc (+2 ngày, giữ thứ). Giai đoạn 2 chỉ xếp thứ tự. Các doc v2 vẫn ghi 2026/2027.
 
@@ -9,6 +9,8 @@ Oct 19, 2026 · @aureliustran. **Trạng thái: [đề xuất]**, chờ duyệt.
 ---
 
 ## 1. Luật ghép nhịp (bản sửa)
+
+> **Đã chuyển 28/11** → `ROM.TN.R7`.
 
 Bản brief trước gom nhịp theo ngày, nên một buổi học chứa những nhịp không liên quan nhau. Luật mới:
 
@@ -19,6 +21,8 @@ Bản brief trước gom nhịp theo ngày, nên một buổi học chứa nhữ
 5. Buổi học kết thúc bằng một **hiệp phụ** (có hoặc không). Hiệp phụ "có" thường thành hoạt động ngoại khóa.
 
 ## 2. Hoạt động ngoại khóa
+
+> **Đã chuyển 28/11** → `ROM.TN.R8`.
 
 - **Tên do Nhi đặt:** "hoạt động ngoại khóa". Cô đánh số (*Hoạt động ngoại khóa số 1*) và gửi lịch trong tin nhắn như một thông báo nhà trường.
 - **Mỗi buổi ngoại khóa có một cái cớ IELTS:** chụp ảnh là *describe a photograph*, mall là từ vựng mua sắm, phim là bài review. Thuyên biết đó là cớ, vẫn đi, vẫn chấm điểm từ vựng của cô giữa đường.
@@ -31,6 +35,8 @@ Bản brief trước gom nhịp theo ngày, nên một buổi học chứa nhữ
 - **Khán giả:** hội đồng chen vào bằng kế hoạch "tình cờ" và thường phản tác dụng (kho: "Kế hoạch hội đồng phản tác dụng"). Phong được hội đồng sắp đặt cho có mặt. Vũ là người Thuyên kể lại sau.
 
 ## 2b. Ngoại khóa là cách Thuyên tự học từ nhỏ
+
+> **Đã chuyển 28/11** → [[ROM.TN]] `seed` (seed từ BRIEF).
 
 - Thuyên học tiếng Anh bằng chính thứ mình thích, không bằng giáo trình [nguyên liệu: ch.2 và ch.4 cũ, bible cũ mục "Nền tiếng Anh"]:
   - Video vũ trụ tiếng Anh, phụ đề tự động, Google Dịch, trên cái máy tính bố mẹ mua "để học tiếng Anh online".
@@ -47,6 +53,8 @@ Bản brief trước gom nhịp theo ngày, nên một buổi học chứa nhữ
 - **Số buổi học và ngoại khóa không giới hạn.** Chỉ cần mỗi buổi có một chiến trường hoặc một trải nghiệm riêng, và đổi quan hệ đi một nấc.
 
 ## 3. Nhi v2: phản kháng làm cỗ máy
+
+> **Đã chuyển 28/11** → [[FN.nhi.phan-khang]] (trước 28/11).
 
 - **Cãi là mặc định.** Thuyên chê, Nhi cãi, có lúc thắng (F6).
 - **"Đừng khen em." → "Anh đáng ghét."**
@@ -85,6 +93,8 @@ Thuyên quy tiền ra **bún riêu** [nguyên liệu: bản cũ ch.17, ch.30].
 
 ## 5c. Sticker *18 MONTH WARRANTY* (giữ, từ ch.13 cũ)
 
+> **Đã chuyển 28/11** → [[ROM.TN]] `seed` (seed từ BRIEF).
+
 - **Nguyên liệu:**
   - Nhi cãi rằng quán bật điều hòa mười tám độ, để chứng minh tai anh đỏ không phải vì nóng.
   - Sticker trên máy là *18 MONTH WARRANTY*: bảo hành 18 tháng, không phải 18 độ.
@@ -96,6 +106,8 @@ Thuyên quy tiền ra **bún riêu** [nguyên liệu: bản cũ ch.17, ch.30].
   - Tối 16/7 là khoảng chín tháng sau buổi 1: "bảo hành mười tám tháng" thành một câu đau, Nhi nói hoặc nghĩ. Hoặc để dành đến Phần Lan.
 
 ## 5d. Dịu dàng không thừa nhận: kho hành động
+
+> **Đã chuyển 28/11** → cơ chế: [[FN.thuyen.diu-dang]], [[ROM.TN]] `voice`; kho hành động: [[ROM.TN]] `seed` (seed từ BRIEF).
 
 Luật viết nằm ở `_archive/nguon-v2/01-rules-viet.md`, mục "Dịu dàng không thừa nhận". Kho dưới đây dùng dần; mỗi cử chỉ đi kèm một câu độc miệng che lại.
 
@@ -150,6 +162,8 @@ Luật viết nằm ở `_archive/nguon-v2/01-rules-viet.md`, mục "Dịu dàng
 
 ## 5e. Thang gợi theo toàn truyện
 
+> **Đã chuyển 28/11** → [[ROM.TN]] `nac-thich` (thang gợi).
+
 Độ gợi tăng dần trên cả quá trình viết, không phải trong một cảnh. Trong một cảnh, nấc đứng yên; thứ được phép tăng trong cảnh là hành động của nhân vật.
 
 **Cơ chế:** Thuyên không đọc được Nhi, nhưng hành vi của cô đổi theo mức thích: ngồi gần hơn, chạm nhiều hơn, mặc cho anh xem, nhìn lâu hơn. Kích thích tăng thì suy nghĩ của anh chạy xa hơn. Độ gợi trong đầu Thuyên thành **nhiệt kế ngầm** cho người đọc, đo cảm xúc của Nhi, thứ chính Thuyên không đo được. Chiều POV Nhi áp ngược lại: độ gợi trong interlude của cô tăng theo mức Thuyên thích cô (dâng mạnh sau đêm 31/12).
@@ -166,6 +180,8 @@ Luật viết nằm ở `_archive/nguon-v2/01-rules-viet.md`, mục "Dịu dàng
 **Cách viết** (theo *3107*): giác quan cụ thể kể cả vị và nhiệt; phản ứng lan trên da; đo bằng đơn vị rất nhỏ (một phân, hai đốt ngón tay, năm giây); ẩn dụ từ chữ và giấy; câu ngắn đứng riêng một dòng để dừng nhịp; một vật làm trật tự giữa lúc rối (tấm sticker, cốc đá, đống xu). Giới hạn và cách viết cảnh thân mật theo `_archive/nguon-v2/01-rules-viet.md`, mục "Cảnh nóng và fan service".
 
 ## 5f. Kho chi tiết gợi cảm (Thuyên – Nhi)
+
+> **Đã chuyển 28/11** → [[ROM.TN]] `seed` (seed từ BRIEF).
 
 Dùng theo thang ở mục 5e: cùng một chi tiết, nấc càng cao thì ý nghĩ của Thuyên càng đi xa. Giới hạn và cách viết theo `_archive/nguon-v2/01-rules-viet.md`, mục "Cảnh nóng và fan service".
 

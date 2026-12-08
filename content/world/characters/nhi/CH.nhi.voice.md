@@ -2,7 +2,7 @@
 id: CH.nhi.voice
 kind: character
 status: agreed
-updated: 2026-11-10
+updated: 2026-11-28
 aliases: [giọng Nhi, giọng nền Nhi]
 exports: []
 parent: "[[CH.nhi]]"
@@ -33,6 +33,7 @@ Tầng thấp nhất của chuỗi giọng. Giọng với từng người (Thuy�
 - Đanh đá: nói ngay, nói to khi đụng quyền lợi; sang, trúng, không tục.
 - "Đừng khen em." / "Anh đáng ghét." là câu khen theo kiểu của cô ([[FN.nhi.phan-khang]], `proposed`).
 - Khen thẳng điều cô thấy ở anh ("Tay anh dài nhỉ… Anh chơi đàn à?"), rồi ngượng trong interlude (`03-kho` §A, `proposed`).
+- **Âm đệm** `locked 10/10` (`01d` §1): nói thẳng nên ít âm đệm khi nói điều cô chắc; "ừm", "thì" xuất hiện đúng lúc cô nói về điều không chắc, hoặc về Thuyên. Đó là chỗ người đọc biết cô đang ngượng.
 - Xưng hô với Thuyên: em – anh. Interlude POV Nhi gọi Khải là "anh trai", "anh" `locked`.
 
 ## narration

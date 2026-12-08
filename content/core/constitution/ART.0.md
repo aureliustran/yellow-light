@@ -9,7 +9,7 @@ sources:
   [
     _archive/nguon-v2/01-rules-viet.md (Nguyên tắc chung,
     chốt 15/10; Xưng hô; Giọng địa phương; Địa danh và tổ chức),
-    01c-rules-thanh-phan.md,
+    _archive/nguon-v2/01c-rules-thanh-phan.md,
     canon/bible-v2.md §4.2 (chốt 23/10),
     _archive/tuyen/qua-khu/nhi.md §1 (chốt 31/10),
   ]
@@ -30,7 +30,7 @@ Căn cứ cho các luật không sinh từ một trục: hình thức, khối hi
 ### ART.0.2 · Khối hiển thị
 
 - **statement:** Tài liệu nhân vật nhìn thấy nguyên văn đi bằng khối riêng của nó; in nghiêng chỉ dành cho suy nghĩ.
-- **source:** `01c-rules-thanh-phan.md` Nguyên tắc
+- **source:** `_archive/nguon-v2/01c-rules-thanh-phan.md` Nguyên tắc
 - **forbids:** viết tin nhắn, email, văn bản thành dòng in nghiêng hay đoạn văn thường
 - **applies-to:** `channel = chat` và mọi tài liệu trong chương
 - **status:** `locked 10/11`

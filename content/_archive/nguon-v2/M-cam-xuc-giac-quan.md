@@ -2,6 +2,9 @@
 
 Oct 18, 2026 · @aureliustran. Trạng thái: **nghiên cứu và đề xuất, chờ duyệt.** Mở rộng mục *Màu sắc của lời kể* trong `_archive/nguon-v2/01-rules-viet.md` (mục *Cảm xúc chuyển dạng, không gọi tên*) cho những khoảnh khắc cảm xúc mạnh. Chưa sửa rules hay chương.
 
+
+> **Đã chuyển hết 28/11** (tác giả cho chuyển): §2–4 → [[TEC.senses.intensity]]; §6 → `assets/samples/mau-ket-qua-quoc-gia.md`; §0 → [[TEC.intimacy.scene]]; nấc 1 → [[TEC.narration.color]]; §5 → lá PAST.T. File lưu trữ, chỉ đọc.
+
 ## 0. Gốc: 3107 đã làm gì
 
 Theo `claude/ghi-chu-3107.md` và `den-vang/01d-rules-thoai-than-mat.md` mục 3, chương 3107 có năm nước đi:
