@@ -6,6 +6,7 @@ updated: 2026-12-08
 aliases: [tu-dien-ha-tinh, "rules/dialect/tu-dien-ha-tinh", từ điển Hà Tĩnh]
 sources:
   - "tác giả 01/11 (từ bổ sung); chữ đã có trên trang ch.2–5, interlude"
+  - "tác giả 9/12: dấu ngã đọc thành dấu nặng"
   - "tác giả 8/12: tê = kia (\"cấy sân tê\"); rờ rờ rựng rựng"
   - "tác giả 13/11 (storage là kho thuần túy; từ điển Hà Tĩnh là điển hình; chuyển từ rules/ 19/11)"
 ---
@@ -61,5 +62,6 @@ Nov 1, 2026 · @aureliustran. Nguồn: tác giả bổ sung 01/11 `[stated]`; c�
 
 Luật dùng giọng (giữ nguyên trên trang kèm phụ đề; ai nói giọng nào; bố, mẹ không đổi; chữ tục giữ nguyên; câu giống hệt thì không bọc) ở [[LAW.dialect.ha-tinh]] (chuyển 19/11). Còn lại ở đây là ghi chú cho từng chữ:
 
+- **Dấu ngã thành dấu nặng** (tác giả 9/12): trong ô gốc của `[[ht]]`, chữ mang dấu ngã viết bằng dấu nặng: đã → đạ, cũng → cụng, những → nhựng, vẫn → vận, nữa → nựa, sẽ → sẹ, mãi → mại, nỗi → nội. Ô chuẩn giữ dấu ngã. Chữ tục giữ nguyên ([[LAW.dialect.ha-tinh]] C3). Áp cho chữ viết từ 9/12; chương đã đăng chưa đổi.
 - "Rứa" chỉ thay "thế" (không thay "à"): giữ nguyên "à" (chốt 01/11).
 - Tin nhắn chat giữ lối viết tắt: "mi" thay "m", "tau" viết tắt "t".
