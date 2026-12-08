@@ -43,6 +43,7 @@ Nov 1, 2026 · @aureliustran. Nguồn: tác giả bổ sung 01/11 `[stated]`; c�
 | ni      | này                               | chốt 01/11                                                                                                                                                                 |
 | nhác    | lười                              | chốt 01/11                                                                                                                                                                 |
 | tru     | trâu                              | chốt 01/11                                                                                                                                                                 |
+| trốc    | đầu | "trốc như trốc tru" (chốt 9/12) |
 | rờ rờ rựng rựng | linh tinh, vớ vẩn | "suốt ngày mần ba cấy rờ rờ rựng rựng" (chốt 8/12) |
 |         |                                   |                                                                                                                                                                            |
 
