@@ -98,7 +98,7 @@ Anh ôm xe về. Mẹ đang phơi đồ, nhìn thấy cái bánh trên tay anh.
 
 "[[ht: Cường ạ. || Cường ạ.]]"
 
-"[[ht: Đồ người ta biếu mà để ra nông nội ni. Mi đưa cho hấn thì là mi làm hỏng. || Đồ người ta biếu mà để ra nông nỗi này. Mày đưa cho nó thì là mày làm hỏng.]]" Mẹ cầm cái xe, cất lên nóc tủ, rồi quay ra phơi nốt chỗ đồ.
+"[[ht: Đồ người ta biếu mà để ra nông nỗi ni. Mi đưa cho hấn thì là mi làm hỏng. || Đồ người ta biếu mà để ra nông nỗi này. Mày đưa cho nó thì là mày làm hỏng.]]" Mẹ cầm cái xe, cất lên nóc tủ, rồi quay ra phơi nốt chỗ đồ.
 
 Sao lại là con. Cường làm mà. Con còn chưa được lái lần nào. Hay tại con đưa. Nhưng không đưa thì bọn nó về luôn từ sáng. Sáng nay bọn nó gọi De Gea. De Gea là bắt gôn chứ có phải lái xe đâu. Thế sao lại sang gọi. Hay bọn nó biết nhà có xe. Ai bảo bọn nó. Hay gọi De Gea là để mình mang xe ra. Hay không phải. Hay phải.
 
