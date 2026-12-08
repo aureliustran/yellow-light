@@ -10,7 +10,7 @@ Chiều ấy gió bấc về. Cô trả vở tập viết, trang chữ "bà" có
 
 Về đến nhà, mắt anh vẫn còn đỏ. Mẹ đứng ở bếp, một tay bế Khánh, một tay đảo nồi. Khánh khóc từ trưa, khóc khàn cả tiếng.
 
-"[[ht: Răng mắt đỏ rứa? || Sao mắt đỏ thế?]]"
+"[[ht: Năng mắt đỏ rứa? || Sao mắt đỏ thế?]]"
 
 Anh định kể chuyện trang chữ "bà". Cô gạch, anh viết lại rồi, viết lại cả trang, chữ đẹp hơn. Nhưng vừa mở miệng thì cái khóc ra trước, to, cả người rung theo. Anh nghe thấy mình nói: "[[ht: Mẹ ôm con. || Mẹ ôm con.]]"
 
@@ -88,9 +88,9 @@ Ra bãi đất. Xe chạy vòng quanh hai cây tre, bụi đỏ bốc lên sau �
 
 Anh đứng sau lưng bọn nó, hai tay đút túi quần, soạn câu. "Cho tau lái với." Nói lúc xe đang chạy thì như giành. Nói lúc đổi tay thì đứa đang chờ bảo chen. Nói "xe tau mà" thì bọn nó bảo keo. Lúc anh soạn xong, cái điều khiển đã đi hết vòng thứ hai.
 
-"[[ht: Thằng béo chờ tí, tau chạy thử cái cua ni đã. || Thằng béo chờ tí, tao chạy thử cái cua này đã.]]" Cường bẻ cần. Xe lao xuống rãnh nước, lật ngửa, một bánh văng ra.
+"[[ht: Thằng béo chờ tí, tau chạy thử cấy cua ni đã. || Thằng béo chờ tí, tao chạy thử cái cua này đã.]]" Cường bẻ cần. Xe lao xuống rãnh nước, lật ngửa, một bánh văng ra.
 
-"[[ht: Đù, gãy mẹ rồi. || Đù, gãy mẹ rồi.]]" Thằng Bin nhặt cái bánh lên, ấn thử vào trục. Không vào. "[[ht: Thôi tau về ăn cơm. || Thôi tao về ăn cơm.]]" Từng đứa một về. Cường dúi cái điều khiển vào tay anh: "[[ht: Mai bảo bố mi mua cái bánh khác. || Mai bảo bố mày mua cái bánh khác.]]"
+"Đù, gãy mẹ rồi." Thằng Bin nhặt cái bánh lên, ấn thử vào trục. Không vào. "[[ht: Thôi tau về ăn cơm. || Thôi tao về ăn cơm.]]" Từng đứa một về. Cường dúi cái điều khiển vào tay anh: "[[ht: Mai nói bố mi mua cấy bánh khác. || Mai bảo bố mày mua cái bánh khác.]]"
 
 Anh ôm xe về. Mẹ đang phơi đồ, nhìn thấy cái bánh trên tay anh.
 
@@ -98,7 +98,7 @@ Anh ôm xe về. Mẹ đang phơi đồ, nhìn thấy cái bánh trên tay anh.
 
 "[[ht: Cường ạ. || Cường ạ.]]"
 
-"[[ht: Đồ người ta biếu mà để ra nông nỗi ni. Mi đưa cho hắn thì là mi làm hỏng. || Đồ người ta biếu mà để ra nông nỗi này. Mày đưa cho nó thì là mày làm hỏng.]]" Mẹ cầm cái xe, cất lên nóc tủ, rồi quay ra phơi nốt chỗ đồ.
+"[[ht: Đồ người ta biếu mà để ra nông nỗi ni. Mi đưa cho hấn thì là mi làm hỏng. || Đồ người ta biếu mà để ra nông nỗi này. Mày đưa cho nó thì là mày làm hỏng.]]" Mẹ cầm cái xe, cất lên nóc tủ, rồi quay ra phơi nốt chỗ đồ.
 
 Sao lại là con. Cường làm mà. Con còn chưa được lái lần nào. Hay tại con đưa. Nhưng không đưa thì bọn nó về luôn từ sáng. Sáng nay bọn nó gọi De Gea. De Gea là bắt gôn chứ có phải lái xe đâu. Thế sao lại sang gọi. Hay bọn nó biết nhà có xe. Ai bảo bọn nó. Hay gọi De Gea là để mình mang xe ra. Hay không phải. Hay phải.
 
