@@ -1,6 +1,6 @@
 # Đèn vàng v2 – Sổ quyết định
 
-Oct 19, 2026 · @aureliustran. Điểm xuất phát của bản viết lại. Bible v2: `claude/v2/01-mach-truyen-v2.md` (mục 6–8 dưới đây và các chốt mới ở mục 2–4 chưa gộp vào bible). Hội đồng của Nhi: `claude/v2/02-hoi-dong-nhi.md`.
+Oct 19, 2026 · @aureliustran. Điểm xuất phát của bản viết lại. Bible v2: `claude/v2/01-mach-truyen-v2.md` (mục 6–8 dưới đây và các chốt mới ở mục 2–4 chưa gộp vào bible). Hội đồng của Nhi: `_archive/nguon-v2/02-hoi-dong-nhi.md`.
 
 **Nhãn:** **[chốt]** tác giả đã duyệt · **[đề xuất]** chưa duyệt, không viết như canon.
 
@@ -18,7 +18,7 @@ Oct 19, 2026 · @aureliustran. Điểm xuất phát của bản viết lại. Bi
 ## 2. Nhân vật
 
 ### Nhi
-- **[chốt]** Có **"hội đồng quản trị"**: nhóm bạn làm quân sư tình cảm (mục 8; thẻ ở `02-hoi-dong-nhi.md`).
+- **[chốt]** Có **"hội đồng quản trị"**: nhóm bạn làm quân sư tình cảm (mục 8; thẻ ở `_archive/nguon-v2/02-hoi-dong-nhi.md`).
 - **[chốt]** Hình mẫu tham chiếu thêm: **Marin Kitagawa** (*Sono Bisque Doll*, ENFP). Nhi là người **chủ động**, nên có nhiều cảnh hơn. Ví dụ: kết thúc buổi học, thấy anh ủ rũ thì kéo anh đi chơi.
 - **[đề xuất]** Mượn từ Marin: thích công khai thứ người khác cho là "cringe"; **trân trọng đúng cái đam mê "vô dụng" của người kia** (vũ trụ, tinh vân, mắt chụp ảnh mà bố Thuyên từng vứt); chủ động kéo người hướng nội ra ngoài; tự tin với mọi thứ trừ người mình thích. Không mượn chất gyaru; giữ khí chất sang.
 - **[đề xuất]** Cảnh kéo đi chơi: cô cảm được anh ủ rũ, không hỏi vì sao; ý muốn là anh cười lại; kéo anh đến chỗ *cô* thích; không sửa vấn đề, đổi buổi tối. Gương: Diệp Anh biết anh ủ rũ vì ván nào ở lab và bàn nước tiếp; Nhi không biết gì, chỉ kéo đi.
@@ -105,11 +105,15 @@ Oct 19, 2026 · @aureliustran. Điểm xuất phát của bản viết lại. Bi
 
 ## 5. Điểm gãy Phần 1: 16/7/2027
 
+> **Đã chuyển 28/11** → [[X-018]] (đã chốt từ sổ quyết định).
+
 - **[chốt]** Ngày Thuyên dự tính nhận ghế **nhân sự vận hành chính, lương 50 triệu** cũng là ngày anh định **tỏ tình với Nhi**. Đến ngày đó, đổ vỡ xảy ra và **Nhi bị cáo buộc**.
 - **[đề xuất]** Anh đợi đến khi có ghế mới dám tỏ tình, tức là đợi đến khi thấy mình **đủ**.
 - **[đề xuất]** Lời tỏ tình không được nói ra: tối đó cô đến chỗ hẹn, anh đến với câu buộc tội. Câu chưa nói để dành đến Phần Lan.
 
 ## 6. Cờ và bài
+
+> **Đã chuyển 28/11** → [[THR]] `game`.
 
 - **[chốt]** Thuyên **nghĩ mình là bàn cờ**. Thực chất anh là **một lá bài tự vận hành, tự biến mình thành át chủ bài**.
 - **[chốt]** **Khải là người chơi.**
@@ -123,6 +127,8 @@ Oct 19, 2026 · @aureliustran. Điểm xuất phát của bản viết lại. Bi
 - **[đề xuất]** Phần 4: cặp Khải – Morpheus (gắn bằng tính toán) đối đầu cặp Nhi – Thuyên (gắn bằng lòng tin). Nhi đối mặt Khải; Thuyên đối mặt Morpheus, CTO với CTO. Arc của Thuyên: từ lá bài không biết mình là bài đến át chủ bài tự nguyện.
 
 ## 7. Bối cảnh: hai sân bóng rổ
+
+> **Đã chuyển 28/11** → [[SOL.SAN]] `identity`.
 
 - **[chốt]** Thuyên có **đúng hai sân**:
   1. **Cột rổ ở khu tập thể nhà Vũ.**
@@ -138,7 +144,7 @@ Oct 19, 2026 · @aureliustran. Điểm xuất phát của bản viết lại. Bi
 
 ## 8. Hội đồng của Nhi và sự miễn nhiễm của Thuyên
 
-Thẻ từng thành viên: `claude/v2/02-hoi-dong-nhi.md` (Minh Châu, Bảo Ngọc, An Nhiên; tên và cá tính đang ở mức đề xuất).
+Thẻ từng thành viên: `_archive/nguon-v2/02-hoi-dong-nhi.md` (Minh Châu, Bảo Ngọc, An Nhiên; tên và cá tính đang ở mức đề xuất).
 
 - **[chốt]** Hội đồng **không approve Thuyên vì gia thế không xứng**. Họ đối đầu anh **một cách vô tội vạ**.
 - **[chốt]** Hội đồng **đối đầu trực tiếp** Thuyên ở một vài cảnh; với anh, đó chỉ như **bị làm phiền**.
@@ -161,5 +167,5 @@ Thẻ từng thành viên: `claude/v2/02-hoi-dong-nhi.md` (Minh Châu, Bảo Ng�
 1. Phong có nằm trong danh sách mai mối không, và cậu ấy có biết không?
 2. Giữ ý "Nhi nhận ra giọng Thuyên trong lời Phong" ở mức nhỏ, hay bỏ?
 3. Cảnh tấm thiệp: giữ ở giai đoạn hồi phục, hay gộp vào tối 16/7?
-4. Duyệt tên và cá tính hội đồng (`02-hoi-dong-nhi.md`).
+4. Duyệt tên và cá tính hội đồng (`_archive/nguon-v2/02-hoi-dong-nhi.md`).
 5. Khung chương v2 cho giai đoạn 1.

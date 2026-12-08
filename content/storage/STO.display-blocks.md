@@ -5,11 +5,11 @@ status: locked
 updated: 2026-11-19
 aliases: [khối hiển thị, bảng khối]
 sources:
-  - "[[01c-rules-thanh-phan|01c-rules-thanh-phan.md (chuyển 19/11)]]"
+  - "_archive/nguon-v2/01c-rules-thanh-phan.md (chuyển 19/11)"
 ---
 # STO.display-blocks · Bảng khối hiển thị
 
-Bảng tra: loại tài liệu nhân vật nhìn thấy nguyên văn → khối viết trên trang → giao diện trang đọc dựng. Luật buộc dùng khối: [[LAW.display.blocks]]. Quy trình chuyển chương cũ (`npm run blocks`, `translations`, `chats`, `import`) vẫn ở `01c-rules-thanh-phan.md`.
+Bảng tra: loại tài liệu nhân vật nhìn thấy nguyên văn → khối viết trên trang → giao diện trang đọc dựng. Luật buộc dùng khối: [[LAW.display.blocks]]. Quy trình chuyển chương cũ (`npm run blocks`, `translations`, `chats`, `import`) vẫn ở `_archive/nguon-v2/01c-rules-thanh-phan.md`.
 
 ## 1. Khối
 

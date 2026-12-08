@@ -18,10 +18,10 @@ Khung node và lá cho PAST.T viết lại theo hướng 15/11 (phản anh hùng
 
 ## options
 
-| Mức | Cách tổ chức | Được | Mất |
-| --- | --- | --- | --- |
-| nhẹ | Một node PAST.T, năm mục tiêu G1–G5, lá đánh số tiếp từ PAST.T-028 (đúng quyết định 14/11) | Không đụng id; không cần thư mục con | Một node gánh khoảng năm mươi lá; `style` và `weight` theo quãng phải ghi bằng tay trong từng lá |
-| vừa | Năm node con `PAST.T.Q1`…`Q5`, lá mang id node con (`PAST.T.Q2-003`) | Mỗi quãng có `style`, `weight`, `laws` riêng; khớp schema (lá thuộc node có mục tiêu nó phục vụ) | Thay quyết định "đánh số tiếp từ 028" (14/11); lá cũ ở PAST.T phải `superseded` sang id mới |
+| Mức | Cách tổ chức                                                                               | Được                                                                                             | Mất                                                                                              |
+| --- | ------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------ |
+| nhẹ | Một node PAST.T, năm mục tiêu G1–G5, lá đánh số tiếp từ PAST.T-028 (đúng quyết định 14/11) | Không đụng id; không cần thư mục con                                                             | Một node gánh khoảng năm mươi lá; `style` và `weight` theo quãng phải ghi bằng tay trong từng lá |
+| vừa | Năm node con `PAST.T.Q1`…`Q5`, lá mang id node con (`PAST.T.Q2-003`)                       | Mỗi quãng có `style`, `weight`, `laws` riêng; khớp schema (lá thuộc node có mục tiêu nó phục vụ) | Thay quyết định "đánh số tiếp từ 028" (14/11); lá cũ ở PAST.T phải `superseded` sang id mới      |
 
 ## recommendation
 
@@ -41,20 +41,20 @@ Nguồn: **C** lá cũ giữ, **Đ** lá cũ đổi nghĩa, **M** mới.
 
 ### Q1 · Nạn
 
-| # | Sự kiện | Niềm tin ra | Nguồn |
-| --- | --- | --- | --- |
-| 1 | Đếm bánh chưng, đếm đúng mà không ai tin | 001 | C ([[PAST.T-001]]) |
-| 2 | Tủ kính: tờ của chị họ đẩy tờ của anh vào trong | 030 mầm | C ([[PAST.T-002]]) |
-| 3 | Kể về hệ Mặt Trời trước lớp; bị đặt biệt danh ghép thân hình với vũ trụ | 002 chặng công khai | M |
-| 4 | Bị giấu cặp, ném sách; về kể thì bị hỏi "mi làm răng người ta mới rứa" | 001 nâng | M |
-| 5 | Cuốn sách vũ trụ vào xe rác; cắn gối khóc | 002 | C ([[PAST.T-003]]) |
-| 6 | Phích vỡ: đúng mà vẫn bị phạt | 033 ngộ nhận | C ([[PAST.T-004]]) |
-| 7 | Mẹ gỡ xương cá; anh không ghi nhận | 004 | C ([[PAST.T-005]]) |
-| 8 | Mẹ khen Nam; đêm ấy hỏi gối | 024 ngộ nhận | C ([[PAST.T-006]]) |
-| 9 | Hỏi thì bị mắng; tự đọc mà tìm ra câu trả lời | 026 | M |
-| 10 | Kể chuyện bị trêu với một người lớn ngoài nhà; người ấy cười: con ông ấy mà ai dám trêu | niềm tin mới (xem dưới) | M |
-| 11 | Cô giáo báo chuyện ở lớp cho bố thay vì xử lý; tối ấy anh bị phạt vì làm bố mất mặt | niềm tin mới | M |
-| 12 | Một đứa bạn nhà nghèo bị bố đánh, cả xóm thương; anh bị đánh cùng tuần ấy, không ai hỏi | niềm tin mới | M |
+| #   | Sự kiện                                                                                 | Niềm tin ra             | Nguồn              |
+| --- | --------------------------------------------------------------------------------------- | ----------------------- | ------------------ |
+| 1   | Đếm bánh chưng, đếm đúng mà không ai tin                                                | 001                     | C ([[PAST.T-001]]) |
+| 2   | Tủ kính: tờ của chị họ đẩy tờ của anh vào trong                                         | 030 mầm                 | C ([[PAST.T-002]]) |
+| 3   | Kể về hệ Mặt Trời trước lớp; bị đặt biệt danh ghép thân hình với vũ trụ                 | 002 chặng công khai     | M                  |
+| 4   | Bị giấu cặp, ném sách; về kể thì bị hỏi "mi làm răng người ta mới rứa"                  | 001 nâng                | M                  |
+| 5   | Cuốn sách vũ trụ vào xe rác; cắn gối khóc                                               | 002                     | C ([[PAST.T-003]]) |
+| 6   | Phích vỡ: đúng mà vẫn bị phạt                                                           | 033 ngộ nhận            | C ([[PAST.T-004]]) |
+| 7   | Mẹ gỡ xương cá; anh không ghi nhận                                                      | 004                     | C ([[PAST.T-005]]) |
+| 8   | Mẹ khen Nam; đêm ấy hỏi gối                                                             | 024 ngộ nhận            | C ([[PAST.T-006]]) |
+| 9   | Hỏi thì bị mắng; tự đọc mà tìm ra câu trả lời                                           | 026                     | M                  |
+| 10  | Kể chuyện bị trêu với một người lớn ngoài nhà; người ấy cười: con ông ấy mà ai dám trêu | niềm tin mới (xem dưới) | M                  |
+| 11  | Cô giáo báo chuyện ở lớp cho bố thay vì xử lý; tối ấy anh bị phạt vì làm bố mất mặt     | niềm tin mới            | M                  |
+| 12  | Một đứa bạn nhà nghèo bị bố đánh, cả xóm thương; anh bị đánh cùng tuần ấy, không ai hỏi | niềm tin mới            | M                  |
 
 **Niềm tin mới đề xuất (C3, anh em với 001, chưa tạo file):** lời kêu đau của anh không được tính vì anh "sướng". Trẻ con làm anh đau vì thân hình; người lớn gạt nỗi đau vì gia cảnh. Cách viết để thắng chính niềm tin này ở người đọc: cho thấy cái đau trước, sự đủ đầy sau; đồ tiện nghi là dụng cụ (luật R8: người gây đau thấy mình tử tế); người kể không xin thương. Chỗ tiêu thụ tiềm năng: mục `mirror` của [[ROM.TN]] (Nhi cũng là con nhà có điều kiện).
 

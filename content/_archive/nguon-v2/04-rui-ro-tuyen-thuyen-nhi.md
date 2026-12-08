@@ -19,6 +19,8 @@ Thứ tự nên chốt: **R2 → R3 → R1 → R4 → R5 → R6 → R7.**
 
 ---
 
+> **Đã xử lý 28/11** (Q-003): R1, R3, R5 có entity; R6, 7a lỗi thời; R2 → Q-108, R4 → Q-109, 7b → Q-013. File lưu trữ, chỉ đọc.
+
 ## R1. Nhi chủ động lộ liễu, Thuyên vẫn tin cô không thích mình
 
 **Vấn đề:** Thuyên là người đọc người giỏi. Ở nấc 6 Nhi cố tình cho nhìn, và ở E3 cô còn nói ra miệng điều ấy. Niềm tin "cô không thích mình" [chốt] khó đứng.

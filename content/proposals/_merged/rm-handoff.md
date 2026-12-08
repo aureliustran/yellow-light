@@ -33,9 +33,9 @@ Tác giả chốt, Claude ghi sổ. Claude chỉ đề xuất.
 | 4 | **BRIEF:** `content/brief-tinh-cam-thuyen-nhi.md` | Mạch tình cảm chính, lịch 2024–2025 theo ngày, khung chương GĐ1. **Chỉ có trên `origin/main`**, đọc bằng `git show origin/main:content/brief-tinh-cam-thuyen-nhi.md` (mục 7) |
 | 5 | **GALA:** Project `claude/v2/05-gala-va-quan-su-bi-mat.md` | Tất niên, gala, quân sư bí mật; chốt 24/10 (mới hơn 00, 01) |
 | 6 | **KHO:** `_archive/nguon-v2/03-kho-nhi-thich-thuyen.md` | Ba gu của Nhi, chín nấc, kho khuôn A–H, E2, E3, công thức sinh tình tiết |
-| 7 | **RR:** Project `claude/v2/04-rui-ro-tuyen-thuyen-nhi.md` | Rủi ro tuyến; một phần đã lỗi thời (Q-003) |
+| 7 | **RR:** Project `_archive/nguon-v2/04-rui-ro-tuyen-thuyen-nhi.md` | Rủi ro tuyến; một phần đã lỗi thời (Q-003) |
 | 8 | `content/proposals/_merged/q-001-thuyen-biet-than-phan-nhi.md` | Thuyên biết thân phận Nhi lúc nào: dàn xếp khách quan, sổ 16 kênh (X-13) |
-| 9 | `content/02-hoi-dong-nhi.md` | HĐQT 🎀: ba thành viên, người yêu cũ là công tử thật, "Hai cách sa ngã" |
+| 9 | `_archive/nguon-v2/02-hoi-dong-nhi.md` | HĐQT 🎀: ba thành viên, người yêu cũ là công tử thật, "Hai cách sa ngã" |
 | 10 | `content/00-quyet-dinh-v2.md` mục 2, 4, 5, 8; `content/01-mach-truyen-v2.md` mục 2, 4 | Nền chốt 19/10; nhớ đọc cùng mục 4 dưới đây (chỗ đã bị thay) |
 | 11 | `content/proposals/_merged/th-handoff-x11-dem-say.md` | X-11 đêm say đã được session TH đặt lại ở bản lề GĐ1 → GĐ2 |
 | 12 | Project `claude/v2/bible-v2.md` | Bible hợp nhất tạm (chưa chuyển về `canon/bible.md`) |
@@ -135,7 +135,7 @@ Session cũ đề xuất (23/10), tác giả mới chốt **một điểm** (g�
 - Mọi thay đổi **chưa commit**, nằm trong working tree trên máy tác giả (`D:\PROJECTS\den-vang-site\den-vang-site`), nhánh `main`.
 - `main` ở máy **chậm so với `origin/main`** (gồm `content/brief-tinh-cam-thuyen-nhi.md`). BRIEF chỉ đọc được qua `git show origin/main:content/brief-tinh-cam-thuyen-nhi.md`. Không pull đè lên thay đổi chưa commit.
 - Working tree có nhiều thay đổi của tác giả và các session khác (`content/posts/vercel/01-…`, `_archive/nguon-v2/01-rules-viet.md`, `src/config.ts`, `content/canon/`, `content/proposals/`, `content/README.md`, `_archive/nguon-v2/kien-truc.md`, `_archive/nguon-v2/quy-trinh.md`, các file `M-*.md`…).
-- Session cũ đã đưa vào `docs/`: `02-hoi-dong-nhi.md` (bản 23/10) và `_archive/nguon-v2/03-kho-nhi-thich-thuyen.md` (mới). `00` và `01` ở `docs/` đã là bản cuối của session cũ.
+- Session cũ đã đưa vào `docs/`: `_archive/nguon-v2/02-hoi-dong-nhi.md` (bản 23/10) và `_archive/nguon-v2/03-kho-nhi-thich-thuyen.md` (mới). `00` và `01` ở `docs/` đã là bản cuối của session cũ.
 - **Việc đầu tiên:** hỏi tác giả xử lý git thế nào (tác giả tự commit và pull, hay Claude tạo nhánh `claude/tuyen-rm`; xóa file trong repo cần quyền xóa, xem `_archive/nguon-v2/kien-truc.md` §7).
 
 ## 8. Quy ước giữ nguyên

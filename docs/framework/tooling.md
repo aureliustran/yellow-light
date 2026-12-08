@@ -96,3 +96,9 @@ Limits: Dataview results exist only inside Obsidian; Obsidian checks nothing (th
 ## Other scripts
 
 `scripts/paths.mjs` (where story files live, [layout](layout.md#published-text)); `import-chapters`, `export-chapters`, `apply-blocks`, `apply-chats`, `apply-translations` (site import pipeline); `crosspost/cli.mjs` (cross-posting; workflow in the guideline task `crosspost-convert`).
+
+**Putting a chapter on the site** (moved 28/11 from `_archive/nguon-v2/01c-rules-thanh-phan.md` *Quy trình*; blocks: [[STO.display-blocks]], [[LAW.display.blocks]]):
+
+1. Write the chapter, marking documents with the display blocks where known.
+2. An old chapter that still marks documents with italic lines: add an entry to `scripts/apply-blocks.mjs`, then `npm run blocks`.
+3. `npm run translations`, `npm run chats`, then `npm run import -- --overwrite`.

@@ -73,7 +73,7 @@ Kèm theo: mỗi giai đoạn 100% thì không so được giữa các giai đo�
 
 - Mọi thay đổi của session cũ **chưa commit**, nằm trong working tree trên máy tác giả (`D:\PROJECTS\den-vang-site\den-vang-site`), nhánh `main`.
 - `main` ở máy đang **chậm 21 commit** so với `origin/main` (gồm `content/brief-tinh-cam-thuyen-nhi.md` mới nhất và bản 00, 01 có chốt 19–20/10). Bản brief mới chỉ đọc được qua `git show origin/main:content/brief-tinh-cam-thuyen-nhi.md`.
-- Trong working tree còn các thay đổi chưa commit của tác giả từ trước (`content/posts/vercel/01-…`, `_archive/nguon-v2/01-rules-viet.md`, `content/02-hoi-dong-nhi.md`, `src/config.ts` và nhiều file mới trong `docs/`).
+- Trong working tree còn các thay đổi chưa commit của tác giả từ trước (`content/posts/vercel/01-…`, `_archive/nguon-v2/01-rules-viet.md`, `_archive/nguon-v2/02-hoi-dong-nhi.md`, `src/config.ts` và nhiều file mới trong `docs/`).
 - **Việc đầu tiên:** hỏi tác giả muốn xử lý thế nào: tác giả tự commit và pull, hay Claude tạo nhánh `claude/cay-tuyen` (cần quyền xóa cho thư mục repo để git không để lại file khóa, xem `_archive/nguon-v2/kien-truc.md` §7). Không pull đè lên thay đổi chưa commit.
 
 ## 6. Ranh giới với session TH (chạy song song)

@@ -195,7 +195,7 @@ Tác giả, 30/10: tác động của Thảo lên cốt truyện và bài học 
 | Mảnh | Nguồn | Kéo theo nếu bỏ |
 | --- | --- | --- |
 | **Thảo** (*Đỏ sẫm*, lớp 7–8) · **đã bỏ 31/10** | `content/posts/legacy/24b-do-sam.md` (không lấy sang v2); phương án B hết hiệu lực | Thang nấc trong thẻ Nhi xây quanh Thảo (lần 1, 2, 3, tấm thiệp essay): session RM cần thang khác (ứng viên: Thuyên, Khải, hội đồng, shop). Thảo ở lab vẫn còn (THR.LAB); chỉ mất sợi nối với Nhi: X-04 "tên Thảo", *Ánh xanh màn hình*, K10. Câu hỏi gộp An Nhiên và trùng tên Minh Thư – Minh Châu tự hết |
-| **Người yêu cũ** (Đăng; *Vàng kim*, lớp 10–11) · **đã bỏ 31/10** | `content/posts/legacy/26b-vang-kim.md` (không lấy sang v2); `02-hoi-dong-nhi.md` §1 (chốt 23/10) | Gốc "muốn mày không khổ" (chốt 19/10) và bài học sai "người không có tiền sẽ ăn tiền của mày" mất chỗ dựa; bảng "Hai cách sa ngã" (chốt 23/10) cần người khác làm gương với Thuyên (Nam con bác Hùng đã có tuyến bi-a đánh độ). Canon "Thuyên là người đầu tiên từ chối tiền của Nhi" vẫn đứng |
+| **Người yêu cũ** (Đăng; *Vàng kim*, lớp 10–11) · **đã bỏ 31/10** | `content/posts/legacy/26b-vang-kim.md` (không lấy sang v2); `_archive/nguon-v2/02-hoi-dong-nhi.md` §1 (chốt 23/10) | Gốc "muốn mày không khổ" (chốt 19/10) và bài học sai "người không có tiền sẽ ăn tiền của mày" mất chỗ dựa; bảng "Hai cách sa ngã" (chốt 23/10) cần người khác làm gương với Thuyên (Nam con bác Hùng đã có tuyến bi-a đánh độ). Canon "Thuyên là người đầu tiên từ chối tiền của Nhi" vẫn đứng |
 
 **Hệ quả của việc bỏ Thảo, cho tuyến khác** (ghi để các session tự đọc, PAST.N không sửa hộ):
 - RM: thang nấc trong thẻ Nhi (lần 1, 2, 3, tấm thiệp essay) cần thang khác; interlude *Ánh xanh màn hình* (v1 `21b`) và mọi nhịp "tên Thảo" ở X-04, K10 mất sợi nối với Nhi.
@@ -225,11 +225,11 @@ Tác giả, 30/10: tác động của Thảo lên cốt truyện và bài học 
 
 **Misha ở hiện tại** `locked 31/10`:
 - Vẫn là bạn (N.4 nhịp 5); trong danh bạ là *Gấu*; từng được tag trong bài cảm ơn của shop.
-- Một lần xuất hiện ở GĐ1 `[giao RM]`: hội đồng dắt Misha đến (cùng kiểu "dắt Phong đến đúng giờ học" ở `02-hoi-dong-nhi.md` §6) để Thuyên thấy "gu thật" của Nhi bằng xương bằng thịt: 1m85, đẹp, chiều. Lớp nghi ngờ của Thuyên (§1.4) có thêm một bằng chứng sai: đây là người cô chọn được, còn mình thì không giống chỗ nào.
+- Một lần xuất hiện ở GĐ1 `[giao RM]`: hội đồng dắt Misha đến (cùng kiểu "dắt Phong đến đúng giờ học" ở `_archive/nguon-v2/02-hoi-dong-nhi.md` §6) để Thuyên thấy "gu thật" của Nhi bằng xương bằng thịt: 1m85, đẹp, chiều. Lớp nghi ngờ của Thuyên (§1.4) có thêm một bằng chứng sai: đây là người cô chọn được, còn mình thì không giống chỗ nào.
 - Misha không phải đối thủ tình cảm và không làm gì xấu. Cái đáng sợ của Misha với Thuyên là cậu không có lỗi.
 
 **Hệ quả cho tuyến khác** (PAST.N không sửa hộ):
-- `02-hoi-dong-nhi.md`: §0 (radar sau vụ năm lớp 9; gương "lớp 7–8 cô dùng gia thế hạ Thảo"), §1 toàn bộ, các dòng "năm xưa" ở §2–4, bảng §5 và đoạn sau 16/7: viết lại theo §4 và §5.2 ở đây. Thuộc RM hoặc SOL.HD.
+- `_archive/nguon-v2/02-hoi-dong-nhi.md`: §0 (radar sau vụ năm lớp 9; gương "lớp 7–8 cô dùng gia thế hạ Thảo"), §1 toàn bộ, các dòng "năm xưa" ở §2–4, bảng §5 và đoạn sau 16/7: viết lại theo §4 và §5.2 ở đây. Thuộc RM hoặc SOL.HD.
 - Bible và `01-mach-truyen-v2.md`: mọi chỗ nhắc người yêu cũ, Đăng, *Vàng kim*.
 - `_archive/nguon-v2/03-kho-nhi-thich-thuyen.md` §0: gốc gu mắt và gu lòng đã chốt đổi sang lời tự khai năm 16 tuổi (§1.6); giờ có thêm Misha là bằng chứng sống của gu ấy.
 
@@ -251,7 +251,7 @@ Tác giả chốt toàn bộ đề xuất ngày 31/10. Còn lại:
 3. Hợp tác shop: cách trả công không phá chốt "Thuyên từ chối tiền của Nhi" (session RM, tác giả).
 4. NT của PAST.N.HD (dải B.nhi-006..49): chưa có.
 5. Viết cảnh cụ thể cho N.3, N.4, N.4b, N.7 khi tới lượt (GĐ1).
-6. Sửa canon theo §1.2, §1.5, §5 (không sửa hộ; "tone hồng" trong lõi giữ nguyên): thẻ Nhi (§1 chiến lược sống, §5 giọng, nấc 0, §8, thang nấc quanh Thảo); BRIEF §3 "cãi là mặc định" thành "đanh đá khi giành quyền lợi hoặc bị chọc cay quá"; `02-hoi-dong-nhi.md` theo §5.2; bible và mạch về Đăng; khi viết lại chương cũ sang v2, giảm "hồng" ở đồ mặc, không gian cô chọn và tên interlude.
+6. Sửa canon theo §1.2, §1.5, §5 (không sửa hộ; "tone hồng" trong lõi giữ nguyên): thẻ Nhi (§1 chiến lược sống, §5 giọng, nấc 0, §8, thang nấc quanh Thảo); BRIEF §3 "cãi là mặc định" thành "đanh đá khi giành quyền lợi hoặc bị chọc cay quá"; `_archive/nguon-v2/02-hoi-dong-nhi.md` theo §5.2; bible và mạch về Đăng; khi viết lại chương cũ sang v2, giảm "hồng" ở đồ mặc, không gian cô chọn và tên interlude.
 7. Mức đỉnh của PAST.N có nên nâng khỏi A (session kiến trúc); PAST.N đề nghị mức S ở GĐ1 (§6).
 8. Lấy dần các neo `page · chờ duyệt`: đọc lại nguyên văn, chốt nấc.
 9. Bảng chỗ đọc của plan PAST.T phần mở đầu (`proposals/qk-t-plan-ch1-het-cap-2.md` §1) mới có 1b và 2b; thêm 3b, 4b, 5b là việc của session PAST.T hoặc kiến trúc.

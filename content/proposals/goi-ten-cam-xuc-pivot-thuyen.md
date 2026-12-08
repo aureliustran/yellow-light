@@ -1,0 +1,96 @@
+---
+id: PROP-032
+kind: proposal
+status: proposed
+updated: 2026-12-09
+by: claude
+aliases: [pivot Thuyên lớp 3–7, gọi tên theo thời điểm, khối đau và hình thái]
+touches: ["[[LAW.naming.pov-thuyen]]", "[[TEC.interiority.reasoning-chain]]", "[[LAW.naming.emotion]]", "[[CH.thuyen.voice]]", "[[PAST.T]]", "[[B.thuyen-021]]", "[[B.thuyen-029]]"]
+sources:
+  - "tác giả 08/12: \"Có cách nào giữ nền ở trạng thái đau khổ k? các niềm tin của pivot đều nhắc đến thiệt thòi, ... Có các hình thái của đau khổ. Đến pivot là anh nhận diện rõ.\""
+  - "tác giả 09/12: \"T đề xuất gọi tên cảm xúc khi đạt đỉnh điểm, và gọi cả 1 chuỗi cảm xúc 1 lúc. và thường anh giải thích cảm xúc của mình trước khi gọi tên nó. 'Mình nghĩ mình yếu. Địt mẹ, mình yếu thật, và cho mọi người thấy nó chả đem lại gì ngoài thiệt thòi...' Tức là gọi tên cảm xúc ở đẳng cấp cao hơn, dùng cách hành văn nói + logic tự thoại để biểu cảm, diễn đạt cảm xúc nhân vật. Tức là k phải k gọi tên, các câu văn cần tinh tế đến nỗi cảm xúc nhân vật được biểu đạt nhưng k cần gọi tên.\""
+  - "tác giả 09/12: \"1. đó là mạch suy luận logic. câu văn biểu cảm và câu văn xác nhận niềm tin (cần suy luận) có thể giao nhau, nên cân nhắc luồng. 2. ngoài đỉnh dùng gọi tên cảm xúc thẳng 1 cách k khuyến nghị, sử dụng cách hành văn để thể hiện cảm xúc nhân vật. 3. chửi đi theo cảm xúc phù hợp. 4. k gạt tất. bỏ đi\" (ý 4 được tác giả sửa lại ở câu về gạt bên dưới)"
+  - "tác giả 09/12: \"bối cảnh khi chuỗi cảm xúc diễn ra và 1 cảm xúc diễn ra khác nhau. Cảm xúc hồi hộp, nhiều cảm xúc xen lấn k trật tự đến cùng 1 thời điểm thì khó gọi tên. Sử dụng cách hành văn và gọi tên cảm xúc 1 cách ngẫu nhiên nếu cần thiết là cách hợp lý hơn. Cảm xúc 1 lần thì trong bối cảm cảm xúc nhất quán\""
+  - "tác giả 09/12: \"một cảm xúc k phải theo cảnh, mà theo thời điểm đó nó tới 1 cách có trật tự và dễ dàng xác nhận. Tức là vẫn có thể 1s trước thấy vui, 1s sau thấy buồn, miễn là cảm xúc đặt trong bối cảnh nhận diện rõ ràng dc\""
+  - "tác giả 09/12: \"về gạt, thường thì suy luận trước, có kết quả => niềm tin, cảm xúc có thể xác nhận. Nhưng cảm xúc bất chợt, đi trước suy nghĩ thì lại dùng suy luận để gạt. trước mắt chắc là vậy\""
+  - "tác giả 09/12: \"toàn POV Thuyên, ghi proposed đi. xem cách đưa chỉnh sửa vào content framework 1 cách phù hợp\""
+---
+# PROP-032 · Gọi tên cảm xúc theo thời điểm, và pivot của Thuyên (lớp 3–7)
+
+## summary
+
+Hai phần đi cùng nhau. **Phần văn phong** (§1–§3): luật gọi tên cảm xúc ở POV Thuyên xét theo thời điểm, có ba trường hợp; kỹ thuật đan mạch suy luận với câu biểu cảm; hai chiều xác nhận và gạt. Đã ghi thành entity `proposed`: [[LAW.naming.pov-thuyen]], [[TEC.interiority.reasoning-chain]]. **Phần cốt truyện** (§4): pivot của Thuyên trải từ lớp 3 tới lớp 7; trước pivot, đau khổ là một khối chưa phân loại; ở pivot, anh tách khối ấy thành các hình thái. Phần này chưa thành entity, nằm ở đây chờ duyệt rồi mới xuống [[PAST.T]] và các niềm tin.
+
+Chỗ nối hai phần: trường hợp **xen lẫn** (C2) là khối đau trước pivot; trường hợp **đỉnh suy luận** (C3) là lần đầu anh xếp được khối ấy thành chuỗi có trật tự. Bước tách hình thái không cần luật văn phong riêng; nó nằm sẵn trong cú chuyển từ C2 sang C3.
+
+## 1 · Ba trường hợp gọi tên (→ [[LAW.naming.pov-thuyen]])
+
+| Trường hợp | Điều kiện ở thời điểm ấy | Cách viết |
+| --- | --- | --- |
+| C1 nhận diện rõ | cảm xúc tới có trật tự, nguyên nhân rõ, xác nhận được ngay | gọi tên thẳng, một câu ngắn sau chi tiết gây ra; đổi nhanh được nếu mỗi lần có chi tiết kích riêng |
+| C2 xen lẫn | nhiều cảm xúc cùng lúc, không trật tự, nguyên nhân mờ | cách hành văn gánh; nếu cần, gọi lẻ tẻ một chữ trồi lên |
+| C3 đỉnh suy luận | mạch logic chạm tới niềm tin | gọi cả chuỗi một lần, theo trật tự của mạch |
+
+Phạm vi: toàn POV Thuyên (tác giả 09/12); giữ ngoại lệ R8, R9, tiêu đề interlude (`goi-ten-cam-xuc.md` §4). C1 là cách diễn đạt mới của §1, §2 trong `goi-ten-cam-xuc.md`: "nhận diện rõ" và "đã tự nhận ra" là cùng một điều kiện, khác góc nhìn.
+
+## 2 · Mạch suy luận đan câu biểu cảm (→ [[TEC.interiority.reasoning-chain]] S1–S6)
+
+Không có trình tự cứng. Mạch suy luận là xương sống; câu biểu cảm bám vào một bước của mạch; một câu được vừa xác nhận niềm tin vừa biểu cảm. Ngoài đỉnh, gọi tên thẳng là cách không khuyến nghị. Chửi đi theo cảm xúc phù hợp, không thêm luật riêng ([[LAW.swearing.levels]] C1, C5).
+
+## 3 · Hai chiều: xác nhận và gạt (→ [[TEC.interiority.reasoning-chain]] S7)
+
+Suy luận đi trước → kết quả → niềm tin → cảm xúc được xác nhận. Cảm xúc bất chợt đi trước → dùng suy luận để gạt. Luật tạm.
+
+Hệ quả cho pivot: gạt cần cái cân, nên cả hai chiều cùng bắt đầu ở lớp 6. Cùng một cái cân vừa xác nhận vừa gạt cảm xúc; khớp vế **che** của [[B.thuyen-021]] (cái cân là chỗ đứng duy nhất của anh, nên phải làm cả hai việc).
+
+## 4 · Pivot lớp 3–7
+
+### 4.1 Khung năm pha (từ phiên trước, 08/12)
+
+| Pha | Lớp | Nội dung | Node có sẵn |
+| --- | --- | --- | --- |
+| 0 nền | 3 | suy đoán chưa kiểm | [[PAST.T-001]], [[PAST.T-002]], [[PAST.T-003]] |
+| 1–2 | 4–5 | phản kháng thua, tự nghiệm lý thất bại | [[PAST.T-004]], [[PAST.T-005]], [[PAST.T-006]] (`proposed`) |
+| 3 | 6 | soát lại dữ kiện, tách khối đau thành hình thái | chưa có node riêng |
+| 4 Switch | 6 | tờ nháp | [[PAST.T-007]]; [[PAST.T-008]] (`proposed`) đứng sau |
+| 5 Turn | 7 | bẻ roi, ra mặt | [[PAST.T-009]] |
+
+Hai bản lề niềm tin: [[B.thuyen-021]] (tin phép tính của mình hơn cái gật đầu của người khác) và [[B.thuyen-029]] (lối nào cũng thiệt, phải tự chọn cái thiệt của mình).
+
+### 4.2 Ba tầng của đau khổ
+
+| Lớp | Trạng thái | Trường hợp gọi tên | Gối |
+| --- | --- | --- | --- |
+| 3–5 | đau khổ là **một khối**, chưa phân loại; tự nghiệm lý thất bại vì gộp, quy hết về "tại mình" | C2 (xen lẫn), C1 ở chỗ một cảm xúc rõ (sợ trước roi) | khóc với gối (1.2), gối "nói" (1.3), hỏi gối (1.4b) |
+| 6 | **tách khối đau thành hình thái**: soát lại dữ kiện chính là phép tách | C3 lần đầu; chiều gạt bắt đầu | cãi với gối (1.6) |
+| 7 | chuỗi như trên, chữ cảm xúc thật đứng cuối: *ghét* | C3 | — |
+
+Bốn hình thái (từ vựng sổ cái của chính anh, không phải tên cảm xúc): **bị khinh** (loại A, bị coi như cứt) · **thiệt** (loại B, người khác lợi còn mình thiệt) · **thua oan** (loại C, đúng vẫn thua) · **dại** (phần tự mình để người ta lấy; chỉ thấy sau khi tách, và là chỗ [[B.thuyen-029]] thành hình). Trước lớp 6, chữ *thiệt*, *dại* không xuất hiện trong đầu anh.
+
+Lưu ý canon: `goi-ten-cam-xuc.md` §4a (`chốt 28/10`) đã cho QK.T quãng 1 gọi tên mãnh liệt bằng chữ trẻ con. Vì vậy *ghét* ở lớp 7 không phải lần đầu cảm xúc có tên; nó là chữ đứng cuối một chuỗi.
+
+### 4.3 Kho dữ kiện
+
+Phiên trước (08/12) dựng kho 16 dữ kiện lớp 4–6 (ba loại A/B/C × năm bối cảnh: trường, nhà, họ hàng, xóm, người lớn; mỗi vế niềm tin nuôi bằng ít nhất hai dữ kiện khác bối cảnh), các vế 021.a–d, 029.a–e, và node nền **Công nhận** (giọng to, chữ đẹp, được chọn, chúc Tết trơn tru). **Nội dung chi tiết chưa được ghi ra file và đã mất khi chuyển phiên**; chỉ còn bản tóm tắt. Đề xuất cách đưa lên trang: nhãn A/B/C chỉ ở tầng thiết kế; trên trang trước lớp 6 mọi dữ kiện mang cùng một màu đau; chia mỗi dữ kiện vào *cảnh* (node riêng), *mảnh* (nửa trang gắn node lân cận) hoặc *nhắc* (một dòng trong tự thoại pha 3), khoảng 3 · 6 · 7.
+
+Node Công nhận: trước pivot, sự công nhận **xoa dịu** khối đau; sau khi tách, anh thấy nó không chữa được hình thái nào. Nó mất tác dụng xoa dịu, nhưng vẫn giữ giá trị tấm khiên ([[B.thuyen-024]]).
+
+## 5 · Đã đưa vào framework
+
+| Chỗ | Việc |
+| --- | --- |
+| [[LAW.naming.pov-thuyen]] (mới, `proposed`) | §1; `supersedes` [[LAW.naming.emotion]] cho POV Thuyên, đúng như luật ấy đã báo trước |
+| [[TEC.interiority.reasoning-chain]] (mới, `proposed`) | §2, §3 |
+| `rules/naming/goi-ten-cam-xuc.md` | ghi chú `[đề xuất 09/12]` ở §1, §3, §4a; không viết lại chữ đã chốt |
+| [[CH.thuyen.voice]] `narration` 4 | ghi chú `proposed` trỏ về luật và kỹ thuật mới; chiều gạt |
+| [[PAST.T]] `direction` | mục ngắn trỏ về §4 |
+
+Chưa đụng: [[B.thuyen-021]], [[B.thuyen-029]], các lá PAST.T (chờ câu hỏi 1, 2).
+
+## 6 · Câu hỏi còn mở
+
+1. [[B.thuyen-029]]: độc thoại `ngo-nhan` ghi "lớp 7, đêm bẻ roi" (`locked 28/10`). Đề xuất: giữ nguyên câu *Yếu là có tội* ở lớp 7 như lúc niềm tin **ra lời**; sửa `origin` thành "hình thành lớp 6 (tờ nháp), ra lời lớp 7".
+2. Pivot §4.2: chốt bốn hình thái (khinh, thiệt, thua oan, dại)? nguyên nhân gộp "tại mình"? chuỗi gối làm xương sống ba tầng? thứ tự [[PAST.T-008]] sau [[PAST.T-007]]? lớp 5 lấy dữ kiện nào (node mới hay rải vào 1.4b)?
+3. Liều của chuỗi gọi tên (C3) ngoài QK.T quãng 1.
+4. Dựng lại kho 16 dữ kiện và các vế 021.a–d, 029.a–e (§4.3) từ đầu, hay tác giả còn bản cũ?
+5. Còn treo từ phiên trước: cách viết callback ở pha 3 (đề xuất: gọi lại một câu người khác đã nói, đúng chữ, rồi làm lại phép tính trên câu ấy); bốn bối cảnh nền công nhận (mâm cơm dùng lại 1.4, 1.4b).

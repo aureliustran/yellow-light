@@ -2,7 +2,7 @@
 id: CH.diep-anh
 kind: character
 status: proposed
-updated: 2026-11-15
+updated: 2026-11-28
 aliases: [NV.diep-anh, diep-anh, Diệp Anh]
 exports: []
 sources:
@@ -31,6 +31,7 @@ sources:
 | tính cách | đọc cả phòng theo thứ bậc; giữ hình ảnh không tì vết; được công nhận thật nhưng ngồi sai ghế | `locked 19/10` (giữ từ bản cũ) |
 | bề mặt | son đỏ kẻ như thước; đi vào phòng như người đã biết trước cả phòng sẽ nhìn; ảnh nào có cô, cô cũng đứng giữa. Câu: "Hành lang cũng là sân của chị." | `raw` (v1 ch.12) |
 | quen biết | biết Khải và Nhi từ 2019 (Nhi là cô bé từng khiến cả hội cười năm ấy) | `raw` (module Diệp Anh §5, 8.1) |
+| âm đệm | ban đầu nói như văn bản, câu có dấu chấm; âm đệm tăng theo độ thân: "Hừm.", "Chậc." trước (vẫn là kiểm soát), rồi mới "ơ hay", "thì… ừ", rồi tự sửa câu. Chưa có gói giọng: dòng này dời vào `CH.diep-anh.voice` khi có | `locked 10/10` (`01d` §1) |
 | xưng hô với Thuyên | chị – em; lúc trêu gọi "bé" | [[CH.thuyen.voice]] `address` |
 
 ## record

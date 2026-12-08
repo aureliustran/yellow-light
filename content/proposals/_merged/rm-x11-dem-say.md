@@ -174,5 +174,5 @@ Thay dòng "Lời kể POV Thuyên không gọi tên cảm xúc" trong `_archive
 | `content/proposals/_merged/th-handoff-x11-dem-say.md` §4 | Ràng buộc 3 (nghe sai một chữ), 4 (hòa với chốt "anh không tin") | Chốt 23:19, 23:23. Báo session TH |
 | `_archive/nguon-v2/01-rules-viet.md` | Luật không gọi tên cảm xúc ở POV Thuyên | Mục 3. Session kiến trúc ghi |
 | `content/proposals/_merged/rm-handoff.md` §5 | Đề xuất 1, 2; câu B | Mục 3 trả lời |
-| `content/02-hoi-dong-nhi.md` §1 | "Hè sau lớp 11 (2024)" | Năm chưa dời theo trục mới; Nhi 19 tuổi ở trục hiện tại |
+| `_archive/nguon-v2/02-hoi-dong-nhi.md` §1 | "Hè sau lớp 11 (2024)" | Năm chưa dời theo trục mới; Nhi 19 tuổi ở trục hiện tại |
 | `content/proposals/_merged/cay-tuyen.md` §5 | X-11: giai đoạn, node, mức | Thêm TH.LAB, bản lề GĐ1 → GĐ2, SSS. Session kiến trúc ghi |

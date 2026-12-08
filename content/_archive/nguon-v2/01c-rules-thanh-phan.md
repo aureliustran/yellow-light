@@ -32,6 +32,8 @@ Khi trong truyện xuất hiện một tài liệu mà nhân vật nhìn thấy 
 
 ## Quy trình
 
+> **Đã chuyển 28/11** → `docs/framework/tooling.md` mục *Other scripts* (Putting a chapter on the site). Sửa ở đích, không sửa ở đây.
+
 1. Viết chương như bình thường, đánh dấu tài liệu bằng khối ở trên nếu đã biết.
 2. Nếu chương cũ đã viết bằng dòng in nghiêng: thêm mục vào `scripts/apply-blocks.mjs` rồi chạy `npm run blocks`.
 3. `npm run translations`, `npm run chats`, sau đó `npm run import -- --overwrite`.

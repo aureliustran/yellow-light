@@ -24,7 +24,7 @@ Từ 10/11, cửa vào là [`GUIDELINES.md`](GUIDELINES.md) (cách làm việc, 
 | `nhan-vat/` | Thẻ nhân vật v2 | chưa có |
 | `_archive/tuyen/` | Module thiết kế theo tuyến | đã chuyển hết vào `storylines/` (10/11); lưu trữ, chỉ đọc |
 | `rules/` | Luật viết, khối hiển thị, thoại thân mật, register | đã chuyển phần lớn (`01-rules-viet` tách xong 14/11, lưu ở `_archive/nguon-v2/`); còn `01c`, `01d` |
-| `_archive/nguon-v2/` | File gốc v2 đã chuyển hết hoặc bị thay (đợt A, 28/11): `01-rules-viet`, `kien-truc`, `quy-trinh`, `03-kho-nhi-thich-thuyen`, `M-he-gia-tri`, `danh-sach-chuong-mo-dau`, `ghi-chu-nhan-vat-theo-chuong`, `characters.yaml` | lưu trữ, chỉ đọc |
+| `_archive/nguon-v2/` | File gốc v2 đã chuyển hết hoặc bị thay (28/11): `01-rules-viet`, `01c-rules-thanh-phan`, `01d-rules-thoai-than-mat`, `02-hoi-dong-nhi`, `03-kho-nhi-thich-thuyen`, `04-rui-ro-tuyen-thuyen-nhi`, `kien-truc`, `quy-trinh`, `M-he-gia-tri`, `M-tu-suy-dien`, `M-dien-bien-cam-xuc`, `M-cam-xuc-giac-quan`, `danh-sach-chuong-mo-dau`, `ghi-chu-nhan-vat-theo-chuong`, `characters.yaml` | lưu trữ, chỉ đọc |
 | `ke-hoach/` | Khung chương, đầu ra tổng hợp, pipeline | chưa có |
 | `ra-soat/` | Sổ rà soát theo khoảng chương | chưa có |
 | `proposals/` | Đề xuất chưa duyệt | chưa có |

@@ -94,7 +94,7 @@ File này giờ chỉ giữ phần **chuyển đổi**: kế hoạch gộp (§13
 | --- | --- | --- |
 | Vũ | `sl/vu.md` §1 → `CH.vu.md` | §3 → `SOL.VU.md` |
 | Diệp Anh, Phong, Khải, Morpheus | bible-v2 §4.3–4.4, §4.7; `00` §2; `01-mach-truyen-v2` §2 | ROM.TD, ROM.PN, THR.* |
-| Hội đồng Nhi | `02-hoi-dong-nhi` §0, §2–4 → `SOL.HD` (`world/groups/` bỏ 11/11) | §5 → `SOL.HD.md`; §1 → `PAST.N.md` |
+| Hội đồng Nhi | `_archive/nguon-v2/02-hoi-dong-nhi.md` §0, §2–4 → `SOL.HD` (`world/groups/` bỏ 11/11) | §5 → `SOL.HD.md`; §1 → `PAST.N.md` |
 | Lab, hội sân | bible-v2 §4.8 → node `members` (`world/groups/` bỏ 11/11) | THR.LAB, SOL.SAN |
 | Bối cảnh | bible-v2 §5, §7 → `world/settings/` | |
 
@@ -107,7 +107,7 @@ File này giờ chỉ giữ phần **chuyển đổi**: kế hoạch gộp (§13
 | `X-09.md`, `X-06.md` | Project `05-gala-va-quan-su-bi-mat.md` |
 | `X-13.md`, `lib/patterns/`, `world/secrets/` | `proposals/q-001-…` |
 | `intersections/*` còn lại | `_archive/tuyen/README.md` §8; X-12 → cột `causes` |
-| `proposals/_merged/` | Project `04-rui-ro-tuyen-thuyen-nhi.md` |
+| `proposals/_merged/` | Project `_archive/nguon-v2/04-rui-ro-tuyen-thuyen-nhi.md` |
 
 ### 13.5 Nền
 
@@ -117,12 +117,12 @@ File này giờ chỉ giữ phần **chuyển đổi**: kế hoạch gộp (§13
 | `config/calendar.md` | bible-v2 §2; bảng lớp ↔ năm học |
 | `config/statuses.md`, `ids.md` | `README.md` (nhãn); `_archive/nguon-v2/kien-truc.md` §5; §3 file này |
 | `schemas/` | `_archive/tuyen/README.md` §7; `qua-khu/README.md` §2; §5–§8 file này |
-| `core/axes.md`, `exl.md`, `shared-mechanics.md` | `_archive/tuyen/goc.md`; `M-dien-bien-cam-xuc.md` phần thang |
+| `core/axes.md`, `exl.md`, `shared-mechanics.md` | `_archive/tuyen/goc.md`; `_archive/nguon-v2/M-dien-bien-cam-xuc.md` phần thang |
 | `core/constitution/` | **mới**: Claude dựng nháp từ câu gốc AX (`goc.md` §2) và các chốt nền |
 | `storylines/README.md`, `past/README.md` | `_archive/tuyen/README.md` §1–2, §5–6; `qua-khu/README.md` §1–3 |
 | `rules/<aspect>/` | tách `_archive/nguon-v2/01-rules-viet.md` theo khía cạnh; `01c` → `display/`; Project `01d` → `intimacy/`; `goi-ten-cam-xuc.md` → `naming/`; Project `chui-bay-thiet-ke.md` → `swearing/`; Project `tu-dien-ha-tinh.md` → `dialect/`; `registers.md` §5 → `dose/` |
 | `lib/style/registers.md` | `rules/registers.md` (§3 → `voice` của node; §2.4 → hàm Thuyên; §6 → `assets/samples/`) |
-| `lib/humor/`, `lib/senses.md`, `lib/self-inference.md` | `kho/hai-ky-thuat.md`; `M-cam-xuc-giac-quan.md`; `M-tu-suy-dien.md` |
+| `lib/humor/`, `lib/senses.md`, `lib/self-inference.md` | `kho/hai-ky-thuat.md`; `_archive/nguon-v2/M-cam-xuc-giac-quan.md`; `_archive/nguon-v2/M-tu-suy-dien.md` |
 
 ### 13.6 Canon, đề xuất, kho
 
