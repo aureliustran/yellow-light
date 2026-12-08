@@ -54,3 +54,6 @@ Bảng tra thuần ([[SCH.store]]): chữ nào là chữ tục, dùng được t
 | Chữ | Mức | Kênh | Viết tắt | Chạm | Hà Tĩnh | Nguồn | Status |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | vãi | 1 | thoại, chat, kể-tự | — | — | | grep thô | proposed |
+| như cứt (chê: dở, tệ) | 1 | thoại, chat, kể-tự | — | — | | tác giả 08/12 | proposed |
+| vãi cứt | 1 | thoại, chat, kể-tự | — | — | | tác giả 08/12 | proposed |
+| ăn cứt rồi (= chết tao rồi) | 1 | thoại, chat, kể-tự | — | — | | tác giả 08/12 | proposed |
