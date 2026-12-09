@@ -12,6 +12,11 @@ check: human
 aliases: [mạch suy luận và câu biểu cảm, gọi tên chuỗi, chiều gạt]
 sources:
   - "[[PROP-032]] §1–§3 (tác giả 09/12)"
+  - "S7, hai chiều: Zajonc, R. B. (1980), Feeling and thinking: Preferences need no inferences, American Psychologist 35, 151–175 (cảm xúc đi trước nhận thức); Lazarus, R. S. (1984), On the primacy of cognition, American Psychologist 39, 124–129 (đánh giá đi trước cảm xúc); Zajonc đáp ở cùng số: On the primacy of affect, 39, 117–123"
+  - "S7, chiều gạt: Anna Freud, Das Ich und die Abwehrmechanismen (1936; bản Anh 1937), chương Intellectualization at Puberty: lý trí hóa, dùng lập luận để giữ cảm xúc ở xa"
+  - "S6, gọi tên ở đỉnh là xác nhận: Lieberman, M. D. và cộng sự (2007), Putting feelings into words: Affect labeling disrupts amygdala activity in response to affective stimuli, Psychological Science 18(5), 421–428, doi:10.1111/j.1467-9280.2007.01916.x"
+  - "C1, gọi tên ngắn và lạnh: Chekhov, thư gửi L. A. Avilova, Melikhovo, 19/3/1892 (bản Garnett: viết người buồn, người bất hạnh thì hãy lạnh hơn, để nỗi đau nổi lên trên nền phẳng)"
+  - "S2, chữ nhân vật ngấm vào lời kể: James Wood, How Fiction Works (2008), các chương về gián tiếp tự do; Dorrit Cohn, Transparent Minds (1978), đã dẫn ở [[TEC.interiority.modes]]"
 ---
 # TEC.interiority.reasoning-chain · Mạch suy luận đan câu biểu cảm
 
@@ -50,6 +55,18 @@ Kỹ thuật cho ba trường hợp của [[LAW.naming.pov-thuyen]]. Luật nói
 - Gạt một cảm xúc vừa được suy luận xác nhận (lẫn hai chiều).
 
 ## samples
+
+Mẫu ngoài truyện (đã tra 09/12; câu chữ trích dịch cần đối chiếu bản in trước khi dùng nguyên văn):
+
+| Bước | Tác phẩm | Chỗ cần đọc | Lấy gì |
+| --- | --- | --- | --- |
+| S1–S2 | Nam Cao, *Sống mòn* (viết 1944), *Đời thừa* (1943) | đoạn Thứ, Hộ tự mổ xẻ | mẫu tiếng Việt: lập luận dài về chính mình, cảm xúc nằm trong logic |
+| S1–S2 | Dostoevsky, *Ghi chép dưới hầm* (1864), phần I | mấy dòng mở đầu: tự nhận là người bệnh hoạn, độc ác | phán xét về mình làm câu biểu cảm; cả chuỗi lý lẽ là sự cay cú |
+| S3 | Salinger, *Bắt trẻ đồng xanh* (1951) | bất kỳ chương nào | khẩu ngữ và chữ tục gánh cảm xúc, hiếm khi gọi tên thẳng |
+| S5 | Ferrante, bộ *Những người bạn tài ba*, tập 1 | đêm giao thừa pháo hoa: lần đầu *smarginatura* (tan biên) của Lila | xen lẫn, không gọi tên được; người kể gọi lẻ tẻ |
+| S5 | Bảo Ninh, *Nỗi buồn chiến tranh* | các đoạn ký ức chồng lấn | cảm xúc không trật tự, hành văn gánh |
+| S6 | Camus, *Người xa lạ*, cuối phần II | Meursault và linh mục: *"il y a quelque chose qui a crevé en moi"*, rồi gào lên | lời kể phẳng suốt truyện, vỡ thành một mạch vừa lý lẽ vừa cảm xúc ở đỉnh |
+| S6–S7 | Ishiguro, *Tàn ngày để lại* (1989), buổi tối ngày thứ sáu, trạm xe buýt | *"Indeed — why should I not admit it? — at that moment, my heart was breaking."* (có bản in ghi *in that moment*) | cả truyện gạt bằng lý lẽ (S7, chiều gạt), đến đỉnh thì xác nhận |
 
 Câu mẫu của tác giả (09/12), dạng đỉnh suy luận:
 

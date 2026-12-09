@@ -14,6 +14,9 @@ sources:
   - "tác giả 09/12: \"một cảm xúc k phải theo cảnh, mà theo thời điểm đó nó tới 1 cách có trật tự và dễ dàng xác nhận. Tức là vẫn có thể 1s trước thấy vui, 1s sau thấy buồn, miễn là cảm xúc đặt trong bối cảnh nhận diện rõ ràng dc\""
   - "tác giả 09/12: \"về gạt, thường thì suy luận trước, có kết quả => niềm tin, cảm xúc có thể xác nhận. Nhưng cảm xúc bất chợt, đi trước suy nghĩ thì lại dùng suy luận để gạt. trước mắt chắc là vậy\""
   - "tác giả 09/12: \"toàn POV Thuyên, ghi proposed đi. xem cách đưa chỉnh sửa vào content framework 1 cách phù hợp\""
+  - "tác giả 09/12: \"tra lại nguồn rồi ghi vào TEC và PROP-032\""
+  - "Barrett, L. F., Gross, J., Christensen, T. C., Benvenuto, M. (2001), Knowing what you're feeling and knowing what to do about it, Cognition and Emotion 15(6), 713–724, doi:10.1080/02699930143000239 (độ phân giải cảm xúc)"
+  - "Zajonc (1980), Lazarus (1984), Anna Freud (1936), Lieberman và cộng sự (2007): xem sources của [[TEC.interiority.reasoning-chain]]"
 ---
 # PROP-032 · Gọi tên cảm xúc theo thời điểm, và pivot của Thuyên (lớp 3–7)
 
@@ -41,6 +44,8 @@ Không có trình tự cứng. Mạch suy luận là xương sống; câu biểu
 
 Suy luận đi trước → kết quả → niềm tin → cảm xúc được xác nhận. Cảm xúc bất chợt đi trước → dùng suy luận để gạt. Luật tạm.
 
+Cơ sở: tranh luận Zajonc (1980, cảm xúc đi trước nhận thức) và Lazarus (1984, đánh giá đi trước cảm xúc) ứng với hai chiều; chiều gạt là lý trí hóa (Anna Freud, 1936). Nguồn đầy đủ ở `sources` của TEC.
+
 Hệ quả cho pivot: gạt cần cái cân, nên cả hai chiều cùng bắt đầu ở lớp 6. Cùng một cái cân vừa xác nhận vừa gạt cảm xúc; khớp vế **che** của [[B.thuyen-021]] (cái cân là chỗ đứng duy nhất của anh, nên phải làm cả hai việc).
 
 ## 4 · Pivot lớp 3–7
@@ -64,6 +69,8 @@ Hai bản lề niềm tin: [[B.thuyen-021]] (tin phép tính của mình hơn c�
 | 3–5 | đau khổ là **một khối**, chưa phân loại; tự nghiệm lý thất bại vì gộp, quy hết về "tại mình" | C2 (xen lẫn), C1 ở chỗ một cảm xúc rõ (sợ trước roi) | khóc với gối (1.2), gối "nói" (1.3), hỏi gối (1.4b) |
 | 6 | **tách khối đau thành hình thái**: soát lại dữ kiện chính là phép tách | C3 lần đầu; chiều gạt bắt đầu | cãi với gối (1.6) |
 | 7 | chuỗi như trên, chữ cảm xúc thật đứng cuối: *ghét* | C3 | — |
+
+Cơ sở cho phép tách: **độ phân giải cảm xúc** (emotional granularity; Barrett và cộng sự, 2001). Người phân giải thấp chỉ cảm thấy dễ chịu hay khó chịu chung chung; người phân giải cao gọi được cảm xúc cụ thể, nên dùng được cảm xúc làm thông tin để biết phải làm gì. Pivot là lúc độ phân giải của Thuyên nhảy vọt, và anh dùng ngay độ phân giải ấy để quyết định (029: tự chọn cái thiệt của mình). Khác với nghiên cứu: anh phân giải bằng từ vựng sổ cái, không bằng tên cảm xúc.
 
 Bốn hình thái (từ vựng sổ cái của chính anh, không phải tên cảm xúc): **bị khinh** (loại A, bị coi như cứt) · **thiệt** (loại B, người khác lợi còn mình thiệt) · **thua oan** (loại C, đúng vẫn thua) · **dại** (phần tự mình để người ta lấy; chỉ thấy sau khi tách, và là chỗ [[B.thuyen-029]] thành hình). Trước lớp 6, chữ *thiệt*, *dại* không xuất hiện trong đầu anh.
 

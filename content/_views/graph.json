@@ -6189,6 +6189,11 @@
   },
   {
    "s": "TEC.interiority.reasoning-chain",
+   "t": "TEC.interiority.modes",
+   "type": "sources"
+  },
+  {
+   "s": "TEC.interiority.reasoning-chain",
    "t": "LAW.naming.pov-thuyen",
    "type": "link"
   },
@@ -7241,6 +7246,11 @@
    "s": "PROP-032",
    "t": "B.thuyen-029",
    "type": "touches"
+  },
+  {
+   "s": "PROP-032",
+   "t": "TEC.interiority.reasoning-chain",
+   "type": "sources"
   },
   {
    "s": "PROP-032",
