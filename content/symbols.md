@@ -25,7 +25,7 @@ Có phần đầu (frontmatter): 380 file. Chưa chuyển sang khuôn mới (leg
 | `B.nhi-005` | `belief` | `locked` | `world/characters/nhi/beliefs/B.nhi-005.md` | Cụm: [[CH.nhi.beliefs#C2 · Người mình muốn/C2 · Người mình muốn]] |
 | `B.nhi-006` | `belief` | `locked` | `world/characters/nhi/beliefs/B.nhi-006.md` | Cụm: [[CH.nhi.beliefs#C1 · Lâu đài/C1 · Lâu đài]] |
 | `B.thuyen-001` | `belief` | `locked` | `world/characters/thuyen/beliefs/B.thuyen-001.md` | Cụm: [[CH.thuyen.beliefs#C3 · Lời nói/C3 · Lời nói]] |
-| `B.thuyen-002` | `belief` | `locked` | `world/characters/thuyen/beliefs/B.thuyen-002.md` | Cụm: [[CH.thuyen.beliefs#C6 · Thứ mình yêu/C6 · Thứ mình yêu]] |
+| `B.thuyen-002` | `belief` | `locked` | `world/characters/thuyen/beliefs/B.thuyen-002.md` | Cụm: [[CH.thuyen.beliefs#C6 · Thứ mình trân trọng/C6 · Thứ mình trân trọng]] |
 | `B.thuyen-006` | `belief` | `locked` | `world/characters/thuyen/beliefs/B.thuyen-006.md` | Cụm: [[CH.thuyen.beliefs#C3 · Lời nói/C3 · Lời nói]] |
 | `B.thuyen-007` | `belief` | `locked` | `world/characters/thuyen/beliefs/B.thuyen-007.md` | Cụm: [[CH.thuyen.beliefs#C2 · Cái cân/C2 · Cái cân]] |
 | `B.thuyen-009` | `belief` | `locked` | `world/characters/thuyen/beliefs/B.thuyen-009.md` | Cụm: [[CH.thuyen.beliefs#C3 · Lời nói/C3 · Lời nói]] |

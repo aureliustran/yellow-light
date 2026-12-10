@@ -160,7 +160,9 @@ Giữ "Thi có ra không?" (cố định bởi cảnh nhận lab); đặt cạnh
 | [[PAST.T-009]] | 10/12: ghi chú chuỗi đối ứng thay sổ hai cột |
 | [[PROP-036]] §3 | 10/12: trỏ về §4 |
 
-**Còn phải sửa** (sau khi tác giả duyệt; file `locked` trình câu chữ trước):
+**Đã sửa 10/12** (tác giả duyệt câu chữ): [[PAST]] R5; [[B.thuyen-001]], [[B.thuyen-002]] (cả `dien-giai`), [[B.thuyen-033]] (`ngo-nhan`, `age`, `origin`); [[B.thuyen-029]] (`origin`, ngộ nhận mới `locked`, *Yếu là có tội* `superseded`); [[CH.thuyen.voice]] `existential`; [[PAST.T.Q1]] (G1, `beliefs`, `baseline`); [[PROP-003]] dòng 34. Còn lại trong bảng dưới: [[TEC.interiority.nen-hoi-tuong]], [[PROP-033]], hai FN mới.
+
+Bảng gốc:
 
 | Chỗ | Việc | Trạng thái file |
 | --- | --- | --- |

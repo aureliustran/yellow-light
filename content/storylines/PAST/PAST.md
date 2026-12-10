@@ -3,7 +3,7 @@ id: PAST
 kind: node
 parent: "[[TREE]]"
 status: agreed
-updated: 2026-12-05
+updated: 2026-12-10
 participants: []
 axes: [AX2, AX3, AX4, AX7, AX9]
 weight: {OPEN: SSS, P1: A, P2: B, BREAK: A, AFTER: S}
@@ -71,7 +71,7 @@ Mảnh hồi tưởng được chèn khi hiện tại chạm niềm tin của n�
    **`locked 30/10` Luật khung.** Khung hiện tại của chuỗi chỉ chứa nhịp của QK và SL. Không đưa tình tiết của các mạch đang ở mức cao hơn trong giai đoạn kế (ROM.TN, THR.LAB lên SS+ ở GĐ1): móc của các mạch ấy chỉ được để treo, không được đẩy tới. Chuỗi đứng ngoài dòng thời gian: mỗi mảnh ghi *Đêm thứ N*, không ghi ngày lịch, không đếm ngược theo mốc của mạch khác. Chuỗi dài thì giữa chuỗi có một khung dày (QK/SL) để người đọc không mất cảm giác hiện tại.
 
 ### PAST.R5 `locked 28/11, sửa 5/12`
-**Không chịu trận** (tác giả 28/11; pivot, tác giả 5/12). Từ bé, anh tự diễn giải trước khi hành động; khi làm theo, đó là lựa chọn có lý do riêng, không phải phục tùng. Trước lớp 7, lăng kính thiếu dữ kiện về giá của chính anh, nên kết luận thường là **nhường** (im, giấu, tự vứt, giữ trong đầu, nhường phần cho người khác). Đêm bẻ roi ([[PAST.T-009]], [[B.thuyen-029]]) anh thấy hậu quả: nhường thì vẫn đau, cho lợi ích người khác. Từ đó anh **chọn cái đau của mình**. Trên trang, cảnh trước pivot vẫn cho thấy lúc anh tính rồi mới nhường; không có cảnh nằm im chịu. Vòng của một lá: dữ kiện → tự diễn giải → cân nhắc → hành động → kết quả → niềm tin.
+**Không chịu trận** (tác giả 28/11; pivot, tác giả 5/12). Từ bé, anh tự diễn giải trước khi hành động; khi làm theo, đó là lựa chọn có lý do riêng, không phải phục tùng. Trước Switch lớp 6, lăng kính thiếu dữ kiện về giá của chính anh, nên kết luận thường là **nhường** (im, giấu, tự vứt, giữ trong đầu, nhường phần cho người khác). Ở lớp 6, soát lại dữ kiện ([[PAST.T-008]], *Cách ngắn*), anh thấy hậu quả: nhường thì vẫn thiệt, phần lợi về người khác. Đêm bẻ roi ([[PAST.T-009]], [[B.thuyen-029]]) anh ra mặt: từ đó anh **tự chọn phần thiệt của mình** (sửa 10/12, [[PROP-037]] §4). Trên trang, cảnh trước pivot vẫn cho thấy lúc anh tính rồi mới nhường; không có cảnh nằm im chịu. Vòng của một lá: dữ kiện → tự diễn giải → cân nhắc → hành động → kết quả → niềm tin.
 
 - **Bản 28/11 (thay 5/12):** "ngay từ quãng đầu, không nằm im chịu trận và không làm theo luật ngay từ đầu".
 

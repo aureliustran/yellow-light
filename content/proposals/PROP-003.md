@@ -31,7 +31,7 @@ Khung node và lá cho PAST.T viết lại theo hướng 15/11 (phản anh hùng
 
 | Node | Quãng | Mục tiêu |
 | --- | --- | --- |
-| Q1 · Nạn | mầm non → lớp 5 | Lời anh không có giá, thứ anh yêu thành cái cớ, không có đường kêu cứu; con nhà có điều kiện nên không ai đồng cảm |
+| Q1 · Nạn | mầm non → lớp 5 | Lời anh không có giá, thứ anh trân trọng thành cái cớ, không có đường kêu cứu; con nhà có điều kiện nên không ai đồng cảm |
 | Q2 · Lên | lớp 6 → lớp 9 | Quyền lực mềm rồi cứng; bộ luật riêng ([[B.thuyen-037]], [[V.thuyen-013]]); đàn áp bố mẹ bằng bộ phòng thủ |
 | Q3 · Đỉnh | lớp 10 → 2/2021 | Bất bại ở đấu trường mới; định nghĩa "kẻ đè người" nở ra; phá luật |
 | Q4 · Gãy | 3/2021 → hết lớp 12 | Kiểm kê, đổi định nghĩa kẻ mạnh, bố mẹ lấy lại thế trên |

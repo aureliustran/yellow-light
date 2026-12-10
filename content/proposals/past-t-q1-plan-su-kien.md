@@ -18,7 +18,7 @@ Kế hoạch dựng từ bản đề xuất sự kiện Q1 ([[PROP-003]]) và kh
 
 ## summary
 
-Q1 phục vụ [[PAST.T.Q1]] G1 ("Lời không có giá, không có đường kêu cứu"). Năm chặng niềm tin theo xương sống `locked 28/11` (001 → 001 nâng cấp → 002 → 033 → 024), một nhịp lặp 004, và một chặng mầm (chặng 0) sinh thói quen tự diễn giải. Bản 1/12 viết theo cách bộ công cụ: hai mươi bảy lá, **mười ba cảnh** và một nhịp lên trang đầy đủ, bốn cảnh đã đăng giữ, phần còn lại nén; ba lá mới (tờ giấy khen tự làm, bản kiểm điểm, dạy em khóc), sáu lá loại (mục 2).
+Q1 phục vụ [[PAST.T.Q1]] G1 (trước 10/12: "Lời không có giá, không có đường kêu cứu"). Năm chặng niềm tin theo xương sống `locked 28/11` (001 → 001 nâng cấp → 002 → 033 → 024), một nhịp lặp 004, và một chặng mầm (chặng 0) sinh thói quen tự diễn giải. Bản 1/12 viết theo cách bộ công cụ: hai mươi bảy lá, **mười ba cảnh** và một nhịp lên trang đầy đủ, bốn cảnh đã đăng giữ, phần còn lại nén; ba lá mới (tờ giấy khen tự làm, bản kiểm điểm, dạy em khóc), sáu lá loại (mục 2).
 
 Bốn chỉnh so với [[PROP-003]], cho gọn và liền:
 
