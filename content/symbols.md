@@ -160,7 +160,7 @@ Có phần đầu (frontmatter): 392 file. Chưa chuyển sang khuôn mới (leg
 | `PAST.T` | `node` | `agreed` | `storylines/PAST/PAST.T/PAST.T.md` | Bảng neo: những gì đã xảy ra với Thuyên từ mầm non tới hết thực tập, mỗi neo sinh một hoặc vài niềm tin ([[CH.thuyen.beliefs]]) mà hiện t… |
 | `PAST.T-001` | `event` | `agreed` | `storylines/PAST/PAST.T/PAST.T-001.md` | Đếm bánh chưng; đếm đúng mà không ai tin. |
 | `PAST.T-002` | `event` | `agreed` | `storylines/PAST/PAST.T/PAST.T-002.md` | Tủ kính: tờ của chị họ đẩy tờ *tiên tiến* của anh vào trong. "Có tờ mới thì ra." |
-| `PAST.T-003` | `event` | `agreed` | `storylines/PAST/PAST.T/PAST.T-003.md` | Cuốn sách vũ trụ, tinh vân trong xe rác; đêm ấy cắn gối khóc. Sau cơn khóc ôm gối, tưởng tượng cái gối an ủi mình (phần gối: proposed). |
+| `PAST.T-003` | `event` | `superseded` | `storylines/PAST/PAST.T/PAST.T-003.md` | `superseded 10/12`: thay bằng [[PAST.T.Q1-001]] *Mười hai ngày* (tác giả duyệt 10/12). Phần "đêm ấy cắn gối khóc", ôm gối chưa chuyển san… |
 | `PAST.T-004` | `event` | `agreed` | `storylines/PAST/PAST.T/PAST.T-004.md` | Cái phích vỡ; roi, nằm sấp. Ôm gối dưới ngực, cái gối "nói" (phần gối: proposed). |
 | `PAST.T-005` | `event` | `agreed` | `storylines/PAST/PAST.T/PAST.T-005.md` | Mẹ gỡ xương cá. |
 | `PAST.T-006` | `event` | `proposed` | `storylines/PAST/PAST.T/PAST.T-006.md` | Mẹ khen Nam. Đêm ấy anh hỏi gối "nếu con giỏi như anh Nam thì…", gối không trả lời (DV-016 bậc 1). |

@@ -15,7 +15,7 @@ reflect: "Không gọi tên cảm xúc, không kết luận (§4a sửa 7/12); t
 belief-out: ["[[B.thuyen-002]] (piece)", "[[B.thuyen-001]] (piece)", "[[B.thuyen-024]] (piece)"]
 must-show: "nội dung cuốn sách, cách anh hiểu nó, hội thoại với ông trông hiệu (trọng tâm, tác giả 7/12); bài đăng nguyên văn ([[OBJ-002]] `essay`); 'Thi có ra không?'; '[[ht: Cầm đi bỏ. || Đem đi bỏ.]]'; hai mươi ba bước, tự tay đưa"
 must-hide: "cảnh xé trang (kể ở cảnh mở pivot, [[PROP-037]] §4.8); tên thật của người dịch và lớp giấu ([[OBJ-002]] `hidden`); câu gọi tên cảm xúc; câu kết luận nhân sinh"
-aliases: [Mười hai ngày]
+aliases: [Mười hai ngày, QK.T 1.2]
 sources:
   - "[[PROP-036]] §2 (`chốt 7/12`; nhịp 4 sửa 10/12)"
   - "[[PROP-037]] §4.7 (lèm bèm, 'Cầm đi bỏ.'), §4.8 (ý 'phải làm gì đó')"
@@ -38,4 +38,4 @@ Event riêng, không theo khuôn của `NEN` (tác giả 7/12). Động lực d�
 
 - **Thay chương đã đăng:** 05c *Tiếc nuối*; giữ các móc: mười hai ngày, tám tuổi, ngôi sao đã chết, lịch họp của mẹ, con thạch sùng, ba tờ pơ-luya, hai mươi ba bước, "con bổ xe".
 - **Mẫu:** `assets/samples/mau-muoi-hai-ngay-trang-cuoi.md` (nhịp 1, lần 4). Các nhịp khác chưa viết.
-- **Lá cũ:** [[PAST.T-003]] (lớp 3, tinh vân trong xe rác) chờ `superseded` khi tác giả duyệt lá này.
+- **Lá cũ:** [[PAST.T-003]] `superseded` 10/12. Đêm cắn gối, ôm gối của lá cũ chưa chuyển sang đây (chờ tác giả).

@@ -7,6 +7,7 @@ updated: 2026-12-10
 participants: ["[[CH.thuyen]]"]
 axes: [AX3, AX7, AX4]
 beliefs: []
+style: {default: REG.hoi-tuong}
 aliases: [Q1 · Nạn]
 sources:
   - "[[PROP-003]] (năm quãng, xương sống chuyển tiếp; node con chốt 28/11)"
@@ -39,12 +40,20 @@ Trạng thái nền: không phải lá, không có event, không sinh niềm tin
 | 2010–2016 · lớp 1 → lớp 6 | Bạn cùng lứa thấy một thằng mọt sách nhạt nhẽo, học trung bình khá. Quanh anh đầy đứa lanh lẹ hơn, học giỏi hơn, hoặc có một trong hai, và đều được coi trọng hơn anh. Bố mẹ so anh với những đứa ấy; không cần nói ra, anh vẫn biết. Anh nhìn từng người với sự ngưỡng mộ, và tự hạ giá mình vì không thấy rõ mình là ai (lăng kính nhặt lỗ hổng trước, và thiếu dữ kiện về giá của chính anh: [[FN.thuyen.lang-kinh]]). Vì thế anh bị khinh thường, bị lợi dụng, hoặc bị bơ như cơn gió thoảng qua tai | Ngưỡng mộ là cách anh nhận thước của người khác (gốc của [[B.thuyen-024]], [[B.thuyen-030]]). Kéo qua lớp 6, sang [[PAST.T.Q2]]; đổi ở *Cách ngắn* lớp 6 ([[PAST.T.PV-001]]), ra mặt ở đêm bẻ roi lớp 7 ([[PAST.T.PV-002]], [[B.thuyen-029]]). Tủ kính lớp 5 chỉ đổi thước, chưa đổi hướng |
 
 - **Bỏ (tác giả 5/12):** ba nhịp của chặng 0 ở [[PROP-003]]: con dế, chiều không ai đón, thiệp 8/3. Thói quen đếm bắt đầu ở *Sợ*; mầm 024 bắt đầu ở tủ kính.
-- **Để mở:** bạn cùng lứa có gương mặt cụ thể hay giữ tập thể; Cường có trong bọn trẻ xóm không.
+- **Để mở:** bạn cùng lứa có gương mặt cụ thể hay giữ tập thể; ~~Cường có trong bọn trẻ xóm không~~: có (tác giả duyệt 10/12; Cường ở mảnh quả bóng và cái điều khiển của [[PAST.T.Q1.NEN]]).
+
+## style `proposed 10/12`
+
+Theo [[PROP-036]] (tác giả duyệt 10/12): `REG.hoi-tuong` cùng [[TEC.interiority.nen-hoi-tuong]]; không gọi tên cảm xúc, không câu kết luận (mảnh trước Switch, [[LAW.naming.pov-thuyen]] `except`); từ phức theo [[TEC.lexicon.compound]]. Đề xuất cũ của [[PROP-003]] (R10 và `PAT.pain-salt` mặc định ở nhịp tiêu cực, gọi tên nỗi đau thẳng) **không dùng** cho Q1: va với §4a sửa 7/12.
+
+## laws `proposed 10/12`
+
+- [[LAW.naming.pov-thuyen]] `except`: mảnh không kết luận trước Switch, không gọi tên.
+- [[LAW.dialect.ha-tinh]] C4: thoại người lớn ở nhà và ở xóm theo [[STO.ha-tinh]], dùng "bố, mẹ".
 
 ## gaps
 
-- `weight`, `style`, `laws`: chưa ghi, theo [[PAST.T]]. Đề xuất ở [[PROP-003]]: R6 nền, R10 ở nhịp tiêu cực, `PAT.pain-salt` mặc định cho nhịp tiêu cực.
-- Niềm tin ngây thơ (file riêng, duyệt 28/11) chưa tạo; khi có thì thêm vào `beliefs`.
+- `weight`: chưa ghi, kế thừa [[PAST.T]].
 - ~~Chưa có lá~~ (10/12): [[PAST.T.Q1.NEN]] (ba mảnh) và [[PAST.T.Q1-001]] *Mười hai ngày*, viết tay theo schema hiện có ([[PROP-037]] §6 câu 7a).
 
 ## children
