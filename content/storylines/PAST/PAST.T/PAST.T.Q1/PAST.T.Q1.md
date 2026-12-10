@@ -45,4 +45,8 @@ Trạng thái nền: không phải lá, không có event, không sinh niềm tin
 
 - `weight`, `style`, `laws`: chưa ghi, theo [[PAST.T]]. Đề xuất ở [[PROP-003]]: R6 nền, R10 ở nhịp tiêu cực, `PAT.pain-salt` mặc định cho nhịp tiêu cực.
 - Niềm tin ngây thơ (file riêng, duyệt 28/11) chưa tạo; khi có thì thêm vào `beliefs`.
-- Chưa có lá.
+- ~~Chưa có lá~~ (10/12): [[PAST.T.Q1.NEN]] (ba mảnh) và [[PAST.T.Q1-001]] *Mười hai ngày*, viết tay theo schema hiện có ([[PROP-037]] §6 câu 7a).
+
+## children
+
+[[PAST.T.Q1.NEN]] · [[PAST.T.Q1-001]] *Mười hai ngày*.

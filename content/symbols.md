@@ -2,7 +2,7 @@
 
 Sinh bởi `npm run canon:check`. Không sửa tay. Mã → file → một câu. Mã viết trong backtick để file này không tạo cạnh trong đồ thị.
 
-Có phần đầu (frontmatter): 387 file. Chưa chuyển sang khuôn mới (legacy): 112 file.
+Có phần đầu (frontmatter): 392 file. Chưa chuyển sang khuôn mới (legacy): 112 file.
 
 | Mã | Loại | Trạng thái | File | Tóm tắt |
 | --- | --- | --- | --- | --- |
@@ -189,6 +189,11 @@ Có phần đầu (frontmatter): 387 file. Chưa chuyển sang khuôn mới (leg
 | `PAST.T.PV-002` | `event` | `proposed` | `storylines/PAST/PAST.T/PAST.T.PV/PAST.T.PV-002.md` | Bài chín điểm, cãi đến cùng, bẻ roi, lớp 7. Đêm ấy: sổ hai cột, ghét thằng bé cột điện. |
 | `PAST.T.PV.NEN` | `node` | `proposed` | `storylines/PAST/PAST.T/PAST.T.PV/PAST.T.PV.NEN/PAST.T.PV.NEN.md` | Node cụm: mỗi dữ kiện của kho ([[PROP-037]] §4.3, dữ kiện 1–16, bỏ 5) là một mảnh, viết theo [[TEC.interiority.nen-hoi-tuong]]: trước Swi… |
 | `PAST.T.Q1` | `node` | `proposed` | `storylines/PAST/PAST.T/PAST.T.Q1/PAST.T.Q1.md` | Quãng 1 của [[PAST.T]] viết lại theo hướng 15/11. Từ 10/12 Q1 dừng ở lớp 3 (*Mười hai ngày*); kho dữ kiện lớp 4–6 sang [[PAST.T.PV]] (tác… |
+| `PAST.T.Q1-001` | `event` | `proposed` | `storylines/PAST/PAST.T/PAST.T.Q1/PAST.T.Q1-001.md` | Event riêng, không theo khuôn của `NEN` (tác giả 7/12). Động lực dịch chuyển của pivot: lần đầu anh có một thứ của mình, một người nghe m… |
+| `PAST.T.Q1.NEN` | `node` | `proposed` | `storylines/PAST/PAST.T/PAST.T.Q1/PAST.T.Q1.NEN/PAST.T.Q1.NEN.md` | Node cụm, điểm nhấn thứ nhất của [[PAST.T.Q1]]. Ba mảnh, đều chỉ ghi dữ kiện: không mảnh nào chốt niềm tin. |
+| `PAST.T.Q1.NEN-001` | `event` | `proposed` | `storylines/PAST/PAST.T/PAST.T.Q1/PAST.T.Q1.NEN/PAST.T.Q1.NEN-001.md` | Hành động: **sai**. Dữ kiện góp cho [[B.thuyen-001]] (lời không đến được người lớn) và C7; trả móc 04c. Là gốc của dữ kiện 4 trong kho pi… |
+| `PAST.T.Q1.NEN-002` | `event` | `proposed` | `storylines/PAST/PAST.T/PAST.T.Q1/PAST.T.Q1.NEN/PAST.T.Q1.NEN-002.md` | Hành động: **lỡ, sai**. Dữ kiện góp cho [[B.thuyen-038]] (được gọi vì cái thân) và [[B.thuyen-029]] (nghĩ lâu thì lỡ). Tay cầm *quả bóng … |
+| `PAST.T.Q1.NEN-003` | `event` | `proposed` | `storylines/PAST/PAST.T/PAST.T.Q1/PAST.T.Q1.NEN/PAST.T.Q1.NEN-003.md` | Hành động: **lỡ, sai**. Dữ kiện góp cho [[B.thuyen-038]] (mầm: người ta tìm cái xe; trên trang bọn trẻ vô hại, cả hai điều cùng thật), [[… |
 | `PAST.T.Q2` | `node` | `proposed` | `storylines/PAST/PAST.T/PAST.T.Q2/PAST.T.Q2.md` | Quãng 2 của [[PAST.T]] viết lại theo hướng 15/11. Tổ chức năm node con `locked 28/11` (tác giả, [[PROP-003]] câu 1); mục tiêu, danh sách … |
 | `PAST.T.Q3` | `node` | `proposed` | `storylines/PAST/PAST.T/PAST.T.Q3/PAST.T.Q3.md` | Quãng 3 của [[PAST.T]] viết lại theo hướng 15/11. Tổ chức năm node con `locked 28/11` (tác giả, [[PROP-003]] câu 1); mục tiêu, danh sách … |
 | `PAST.T.Q4` | `node` | `proposed` | `storylines/PAST/PAST.T/PAST.T.Q4/PAST.T.Q4.md` | Quãng 4 của [[PAST.T]] viết lại theo hướng 15/11. Tổ chức năm node con `locked 28/11` (tác giả, [[PROP-003]] câu 1); mục tiêu, danh sách … |
