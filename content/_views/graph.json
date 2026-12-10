@@ -7334,12 +7334,27 @@
   },
   {
    "s": "PROP-032",
+   "t": "B.thuyen-006",
+   "type": "link"
+  },
+  {
+   "s": "PROP-032",
+   "t": "PROP-003",
+   "type": "link"
+  },
+  {
+   "s": "PROP-032",
    "t": "LAW.naming.emotion",
    "type": "link"
   },
   {
    "s": "PROP-032",
    "t": "CH.thuyen.voice",
+   "type": "link"
+  },
+  {
+   "s": "PROP-032",
+   "t": "B.thuyen-027",
    "type": "link"
   },
   {
@@ -9206,6 +9221,26 @@
    "s": "PAST.T-009",
    "t": "CH.thuyen",
    "type": "participants"
+  },
+  {
+   "s": "PAST.T-009",
+   "t": "B.thuyen-029",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T-009",
+   "t": "PROP-032",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T-009",
+   "t": "TEC.interiority.reasoning-chain",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T-009",
+   "t": "PROP-003",
+   "type": "link"
   },
   {
    "s": "PAST.T-010",
@@ -14045,6 +14080,21 @@
   {
    "s": "B.thuyen-029",
    "t": "ART.AX3",
+   "type": "link"
+  },
+  {
+   "s": "B.thuyen-029",
+   "t": "TEC.interiority.reasoning-chain",
+   "type": "link"
+  },
+  {
+   "s": "B.thuyen-029",
+   "t": "PROP-032",
+   "type": "link"
+  },
+  {
+   "s": "B.thuyen-029",
+   "t": "B.thuyen-027",
    "type": "link"
   },
   {

@@ -19,6 +19,10 @@ sources:
   - "tác giả 09/12: \"tra lại nguồn rồi ghi vào TEC và PROP-032\""
   - "Barrett, L. F., Gross, J., Christensen, T. C., Benvenuto, M. (2001), Knowing what you're feeling and knowing what to do about it, Cognition and Emotion 15(6), 713–724, doi:10.1080/02699930143000239 (độ phân giải cảm xúc)"
   - "Zajonc (1980), Lazarus (1984), Anna Freud (1936), Lieberman và cộng sự (2007): xem sources của [[TEC.interiority.reasoning-chain]]"
+  - "tác giả 10/12: \"bàn tiếp câu hỏi mở số 1. Yếu là có tội nghe quá nông\""
+  - "tác giả 10/12: \"giữ B (có thể C làm kết luận B), còn 2 cột thành chuỗi tự liệt kê trong đầu vào làm dữ liệu cho B. Tại sao phải làm vậy? Khi tự liệt kê trong đầu thì sử dụng được tự thoại biểu cảm đã bàn ở trước cho từng hàng trong 2 cột. dĩ nhiên, k gọi là 2 cột nữa. Coi đó là 1 chuỗi đối ứng: Chịu đựng/ Nhận lại?\""
+  - "tác giả 10/12: \"Dĩ nhiên cách diễn đạt 1 cặp đối ứng k phải theo công thức. dùng 1 câu có sử dụng kĩ thuật biểu cảm cho từng cặp, và ghép thành 1 đoạn/ nhiều đoạn tự liệt kê, thể hiện cảm xúc dồn vào khi từng dữ kiện được gọi tên.\""
+  - "tác giả 10/12, về bản viết thử chuỗi đối ứng: \"Ok r đấy. nhưng các sự kiện đã nêu theo thiết kế cũ\"; rồi: \"Giữ quy tắc t vừa đưa, bỏ sample\" (bản viết thử không lưu)"
 ---
 # PROP-032 · Gọi tên cảm xúc theo thời điểm, và pivot của Thuyên (lớp 3–7)
 
@@ -84,6 +88,14 @@ Phiên trước (08/12) dựng kho 16 dữ kiện lớp 4–6 (ba loại A/B/C �
 
 Node Công nhận: trước pivot, sự công nhận **xoa dịu** khối đau; sau khi tách, anh thấy nó không chữa được hình thái nào. Nó mất tác dụng xoa dịu, nhưng vẫn giữ giá trị tấm khiên ([[B.thuyen-024]]).
 
+### 4.4 Chuỗi đối ứng và ngộ nhận mới của 029 (10/12)
+
+**Ngộ nhận mới** của [[B.thuyen-029]] (đêm bẻ roi, lớp 7), thay *Yếu là có tội* (tác giả: quá nông). Lý do nông: "có tội" là kết luận tự trách, lùi về kết luận gộp trước pivot; là khẩu hiệu chứ không phải phép tính (đứng cạnh ngộ nhận lớp 7 của [[B.thuyen-006]]); thiếu lõi của 029 là sự lựa chọn. Câu mới tách *thiệt* khỏi *dại*, kết bằng phần kết của phương án C (*cho không* là dại).
+
+**Chuỗi đối ứng** (→ [[TEC.interiority.reasoning-chain]] S8): "sổ hai cột" của lá [[PAST.T-009]] thành chuỗi tự liệt kê trong đầu, làm dữ liệu cho ngộ nhận. Lý do (tác giả): tự liệt kê trong đầu thì từng dữ kiện mang được tự thoại biểu cảm. Mỗi cặp *Chịu đựng / Nhận lại* là một câu có kỹ thuật biểu cảm, không theo công thức; các câu ghép thành đoạn, cảm xúc dồn lên khi từng dữ kiện được gọi tên. Vế *Nhận lại* là chỗ các hình thái lộ ra (bị khinh, thiệt, thua oan) mà không cần gọi tên hình thái; một cặp có thể làm lệch phép đếm bằng chiều gạt (vế *che* của 029). Cả chuỗi tính là một đỉnh. Ở lá 1.7, chuỗi thế chỗ mảnh R8 của §4a.5 trong `goi-ten-cam-xuc.md`.
+
+**Dữ kiện của chuỗi** lấy theo thiết kế mới của PAST.T ([[PROP-003]]: hướng 15/11, xương sống 19/11, neo giữ lại, chuỗi cần được ôm 28/11, bản đồ giọng xã hội), không theo các lá cũ PAST.T-001…027. Bản viết thử không lưu (tác giả 10/12).
+
 ## 5 · Đã đưa vào framework
 
 | Chỗ | Việc |
@@ -94,11 +106,19 @@ Node Công nhận: trước pivot, sự công nhận **xoa dịu** khối đau; 
 | [[CH.thuyen.voice]] `narration` 4 | ghi chú `proposed` trỏ về luật và kỹ thuật mới; chiều gạt |
 | [[PAST.T]] `direction` | mục ngắn trỏ về §4 |
 
-Chưa đụng: [[B.thuyen-021]], [[B.thuyen-029]], các lá PAST.T (chờ câu hỏi 1, 2).
+| [[B.thuyen-029]] | 10/12: ngộ nhận mới `proposed`; câu *Yếu là có tội* gạch, chờ `superseded`; `origin` ghi chuỗi đối ứng |
+| [[TEC.interiority.reasoning-chain]] S8 | 10/12: chuỗi đối ứng (luật, dial, fail) |
+| [[PAST.T-009]] | 10/12: ghi chú chuỗi đối ứng thay sổ hai cột |
+
+Chưa đụng: [[B.thuyen-021]], các lá PAST.T khác (chờ câu hỏi 2).
 
 ## 6 · Câu hỏi còn mở
 
-1. [[B.thuyen-029]]: độc thoại `ngo-nhan` ghi "lớp 7, đêm bẻ roi" (`locked 28/10`). Đề xuất: giữ nguyên câu *Yếu là có tội* ở lớp 7 như lúc niềm tin **ra lời**; sửa `origin` thành "hình thành lớp 6 (tờ nháp), ra lời lớp 7".
+1. ~~[[B.thuyen-029]]: giữ *Yếu là có tội*.~~ Đã trả lời 10/12: thay bằng ngộ nhận mới (§4.4). Còn lại:
+   - `origin` có ghi thêm "hình thành lớp 6 (tờ nháp), ra lời lớp 7" không?
+   - chữ *chịu* trên trang: tên thiết kế *Chịu đựng / Nhận lại* dùng chữ của bộ chịu đựng, vốn chỉ cái gối được nói ([[CH.thuyen.voice]] `lexicon`, DV-001). Trên trang: (a) đêm bẻ roi là lần đầu anh lấy chữ của cái gối đem vào phép tính (ngoại lệ có tên), hay (b) không dùng chữ ấy trên trang?
+   - vế *Thằng bé ấy không có gì để người ta sợ, nên người ta đánh* chuyển sang [[B.thuyen-027]] làm mầm?
+   - dữ kiện của chuỗi: chỉ lấy lớp 3–6 (khung pivot), hay cả các neo sớm hơn (cái cổng, lớp 1)?
 2. Pivot §4.2: chốt bốn hình thái (khinh, thiệt, thua oan, dại)? nguyên nhân gộp "tại mình"? chuỗi gối làm xương sống ba tầng? thứ tự [[PAST.T-008]] sau [[PAST.T-007]]? lớp 5 lấy dữ kiện nào (node mới hay rải vào 1.4b)?
 3. Liều của chuỗi gọi tên (C3) ngoài QK.T quãng 1.
 4. Dựng lại kho 16 dữ kiện và các vế 021.a–d, 029.a–e (§4.3) từ đầu, hay tác giả còn bản cũ?

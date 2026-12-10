@@ -41,11 +41,18 @@ Kỹ thuật cho ba trường hợp của [[LAW.naming.pov-thuyen]]. Luật nói
 | cảm xúc đi trước | cảm xúc bất chợt, tới trước suy nghĩ | anh dùng suy luận để **gạt** nó đi |
 
    Gạt cần công cụ suy luận (cái cân), nên chiều gạt chỉ có từ lớp 6; trước đó cảm xúc tràn ra cơ thể ([[CH.thuyen.voice]] `narration` 4, dòng mầm non – lớp 5). ^S7
+8. **Chuỗi đối ứng** (S8) `proposed 10/12`. Khi một niềm tin hình thành từ việc soát lại nhiều dữ kiện, các dữ kiện lên trang thành một chuỗi tự liệt kê trong đầu nhân vật, làm dữ liệu cho niềm tin ấy. Mỗi dữ kiện là một **cặp đối ứng** (tên thiết kế: *Chịu đựng / Nhận lại*: cái mình đã bỏ ra, cái mình nhận về). Luật:
+   - mỗi cặp diễn đạt bằng **một câu** có dùng kỹ thuật biểu cảm (S3); không theo công thức, mỗi cặp một cách nói;
+   - các câu ghép thành một hoặc nhiều đoạn tự liệt kê; cảm xúc dồn lên khi từng dữ kiện được gọi tên;
+   - chuỗi dẫn tới chỗ mạch suy luận chạm niềm tin (S6); kết luận đứng sau chuỗi;
+   - được có cặp làm lệch phép đếm bằng chiều gạt (S7);
+   - trên trang không gọi là bảng hay cột, không trình bày thành danh sách. ^S8
 
 ## dials
 
 - Phép thử cho mọi đoạn: bỏ chữ tên gọi đi, câu vẫn còn cảm xúc thì đạt.
 - Chuỗi gọi tên (S6) chỉ ở đỉnh; ngoài đỉnh, ưu tiên S3, S5.
+- Chuỗi đối ứng (S8) tính là một đỉnh. Số cặp vừa đủ để cảm xúc dồn; dữ kiện còn lại để ở dạng nhắc.
 
 ## fails
 
@@ -53,6 +60,8 @@ Kỹ thuật cho ba trường hợp của [[LAW.naming.pov-thuyen]]. Luật nói
 - Câu biểu cảm không gắn với bước nào của mạch (cảm xúc trôi).
 - Ở trường hợp xen lẫn, gọi đủ tên từng cảm xúc theo hàng lối: sự hỗn loạn biến mất.
 - Gạt một cảm xúc vừa được suy luận xác nhận (lẫn hai chiều).
+- Các cặp đối ứng cùng một khuôn câu: chuỗi thành công thức.
+- Cặp chỉ là dữ kiện trần, không có kỹ thuật biểu cảm: chuỗi thành bản kiểm kê lạnh (R8), mất chỗ dồn.
 
 ## samples
 
