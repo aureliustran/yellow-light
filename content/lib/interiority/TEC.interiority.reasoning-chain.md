@@ -29,7 +29,7 @@ Kỹ thuật cho ba trường hợp của [[LAW.naming.pov-thuyen]]. Luật nói
    - mỗi câu biểu cảm phản ứng với tiền đề vừa nêu, hoặc đẩy mạch sang bước kế tiếp; không câu cảm xúc nào trôi ngoài mạch;
    - câu biểu cảm thường bật ra khi mạch chạm vào chính anh (một tiền đề hóa ra là về mình);
    - một câu được phép vừa xác nhận niềm tin vừa biểu cảm; đây là chỗ đậm nhất. ^S2
-3. **Công cụ biểu cảm không cần tên gọi** (S3): lặp có biến (cùng mệnh đề, đổi một chữ: *nghĩ* → *thật*; cảm xúc nằm ở độ chênh); cú vỡ nhịp (một câu chửi theo [[LAW.swearing.levels]], một câu gãy); nhịp dồn (nối bằng *và*, không chấm); bỏ lửng rồi rơi về một đồ vật hoặc một hành động. ^S3
+3. **Công cụ biểu cảm không cần tên gọi** (S3): lặp có biến (cùng mệnh đề, đổi một chữ từ giả định sang khẳng định; cảm xúc nằm ở độ chênh); cú vỡ nhịp (một câu chửi theo [[LAW.swearing.levels]], một câu gãy); nhịp dồn (nối bằng *và*, không chấm); bỏ lửng rồi rơi về một đồ vật hoặc một hành động. ^S3
 4. **Trường hợp nhận diện rõ** (S4, luật C1): một câu ngắn gọi tên, đứng ngay sau chi tiết gây ra nó. Cảm xúc đổi thì chi tiết kích cũng đổi. ^S4
 5. **Trường hợp xen lẫn** (S5, luật C2): cách hành văn gánh (nhịp đứt quãng, câu dồn, chi tiết giác quan); nếu cần, buột ra một chữ, là chữ trồi lên trước, lệch tỷ lệ với cái lớn hơn đang không được gọi. Người đọc nhận ra sự hỗn loạn từ chính độ lệch ấy. ^S5
 6. **Trường hợp đỉnh suy luận** (S6, luật C3): mạch chạm niềm tin, gọi tên cả chuỗi một lần theo trật tự của mạch. Chữ trong chuỗi là phán xét và hình thái; chữ cảm xúc thật, nếu có, đứng cuối. ^S6
@@ -68,14 +68,12 @@ Mẫu ngoài truyện (đã tra 09/12; câu chữ trích dịch cần đối chi
 | S6 | Camus, *Người xa lạ*, cuối phần II | Meursault và linh mục: *"il y a quelque chose qui a crevé en moi"*, rồi gào lên | lời kể phẳng suốt truyện, vỡ thành một mạch vừa lý lẽ vừa cảm xúc ở đỉnh |
 | S6–S7 | Ishiguro, *Tàn ngày để lại* (1989), buổi tối ngày thứ sáu, trạm xe buýt | *"Indeed — why should I not admit it? — at that moment, my heart was breaking."* (có bản in ghi *in that moment*) | cả truyện gạt bằng lý lẽ (S7, chiều gạt), đến đỉnh thì xác nhận |
 
-Câu mẫu của tác giả (09/12), dạng đỉnh suy luận:
-
-> *Mình nghĩ mình yếu. Địt mẹ, mình yếu thật, và cho mọi người thấy nó chả đem lại gì ngoài thiệt thòi...*
+Cấu trúc câu ở đỉnh suy luận (tác giả 09/12 mô tả cấu trúc, không đưa câu cho truyện; 10/12: không dùng câu minh họa của tác giả làm mẫu hay nội dung):
 
 | Đoạn | Bước | Việc làm |
 | --- | --- | --- |
-| *Mình nghĩ mình yếu.* | giải thích | giả thuyết, giọng phẳng |
-| *Địt mẹ,* | vỡ | cảm xúc bật ra, không tên gọi |
-| *mình yếu thật* | lặp có biến | *nghĩ* → *thật*: vừa xác nhận niềm tin vừa biểu cảm |
-| *và… chả đem lại gì ngoài thiệt thòi* | chuỗi | gọi tên phán xét và hình thái, nối dồn |
-| *...* | rơi | bỏ lửng, quay về vật hoặc hành động |
+| một mệnh đề giả định về mình | giải thích | giả thuyết, giọng phẳng |
+| một chữ chửi hoặc một nhịp gãy | vỡ | cảm xúc bật ra, không tên gọi |
+| cùng mệnh đề, đổi chữ giả định thành khẳng định | lặp có biến | vừa xác nhận niềm tin vừa biểu cảm |
+| *và* + hệ quả, nối dồn | chuỗi | gọi tên phán xét và hình thái |
+| dấu lửng | rơi | quay về vật hoặc hành động |
