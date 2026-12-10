@@ -20,7 +20,7 @@ body      LÀNH  đo bằng cái cân của mình → nhìn vào bài, vào vậ
           ĐỘC   đo bằng ánh nhìn của người phán xét (thứ anh tưởng đã bỏ ở lớp 11, other-face của B.thuyen-030) → ngẩng lên xem ai đang nhìn → ngạo không vỏ: lạnh, im, nhìn xuống
 out       việc làm tốt (cả hai); với độc: thêm một liều thuốc
 effects   ranh giới nằm ở cái gối: lành ôm gối không cần cãi; độc phải cãi ([[FN.thuyen.cai-goi]])
-uses      B.thuyen-005 (hai tờ nháp → hai dụng cụ đo), B.thuyen-021 "Cái cân của mình đúng", B.thuyen-024 (tấm khiên), B.thuyen-030 (other-face); [[FN.thuyen.nhien-lieu]]
+uses      [[FN.thuyen.hai-to-nhap]] (hai bản → hai dụng cụ đo), B.thuyen-021 "Cái cân của mình đúng", B.thuyen-024 (tấm khiên), B.thuyen-030 (other-face); [[FN.thuyen.nhien-lieu]]
 render    DV-003 (nhìn bài hay nhìn người), DV-013 (cảnh 0 và cảnh 1)
 ```
 

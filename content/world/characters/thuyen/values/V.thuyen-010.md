@@ -7,7 +7,6 @@ character: "[[CH.thuyen]]"
 from:
   - "[[B.thuyen-022]]"
   - "[[B.thuyen-014]]"
-  - "[[B.thuyen-008]]"
   - "[[B.thuyen-032]]"
 index: "[[CH.thuyen.values]]"
 ---

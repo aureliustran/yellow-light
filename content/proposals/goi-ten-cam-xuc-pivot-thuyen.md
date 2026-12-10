@@ -5,7 +5,7 @@ status: proposed
 updated: 2026-12-10
 by: claude
 aliases: [pivot Thuyên lớp 4–7, gọi tên theo thời điểm, kho dữ kiện pivot, hình thái của thiệt thòi]
-touches: ["[[LAW.naming.pov-thuyen]]", "[[TEC.interiority.reasoning-chain]]", "[[LAW.naming.emotion]]", "[[CH.thuyen.voice]]", "[[PAST.T]]", "[[B.thuyen-021]]", "[[B.thuyen-029]]", "[[PAST.T.Q1]]", "[[PAST.T-007]]", "[[PAST.T-008]]", "[[PAST.T-009]]", "[[PROP-036]]", "[[PROP-033]]", "[[TEC.interiority.nen-hoi-tuong]]"]
+touches: ["[[LAW.naming.pov-thuyen]]", "[[TEC.interiority.reasoning-chain]]", "[[LAW.naming.emotion]]", "[[CH.thuyen.voice]]", "[[PAST.T]]", "[[B.thuyen-021]]", "[[B.thuyen-029]]", "[[PAST.T.Q1]]", "[[PAST.T-008]]", "[[PAST.T-009]]", "[[PROP-036]]", "[[PROP-033]]", "[[TEC.interiority.nen-hoi-tuong]]"]
 sources:
   - "tác giả 08/12: \"Có cách nào giữ nền ở trạng thái đau khổ k? các niềm tin của pivot đều nhắc đến thiệt thòi, ... Có các hình thái của đau khổ. Đến pivot là anh nhận diện rõ.\""
   - "tác giả 09/12: \"T đề xuất gọi tên cảm xúc khi đạt đỉnh điểm, và gọi cả 1 chuỗi cảm xúc 1 lúc. và thường anh giải thích cảm xúc của mình trước khi gọi tên nó. 'Mình nghĩ mình yếu. Địt mẹ, mình yếu thật, và cho mọi người thấy nó chả đem lại gì ngoài thiệt thòi...' Tức là gọi tên cảm xúc ở đẳng cấp cao hơn, dùng cách hành văn nói + logic tự thoại để biểu cảm, diễn đạt cảm xúc nhân vật. Tức là k phải k gọi tên, các câu văn cần tinh tế đến nỗi cảm xúc nhân vật được biểu đạt nhưng k cần gọi tên.\""
@@ -67,14 +67,14 @@ Pivot là một **quá trình** lớp 4 → 7, dữ kiện tích từ lớp 3–
 | Pha | Lớp | Trên trang | Node |
 | --- | --- | --- | --- |
 | nền | 1–6 | ba trạng thái nền (§4.2); dữ kiện của kho (§4.3) lên trang thành mảnh theo [[TEC.interiority.nen-hoi-tuong]]: không gọi tên, vòng "tại sao" không đóng | [[PAST.T.Q1]] `NEN`, `PAST.T.Q1-001` ([[PROP-036]] §2) |
-| **Switch** · *Cách ngắn* | 6 | bài kiểm tra Toán hết giờ, anh buộc phải làm tắt theo cách của mình → cô Toán giơ bài lên trước lớp, "Cả lớp xem bạn Thuyên giải.", hỏi cách giải, khen cách ngoài sách ("thằng ni có tố chất") → anh **nghi ngờ** ("hay cô nói cho vui") → đếm vở bạn: không phải ai cũng làm được, **dữ kiện đầu tiên anh đếm** → soát lại các cặp dữ kiện cũ trong đầu; [[B.thuyen-021]] ráp ở đây từ bốn vế (§4.4), [[B.thuyen-005]] sinh ra cùng lúc; [[B.thuyen-029]] vế a–d thành `ngo-nhan` lớp 6 | [[PAST.T-008]] (người khen là **cô**, theo [[B.thuyen-034]] `origin` `locked`); thay [[PAST.T-007]] |
+| **Switch** · *Cách ngắn* | 6 | bài kiểm tra Toán hết giờ, anh buộc phải làm tắt theo cách của mình → cô Toán giơ bài lên trước lớp, "Cả lớp xem bạn Thuyên giải.", hỏi cách giải, khen cách ngoài sách ("thằng ni có tố chất") → anh **nghi ngờ** ("hay cô nói cho vui") → đếm vở bạn: không phải ai cũng làm được, **dữ kiện đầu tiên anh đếm** → soát lại các cặp dữ kiện cũ trong đầu; [[B.thuyen-021]] ráp ở đây từ bốn vế (§4.4), hành vi đầu tiên của nó là [[FN.thuyen.hai-to-nhap]]; [[B.thuyen-029]] vế a–d thành `ngo-nhan` lớp 6 | [[PAST.T-008]] (người khen là **cô**, theo [[B.thuyen-034]] `origin` `locked`); thay `PAST.T-007` |
 | **Turn** | 7 | đêm bẻ roi: chuỗi đối ứng, vế e *tự chọn*, ra mặt | [[PAST.T-009]] |
 
-***Cách ngắn* thay hai tờ nháp** (tác giả 10/12). Thứ đổi là **hình tượng** hai tờ nháp, không phải niềm tin sinh ra từ nó: [[B.thuyen-005]] giữ nguyên định nghĩa và `ngo-nhan`, chỉ đổi `origin` và hình tượng. Khác tờ nháp ở hai chỗ: kết quả **phơi ra trước cả lớp** (tờ nháp thì giấu tờ của mình), và cảm xúc lúc ấy là **nghi ngờ**, không phải ngại. Hình tượng mới (đề xuất): **hai cách giải**, cách sách giáo khoa cho người chấm (dữ kiện 11, dài gấp ba) và cách ngắn của mình. "Như cứt" chỉ là chữ tác giả dùng để định vị sự kiện này; trên trang nó là một câu biểu cảm, đặt ở chỗ nào trong chuỗi soát lại cho hợp thì đặt, không phải neo cấu trúc.
+***Cách ngắn* thay hai tờ nháp** (tác giả 10/12). Sự kiện tờ nháp (`PAST.T-007`) xóa: nó không còn sinh niềm tin. `B.thuyen-005`, `B.thuyen-008` xóa (tác giả 10/12): chúng là cách đối phó, cách giải quyết vấn đề thông minh, bị đọc từ sự kiện rồi gán thành niềm tin; hành vi nằm ở [[FN.thuyen.hai-to-nhap]] (id giữ). Khác tờ nháp ở hai chỗ: kết quả **phơi ra trước cả lớp**, và cảm xúc lúc ấy là **nghi ngờ**, không phải ngại. "Như cứt" chỉ là chữ tác giả dùng để định vị sự kiện này; trên trang nó là một câu biểu cảm, đặt ở chỗ nào trong chuỗi soát lại cho hợp thì đặt.
+
+**Giữ cách viết của sự kiện tờ nháp** (ghi ở [[PAST.T-008]]): cảnh 0 là dữ kiện 11, anh nghĩ ra cách ngắn trên tờ nháp, gạch chéo, cánh tay che, rồi chép cách theo sách; cảnh 1 là *Cách ngắn*, bài trên tay cô, không cánh tay nào che. TB-13 giữ nguyên chữ ("tờ nháp gạch chéo ↔ bài làm được cầm lên trước lớp"); móc đã đăng ở ch.0 ("một tờ nháp có mấy đường gạch chéo") vẫn đúng.
 
 Cảm xúc nghi ngờ: tới có trật tự, nguyên nhân rõ (lăng kính N2: ai cũng tài hơn mình, nên lời khen là lời nói chơi), ở thời điểm đã có kết luận nhân sinh, nên được gọi tên theo [[LAW.naming.pov-thuyen]] C1. Lần nghi ngờ đẩy anh tới phép đếm: anh không tin cả cái gật đầu tích cực, phải đếm rồi mới nhận; đó là lõi của 021.
-
-TB-13 (cảnh 0 ↔ cảnh 1, [[PAST.T]] bảng thiết bị) đổi theo: cảnh 0 là dữ kiện 11 (bài theo sách dài gấp ba, không ai nhìn), cảnh 1 là *Cách ngắn* (bài được giơ lên trước lớp); cùng vật là tờ bài kiểm tra.
 
 **Soát lại** (từ Switch): câu hỏi đổi từ "tại sao" sang "**lúc ấy đáng lẽ phải làm gì**". Mỗi dữ kiện cũ được soát thành một mảnh, khép bằng một câu kết luận ngắn; tự thoại được dùng chữ "như cứt". Cột *dại dột* (phần tự mình để người ta lấy) sinh ra từ chính câu hỏi ấy, nên chỉ lộ khi soát lại, không có trước lớp 6.
 
@@ -173,16 +173,13 @@ Giữ "Thi có ra không?" (cố định bởi cảnh nhận lab); đặt cạnh
 | [[TEC.interiority.nen-hoi-tuong]] | "trước pivot lớp 7" → "trước Switch lớp 6" | `agreed` |
 | [[PROP-033]] | `Switch`, slot `Turn: none` | `proposed` |
 | `FN.thuyen.nhuong`, `FN.thuyen.ung-pho` | tạo mới, `proposed` | mới |
-| [[PAST.T-008]] | thành Switch *Cách ngắn* (§4.1); bỏ "sau tờ nháp" và "tai nóng, tay run" (ngại), thay bằng nghi ngờ, đếm vở | `proposed` |
-| [[PAST.T-007]] | `superseded` bởi [[PAST.T-008]]; móc hiện tại (THR lõi chỉ Thuyên hiểu; ROM.TN P2 tờ thứ hai) chuyển theo hình tượng mới | `agreed` |
-| [[B.thuyen-005]] | `origin` → *Cách ngắn*; hình tượng hai tờ nháp → hai cách giải; định nghĩa, `ngo-nhan` giữ | `locked` |
-| [[B.thuyen-021]] | `origin` "PAST.T 1.5, 1.6, 1.9" → "PAST.T 1.6 (*Cách ngắn*), 1.9" | `locked` |
-| [[B.thuyen-034]] `behavior`, [[B.thuyen-008]], [[FN.thuyen.hai-to-nhap]], [[FN.thuyen.cai-toi]], [[FN.thuyen.nang-khieu]], [[ROM.TN]], [[PAST.T-015]], [[PAST.T-017]], Q-053 | chữ "hai tờ nháp", "tờ thứ hai" → hình tượng mới; id [[FN.thuyen.hai-to-nhap]] giữ để liên kết cũ còn dùng | 034, 008 `locked` |
-| [[PAST.T]] TB-13 | cảnh 0 → dữ kiện 11 | `agreed` |
+| `B.thuyen-005`, `B.thuyen-008`, `PAST.T-007` | **đã xóa 10/12**; các chỗ trỏ tới chuyển sang [[FN.thuyen.hai-to-nhap]] (021, 024, 002, 034, `CH.thuyen.voice`, `CH.thuyen.beliefs`, `CH.thuyen.mechanics`, V.thuyen-010, FN cai-toi, nang-khieu, [[PAST.T-012]], 015, 017, [[ROM.TN]], ROM.TN-003, bảng của [[PAST.T]]) | xong |
+| [[PAST.T-008]] | **đã ghi 10/12**: Switch *Cách ngắn*, cách viết giữ từ tờ nháp | xong |
+| Q-053 (`canon/cau-hoi.md`) | thư mục *nhap* làm "tờ thứ hai": chữ "tờ thứ hai" còn dùng không | chờ |
 
 ## 6 · Câu hỏi còn mở
 
-1. **Hình tượng thay hai tờ nháp:** *hai cách giải* (cách sách cho người chấm, cách ngắn của mình) có được không? Nó quyết chữ ở các móc hiện tại (ROM.TN P2 "tờ thứ hai", Q-053 thư mục *nhap*).
+1. **Chữ "tờ thứ hai"** ở mạch hiện tại (ROM.TN P2, Q-053 thư mục *nhap*): giữ làm cách anh gọi bản giữ lại, hay đổi? [[PAST.T-017]], [[ROM.TN]] tạm ghi "bản giữ lại".
 2. ~~Lịch lớp 6~~ (bỏ tờ nháp thì hết ràng buộc `2015-12`; chỉ cần dữ kiện 11 đứng trước *Cách ngắn*). ~~"Không ở lớp học"~~: chỉ áp cho Turn; Switch ở lớp học (tác giả 10/12 chọn sự kiện trong giờ kiểm tra).
 3. **Khoảng trống bối cảnh** (mỗi vế cần ít nhất hai bối cảnh): 029.a có thể nghiêng hết về nhà; 021.b có thể chỉ ở nhà; 021.d chỉ ở trường. Lớp của dữ kiện 8, 9, 10 chưa ghi.
 4. [[B.thuyen-029]]: chữ *chịu* trên trang (tên thiết kế *Chịu đựng / Nhận lại* dùng chữ của bộ chịu đựng, vốn chỉ cái gối được nói; [[CH.thuyen.voice]] `lexicon`, DV-001): (a) đêm bẻ roi là lần đầu anh lấy chữ của cái gối đem vào phép tính, hay (b) không dùng chữ ấy trên trang? Vế *Thằng bé ấy không có gì để người ta sợ, nên người ta đánh* chuyển sang [[B.thuyen-027]] làm mầm?

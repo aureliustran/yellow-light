@@ -10,10 +10,8 @@ exports:
   - "[[B.thuyen-001]]"
   - "[[B.thuyen-002]]"
   - "[[world/characters/thuyen/CH.thuyen.beliefs#B.thuyen-003]]"
-  - "[[B.thuyen-005]]"
   - "[[B.thuyen-006]]"
   - "[[B.thuyen-007]]"
-  - "[[B.thuyen-008]]"
   - "[[B.thuyen-009]]"
   - "[[B.thuyen-010]]"
   - "[[B.thuyen-011]]"
@@ -62,7 +60,7 @@ Mỗi niềm tin là một mục `### BL-NNN`. Mã cũ `NT-nn` là alias (`NT-24
 
 Trạng thái: `agreed` cho NT-01 … NT-10 (đã lên trang ở bản v2 cũ, nay ở `_archive/`, sẽ kể lại ở interlude quãng 1); còn lại theo nguồn. Mặt kia (`other-face`) chưa có trong nguồn cho phần lớn niềm tin: ghi `none`, điền khi chuyển PAST.T.
 
-**Ranh giới với value** `locked 13/11` (tác giả): niềm tin là kết luận rút ra sau một kết quả, một khẳng định có thể sai, dùng để độc thoại và tự soi. Tiêu chí dùng trước một hành động (cái gì đáng hơn cái gì) là value, nằm ở gói value của nhân vật. Niềm tin không trỏ tới value; value trỏ về niềm tin. Cách đối phó (hàm, tư duy đối phó, hành động) là method: nằm ở `mechanics/`, sinh từ `tactics` của một value và trỏ về value ấy. B.thuyen-005, 011, 020, 025 chỉ còn giữ số. B.thuyen-004, 017 xóa 6/12 (tác giả): hành vi, không phải khẳng định; thể hiện qua [[FN.thuyen.gat-tinh-thuong]] và khóa 3 của [[FN.thuyen.cai-goi]], không event hay node nào dựng chúng. Định nghĩa: `schemas/belief.md`, `schemas/value.md`.
+**Ranh giới với value** `locked 13/11` (tác giả): niềm tin là kết luận rút ra sau một kết quả, một khẳng định có thể sai, dùng để độc thoại và tự soi. Tiêu chí dùng trước một hành động (cái gì đáng hơn cái gì) là value, nằm ở gói value của nhân vật. Niềm tin không trỏ tới value; value trỏ về niềm tin. Cách đối phó (hàm, tư duy đối phó, hành động) là method: nằm ở `mechanics/`, sinh từ `tactics` của một value và trỏ về value ấy. B.thuyen-011, 020, 025 chỉ còn giữ số. B.thuyen-005, 008 xóa 10/12 (tác giả): cách đối phó, cách giải quyết vấn đề thông minh, không phải khẳng định; thể hiện qua [[FN.thuyen.hai-to-nhap]]. B.thuyen-004, 017 xóa 6/12 (tác giả): hành vi, không phải khẳng định; thể hiện qua [[FN.thuyen.gat-tinh-thuong]] và khóa 3 của [[FN.thuyen.cai-goi]], không event hay node nào dựng chúng. Định nghĩa: `schemas/belief.md`, `schemas/value.md`.
 
 **Cụm** `agreed 10/11`: niềm tin gom theo câu hỏi anh tự trả lời, không theo trục. Mỗi cụm có câu hỏi, gốc, trục và một định nghĩa chung; trong cụm, niềm tin xếp theo tuổi. Niềm tin thuộc hai cụm có một cụm chính, cụm kia ghi ở trường `cluster`.
 
@@ -80,7 +78,7 @@ Trạng thái: `agreed` cho NT-01 … NT-10 (đã lên trang ở bản v2 cũ, n
 - **root:** B.thuyen-021
 - **axes:** AX3
 - **definition:** Phép đo khách quan anh tự làm và tự chọn mục tiêu: phần lành của cái tôi, và cũng là chỗ nỗi sợ góp tay đặt vạch đích ([[ART.AX3]]).
-- **members:** [[B.thuyen-005]], [[B.thuyen-021]], [[B.thuyen-030]], [[B.thuyen-010]], [[B.thuyen-035]], [[B.thuyen-020]], [[B.thuyen-007]], [[B.thuyen-034]]
+- **members:** [[B.thuyen-021]], [[B.thuyen-030]], [[B.thuyen-010]], [[B.thuyen-035]], [[B.thuyen-020]], [[B.thuyen-007]], [[B.thuyen-034]]
 
 ## C3 · Lời nói
 
@@ -88,7 +86,7 @@ Trạng thái: `agreed` cho NT-01 … NT-10 (đã lên trang ở bản v2 cũ, n
 - **root:** B.thuyen-001
 - **axes:** AX7, AX9, AX4
 - **definition:** Lời của anh bị trừ giá trị vì người nói là anh; từ đó anh im, giấu, nói vòng, hỏi chọn lọc, hoặc leo lên chỗ cao để lời mình thành luật.
-- **members:** [[B.thuyen-001]], [[B.thuyen-026]], [[B.thuyen-033]], [[B.thuyen-006]], [[B.thuyen-008]], [[B.thuyen-009]]
+- **members:** [[B.thuyen-001]], [[B.thuyen-026]], [[B.thuyen-033]], [[B.thuyen-006]], [[B.thuyen-009]]
 
 ## C4 · Mặt nạ
 

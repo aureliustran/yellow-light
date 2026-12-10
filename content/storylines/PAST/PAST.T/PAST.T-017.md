@@ -53,5 +53,5 @@ Chi tiết chuyển từ nguồn cũ (T3b, 10/11); nhãn giữ nguyên.
 **Nối về sau:**
 - **GĐ1:** anh xếp Nhi vào cùng ngăn "thích hào quang". Thật ra Nhi ngược hẳn: câu đầu tiên cô hỏi là "Anh có tin câu nào trong đó không?". Nền cho [chốt] "không biết Nhi thích mình", nâng thành "không cho phép mình biết" (phương án 1.3, `_archive/nguon-v2/04-rui-ro-tuyen-thuyen-nhi.md`). Quân sư cho Phong là tự nhiên.
 - **Diệp Anh:** với cô anh nũng được vì cô cố tình không đọc. Gương: *cô bạn cấp 3 rời vì thấy; Diệp Anh rời vì anh không bao giờ hỏi.*
-- **GĐ2:** Nhi thấy anh buồn, giận, và ở lại; anh vẫn uống thuốc. 16/7 anh dùng sức mạnh để buộc tội thay vì hỏi: liều cao nhất của cùng phản xạ ở lớp 11. Những mảnh anh kể Nhi (tờ thứ hai, B.thuyen-005) lên bàn: luật B.thuyen-014 được "xác nhận" ở dạng tệ hơn.
+- **GĐ2:** Nhi thấy anh buồn, giận, và ở lại; anh vẫn uống thuốc. 16/7 anh dùng sức mạnh để buộc tội thay vì hỏi: liều cao nhất của cùng phản xạ ở lớp 11. Những mảnh anh kể Nhi (bản giữ lại, [[FN.thuyen.hai-to-nhap]]) lên bàn: luật B.thuyen-014 được "xác nhận" ở dạng tệ hơn.
 - **Phần 2:** lần đầu anh để mình đau trước một người và tìm đồng cảm.

@@ -3,10 +3,10 @@ id: PAST.T-008
 kind: event
 parent: "[[PAST.T]]"
 status: proposed
-updated: 2026-11-10
+updated: 2026-12-10
 span: "lớp 6 (2015–16)"
 serves: ["[[PAST.T#^G1]]"]
-event: "Khai sinh cái tôi lành: cô Toán cầm bài ngắn nhất lớp lên, 'Cả lớp xem bạn Thuyên giải.' Tai nóng, tay run, đêm ấy nhớ từng chữ. Cùng năm, cuộc cãi với cái gối bắt đầu."
+event: "Cách ngắn (Switch): kiểm tra Toán hết giờ, anh làm tắt theo cách của mình; cô giơ bài lên, 'Cả lớp xem bạn Thuyên giải.'; anh nghi ngờ, đếm vở bạn, rồi soát lại các cặp dữ kiện cũ trong đầu."
 participants: ["[[CH.thuyen]]"]
 axis: [AX3]
 level: "EXL 3"
@@ -19,7 +19,11 @@ sources:
 ---
 # PAST.T-008 · 1.6
 
-Khai sinh cái tôi lành: cô Toán cầm bài ngắn nhất lớp lên, "Cả lớp xem bạn Thuyên giải." Tai nóng, tay run, đêm ấy nhớ từng chữ. Cùng năm, cuộc cãi với cái gối bắt đầu.
+**`proposed 10/12` · Switch *Cách ngắn*** ([[PROP-037]] §4.1; thay hai tờ nháp, `PAST.T-007` xóa 10/12). Bài kiểm tra Toán hết giờ, anh buộc phải làm tắt theo cách của mình. Cô Toán giơ bài lên trước lớp: "Cả lớp xem bạn Thuyên giải.", hỏi cách giải, khen cách ngoài sách. Kết quả phơi ra trước cả lớp; cảm xúc của anh là **nghi ngờ** ("hay cô nói cho vui"), không phải ngại. Vì nghi, anh đếm vở bạn: không phải ai cũng làm được (dữ kiện đầu tiên anh đếm). Rồi anh soát lại các cặp dữ kiện cũ trong đầu; [[B.thuyen-021]] ráp ở đây; [[B.thuyen-029]] vế a–d thành `ngo-nhan`. Hành vi đầu tiên của 021: [[FN.thuyen.hai-to-nhap]] (cách sách cho người chấm, cách ngắn của mình).
+
+**Cách viết giữ từ sự kiện tờ nháp** (tác giả 10/12: bỏ sự kiện, giữ cách viết): cảnh 0 ↔ cảnh 1 (TB-13 của [[PAST.T]]), cùng vật, cùng tư thế. Cảnh 0 là dữ kiện 11 (§4.3): anh nghĩ ra cách ngắn trên tờ nháp, gạch chéo nó đi, cánh tay che, rồi chép cách theo sách, dài gấp ba. Cảnh 1 là *Cách ngắn*: tờ bài trên tay cô, giơ cao, không có cánh tay nào che nó. Giữ được móc đã đăng ở ch.0 (*Cổ tích*): "một tờ nháp có mấy đường gạch chéo". Chi tiết cũ để tham khảo: `proposals/qk-t-plan-viet-lai-quang-1-v3.md` QT-30 đến QT-33 (giấy kẻ ô, gáy nóng, bảy đường gạch).
+
+Bản cũ (trước 10/12): Khai sinh cái tôi lành: cô Toán cầm bài ngắn nhất lớp lên, "Cả lớp xem bạn Thuyên giải." Tai nóng, tay run, đêm ấy nhớ từng chữ. Cùng năm, cuộc cãi với cái gối bắt đầu.
 
 - **cầu bằng vật:** bài giải ngắn nhất lớp; cái gối
 - **móc hiện tại:** Ngạo; "nhân tố đột phá" ngày đầu lab

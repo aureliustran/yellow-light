@@ -3135,16 +3135,6 @@
    "effective": ""
   },
   {
-   "id": "PAST.T-007",
-   "path": "storylines/PAST/PAST.T/PAST.T-007.md",
-   "title": "PAST.T-007 · 1.5",
-   "layer": "storylines",
-   "kind": "event",
-   "status": "agreed",
-   "weight": {},
-   "effective": ""
-  },
-  {
    "id": "PAST.T-008",
    "path": "storylines/PAST/PAST.T/PAST.T-008.md",
    "title": "PAST.T-008 · 1.6",
@@ -4231,16 +4221,6 @@
    "effective": ""
   },
   {
-   "id": "B.thuyen-005",
-   "path": "world/characters/thuyen/beliefs/B.thuyen-005.md",
-   "title": "B.thuyen-005",
-   "layer": "world",
-   "kind": "belief",
-   "status": "locked",
-   "weight": {},
-   "effective": ""
-  },
-  {
    "id": "B.thuyen-006",
    "path": "world/characters/thuyen/beliefs/B.thuyen-006.md",
    "title": "B.thuyen-006",
@@ -4254,16 +4234,6 @@
    "id": "B.thuyen-007",
    "path": "world/characters/thuyen/beliefs/B.thuyen-007.md",
    "title": "B.thuyen-007",
-   "layer": "world",
-   "kind": "belief",
-   "status": "locked",
-   "weight": {},
-   "effective": ""
-  },
-  {
-   "id": "B.thuyen-008",
-   "path": "world/characters/thuyen/beliefs/B.thuyen-008.md",
-   "title": "B.thuyen-008",
    "layer": "world",
    "kind": "belief",
    "status": "locked",
@@ -7364,11 +7334,6 @@
   },
   {
    "s": "PROP-037",
-   "t": "PAST.T-007",
-   "type": "touches"
-  },
-  {
-   "s": "PROP-037",
    "t": "PAST.T-008",
    "type": "touches"
   },
@@ -7439,7 +7404,7 @@
   },
   {
    "s": "PROP-037",
-   "t": "B.thuyen-005",
+   "t": "FN.thuyen.hai-to-nhap",
    "type": "link"
   },
   {
@@ -7454,17 +7419,7 @@
   },
   {
    "s": "PROP-037",
-   "t": "PAST.T-007",
-   "type": "link"
-  },
-  {
-   "s": "PROP-037",
    "t": "PAST.T-009",
-   "type": "link"
-  },
-  {
-   "s": "PROP-037",
-   "t": "PAST.T",
    "type": "link"
   },
   {
@@ -7509,6 +7464,11 @@
   },
   {
    "s": "PROP-037",
+   "t": "PAST.T",
+   "type": "link"
+  },
+  {
+   "s": "PROP-037",
    "t": "B.thuyen-001",
    "type": "link"
   },
@@ -7524,32 +7484,12 @@
   },
   {
    "s": "PROP-037",
-   "t": "B.thuyen-008",
-   "type": "link"
-  },
-  {
-   "s": "PROP-037",
-   "t": "FN.thuyen.hai-to-nhap",
-   "type": "link"
-  },
-  {
-   "s": "PROP-037",
-   "t": "FN.thuyen.cai-toi",
-   "type": "link"
-  },
-  {
-   "s": "PROP-037",
-   "t": "FN.thuyen.nang-khieu",
+   "t": "PAST.T-012",
    "type": "link"
   },
   {
    "s": "PROP-037",
    "t": "ROM.TN",
-   "type": "link"
-  },
-  {
-   "s": "PROP-037",
-   "t": "PAST.T-015",
    "type": "link"
   },
   {
@@ -9968,21 +9908,6 @@
    "type": "participants"
   },
   {
-   "s": "PAST.T-007",
-   "t": "PAST.T",
-   "type": "parent"
-  },
-  {
-   "s": "PAST.T-007",
-   "t": "PAST.T",
-   "type": "serves"
-  },
-  {
-   "s": "PAST.T-007",
-   "t": "CH.thuyen",
-   "type": "participants"
-  },
-  {
    "s": "PAST.T-008",
    "t": "PAST.T",
    "type": "parent"
@@ -9996,6 +9921,31 @@
    "s": "PAST.T-008",
    "t": "CH.thuyen",
    "type": "participants"
+  },
+  {
+   "s": "PAST.T-008",
+   "t": "PROP-037",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T-008",
+   "t": "B.thuyen-021",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T-008",
+   "t": "B.thuyen-029",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T-008",
+   "t": "FN.thuyen.hai-to-nhap",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T-008",
+   "t": "PAST.T",
+   "type": "link"
   },
   {
    "s": "PAST.T-009",
@@ -10123,6 +10073,11 @@
    "type": "participants"
   },
   {
+   "s": "PAST.T-015",
+   "t": "FN.thuyen.hai-to-nhap",
+   "type": "link"
+  },
+  {
    "s": "PAST.T-016",
    "t": "PAST.T",
    "type": "parent"
@@ -10151,6 +10106,11 @@
    "s": "PAST.T-017",
    "t": "CH.thuyen",
    "type": "participants"
+  },
+  {
+   "s": "PAST.T-017",
+   "t": "FN.thuyen.hai-to-nhap",
+   "type": "link"
   },
   {
    "s": "PAST.T-018",
@@ -10874,11 +10834,6 @@
   },
   {
    "s": "PAST.T",
-   "t": "PAST.T-007",
-   "type": "link"
-  },
-  {
-   "s": "PAST.T",
    "t": "PAST.T-009",
    "type": "link"
   },
@@ -11404,11 +11359,6 @@
   },
   {
    "s": "ROM.TN-003",
-   "t": "B.thuyen-008",
-   "type": "beliefs"
-  },
-  {
-   "s": "ROM.TN-003",
    "t": "B.nhi-001",
    "type": "beliefs"
   },
@@ -11475,11 +11425,6 @@
   {
    "s": "ROM.TN",
    "t": "B.thuyen-021",
-   "type": "beliefs"
-  },
-  {
-   "s": "ROM.TN",
-   "t": "B.thuyen-005",
    "type": "beliefs"
   },
   {
@@ -11559,7 +11504,7 @@
   },
   {
    "s": "ROM.TN",
-   "t": "B.thuyen-005",
+   "t": "FN.thuyen.hai-to-nhap",
    "type": "link"
   },
   {
@@ -13609,22 +13554,12 @@
   },
   {
    "s": "CH.thuyen.beliefs",
-   "t": "B.thuyen-005",
-   "type": "exports"
-  },
-  {
-   "s": "CH.thuyen.beliefs",
    "t": "B.thuyen-006",
    "type": "exports"
   },
   {
    "s": "CH.thuyen.beliefs",
    "t": "B.thuyen-007",
-   "type": "exports"
-  },
-  {
-   "s": "CH.thuyen.beliefs",
-   "t": "B.thuyen-008",
    "type": "exports"
   },
   {
@@ -13764,6 +13699,11 @@
   },
   {
    "s": "CH.thuyen.beliefs",
+   "t": "FN.thuyen.hai-to-nhap",
+   "type": "link"
+  },
+  {
+   "s": "CH.thuyen.beliefs",
    "t": "FN.thuyen.gat-tinh-thuong",
    "type": "link"
   },
@@ -13800,11 +13740,6 @@
   {
    "s": "CH.thuyen.beliefs",
    "t": "ART.AX3",
-   "type": "link"
-  },
-  {
-   "s": "CH.thuyen.beliefs",
-   "t": "B.thuyen-005",
    "type": "link"
   },
   {
@@ -13855,11 +13790,6 @@
   {
    "s": "CH.thuyen.beliefs",
    "t": "B.thuyen-006",
-   "type": "link"
-  },
-  {
-   "s": "CH.thuyen.beliefs",
-   "t": "B.thuyen-008",
    "type": "link"
   },
   {
@@ -14284,11 +14214,6 @@
   },
   {
    "s": "CH.thuyen.voice",
-   "t": "B.thuyen-005",
-   "type": "link"
-  },
-  {
-   "s": "CH.thuyen.voice",
    "t": "B.thuyen-021",
    "type": "link"
   },
@@ -14300,11 +14225,6 @@
   {
    "s": "CH.thuyen.voice",
    "t": "B.thuyen-007",
-   "type": "link"
-  },
-  {
-   "s": "CH.thuyen.voice",
-   "t": "B.thuyen-008",
    "type": "link"
   },
   {
@@ -14389,31 +14309,11 @@
   },
   {
    "s": "B.thuyen-002",
-   "t": "CH.thuyen.voice",
-   "type": "link"
-  },
-  {
-   "s": "B.thuyen-005",
-   "t": "CH.thuyen",
-   "type": "character"
-  },
-  {
-   "s": "B.thuyen-005",
-   "t": "CH.thuyen.beliefs",
-   "type": "index"
-  },
-  {
-   "s": "B.thuyen-005",
-   "t": "CH.thuyen.beliefs",
-   "type": "link"
-  },
-  {
-   "s": "B.thuyen-005",
    "t": "FN.thuyen.hai-to-nhap",
    "type": "link"
   },
   {
-   "s": "B.thuyen-005",
+   "s": "B.thuyen-002",
    "t": "CH.thuyen.voice",
    "type": "link"
   },
@@ -14464,31 +14364,6 @@
   },
   {
    "s": "B.thuyen-007",
-   "t": "CH.thuyen.voice",
-   "type": "link"
-  },
-  {
-   "s": "B.thuyen-008",
-   "t": "CH.thuyen",
-   "type": "character"
-  },
-  {
-   "s": "B.thuyen-008",
-   "t": "CH.thuyen.beliefs",
-   "type": "index"
-  },
-  {
-   "s": "B.thuyen-008",
-   "t": "CH.thuyen.beliefs",
-   "type": "link"
-  },
-  {
-   "s": "B.thuyen-008",
-   "t": "FN.thuyen.hai-to-nhap",
-   "type": "link"
-  },
-  {
-   "s": "B.thuyen-008",
    "t": "CH.thuyen.voice",
    "type": "link"
   },
@@ -14749,6 +14624,11 @@
   },
   {
    "s": "B.thuyen-024",
+   "t": "FN.thuyen.hai-to-nhap",
+   "type": "link"
+  },
+  {
+   "s": "B.thuyen-024",
    "t": "X-011-001",
    "type": "link"
   },
@@ -14995,6 +14875,11 @@
   {
    "s": "B.thuyen-034",
    "t": "X-011-001",
+   "type": "link"
+  },
+  {
+   "s": "B.thuyen-034",
+   "t": "FN.thuyen.hai-to-nhap",
    "type": "link"
   },
   {
@@ -15453,6 +15338,11 @@
    "type": "sources"
   },
   {
+   "s": "FN.thuyen.hai-to-nhap",
+   "t": "PROP-037",
+   "type": "link"
+  },
+  {
    "s": "FN.thuyen.hoi-chon-loc",
    "t": "CH.thuyen.mechanics",
    "type": "parent"
@@ -15820,11 +15710,6 @@
   {
    "s": "V.thuyen-010",
    "t": "B.thuyen-014",
-   "type": "from"
-  },
-  {
-   "s": "V.thuyen-010",
-   "t": "B.thuyen-008",
    "type": "from"
   },
   {
@@ -17748,6 +17633,11 @@
    "type": "ref"
   },
   {
+   "s": "PROP-037",
+   "t": "cau-hoi",
+   "type": "ref"
+  },
+  {
    "s": "PROP-031",
    "t": "STO.tu-phuc",
    "type": "ref"
@@ -18710,6 +18600,11 @@
   {
    "s": "PAST.N",
    "t": "PROP-016",
+   "type": "ref"
+  },
+  {
+   "s": "PAST.T-008",
+   "t": "PROP-014",
    "type": "ref"
   },
   {

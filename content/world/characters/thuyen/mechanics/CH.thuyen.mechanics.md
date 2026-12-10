@@ -52,7 +52,7 @@ Bản đầy đủ: `_archive/tuyen/qua-khu/thuyen-co-may.md` §2 (nguồn cho t
 | [[FN.thuyen.nang-khieu]] | nhìn ra lõi, học bằng liên kết | `thuyen-hai-cai-toi` §15 |
 | [[FN.thuyen.luoi-co-chon-loc]] | lười có chọn lọc, chăm có mục đích | `_archive/nguon-v2/M-he-gia-tri.md` §3b; `_archive/nguon-v2/01-rules-viet.md` |
 | [[FN.thuyen.quan-su]] | giỏi việc người, mù việc mình | B.thuyen-015 (NT-15); `_archive/tuyen/sl/vu.md` §2 |
-| [[FN.thuyen.hai-to-nhap]] | hai sản phẩm: bản trình nộp, bản thật | B.thuyen-005, B.thuyen-008 (13/11) |
+| [[FN.thuyen.hai-to-nhap]] | hai sản phẩm: bản trình nộp, bản thật | B.thuyen-021 (13/11; B.thuyen-005, 008 xóa 10/12) |
 | [[FN.thuyen.di-vong]] | không đối đầu, đi đường vòng | B.thuyen-006 (13/11) |
 | [[FN.thuyen.hoi-chon-loc]] | tự tìm trước; chọn người, soạn trước chuỗi câu hỏi | B.thuyen-026 (13/11) |
 | [[FN.thuyen.vo-cam]] | tỏ ra vô cảm | B.thuyen-022 (13/11) |

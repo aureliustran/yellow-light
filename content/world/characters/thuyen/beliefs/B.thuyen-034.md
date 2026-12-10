@@ -24,7 +24,7 @@ Cụm: [[CH.thuyen.beliefs#C2 · Cái cân|C2 · Cái cân]]
 - **children:** B.thuyen-007 (11/11)
 - **other-face:** none
 - **expression** `locked 11/11`: lực kéo luôn cao; mỗi chặng ghi mục tiêu đang đặt vạch: lớp 9 đỗ chuyên ("lần đầu tiên, có một thứ ở phía trước đủ lớn") → lớp 11 HSG quốc gia → lớp 12 du học → GĐ2 ghế 50 triệu và "mọi người coi anh xứng đáng" (khuếch đại ở [[X-011-001]]).
-- **behavior** (nghiên cứu chủ nghĩa hoàn hảo, phần hành vi; `locked 11/11`): đầu tư cưỡng bách (vở giáo án, 5 giờ sáng; Assor và Tal 2012); che giấu chỗ chưa hoàn hảo (cày lén, "thiên tài lười", hai tờ nháp; *perfectionistic self-presentation*, Hewitt và cộng sự 2003); hoãn sự thân mật, phần thưởng tới khi đạt mục tiêu (lời hứa đêm say).
+- **behavior** (nghiên cứu chủ nghĩa hoàn hảo, phần hành vi; `locked 11/11`): đầu tư cưỡng bách (vở giáo án, 5 giờ sáng; Assor và Tal 2012); che giấu chỗ chưa hoàn hảo (cày lén, "thiên tài lười", [[FN.thuyen.hai-to-nhap]]; *perfectionistic self-presentation*, Hewitt và cộng sự 2003); hoãn sự thân mật, phần thưởng tới khi đạt mục tiêu (lời hứa đêm say).
 - **origin:** `locked 11/11` (tác giả): phiên bản bắt đầu từ lúc anh **nhận ra mình có năng lực**. Tình tiết: [[PAST.T-008]] (lớp 6, "Cả lớp xem bạn Thuyên giải.") `locked 11/11`. Lớp 9 (đỗ chuyên) là mục tiêu đầu tiên đủ lớn trong `expression`, không còn là gốc.
 - **consumed (nguồn cũ):** FN.thuyen.lang-kinh (`motive`); lên trang: [[TEC.interiority.ideal-self]]
 - **status-note:** `locked 10/11`; ref, deviation, expression, behavior, seen, khuôn độc thoại, origin `locked 11/11`

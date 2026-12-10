@@ -14,7 +14,7 @@ index: "[[CH.thuyen.beliefs]]"
 
 Cụm: [[CH.thuyen.beliefs#C6 · Thứ mình yêu|C6 · Thứ mình yêu]]
 
-- **definition:** Thứ không đem lại điểm số hay sự công nhận thì trong mắt người lớn là vô ích, và thứ vô ích thì bị vứt bỏ; người yêu nó phải tự tay vứt để chứng tỏ mình biết điều (lớp 3, bản photo cuốn sách vũ trụ bỏ vào xe rác; sửa 22/11 theo tác giả: cuốn gốc ở hiệu sách, chủ không bán, anh chỉ đứng đọc và photo lại, [[OBJ-002]]). **Giá:** anh không bao giờ yêu một thứ chỉ vì yêu: hoặc giấu nó đi (hai tờ nháp), hoặc tìm cho nó một công dụng (drone). Bài văn lớp 9 nối 002 với 024: ước mơ bị vứt đi để đổi lấy sự công nhận.
+- **definition:** Thứ không đem lại điểm số hay sự công nhận thì trong mắt người lớn là vô ích, và thứ vô ích thì bị vứt bỏ; người yêu nó phải tự tay vứt để chứng tỏ mình biết điều (lớp 3, bản photo cuốn sách vũ trụ bỏ vào xe rác; sửa 22/11 theo tác giả: cuốn gốc ở hiệu sách, chủ không bán, anh chỉ đứng đọc và photo lại, [[OBJ-002]]). **Giá:** anh không bao giờ yêu một thứ chỉ vì yêu: hoặc giấu nó đi ([[FN.thuyen.hai-to-nhap]]), hoặc tìm cho nó một công dụng (drone). Bài văn lớp 9 nối 002 với 024: ước mơ bị vứt đi để đổi lấy sự công nhận.
 - **ref:** `câu` · Oscar Wilde, lời tựa *The Picture of Dorian Gray*: *"All art is quite useless."*
 - **deviation:** với Wilde, vô ích là phẩm giá của cái đẹp; với Thuyên, vô ích là lý do để bị vứt bỏ.
 - **seen:** `thay`

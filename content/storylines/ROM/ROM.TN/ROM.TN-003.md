@@ -9,7 +9,7 @@ phase: P2
 event: "Buổi IELTS Speaking: Nhi hỏi thẳng, đội lốt câu hỏi Part 3, việc anh có gạt một người ở lab không; anh trả lời 'không' bằng một bài band 9 không chỗ hở, cô tin và nói 'Dạo này anh nói chuyện như người đang thắng'. Anh ra ngoài nghe điện thoại của lab; qua cửa kính, Nhi nhận ra cái dáng cô đã thấy từ bé ở nhà mình."
 participants: ["[[CH.thuyen]]", "[[CH.nhi]]"]
 calls: ["[[FN.thuyen.hai-to-nhap]] (bản nộp: câu trả lời band 9)"]
-beliefs: ["[[B.thuyen-037]]", "[[B.thuyen-008]]", "[[B.nhi-001]]"]
+beliefs: ["[[B.thuyen-037]]", "[[B.nhi-001]]"]
 must-show: "lời nói dối là một bài Part 3 hoàn chỉnh; nhịp cuối không thoại, ở POV Nhi, sau cửa kính"
 must-hide: "mọi chữ làm lộ SEC-001 (tên, chức danh, tập đoàn của nhà Nhi)"
 fuel: "câu hỏi thật đội lốt bài tập: Nhi hỏi được vì đang ở vai giám khảo"

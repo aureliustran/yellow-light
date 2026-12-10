@@ -2,7 +2,7 @@
 
 Sinh bởi `npm run canon:check`. Không sửa tay. Mã → file → một câu. Mã viết trong backtick để file này không tạo cạnh trong đồ thị.
 
-Có phần đầu (frontmatter): 383 file. Chưa chuyển sang khuôn mới (legacy): 112 file.
+Có phần đầu (frontmatter): 380 file. Chưa chuyển sang khuôn mới (legacy): 112 file.
 
 | Mã | Loại | Trạng thái | File | Tóm tắt |
 | --- | --- | --- | --- | --- |
@@ -26,10 +26,8 @@ Có phần đầu (frontmatter): 383 file. Chưa chuyển sang khuôn mới (leg
 | `B.nhi-006` | `belief` | `locked` | `world/characters/nhi/beliefs/B.nhi-006.md` | Cụm: [[CH.nhi.beliefs#C1 · Lâu đài/C1 · Lâu đài]] |
 | `B.thuyen-001` | `belief` | `locked` | `world/characters/thuyen/beliefs/B.thuyen-001.md` | Cụm: [[CH.thuyen.beliefs#C3 · Lời nói/C3 · Lời nói]] |
 | `B.thuyen-002` | `belief` | `locked` | `world/characters/thuyen/beliefs/B.thuyen-002.md` | Cụm: [[CH.thuyen.beliefs#C6 · Thứ mình yêu/C6 · Thứ mình yêu]] |
-| `B.thuyen-005` | `belief` | `locked` | `world/characters/thuyen/beliefs/B.thuyen-005.md` | Cụm: [[CH.thuyen.beliefs#C2 · Cái cân/C2 · Cái cân]] |
 | `B.thuyen-006` | `belief` | `locked` | `world/characters/thuyen/beliefs/B.thuyen-006.md` | Cụm: [[CH.thuyen.beliefs#C3 · Lời nói/C3 · Lời nói]] |
 | `B.thuyen-007` | `belief` | `locked` | `world/characters/thuyen/beliefs/B.thuyen-007.md` | Cụm: [[CH.thuyen.beliefs#C2 · Cái cân/C2 · Cái cân]] |
-| `B.thuyen-008` | `belief` | `locked` | `world/characters/thuyen/beliefs/B.thuyen-008.md` | Cụm: [[CH.thuyen.beliefs#C3 · Lời nói/C3 · Lời nói]] |
 | `B.thuyen-009` | `belief` | `locked` | `world/characters/thuyen/beliefs/B.thuyen-009.md` | Cụm: [[CH.thuyen.beliefs#C3 · Lời nói/C3 · Lời nói]] |
 | `B.thuyen-010` | `belief` | `locked` | `world/characters/thuyen/beliefs/B.thuyen-010.md` | Cụm: [[CH.thuyen.beliefs#C2 · Cái cân/C2 · Cái cân]] |
 | `B.thuyen-011` | `belief` | `locked` | `world/characters/thuyen/beliefs/B.thuyen-011.md` | Cụm: [[CH.thuyen.beliefs#C4 · Mặt nạ/C4 · Mặt nạ]] |
@@ -164,8 +162,7 @@ Có phần đầu (frontmatter): 383 file. Chưa chuyển sang khuôn mới (leg
 | `PAST.T-004` | `event` | `agreed` | `storylines/PAST/PAST.T/PAST.T-004.md` | Cái phích vỡ; roi, nằm sấp. Ôm gối dưới ngực, cái gối "nói" (phần gối: proposed). |
 | `PAST.T-005` | `event` | `agreed` | `storylines/PAST/PAST.T/PAST.T-005.md` | Mẹ gỡ xương cá. |
 | `PAST.T-006` | `event` | `proposed` | `storylines/PAST/PAST.T/PAST.T-006.md` | Mẹ khen Nam. Đêm ấy anh hỏi gối "nếu con giỏi như anh Nam thì…", gối không trả lời (DV-016 bậc 1). |
-| `PAST.T-007` | `event` | `agreed` | `storylines/PAST/PAST.T/PAST.T-007.md` | Tờ nháp, lớp 6: hai tờ, một tờ cho người chấm, một tờ của mình. |
-| `PAST.T-008` | `event` | `proposed` | `storylines/PAST/PAST.T/PAST.T-008.md` | Khai sinh cái tôi lành: cô Toán cầm bài ngắn nhất lớp lên, "Cả lớp xem bạn Thuyên giải." Tai nóng, tay run, đêm ấy nhớ từng chữ. Cùng năm… |
+| `PAST.T-008` | `event` | `proposed` | `storylines/PAST/PAST.T/PAST.T-008.md` | **`proposed 10/12` · Switch *Cách ngắn*** ([[PROP-037]] §4.1; thay hai tờ nháp, `PAST.T-007` xóa 10/12). Bài kiểm tra Toán hết giờ, anh b… |
 | `PAST.T-009` | `event` | `agreed` | `storylines/PAST/PAST.T/PAST.T-009.md` | Bài chín điểm, cãi đến cùng, bẻ roi, lớp 7. Đêm ấy: sổ hai cột, ghét thằng bé cột điện. |
 | `PAST.T-010` | `event` | `agreed` | `storylines/PAST/PAST.T/PAST.T-010.md` | Giấy khen, 47 lượt thích, lớp 8; giải huyện học ít vẫn có (vị trí: proposed); bác Hùng bình luận "con bác năm ngoái giải tỉnh rồi đó"; vỏ… |
 | `PAST.T-011` | `event` | `agreed` | `storylines/PAST/PAST.T/PAST.T-011.md` | Bài văn *Ước mơ của em*, 6,5; họp phụ huynh, "cục đất". |

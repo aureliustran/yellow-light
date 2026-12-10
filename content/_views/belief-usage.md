@@ -12,10 +12,8 @@ Sinh bởi `npm run canon:check` từ `beliefs` của node, tình tiết và `be
 | `B.nhi-006` | `ROM.TN` | — | — |  |
 | `B.thuyen-001` | `PAST.T.Q1`, `ROM.TN` | `PAST.T-001` | — |  |
 | `B.thuyen-002` | `PAST.T.Q1` | — | — |  |
-| `B.thuyen-005` | `ROM.TN` | — | — |  |
 | `B.thuyen-006` | — | — | — | chờ |
 | `B.thuyen-007` | — | `PAST.T-010` | — |  |
-| `B.thuyen-008` | — | `ROM.TN-003` | — |  |
 | `B.thuyen-009` | — | — | — | chờ |
 | `B.thuyen-010` | — | — | — | chờ |
 | `B.thuyen-011` | — | — | — | chờ |

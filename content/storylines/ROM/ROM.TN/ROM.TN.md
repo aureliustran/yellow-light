@@ -6,7 +6,7 @@ status: proposed
 updated: 2026-11-28
 participants: ["[[CH.thuyen]]", "[[CH.nhi]]"]
 axes: [AX3, AX7, AX1, AX8]
-beliefs: ["[[B.thuyen-030]]", "[[B.thuyen-021]]", "[[B.thuyen-005]]", "[[B.thuyen-034]]", "[[B.thuyen-029]]", "[[B.thuyen-024]]", "[[B.thuyen-001]]", "[[B.thuyen-036]]", "[[B.thuyen-014]]", "[[B.nhi-003]]", "[[B.nhi-001]]", "[[B.nhi-006]]"]
+beliefs: ["[[B.thuyen-030]]", "[[B.thuyen-021]]", "[[B.thuyen-034]]", "[[B.thuyen-029]]", "[[B.thuyen-024]]", "[[B.thuyen-001]]", "[[B.thuyen-036]]", "[[B.thuyen-014]]", "[[B.nhi-003]]", "[[B.nhi-001]]", "[[B.nhi-006]]"]
 weight: {OPEN: B, P1: SS+, P2: SSS, BREAK: SS+, AFTER: S}
 style: {OPEN: REG.doi-thuong, P1: REG.doi-thuong, BREAK: REG.so-cai, AFTER: REG.day}
 aliases: [RM.TN, tuyến Thuyên – Nhi]
@@ -36,7 +36,7 @@ Lõi gương của quan hệ. **Phụ thuộc một chiều:** gương đọc ni
 | cây thước bị bỏ | vạch luôn **trên** anh, dời lên mỗi lần anh chạm tới, luôn trả "chưa đủ" ([[B.thuyen-030]]) | vạch luôn **dưới** cô nhờ lâu đài, luôn trả "đủ" ([[B.nhi-003]]) |
 | vì sao bỏ | một cây thước lúc nào cũng nói một câu thì không đo được gì về người bị đo | như bên trái, ở chiều ngược lại |
 | cái cân đo gì | năng lực: lập luận, dữ kiện, lời giải tối ưu ([[B.thuyen-021]]) | con mắt: cái đẹp, gu, độ thật – giả ([[B.nhi-001]]) |
-| điều kiện đo sạch | hai tờ nháp ([[B.thuyen-005]]) | ẩn danh tính: K17, hàng thứ hai, cửa hàng |
+| điều kiện đo sạch | bản giữ lại ([[FN.thuyen.hai-to-nhap]]) | ẩn danh tính: K17, hàng thứ hai, cửa hàng |
 | giá bỏ thước | đau (roi, sổ hai cột): cái cân vững mà đắt | rẻ: cái cân nhẹ, vui, chưa từng bị thử |
 | vạch tự vẽ (lực kéo) | [[B.thuyen-034]]: cột mốc trong quá trình dài hạn; mơ hồ; *vertical scaling*, độ khó tăng dần; trải nghiệm tiêu cực | [[B.nhi-006]]: hoàn thành quá trình ngắn hạn; rõ ràng; *horizontal scaling*, độ khó dễ đều; trải nghiệm tích cực |
 | lực đẩy | [[B.thuyen-029]]: sợ lại thành người đau cho lợi ích kẻ khác | sợ mình chỉ có giá trị nhờ lâu đài |
