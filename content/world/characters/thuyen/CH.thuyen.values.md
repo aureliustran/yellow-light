@@ -48,7 +48,7 @@ Giới hạn của việc tự soi; công cụ tự soi là [[FN.thuyen.lang-kin
 - Nhu cầu được thương (cụm C7) vẫn nuôi lựa chọn của anh, nhưng anh nêu sai lý do, vì anh không nhìn thấy nó.
 
 ## values
-- **members:** [[V.thuyen-001]], [[V.thuyen-002]], [[V.thuyen-003]], [[V.thuyen-004]], [[V.thuyen-005]], [[V.thuyen-006]], [[V.thuyen-007]], [[V.thuyen-008]], [[V.thuyen-009]], [[V.thuyen-010]], [[V.thuyen-011]], [[V.thuyen-012]], [[V.thuyen-013]], [[V.thuyen-014]] (`proposed` 10/12)
+- **members:** [[V.thuyen-001]], [[V.thuyen-002]], [[V.thuyen-003]], [[V.thuyen-004]], [[V.thuyen-005]], [[V.thuyen-006]], [[V.thuyen-007]], [[V.thuyen-008]], [[V.thuyen-009]], [[V.thuyen-010]], [[V.thuyen-011]], [[V.thuyen-012]], [[V.thuyen-013]], [[V.thuyen-014]] (`agreed` 10/12)
 
 ## rank
 

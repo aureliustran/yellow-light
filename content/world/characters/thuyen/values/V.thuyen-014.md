@@ -1,7 +1,7 @@
 ---
 id: V.thuyen-014
 kind: value
-status: proposed
+status: agreed
 updated: 2026-12-10
 character: "[[CH.thuyen]]"
 from:

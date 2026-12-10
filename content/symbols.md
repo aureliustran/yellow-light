@@ -368,7 +368,7 @@ Có phần đầu (frontmatter): 383 file. Chưa chuyển sang khuôn mới (leg
 | `V.thuyen-011` | `value` | `proposed` | `world/characters/thuyen/values/V.thuyen-011.md` | V.thuyen-011 · Không nợ ai |
 | `V.thuyen-012` | `value` | `proposed` | `world/characters/thuyen/values/V.thuyen-012.md` | V.thuyen-012 · Câu trả lời trên thể diện |
 | `V.thuyen-013` | `value` | `proposed` | `world/characters/thuyen/values/V.thuyen-013.md` | V.thuyen-013 · Hạ kẻ đè người |
-| `V.thuyen-014` | `value` | `proposed` | `world/characters/thuyen/values/V.thuyen-014.md` | V.thuyen-014 · Tự chọn phần thiệt |
+| `V.thuyen-014` | `value` | `agreed` | `world/characters/thuyen/values/V.thuyen-014.md` | V.thuyen-014 · Tự chọn phần thiệt |
 | `X-001` | `intersection` | `proposed` | `storylines/intersections/X-001/X-001.md` | Giao điểm của [[FAM.N]] × [[ROM.TD]] × [[THR.MO]], định nghĩa bằng khóa ngoại `nodes`. |
 | `X-002` | `intersection` | `proposed` | `storylines/intersections/X-002/X-002.md` | Giao điểm của [[PAST.T]] × [[ROM.TN]], định nghĩa bằng khóa ngoại `nodes`. |
 | `X-003` | `intersection` | `proposed` | `storylines/intersections/X-003/X-003.md` | Giao điểm của [[ROM.TN]] × [[SOL.VU]], định nghĩa bằng khóa ngoại `nodes`. |
