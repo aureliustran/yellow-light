@@ -85,7 +85,7 @@ Chưa được tác giả trả lời riêng; không dùng như canon.
 
 ### pivot lớp 4–7 · Bản ráp `proposed 10/12`
 
-Pivot là quá trình lớp 4 → 7, dữ kiện tích từ lớp 3–4. Switch ở *Cách ngắn* lớp 6 ([[PAST.T-008]], thay hai tờ nháp, PAST.T-007 xóa 10/12: [[B.thuyen-021]] ráp từ bốn vế, nghi ngờ rồi đếm; [[B.thuyen-029]] vế a–d); Turn ở đêm bẻ roi lớp 7 ([[PAST.T-009]]: chuỗi đối ứng, 029 vế e *tự chọn*). Từ Switch, soát lại dữ kiện cũ bằng câu hỏi "lúc ấy đáng lẽ phải làm gì"; các hình thái (bị khinh, thiệt, thua oan, dại) lộ ra ở đó. Nền, kho 16 dữ kiện, vế, câu hỏi mở: [[PROP-037]] §4–§6.
+Pivot là quá trình lớp 4 → 7, dữ kiện tích từ lớp 3–4. Switch ở *Cách ngắn* lớp 6 ([[PAST.T.PV-001]], thay hai tờ nháp, PAST.T-007 xóa 10/12: [[B.thuyen-021]] ráp từ bốn vế, nghi ngờ rồi đếm; [[B.thuyen-029]] vế a–d); Turn ở đêm bẻ roi lớp 7 ([[PAST.T.PV-002]]: chuỗi đối ứng, 029 vế e *tự chọn*). Từ Switch, soát lại dữ kiện cũ bằng câu hỏi "lúc ấy đáng lẽ phải làm gì"; các hình thái (bị khinh, thiệt, thua oan, dại) lộ ra ở đó. Nền, kho 16 dữ kiện, vế, câu hỏi mở: [[PROP-037]] §4–§6.
 
 ### hai-cai-toi §1 · Hướng của tác giả `hướng tác giả 27/10`
 
@@ -159,7 +159,7 @@ Canon hiện có hai nguồn nói về hài của Thuyên, và chúng chưa kh�
 
 ## goals
 
-Node con `locked 28/11` (tác giả, [[PROP-003]] câu 1): [[PAST.T.Q1]], [[PAST.T.Q2]] phục vụ G1; [[PAST.T.Q3]], [[PAST.T.Q4]] phục vụ G2; [[PAST.T.Q5]] phục vụ G3. Lá mới mang id node con; lá cũ 001…027 `superseded` khi được dùng lại.
+Node con `locked 28/11` (tác giả, [[PROP-003]] câu 1; thêm [[PAST.T.PV]] 10/12): [[PAST.T.Q1]], [[PAST.T.PV]], [[PAST.T.Q2]] phục vụ G1; [[PAST.T.Q3]], [[PAST.T.Q4]] phục vụ G2; [[PAST.T.Q5]] phục vụ G3. Lá mới mang id node con; lá cũ 001…027 `superseded` khi được dùng lại.
 
 ### PAST.T.G1 · Quãng 1: Áp suất không (mầm non → lớp 9)
 
@@ -637,8 +637,8 @@ Bảng sinh tay tạm, cho tới khi `canon:check` sinh từ các lá:
 | [[PAST.T-004]] | 1.3 | lớp 4 (2013–14) | Cái phích vỡ; roi, nằm sấp. Ôm gối dưới ngực, cái gối 'nói' (phần gối:… | `agreed` |
 | [[PAST.T-005]] | 1.4 | lớp 4 (2013–14) | Mẹ gỡ xương cá. | `agreed` |
 | [[PAST.T-006]] | 1.4b | lớp 4–5 (2013–15) | Mẹ khen Nam. Đêm ấy anh hỏi gối 'nếu con giỏi như anh Nam thì…', gối k… | `proposed` |
-| [[PAST.T-008]] | 1.6 | lớp 6 (2015–16) | Khai sinh cái tôi lành: cô Toán cầm bài ngắn nhất lớp lên, 'Cả lớp xem… | `proposed` |
-| [[PAST.T-009]] | 1.7 | 2017-04 | Bài chín điểm, cãi đến cùng, bẻ roi, lớp 7. Đêm ấy: sổ hai cột, ghét t… | `agreed` |
+| [[PAST.T.PV-001]] | 1.6 | lớp 6 (2015–16) | Khai sinh cái tôi lành: cô Toán cầm bài ngắn nhất lớp lên, 'Cả lớp xem… | `proposed` |
+| [[PAST.T.PV-002]] | 1.7 | 2017-04 | Bài chín điểm, cãi đến cùng, bẻ roi, lớp 7. Đêm ấy: sổ hai cột, ghét t… | `agreed` |
 | [[PAST.T-010]] | 1.8 | 2018-07 | Giấy khen, 47 lượt thích, lớp 8; giải huyện học ít vẫn có (vị trí: pro… | `agreed` |
 | [[PAST.T-011]] | 1.9 | lớp 9 (2018–19) | Bài văn *Ước mơ của em*, 6,5; họp phụ huynh, 'cục đất'. | `agreed` |
 | [[PAST.T-012]] | 1.10 | lớp 9 (2018–19) | Phiếu khảo sát tâm lý: trả lời thật thì không ai gọi. | `agreed` |

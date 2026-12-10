@@ -16,7 +16,7 @@ Trước Switch: anh tính rồi mới nhường. Không phải phục tùng: m�
 
 ```
 in        một áp lực đòi anh chọn: giữ hay buông một thứ (lời, đồ, phần, chỗ, cảm xúc), trước mặt người lớn hoặc đứa được công nhận hơn
-when      trước Switch lớp 6 ([[PAST.T-008]]); lăng kính thiếu dữ kiện về giá của chính anh ([[FN.thuyen.lang-kinh]])
+when      trước Switch lớp 6 ([[PAST.T.PV-001]]); lăng kính thiếu dữ kiện về giá của chính anh ([[FN.thuyen.lang-kinh]])
 body      đọc tình huống ([[FN.thuyen.lang-kinh]]; được phép chậm, sai theo R5)
           → cân theo nền: người khác tài hơn, cách của họ đúng hơn (N1); đứa được công nhận thì giỏi hơn mình (N2)
           → chọn nhường: im, giấu, tự vứt, giữ trong đầu, nhường phần cho người khác

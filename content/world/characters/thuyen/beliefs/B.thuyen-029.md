@@ -29,7 +29,7 @@ Cụm: [[CH.thuyen.beliefs#C5 · Sức mạnh|C5 · Sức mạnh]]
   - GĐ2 → điểm gãy: tinh vi, thao túng.
 - **amplified:** [[X-011-001]] (đêm say): vạch của Thuyên đã được nâng lên (cái ghế 50 triệu…), nên cái đau "lời nhất" phải chọn cũng nặng hơn `locked 11/11`.
 - **other-face:** none
-- **origin:** PAST.T: vế a–d thành `ngo-nhan` ở lớp 6, khi soát lại ở *Cách ngắn* ([[PAST.T-008]]); vế e *tự chọn* ra lời ở đêm bẻ roi lớp 7 ([[PAST.T-009]]), dữ liệu là chuỗi đối ứng ([[PROP-037]] §4.6); dạng diễn giải hình thành ở lớp 11 (sửa 10/12; bản trước: đêm bẻ roi, sổ hai cột, lớp 7)
+- **origin:** PAST.T: vế a–d thành `ngo-nhan` ở lớp 6, khi soát lại ở *Cách ngắn* ([[PAST.T.PV-001]]); vế e *tự chọn* ra lời ở đêm bẻ roi lớp 7 ([[PAST.T.PV-002]]), dữ liệu là chuỗi đối ứng ([[PROP-037]] §4.6); dạng diễn giải hình thành ở lớp 11 (sửa 10/12; bản trước: đêm bẻ roi, sổ hai cột, lớp 7)
 - **children:** B.thuyen-027 *Sợ còn hơn thương*, B.thuyen-006 *Cãi thì tốn, lách thì không*
 - **consumed (nguồn cũ):** *Hoan hỉ* (cột điện), *Hụt hẫng* ("Gà vcl"), P2; FN.thuyen.phong-kin, FN.thuyen.lang-kinh
 - **status-note:** định nghĩa và hai nấc `locked 10/11`; `ngo-nhan` mới, `origin` `locked 10/12`, *Yếu là có tội* `superseded 10/12` · alias `NT-29`, "Yếu là có tội"

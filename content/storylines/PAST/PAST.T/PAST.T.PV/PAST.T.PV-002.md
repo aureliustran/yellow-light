@@ -1,0 +1,32 @@
+---
+id: PAST.T.PV-002
+kind: event
+parent: "[[PAST.T.PV]]"
+status: proposed
+updated: 2026-12-10
+date: "2017-04"
+serves: ["[[PAST.T.PV#^G1]]"]
+event: "Bài chín điểm, cãi đến cùng, bẻ roi, lớp 7. Đêm ấy: chuỗi đối ứng trong đầu (thay sổ hai cột), ghét thằng bé cột điện, đọc lại bài văn trên tờ đã xé."
+participants: ["[[CH.thuyen]]"]
+axis: [AX1, AX4, AX9]
+calls: ["[[FN.thuyen.ung-pho]]"]
+beliefs: ["[[B.thuyen-006]]", "[[B.thuyen-010]]"]
+values: ["[[V.thuyen-014]] (lần đầu ra mặt)"]
+outcome: "Anh cãi đến cùng với người có quyền quyết thay anh; cây roi gãy."
+reflect: "Chuỗi đối ứng tự liệt kê trong đầu ([[TEC.interiority.reasoning-chain]] S8), cùng bài văn đọc lại; kết bằng ngộ nhận mới của 029 và ngộ nhận của 027."
+belief-out: ["[[B.thuyen-029]] (upgrade, vế e)", "[[B.thuyen-027]] (new)"]
+aliases: [QK.T 1.7]
+sources:
+  - "[[PAST.T-009]] (lá cũ `agreed`, dùng lại 10/12)"
+  - "_archive/tuyen/qua-khu/thuyen.md §1–3"
+---
+# PAST.T.PV-002 · Đêm bẻ roi (Turn)
+
+Bài chín điểm, cãi đến cùng, bẻ roi, lớp 7. Đêm ấy: sổ hai cột, ghét thằng bé cột điện.
+
+- **cầu bằng vật:** cây roi gãy
+- **móc hiện tại:** AX1: lùi thay vì tranh; sợi "tay" mốc đầu → Mixue
+- **ghi chú:** năm sửa theo lịch 31/10 (cũ: 4/2019)
+- **ghi chú** `proposed 10/12`: "sổ hai cột" thành chuỗi đối ứng tự liệt kê trong đầu, kết bằng ngộ nhận mới của [[B.thuyen-029]] ([[PROP-037]] §4.4; [[TEC.interiority.reasoning-chain]] S8). Dữ kiện của chuỗi lấy theo thiết kế mới ([[PROP-003]]), không theo các lá cũ.
+- **mở đầu pivot** `proposed 10/12`: bài văn của [[OBJ-002]] được đọc lại đêm ấy, trên chính tờ anh đã xé giữ ở lớp 3 ([[PROP-037]] §4.8); đọc chọn lọc như lớp 3.
+- **beliefs của lá cũ** (`B.thuyen-006`, `B.thuyen-010`): giữ trong `beliefs`, chờ soát theo thiết kế mới.

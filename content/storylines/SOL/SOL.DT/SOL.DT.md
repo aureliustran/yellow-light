@@ -35,6 +35,12 @@ Chuyển 14/11 từ `rules/registers.md` §3 (ma trận node × giai đoạn). M
 
 Từ ma trận `_archive/tuyen/README.md` §4. Dấu `†`: mức tác giả đặt (25/10); ô không có `†`: Claude gán, chốt 26/10 (Q-028). Cột POST (hậu sân bay) `pending` tới khi "Phần" được định nghĩa (Q-043). Bảng được kiểm bằng `LAW.check.level-parent` (node con không vượt mức cha).
 
+## seed
+
+| Chất liệu | Nuôi | Nguồn | Trạng thái |
+| --- | --- | --- | --- |
+| Triển lãm thiên văn / kính thiên văn, P1: anh đi một mình, cuối tuần, chụp ảnh (ảnh aesthetic, Locket). Ở đó có bản in đẹp của cuốn tinh vân ([[OBJ-002]]), lật đến cuối thì thiếu bài đăng, chỉ có tên thật người dịch → mở hồi tưởng của [[PAST.T.PV]]. Về sau đi cùng Nhi, anh thuộc lối đi và góc chụp đẹp | [[PAST.T.PV]] `entry` | tác giả 10/12; [[PROP-037]] §4.8 | `proposed` (P1 tác giả chọn 10/12; cảnh chưa chốt) |
+
 ## gaps
 
 - `arc`, `goals`, `relation`, `state`, `style`, `voice`, `laws`, tình tiết: chờ chuyển.

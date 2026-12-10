@@ -14,4 +14,4 @@ Lá PAST sinh niềm tin B × tình tiết ngoài PAST dùng B, chưa có cạnh
 
 | Lá PAST (sinh) | Tình tiết (dùng) | Niềm tin |
 | --- | --- | --- |
-| — | — | — |
+| `PAST.T.PV-001` | `X-011-001` | `B.thuyen-034` |

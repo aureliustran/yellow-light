@@ -2,7 +2,7 @@
 
 Sinh bởi `npm run canon:check`. Không sửa tay. Mã → file → một câu. Mã viết trong backtick để file này không tạo cạnh trong đồ thị.
 
-Có phần đầu (frontmatter): 383 file. Chưa chuyển sang khuôn mới (legacy): 112 file.
+Có phần đầu (frontmatter): 387 file. Chưa chuyển sang khuôn mới (legacy): 112 file.
 
 | Mã | Loại | Trạng thái | File | Tóm tắt |
 | --- | --- | --- | --- | --- |
@@ -164,8 +164,8 @@ Có phần đầu (frontmatter): 383 file. Chưa chuyển sang khuôn mới (leg
 | `PAST.T-004` | `event` | `agreed` | `storylines/PAST/PAST.T/PAST.T-004.md` | Cái phích vỡ; roi, nằm sấp. Ôm gối dưới ngực, cái gối "nói" (phần gối: proposed). |
 | `PAST.T-005` | `event` | `agreed` | `storylines/PAST/PAST.T/PAST.T-005.md` | Mẹ gỡ xương cá. |
 | `PAST.T-006` | `event` | `proposed` | `storylines/PAST/PAST.T/PAST.T-006.md` | Mẹ khen Nam. Đêm ấy anh hỏi gối "nếu con giỏi như anh Nam thì…", gối không trả lời (DV-016 bậc 1). |
-| `PAST.T-008` | `event` | `proposed` | `storylines/PAST/PAST.T/PAST.T-008.md` | **`proposed 10/12` · Switch *Cách ngắn*** ([[PROP-037]] §4.1; thay hai tờ nháp, `PAST.T-007` xóa 10/12). Bài kiểm tra Toán hết giờ, anh b… |
-| `PAST.T-009` | `event` | `agreed` | `storylines/PAST/PAST.T/PAST.T-009.md` | Bài chín điểm, cãi đến cùng, bẻ roi, lớp 7. Đêm ấy: sổ hai cột, ghét thằng bé cột điện. |
+| `PAST.T-008` | `event` | `superseded` | `storylines/PAST/PAST.T/PAST.T-008.md` | `superseded 10/12`: dùng lại thành [[PAST.T.PV-001]] (node [[PAST.T.PV]], tác giả 10/12). Giữ để tra lịch sử. |
+| `PAST.T-009` | `event` | `superseded` | `storylines/PAST/PAST.T/PAST.T-009.md` | `superseded 10/12`: dùng lại thành [[PAST.T.PV-002]] (node [[PAST.T.PV]], tác giả 10/12). Giữ để tra lịch sử. |
 | `PAST.T-010` | `event` | `agreed` | `storylines/PAST/PAST.T/PAST.T-010.md` | Giấy khen, 47 lượt thích, lớp 8; giải huyện học ít vẫn có (vị trí: proposed); bác Hùng bình luận "con bác năm ngoái giải tỉnh rồi đó"; vỏ… |
 | `PAST.T-011` | `event` | `agreed` | `storylines/PAST/PAST.T/PAST.T-011.md` | Bài văn *Ước mơ của em*, 6,5; họp phụ huynh, "cục đất". |
 | `PAST.T-012` | `event` | `agreed` | `storylines/PAST/PAST.T/PAST.T-012.md` | Phiếu khảo sát tâm lý: trả lời thật thì không ai gọi. |
@@ -184,7 +184,11 @@ Có phần đầu (frontmatter): 383 file. Chưa chuyển sang khuôn mới (leg
 | `PAST.T-025` | `event` | `page` | `storylines/PAST/PAST.T/PAST.T-025.md` | Đề tài nghiên cứu: nhận cả phần của Đức và Lan, tay bận thì cái đau ngủ; thầy Bình hỏi *Tại sao là em?* chưa trả lời được; đề tài lên cấp… |
 | `PAST.T-026` | `event` | `agreed` | `storylines/PAST/PAST.T/PAST.T-026.md` | Thư mục *sau-nay*, *Congratulations.*, đọc một lần rồi không mở. |
 | `PAST.T-027` | `event` | `page` | `storylines/PAST/PAST.T/PAST.T-027.md` | Sáu tháng thực tập ở tòa nhà kính; hết thực tập tháng 9, "không biết dậy sớm để làm gì"; mail summit đến thì nhẹ. |
-| `PAST.T.Q1` | `node` | `proposed` | `storylines/PAST/PAST.T/PAST.T.Q1/PAST.T.Q1.md` | Quãng 1 của [[PAST.T]] viết lại theo hướng 15/11. Tổ chức năm node con `locked 28/11` (tác giả, [[PROP-003]] câu 1); mục tiêu, danh sách … |
+| `PAST.T.PV` | `node` | `proposed` | `storylines/PAST/PAST.T/PAST.T.PV/PAST.T.PV.md` | Node riêng giữa [[PAST.T.Q1]] và [[PAST.T.Q2]] (tác giả 10/12), thêm vào tổ chức `locked 28/11` của [[PAST.T]]. Pivot là một **quá trình*… |
+| `PAST.T.PV-001` | `event` | `proposed` | `storylines/PAST/PAST.T/PAST.T.PV/PAST.T.PV-001.md` | **`proposed 10/12` · Switch *Cách ngắn*** ([[PROP-037]] §4.1; thay hai tờ nháp, `PAST.T-007` xóa 10/12). Bài kiểm tra Toán hết giờ, anh b… |
+| `PAST.T.PV-002` | `event` | `proposed` | `storylines/PAST/PAST.T/PAST.T.PV/PAST.T.PV-002.md` | Bài chín điểm, cãi đến cùng, bẻ roi, lớp 7. Đêm ấy: sổ hai cột, ghét thằng bé cột điện. |
+| `PAST.T.PV.NEN` | `node` | `proposed` | `storylines/PAST/PAST.T/PAST.T.PV/PAST.T.PV.NEN/PAST.T.PV.NEN.md` | Node cụm: mỗi dữ kiện của kho ([[PROP-037]] §4.3, dữ kiện 1–16, bỏ 5) là một mảnh, viết theo [[TEC.interiority.nen-hoi-tuong]]: trước Swi… |
+| `PAST.T.Q1` | `node` | `proposed` | `storylines/PAST/PAST.T/PAST.T.Q1/PAST.T.Q1.md` | Quãng 1 của [[PAST.T]] viết lại theo hướng 15/11. Từ 10/12 Q1 dừng ở lớp 3 (*Mười hai ngày*); kho dữ kiện lớp 4–6 sang [[PAST.T.PV]] (tác… |
 | `PAST.T.Q2` | `node` | `proposed` | `storylines/PAST/PAST.T/PAST.T.Q2/PAST.T.Q2.md` | Quãng 2 của [[PAST.T]] viết lại theo hướng 15/11. Tổ chức năm node con `locked 28/11` (tác giả, [[PROP-003]] câu 1); mục tiêu, danh sách … |
 | `PAST.T.Q3` | `node` | `proposed` | `storylines/PAST/PAST.T/PAST.T.Q3/PAST.T.Q3.md` | Quãng 3 của [[PAST.T]] viết lại theo hướng 15/11. Tổ chức năm node con `locked 28/11` (tác giả, [[PROP-003]] câu 1); mục tiêu, danh sách … |
 | `PAST.T.Q4` | `node` | `proposed` | `storylines/PAST/PAST.T/PAST.T.Q4/PAST.T.Q4.md` | Quãng 4 của [[PAST.T]] viết lại theo hướng 15/11. Tổ chức năm node con `locked 28/11` (tác giả, [[PROP-003]] câu 1); mục tiêu, danh sách … |
@@ -329,7 +333,7 @@ Có phần đầu (frontmatter): 383 file. Chưa chuyển sang khuôn mới (leg
 | `TEC.humor.want-clash` | `style` | `proposed` | `lib/humor/TEC.humor.want-clash.md` | Rút ra khi so bản Claude (viết theo `assets/kho/hai-ky-thuat.md`) với bản tác giả sửa, hai cảnh mẫu 05/11: [[ROM.TN-001]] (dòng 1–7) và [… |
 | `TEC.interiority.ideal-self` | `style` | `proposed` | `lib/interiority/TEC.interiority.ideal-self.md` | Đưa lực kéo ([[B.thuyen-034]]) lên trang qua lời người kể. Phục vụ register R10 ([[REG.noi-tam]], khối nội tâm, `rules/registers.md` §2.6… |
 | `TEC.interiority.modes` | `style` | `agreed` | `lib/interiority/TEC.interiority.modes.md` | Theo cách chia của Dorrit Cohn (*Transparent Minds*, 1978). Khối nội tâm dày (gián tiếp tự do toàn phần) là register [[REG.noi-tam]]; kỹ … |
-| `TEC.interiority.nen-hoi-tuong` | `style` | `agreed` | `lib/interiority/TEC.interiority.nen-hoi-tuong.md` | Trước Switch lớp 6 (*Cách ngắn*, [[PAST.T-008]]; sửa 10/12, [[PROP-037]] §4), anh chưa tự nghiệm lý: anh tính để qua chuyện, không rút ra… |
+| `TEC.interiority.nen-hoi-tuong` | `style` | `agreed` | `lib/interiority/TEC.interiority.nen-hoi-tuong.md` | Trước Switch lớp 6 (*Cách ngắn*, [[PAST.T.PV-001]]; sửa 10/12, [[PROP-037]] §4), anh chưa tự nghiệm lý: anh tính để qua chuyện, không rút… |
 | `TEC.interiority.purposeful-drift` | `style` | `locked` | `lib/interiority/TEC.interiority.purposeful-drift.md` | Ý lan man phải cài cắm điều gì đó về nhân vật hoặc cốt truyện. Thuộc [[STY.default]], bật mặc định; register của tuyến, node hoặc event đ… |
 | `TEC.interiority.reasoning-chain` | `style` | `proposed` | `lib/interiority/TEC.interiority.reasoning-chain.md` | Kỹ thuật cho ba trường hợp của [[LAW.naming.pov-thuyen]]. Luật nói khi nào được gọi tên; kỹ thuật này nói gọi tên, hoặc không gọi tên, bằ… |
 | `TEC.interiority.self-inference` | `style` | `agreed` | `lib/interiority/TEC.interiority.self-inference.md` | Nhân vật tự dựng một lời giải thích từ dữ kiện thiếu: về động cơ người khác ("bố không muốn biết"), về chính mình ("mình nhìn sai"), hay … |

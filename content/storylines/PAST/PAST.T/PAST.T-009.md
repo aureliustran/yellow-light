@@ -2,8 +2,8 @@
 id: PAST.T-009
 kind: event
 parent: "[[PAST.T]]"
-status: agreed
-updated: 2026-11-10
+status: superseded
+updated: 2026-12-10
 date: "2017-04"
 serves: ["[[PAST.T#^G1]]"]
 event: "Bài chín điểm, cãi đến cùng, bẻ roi, lớp 7. Đêm ấy: sổ hai cột, ghét thằng bé cột điện."
@@ -11,11 +11,12 @@ participants: ["[[CH.thuyen]]"]
 axis: [AX1, AX4, AX9]
 level: "EXL 3"
 beliefs: "B.thuyen-006; B.thuyen-010; B.thuyen-029"
-aliases: [QK.T 1.7]
 sources:
   - "_archive/tuyen/qua-khu/thuyen.md §1–3"
 ---
 # PAST.T-009 · 1.7
+
+`superseded 10/12`: dùng lại thành [[PAST.T.PV-002]] (node [[PAST.T.PV]], tác giả 10/12). Giữ để tra lịch sử.
 
 Bài chín điểm, cãi đến cùng, bẻ roi, lớp 7. Đêm ấy: sổ hai cột, ghét thằng bé cột điện.
 

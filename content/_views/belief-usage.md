@@ -10,30 +10,30 @@ Sinh bởi `npm run canon:check` từ `beliefs` của node, tình tiết và `be
 | `B.nhi-004` | — | `PAST.N-003` | — |  |
 | `B.nhi-005` | — | — | — | chờ |
 | `B.nhi-006` | `ROM.TN` | — | — |  |
-| `B.thuyen-001` | `ROM.TN` | `PAST.T-001` | — |  |
-| `B.thuyen-002` | — | — | — | chờ |
-| `B.thuyen-006` | — | — | — | chờ |
+| `B.thuyen-001` | `ROM.TN` | `PAST.T-001` | `PAST.T.PV-001` |  |
+| `B.thuyen-002` | — | — | `PAST.T.PV-001` | chờ |
+| `B.thuyen-006` | — | `PAST.T.PV-002` | — |  |
 | `B.thuyen-007` | — | `PAST.T-010` | — |  |
 | `B.thuyen-009` | — | — | — | chờ |
-| `B.thuyen-010` | — | — | — | chờ |
+| `B.thuyen-010` | — | `PAST.T.PV-002` | — |  |
 | `B.thuyen-011` | — | — | — | chờ |
 | `B.thuyen-014` | `PAST.T.Q2`, `PAST.T.Q3`, `ROM.TN` | — | — |  |
 | `B.thuyen-016` | `PAST.T.Q4` | — | — |  |
 | `B.thuyen-018` | `PAST.T.Q4` | `PAST.T-020` | — |  |
 | `B.thuyen-020` | — | — | — | chờ |
-| `B.thuyen-021` | `PAST.T.Q2`, `PAST.T.Q3`, `PAST.T.Q4`, `ROM.TN` | `PAST.T-016` | — |  |
+| `B.thuyen-021` | `PAST.T.PV`, `PAST.T.Q3`, `PAST.T.Q4`, `ROM.TN` | `PAST.T-016` | `PAST.T.PV-001` |  |
 | `B.thuyen-022` | `PAST.T.Q2`, `PAST.T.Q5` | — | — |  |
 | `B.thuyen-023` | `PAST.T.Q4` | `PAST.T-024`, `THR.LAB-001` | — |  |
 | `B.thuyen-024` | `PAST.T.Q4`, `ROM.TN` | `FAM.T-001` | — |  |
-| `B.thuyen-025` | — | — | — | chờ |
+| `B.thuyen-025` | — | `PAST.T.PV-001` | — |  |
 | `B.thuyen-026` | — | — | — | chờ |
-| `B.thuyen-027` | `PAST.T.Q2` | — | — |  |
-| `B.thuyen-029` | `PAST.T.Q2`, `PAST.T.Q3`, `PAST.T.Q4`, `ROM.TN` | — | — |  |
+| `B.thuyen-027` | `PAST.T.PV` | — | `PAST.T.PV-002` |  |
+| `B.thuyen-029` | `PAST.T.PV`, `PAST.T.Q3`, `PAST.T.Q4`, `ROM.TN` | — | `PAST.T.PV-001`, `PAST.T.PV-002` |  |
 | `B.thuyen-030` | `ROM.TN` | — | — |  |
 | `B.thuyen-031` | — | `THR.LAB-001` | — |  |
 | `B.thuyen-032` | — | — | — | chờ |
-| `B.thuyen-033` | — | — | — | chờ |
-| `B.thuyen-034` | `PAST.T.Q2`, `ROM.TN` | `X-011-001` | — |  |
+| `B.thuyen-033` | — | — | `PAST.T.PV-001` | chờ |
+| `B.thuyen-034` | `PAST.T.PV`, `ROM.TN` | `X-011-001` | `PAST.T.PV-001` |  |
 | `B.thuyen-035` | — | — | — | chờ |
 | `B.thuyen-036` | `ROM.TN` | — | — |  |
 | `B.thuyen-037` | `PAST.T.Q2`, `PAST.T.Q3` | `ROM.TN-003`, `THR.LAB-001` | — |  |

@@ -25,6 +25,6 @@ Cụm: [[CH.thuyen.beliefs#C3 · Lời nói|C3 · Lời nói]]
 - **children:** B.thuyen-006
 - **other-face:** none
 - **age:** lớp 6 đến 7 (chặng hiện sinh 3; sửa 10/12; trước 10/12: lớp 3 đến 5 → lớp 6 đến 7, chặng hiện sinh 2→3, bảng `existential` của [[CH.thuyen.voice]]; trước 13/11: `EXL 2→3`)
-- **origin:** phích vỡ, lớp 4 là dữ kiện (mảnh; [[PROP-037]] §4.3 số 1); nấc đầu rút ra khi soát lại ở *Cách ngắn* (lớp 6, [[PAST.T-008]]), cùng dữ kiện 16 (bác Hùng: "Láo"); nối lớp 9 sang lớp 10 (nấc cuối). Sửa 10/12; bản trước: PAST.T 1.3: phích vỡ, lớp 4 (nấc đầu)
+- **origin:** phích vỡ, lớp 4 là dữ kiện (mảnh; [[PROP-037]] §4.3 số 1); nấc đầu rút ra khi soát lại ở *Cách ngắn* (lớp 6, [[PAST.T.PV-001]]), cùng dữ kiện 16 (bác Hùng: "Láo"); nối lớp 9 sang lớp 10 (nấc cuối). Sửa 10/12; bản trước: PAST.T 1.3: phích vỡ, lớp 4 (nấc đầu)
 - **consumed (nguồn cũ):** gốc chuỗi tên lửa (FN.thuyen.lang-kinh); THR.LAB: sửa lỗi người khác, không tranh công; ghen không gọi tên (từ B.thuyen-003)
 - **status-note:** `locked 10/11` · alias `NT-33`, `NT-03`, "Đúng chỉ thắng khi đứng trên cao"

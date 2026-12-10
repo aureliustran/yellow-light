@@ -19,7 +19,7 @@ Từ Switch: anh không nhường theo quán tính nữa; anh tự chọn phần
 
 ```
 in        cùng áp lực như [[FN.thuyen.nhuong]]: giữ hay buông, trước người có quyền quyết thay anh
-when      từ Switch lớp 6 ([[PAST.T-008]]); ra mặt từ đêm bẻ roi lớp 7 ([[PAST.T-009]])
+when      từ Switch lớp 6 ([[PAST.T.PV-001]]); ra mặt từ đêm bẻ roi lớp 7 ([[PAST.T.PV-002]])
 body      đọc tình huống, đếm dữ kiện (cái cân, [[B.thuyen-021]])
           → hỏi "lúc này đáng lẽ phải làm gì", không hỏi "tại sao"
           → liệt kê các lối: lối nào cũng thiệt ([[B.thuyen-029]] vế d)

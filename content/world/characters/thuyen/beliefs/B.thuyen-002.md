@@ -23,6 +23,6 @@ Cụm: [[CH.thuyen.beliefs#C6 · Thứ mình trân trọng|C6 · Thứ mình tr�
   - `dien-giai` · đại học: *Niềm đam mê dành cho một thứ vô dụng là một khoản đầu tư không có lợi nhuận, và không ai bảo hộ một khoản đầu tư như vậy. Nhưng nếu tao tìm được cho nó một công dụng, nó sẽ được bảo hộ như mọi thứ hữu ích khác. Vậy tao không từ bỏ thứ mình trân trọng; tao biến nó thành một sản phẩm.*
 - **other-face:** none
 - **age:** lớp 6 đến 7 (chặng hiện sinh 3; dữ kiện từ lớp 3; sửa 10/12; trước 10/12: mầm non đến lớp 3 → lớp 3 đến 5, chặng hiện sinh 1→2, bảng `existential` của [[CH.thuyen.voice]]; trước 13/11: `EXL 1→2`)
-- **origin:** `10/12` ([[PROP-037]] §4): *Mười hai ngày* (`PAST.T.Q1-001`, lớp 3) là dữ kiện; ngộ nhận rút ra khi soát lại ở *Cách ngắn* (lớp 6, [[PAST.T-008]]); "thứ mình yêu" đổi thành "thứ mình trân trọng" (tác giả 10/12). Bản trước 10/12: PAST.T 1.2: tinh vân trong xe rác (lớp 3); từ 22/11: những tinh vân xám trên bản photo trong xe rác ([[OBJ-002]])
+- **origin:** `10/12` ([[PROP-037]] §4): *Mười hai ngày* (`PAST.T.Q1-001`, lớp 3) là dữ kiện; ngộ nhận rút ra khi soát lại ở *Cách ngắn* (lớp 6, [[PAST.T.PV-001]]); "thứ mình yêu" đổi thành "thứ mình trân trọng" (tác giả 10/12). Bản trước 10/12: PAST.T 1.2: tinh vân trong xe rác (lớp 3); từ 22/11: những tinh vân xám trên bản photo trong xe rác ([[OBJ-002]])
 - **consumed (nguồn cũ):** ROM.TN × PAST: ngoại khóa "tinh vân" ở arcade vũ trụ; THR.DR: drone không có thị trường
 - **status-note:** `locked 10/11` · alias `NT-02`

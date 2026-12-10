@@ -19,7 +19,7 @@ sources:
 ---
 # TEC.interiority.nen-hoi-tuong · Khuôn bốn bước của NEN
 
-Trước Switch lớp 6 (*Cách ngắn*, [[PAST.T-008]]; sửa 10/12, [[PROP-037]] §4), anh chưa tự nghiệm lý: anh tính để qua chuyện, không rút ra quy luật. Vì vậy mảnh của `NEN` chỉ ghi dữ kiện, không có kết luận nhân sinh; không có kết luận thì không gọi tên cảm xúc ([[LAW.naming.emotion]] C1: gọi tên phải có mục đích; `rules/naming/goi-ten-cam-xuc.md` §4a luật 1). Người đọc nhận ra cảm xúc; nhân vật thì không.
+Trước Switch lớp 6 (*Cách ngắn*, [[PAST.T.PV-001]]; sửa 10/12, [[PROP-037]] §4), anh chưa tự nghiệm lý: anh tính để qua chuyện, không rút ra quy luật. Vì vậy mảnh của `NEN` chỉ ghi dữ kiện, không có kết luận nhân sinh; không có kết luận thì không gọi tên cảm xúc ([[LAW.naming.emotion]] C1: gọi tên phải có mục đích; `rules/naming/goi-ten-cam-xuc.md` §4a luật 1). Người đọc nhận ra cảm xúc; nhân vật thì không.
 
 ## steps
 

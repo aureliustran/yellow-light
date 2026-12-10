@@ -2,7 +2,7 @@
 id: PAST.T-008
 kind: event
 parent: "[[PAST.T]]"
-status: proposed
+status: superseded
 updated: 2026-12-10
 span: "lớp 6 (2015–16)"
 serves: ["[[PAST.T#^G1]]"]
@@ -11,13 +11,14 @@ participants: ["[[CH.thuyen]]"]
 axis: [AX3]
 level: "EXL 3"
 beliefs: "B.thuyen-021; B.thuyen-025 (mầm)"
-aliases: [QK.T 1.6]
 sources:
   - "_archive/tuyen/qua-khu/thuyen.md §1–3"
   - "_archive/tuyen/qua-khu/thuyen-hai-cai-toi.md §2.1"
   - "_archive/tuyen/qua-khu/thuyen-hai-cai-toi.md §2.2 (T3b)"
 ---
 # PAST.T-008 · 1.6
+
+`superseded 10/12`: dùng lại thành [[PAST.T.PV-001]] (node [[PAST.T.PV]], tác giả 10/12). Giữ để tra lịch sử.
 
 **`proposed 10/12` · Switch *Cách ngắn*** ([[PROP-037]] §4.1; thay hai tờ nháp, `PAST.T-007` xóa 10/12). Bài kiểm tra Toán hết giờ, anh buộc phải làm tắt theo cách của mình. Cô Toán giơ bài lên trước lớp: "Cả lớp xem bạn Thuyên giải.", hỏi cách giải, khen cách ngoài sách. Kết quả phơi ra trước cả lớp; cảm xúc của anh là **nghi ngờ** ("hay cô nói cho vui"), không phải ngại. Vì nghi, anh đếm vở bạn: không phải ai cũng làm được (dữ kiện đầu tiên anh đếm). Rồi anh soát lại các cặp dữ kiện cũ trong đầu; [[B.thuyen-021]] ráp ở đây; [[B.thuyen-029]] vế a–d thành `ngo-nhan`. Hành vi đầu tiên của 021: [[FN.thuyen.hai-to-nhap]] (cách sách cho người chấm, cách ngắn của mình).
 

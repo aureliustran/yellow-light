@@ -18,7 +18,7 @@ Làm hai sản phẩm: một bản để nộp, một bản để giữ.
 
 ```
 in        phải nộp một thứ cho người chấm theo chuẩn của họ: một bài làm, một câu trả lời, một cảm xúc
-when      từ lớp 6 (*Cách ngắn*, [[PAST.T-008]]: cách sách cho người chấm, cách ngắn của mình); áp cho cảm xúc từ lớp 9 (phiếu khảo sát, [[PAST.T-012]])
+when      từ lớp 6 (*Cách ngắn*, [[PAST.T.PV-001]]: cách sách cho người chấm, cách ngắn của mình); áp cho cảm xúc từ lớp 9 (phiếu khảo sát, [[PAST.T-012]])
 body      làm bản trình nộp theo chuẩn của người chấm → giữ bản thật theo chuẩn của mình
           → với cảm xúc: đưa câu trả lời khớp barem, giữ sự thật bên trong lại
 out       hai sản phẩm; người chấm chỉ thấy một
