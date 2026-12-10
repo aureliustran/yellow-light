@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07",
+ "generated": "2026-12-10",
  "phases": [
   "OPEN",
   "P1",
@@ -2826,6 +2826,16 @@
    "layer": "foundation",
    "kind": "schema",
    "status": "agreed",
+   "weight": {},
+   "effective": ""
+  },
+  {
+   "id": "STO.chui",
+   "path": "storage/STO.chui.md",
+   "title": "STO.chui · Kho chữ chửi",
+   "layer": "legacy",
+   "kind": "store",
+   "status": "proposed",
    "weight": {},
    "effective": ""
   },
@@ -8373,6 +8383,11 @@
    "type": "link"
   },
   {
+   "s": "LAW.dialect.ha-tinh",
+   "t": "FAM.T",
+   "type": "link"
+  },
+  {
    "s": "LAW.disclosure.purpose",
    "t": "ART.0",
    "type": "basis"
@@ -8648,9 +8663,19 @@
    "type": "link"
   },
   {
+   "s": "chui-bay-thiet-ke",
+   "t": "LAW.swearing.levels",
+   "type": "link"
+  },
+  {
    "s": "LAW.swearing.levels",
    "t": "ART.0",
    "type": "basis"
+  },
+  {
+   "s": "LAW.swearing.levels",
+   "t": "STO.chui",
+   "type": "data"
   },
   {
    "s": "LAW.swearing.levels",
@@ -8659,7 +8684,17 @@
   },
   {
    "s": "LAW.swearing.levels",
+   "t": "STO.chui",
+   "type": "sources"
+  },
+  {
+   "s": "LAW.swearing.levels",
    "t": "LAW.default",
+   "type": "link"
+  },
+  {
+   "s": "LAW.swearing.levels",
+   "t": "STO.chui",
    "type": "link"
   },
   {
@@ -8990,6 +9025,31 @@
   {
    "s": "SCH.value",
    "t": "SPEC.model",
+   "type": "link"
+  },
+  {
+   "s": "STO.chui",
+   "t": "chui-bay-thiet-ke",
+   "type": "sources"
+  },
+  {
+   "s": "STO.chui",
+   "t": "registers",
+   "type": "sources"
+  },
+  {
+   "s": "STO.chui",
+   "t": "SCH.store",
+   "type": "link"
+  },
+  {
+   "s": "STO.chui",
+   "t": "LAW.swearing.levels",
+   "type": "link"
+  },
+  {
+   "s": "STO.chui",
+   "t": "STO.ha-tinh",
    "type": "link"
   },
   {
@@ -17859,12 +17919,27 @@
   },
   {
    "s": "registers",
+   "t": "STO.chui",
+   "type": "ref"
+  },
+  {
+   "s": "registers",
    "t": "PROP-011",
+   "type": "ref"
+  },
+  {
+   "s": "chui-bay-thiet-ke",
+   "t": "STO.chui",
    "type": "ref"
   },
   {
    "s": "LAW.swearing.levels",
    "t": "chui-bay-thiet-ke",
+   "type": "ref"
+  },
+  {
+   "s": "LAW.swearing.levels",
+   "t": "registers",
    "type": "ref"
   },
   {
