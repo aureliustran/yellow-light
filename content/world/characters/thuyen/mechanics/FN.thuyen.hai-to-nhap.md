@@ -29,5 +29,5 @@ render    none
 
 ## notes
 
-- 10/12 (tác giả): B.thuyen-005, B.thuyen-008 xóa; chúng là cách đối phó, cách giải quyết vấn đề thông minh mà Claude đã đọc từ sự kiện rồi gán thành niềm tin. Hàm này là chỗ duy nhất giữ hành vi. Hình tượng hai tờ nháp (sự kiện lớp 6) bỏ, thay bằng *Cách ngắn* ([[PROP-037]] §4.1); id giữ để liên kết cũ còn dùng.
+- 10/12 (tác giả): B.thuyen-005, B.thuyen-008 xóa; chúng là cách đối phó, cách giải quyết vấn đề thông minh mà Claude đã đọc từ sự kiện rồi gán thành niềm tin. Hàm này là chỗ duy nhất giữ hành vi. Hình tượng hai tờ nháp (sự kiện lớp 6) bỏ, thay bằng *Cách ngắn* ([[PROP-037]] §4.1); id giữ để liên kết cũ còn dùng. Chữ "tờ thứ hai" giữ (tác giả 10/12): ở mạch hiện tại, anh gọi bản giữ lại là tờ thứ hai.
 - Migrate 13/11 từ B.thuyen-005 (toàn bộ) và phần cách đối phó của B.thuyen-008. Thân hàm do Claude dựng từ định nghĩa niềm tin, chờ tác giả.

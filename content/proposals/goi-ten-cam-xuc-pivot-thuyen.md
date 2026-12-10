@@ -175,11 +175,11 @@ Giữ "Thi có ra không?" (cố định bởi cảnh nhận lab); đặt cạnh
 | `FN.thuyen.nhuong`, `FN.thuyen.ung-pho` | tạo mới, `proposed` | mới |
 | `B.thuyen-005`, `B.thuyen-008`, `PAST.T-007` | **đã xóa 10/12**; các chỗ trỏ tới chuyển sang [[FN.thuyen.hai-to-nhap]] (021, 024, 002, 034, `CH.thuyen.voice`, `CH.thuyen.beliefs`, `CH.thuyen.mechanics`, V.thuyen-010, FN cai-toi, nang-khieu, [[PAST.T-012]], 015, 017, [[ROM.TN]], ROM.TN-003, bảng của [[PAST.T]]) | xong |
 | [[PAST.T-008]] | **đã ghi 10/12**: Switch *Cách ngắn*, cách viết giữ từ tờ nháp | xong |
-| Q-053 (`canon/cau-hoi.md`) | thư mục *nhap* làm "tờ thứ hai": chữ "tờ thứ hai" còn dùng không | chờ |
+| Q-053 (`canon/cau-hoi.md`) | chữ "tờ thứ hai" giữ (tác giả 10/12); không cần sửa | xong |
 
 ## 6 · Câu hỏi còn mở
 
-1. **Chữ "tờ thứ hai"** ở mạch hiện tại (ROM.TN P2, Q-053 thư mục *nhap*): giữ làm cách anh gọi bản giữ lại, hay đổi? [[PAST.T-017]], [[ROM.TN]] tạm ghi "bản giữ lại".
+1. ~~Chữ "tờ thứ hai"~~: giữ (tác giả 10/12), là cách anh gọi bản giữ lại của [[FN.thuyen.hai-to-nhap]] ở mạch hiện tại (ROM.TN P2, [[PAST.T-017]], Q-053 thư mục *nhap*).
 2. ~~Lịch lớp 6~~ (bỏ tờ nháp thì hết ràng buộc `2015-12`; chỉ cần dữ kiện 11 đứng trước *Cách ngắn*). ~~"Không ở lớp học"~~: chỉ áp cho Turn; Switch ở lớp học (tác giả 10/12 chọn sự kiện trong giờ kiểm tra).
 3. **Khoảng trống bối cảnh** (mỗi vế cần ít nhất hai bối cảnh): 029.a có thể nghiêng hết về nhà; 021.b có thể chỉ ở nhà; 021.d chỉ ở trường. Lớp của dữ kiện 8, 9, 10 chưa ghi.
 4. [[B.thuyen-029]]: chữ *chịu* trên trang (tên thiết kế *Chịu đựng / Nhận lại* dùng chữ của bộ chịu đựng, vốn chỉ cái gối được nói; [[CH.thuyen.voice]] `lexicon`, DV-001): (a) đêm bẻ roi là lần đầu anh lấy chữ của cái gối đem vào phép tính, hay (b) không dùng chữ ấy trên trang? Vế *Thằng bé ấy không có gì để người ta sợ, nên người ta đánh* chuyển sang [[B.thuyen-027]] làm mầm?
