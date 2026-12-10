@@ -1,7 +1,7 @@
 ---
 id: FN.thuyen.ung-pho
 kind: function
-status: proposed
+status: agreed
 updated: 2026-12-10
 parent: "[[CH.thuyen.mechanics]]"
 type: method
@@ -32,5 +32,5 @@ render    từ Switch, gọi tên theo [[LAW.naming.pov-thuyen]]; đỉnh suy lu
 
 ## notes
 
-- Kiểu `method`, sinh từ `tactics` của [[V.thuyen-014]] (10/12). Thân hàm do Claude dựng từ R5 và [[PROP-037]] §4, chờ tác giả.
+- Kiểu `method`, sinh từ `tactics` của [[V.thuyen-014]] (10/12). Thân hàm do Claude dựng từ R5 và [[PROP-037]] §4; tác giả duyệt 10/12.
 - Vào chỗ của [[FN.thuyen.nhuong]] qua operator `Switch` ([[PROP-033]] bản 3).

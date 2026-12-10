@@ -4626,7 +4626,7 @@
    "title": "FN.thuyen.nhuong",
    "layer": "world",
    "kind": "function",
-   "status": "proposed",
+   "status": "agreed",
    "weight": {},
    "effective": ""
   },
@@ -4686,7 +4686,7 @@
    "title": "FN.thuyen.ung-pho",
    "layer": "world",
    "kind": "function",
-   "status": "proposed",
+   "status": "agreed",
    "weight": {},
    "effective": ""
   },

@@ -1,7 +1,7 @@
 ---
 id: FN.thuyen.nhuong
 kind: function
-status: proposed
+status: agreed
 updated: 2026-12-10
 parent: "[[CH.thuyen.mechanics]]"
 aliases: [fn.thuyen.nhuong, nhường]
@@ -28,5 +28,5 @@ render    mảnh hồi tưởng theo [[TEC.interiority.nen-hoi-tuong]]
 
 ## notes
 
-- Chưa xếp kiểu (`innate` hay `method`): hàm chạy trước khi anh có niềm tin, nên không sinh từ `tactics` của một value. Thân hàm do Claude dựng từ R5 và [[PROP-037]] §4, chờ tác giả.
+- Chưa xếp kiểu (`innate` hay `method`): hàm chạy trước khi anh có niềm tin, nên không sinh từ `tactics` của một value. Thân hàm do Claude dựng từ R5 và [[PROP-037]] §4; tác giả duyệt 10/12.
 - Ở Switch, operator `Switch(FN.thuyen.nhuong, FN.thuyen.ung-pho)` thay hàm này bằng [[FN.thuyen.ung-pho]] ([[PROP-033]] bản 3).
