@@ -147,6 +147,16 @@ Lá rút từ nền theo [[PAST]] R5. Dữ kiện 5 bỏ (tác giả 10/12); s�
 
 Giữ "Thi có ra không?" (cố định bởi cảnh nhận lab); đặt cạnh nó lời lèm bèm của mẹ: "[[ht: Mi đạ nỏ có trự chi trong đầu rồi, trốc như trốc tru rồi thì lo mà in đề, in bài tập ra mà làm. In mấy cấy ni mần chi? || Mày đã chẳng có chữ gì trong đầu rồi, đầu như đầu trâu rồi thì lo mà in đề, in bài tập ra mà làm. In mấy cái này làm gì?]]", rồi một lệnh lạc đề: "ra quét cấy sân tê". Bố: "[[ht: Cầm đi bỏ. || Đem đi bỏ.]]" (chốt 10/12; "cầm" = mang, [[STO.ha-tinh]]; động tác của bàn tay dẫn vào nhịp tự tay đưa).
 
+### 4.8 Mở pivot: triển lãm thiên văn `chốt 10/12`
+
+Tác giả 10/12. Mạch hiện tại **giữ khoảng cách kể** giữa Q1 và pivot: Q1 khép rồi mạch hiện tại đi tiếp, không nối thẳng. Pivot mở bằng một cảnh ở hiện tại:
+
+1. **Triển lãm thiên văn / kính thiên văn.** Anh đi **trước**, không đi cùng Nhi (đi cùng Nhi thì pivot kể quá muộn). Ở đó có **bản in đẹp** của cuốn tinh vân, cùng tên ([[OBJ-002]] `meaning`, bản in 2024). Anh lật đến cuối và thấy thiếu đúng một thứ: **bài đăng**. Bản in **cắt cả lời cuối**; cuối sách chỉ có **họ tên thật** của người dịch, không có `hanhtinh_nho`. Anh biết chính xác thiếu cái gì; không gọi tên cảm xúc, cái "biết chính xác" là chỗ đặt sức nặng.
+2. **Thiếu bài đăng → hồi tưởng cảnh xé trang.** Ở *Mười hai ngày* nhịp 4 ([[PROP-036]] §2), trước khi tự tay đưa bản photo, anh chỉ có một ý "phải làm gì đó", không nói là gì; cảnh xé **không lên trang ở Q1**. Đến đây mới kể: anh đã xé mấy tờ khỏi bản photo, trong đó có bài văn, rồi mới đưa phần còn lại. Bản photo vẫn vào xe rác ([[OBJ-002]] `identity` `locked` không đổi). Xé là cách ứng phó khôn, không sinh niềm tin (cùng tinh thần 005, 008 đã xóa).
+3. **Mạch pivot chạy tiếp:** kho (§4.3) → *Cách ngắn* (Switch, lớp 6) → đêm bẻ roi (Turn, lớp 7). **Đọc lại bài văn ở đêm bẻ roi**, trên chính tờ đã xé (khớp [[OBJ-002]] `meaning`: "lớp 7 (đêm bẻ roi) hiểu chữ 'cái giá'"). Bài văn nuôi [[B.thuyen-029]] ("Mọi giấc mơ lớn đều có cái giá của nó", "Người mơ hiếm khi là người trả giá một mình"; cách hiểu lệch lớp 3 "trả giá là mặc cả ở chợ" thành đúng một cách méo: chỉ mặc cả được trả cái nào, [[V.thuyen-014]]) và [[B.thuyen-024]] ("những người chỉ mong bạn sống yên ổn như họ"). Đọc chọn lọc như lớp 3: ngón tay trượt qua "ghê tởm" và "đừng bao giờ quên ai đang cùng bạn trả giá". Chỉ trích câu từ bài văn `locked`, không thêm chữ.
+4. **Về sau, đi cùng Nhi:** anh đã đi rồi nên thuộc lối đi và biết góc chụp nào đẹp; người đọc biết vì sao, Nhi thì không.
+5. **Hạt giống:** bản đẹp ghi tên thật của ông, bản cũ ghi `hanhtinh_nho`; hai cái tên cho phép một **cuộc gặp gỡ sau này** (tác giả 10/12, chưa thiết kế).
+
 ## 5 · Đã đưa vào framework
 
 | Chỗ | Việc |
@@ -187,3 +197,4 @@ Bảng gốc:
 5. ~~Liều C3 ngoài QK.T quãng 1~~ (chốt 10/12): tối đa một đỉnh mỗi chương, chỉ ở chỗ mạch suy luận chạm một niềm tin; chuỗi đối ứng tính là một đỉnh ([[LAW.naming.pov-thuyen]] C3).
 6. ~~*Mười hai ngày* nhịp 4~~ (chốt 10/12): "[[ht: Cầm đi bỏ. || Đem đi bỏ.]]"; ví dụ ở [[LAW.dialect.ha-tinh]] đổi theo.
 7. ~~Trước khi viết node và event Q1~~ (tác giả 10/12): (a) viết tay `PAST.T.Q1.NEN` và `PAST.T.Q1-001` theo schema hiện có, engine của [[PROP-033]] để sau; (b) kho dữ kiện lớp 4–6 (§4.3) vào một node cụm nền mới ở đầu `PAST.T.Q2`, trước *Cách ngắn*; (c) đêm bẻ roi chuyển id sang Q2.
+8. ~~Pivot mở bằng gì~~ (chốt 10/12): cảnh triển lãm thiên văn ở hiện tại, giữ khoảng cách kể sau Q1 (§4.8). Còn mở: (a) cảnh triển lãm ở giai đoạn nào, đi vì việc gì; buổi đi cùng Nhi có thành event riêng không; (b) tên thật của người dịch; (c) mốc "lớp 11 hiểu vế 'người xung quanh'" ([[OBJ-002]] `meaning`) khi 024 đã chạm câu ấy ở lớp 7; (d) node chứa chuỗi pivot: cụm nền đầu Q2 (câu 7) hay node riêng giữa Q1 và Q2 (đề xuất `PAST.T.PV`, chưa duyệt).

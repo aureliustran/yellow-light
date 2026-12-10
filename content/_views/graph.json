@@ -7499,6 +7499,21 @@
   },
   {
    "s": "PROP-037",
+   "t": "OBJ-002",
+   "type": "link"
+  },
+  {
+   "s": "PROP-037",
+   "t": "V.thuyen-014",
+   "type": "link"
+  },
+  {
+   "s": "PROP-037",
+   "t": "B.thuyen-024",
+   "type": "link"
+  },
+  {
+   "s": "PROP-037",
    "t": "LAW.naming.emotion",
    "type": "link"
   },
@@ -7535,11 +7550,6 @@
   {
    "s": "PROP-037",
    "t": "FN.thuyen.ung-pho",
-   "type": "link"
-  },
-  {
-   "s": "PROP-037",
-   "t": "V.thuyen-014",
    "type": "link"
   },
   {
@@ -16395,6 +16405,11 @@
   {
    "s": "OBJ-002",
    "t": "OBJ-001",
+   "type": "link"
+  },
+  {
+   "s": "OBJ-002",
+   "t": "PROP-037",
    "type": "link"
   },
   {

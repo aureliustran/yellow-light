@@ -62,7 +62,7 @@ Event riêng, không theo khuôn của `NEN` (tác giả 7/12). Là động lự
 | 1. Hiệu sách | bốn lần nói chuyện với ông trông hiệu ([[OBJ-002]] mục `talks`); lần 4 là cảnh đọc trang cuối (bài đăng dán vào sách), "Hiểu một nửa ạ", "Cái giá của bầu trời là bao nhiêu tiền?" / "Ông cũng chưa trả xong."; ông bảo đi photo, mang cuốn sách đi; anh trả tiền photo bằng phong bao của mình |
 | 2. Mười hai ngày | đọc lén bản photo theo lịch họp tổ dân phố của mẹ (kế hoạch chạy trơn mười một ngày); con thạch sùng; ba tờ pơ-luya đồ con cua; trong đầu ông kỹ sư vẫn trả lời |
 | 3. Kể ba người | mẹ nhặt rau, cô chấm vở, bố xem thời sự; không ai nghe; đặt sát nhịp 1 để thấy đối lập với ông |
-| 4. Ngày thứ mười hai | xe bố thủng săm, không có tiếng máy; "Thi có ra không?" (cố định bởi cảnh nhận lab); "[[ht: Cầm đi bỏ. || Đem đi bỏ.]]" (chốt 10/12, [[PROP-037]] §4.7); hai mươi ba bước, tự tay đưa; một câu cãi bố soạn đủ trong miệng mà không nói (câu pivot sẽ nói thành tiếng) |
+| 4. Ngày thứ mười hai | xe bố thủng săm, không có tiếng máy; "Thi có ra không?" (cố định bởi cảnh nhận lab); "[[ht: Cầm đi bỏ. || Đem đi bỏ.]]" (chốt 10/12, [[PROP-037]] §4.7); hai mươi ba bước, tự tay đưa; trước khi đưa, một ý "phải làm gì đó", không nói là gì (cảnh xé trang không lên trang ở Q1, kể ở cảnh mở pivot, chốt 10/12, [[PROP-037]] §4.8); một câu cãi bố soạn đủ trong miệng mà không nói (câu pivot sẽ nói thành tiếng) |
 | 5. Sau đó | trận đòn, ngắn, giữ khoảng cách; sáng sau "con bổ xe", cô không hỏi tiếp; ba tờ pơ-luya còn trong hộp bút |
 
 - **Mẫu:** `assets/samples/mau-muoi-hai-ngay-trang-cuoi.md` (nhịp 1, lần 4).
