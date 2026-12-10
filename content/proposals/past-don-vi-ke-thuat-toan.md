@@ -2,10 +2,10 @@
 id: PROP-033
 kind: proposal
 status: proposed
-updated: 2026-12-05
+updated: 2026-12-10
 by: PAST
 aliases: ["past-don-vi-ke-thuat-toan", "đơn vị kể", "thuật toán mảnh và chốt"]
-touches: ["[[PAST]]", "[[PAST.T.Q1]]", "[[OP]]", "[[SCH.event]]", "[[SCH.node]]", "[[SCH.belief]]", "[[SCH.generator]]"]
+touches: ["[[PAST]]", "[[PAST.T.Q1]]", "[[OP]]", "[[SCH.event]]", "[[SCH.node]]", "[[SCH.belief]]", "[[SCH.generator]]", "[[PROP-037]]", "[[FN.thuyen.nhuong]]", "[[FN.thuyen.ung-pho]]"]
 sources:
   - "tác giả 5/12: \"niềm tin có thể là được chốt qua nhiều sự kiện, cũng như 1 sự kiện có thể làm biểu hiện hoặc nguyên nhân cho nhiều niềm tin … điểm chốt để đọc ra niềm tin k nhất thiết phải ở past.t\""
   - "tác giả 5/12: \"chỉ cần gom cụm lại và kể theo 1 mạch tuyến tính với độ dài từ ngắn đến trung bình … các niềm tin được kể ở tình tiết sau ở mạch hiện tại cũng k cần kể event past.t mờ đã đc kể, chỉ cần nhắc lại\""
@@ -16,6 +16,13 @@ sources:
   - "[[docs/framework/workflow|docs/framework/workflow.md]] (operator, generator, service, `agreed 01/12`); [[OP]]; [[GEN.reveal]]; [[GEN.embed]]"
 ---
 # PROP-033 · Đơn vị kể của PAST: model, engine và kiểm
+
+## bản 3 · `Switch` (10/12, [[PROP-037]] §4.1)
+
+Bổ sung cho pivot đã ráp; chưa sửa schema, engine hay code.
+
+- **operator `Switch(from FN, to FN)`**, slot `act` của `GEN.form`: từ đơn vị chứa Switch trở đi, `move` của Thuyên là `to`. Cặp duy nhất hiện có: `Switch(`[[FN.thuyen.nhuong]]`, `[[FN.thuyen.ung-pho]]`)`, ở *Cách ngắn* ([[PAST.T-008]], lớp 6). `pre`: các dữ kiện nuôi [[B.thuyen-021]] đã có trước `ctx.Date`. `effect`: lần đầu anh đếm, soát lại các cặp dữ kiện cũ; 021 ráp; 029 vế a–d thành `ngo-nhan`.
+- **slot `Turn` của các đơn vị Q1 là `none`**: Q1 chỉ dựng nền, không sinh niềm tin ([[PAST.T.Q1]] G1 sửa 10/12). `Turn` đầu tiên của tuyến là ở Switch; `Turn` của 029 vế e ở đêm bẻ roi ([[PAST.T-009]]).
 
 ## summary
 
@@ -87,7 +94,7 @@ func form(ctx Ctx, b B, lens FN, move FN, pressure Beat, obj ...OBJ, pieces ...B
 
     read, err := Call(ctx, lens, pressure)             // slot: Call | Misfire  (R5: đọc đúng | chậm, sai do thiếu dữ kiện)
     if err != nil { return Event{}, err }
-    act, err := Call(ctx, move, read)                  // tự chọn: trước pivot lớp 7 thường là nhường; sau là chọn cái đau (R5)
+    act, err := Call(ctx, move, read)                  // slot: Call | Switch(FN.thuyen.nhuong, FN.thuyen.ung-pho)  (R5 sửa 10/12: trước Switch lớp 6 là nhường; sau là tự chọn phần thiệt)
     if err != nil { return Event{}, err }
     beats := []Beat{read, act}
     for _, p := range pieces {                          // nhiều-nhiều: góp mảnh cho niềm tin khác

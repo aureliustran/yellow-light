@@ -2,7 +2,7 @@
 
 Sinh bởi `npm run canon:check`. Không sửa tay. Mã → file → một câu. Mã viết trong backtick để file này không tạo cạnh trong đồ thị.
 
-Có phần đầu (frontmatter): 380 file. Chưa chuyển sang khuôn mới (legacy): 112 file.
+Có phần đầu (frontmatter): 382 file. Chưa chuyển sang khuôn mới (legacy): 112 file.
 
 | Mã | Loại | Trạng thái | File | Tóm tắt |
 | --- | --- | --- | --- | --- |
@@ -96,11 +96,13 @@ Có phần đầu (frontmatter): 380 file. Chưa chuyển sang khuôn mới (leg
 | `FN.thuyen.luoi-co-chon-loc` | `function` | `locked` | `world/characters/thuyen/mechanics/FN.thuyen.luoi-co-chon-loc.md` | Cùng một phép tính chi phí – lợi ích, khác đầu vào: thành quả nhỏ thì lười, thành quả lớn thì cày. |
 | `FN.thuyen.nang-khieu` | `function` | `proposed` | `world/characters/thuyen/mechanics/FN.thuyen.nang-khieu.md` | Năng khiếu: nhìn ra cấu trúc giấu dưới bề mặt, học bằng liên kết. Lăng kính ở dạng sạch. |
 | `FN.thuyen.nhien-lieu` | `function` | `proposed` | `world/characters/thuyen/mechanics/FN.thuyen.nhien-lieu.md` | Nhiên liệu là sự công nhận; thuốc giảm đau là cảm giác mạnh lên. Từ lớp 11, cái tôi độc là người cầm thuốc. Liều đầu ngấm sâu, liều lặp n… |
+| `FN.thuyen.nhuong` | `function` | `proposed` | `world/characters/thuyen/mechanics/FN.thuyen.nhuong.md` | Trước Switch: anh tính rồi mới nhường. Không phải phục tùng: một lựa chọn có lý do riêng, đọc bằng lăng kính còn thiếu dữ kiện về giá của… |
 | `FN.thuyen.phong-kin` | `function` | `agreed` | `world/characters/thuyen/mechanics/FN.thuyen.phong-kin.md` | Cái tôi độc ở đại học và GĐ1: sống trong phòng kín. Giọng trong đầu, bộ dịch ở miệng, kênh luật chơi ở tay. |
 | `FN.thuyen.phuong-trinh` | `function` | `agreed` | `world/characters/thuyen/mechanics/FN.thuyen.phuong-trinh.md` | Bộ chuyển đổi: thiếu = khuyết chưa sửa. Trên nó dựng hệ giá trị tự sửa bốn tầng. Bỏ vế "giỏi = được thương" `locked 11/11` (tác giả): tìn… |
 | `FN.thuyen.quan-su` | `function` | `agreed` | `world/characters/thuyen/mechanics/FN.thuyen.quan-su.md` | Quân sư giỏi cho người khác, mù cho chính mình. |
 | `FN.thuyen.teu` | `function` | `proposed` | `world/characters/thuyen/mechanics/FN.thuyen.teu.md` | Van xả: tếu. Giải tỏa áp lực bên cạnh người thân mà không phải mở khóa. Ba số: Ngạo, Trào, Song. |
 | `FN.thuyen.thieu` | `function` | `agreed` | `world/characters/thuyen/mechanics/FN.thuyen.thieu.md` | Đầu vào của cỗ máy: cái thiếu bị chối hai lần: người trong gia đình không nhận ra, người ngoài cho rằng anh sung sướng. |
+| `FN.thuyen.ung-pho` | `function` | `proposed` | `world/characters/thuyen/mechanics/FN.thuyen.ung-pho.md` | Từ Switch: anh không nhường theo quán tính nữa; anh tự chọn phần thiệt của mình, phần lời nhất. |
 | `FN.thuyen.vo-cam` | `function` | `proposed` | `world/characters/thuyen/mechanics/FN.thuyen.vo-cam.md` | Tỏ ra vô cảm để thứ mình chia sẻ không bị dùng làm mình đau. |
 | `FN.vu.lat` | `function` | `proposed` | `world/characters/vu/mechanics/FN.vu.lat.md` | Vũ không tính toán; Vũ nói thẳng. Thuyên đưa ra một cái cớ hợp lý, Vũ lật ngược nó bằng một câu duy nhất. |
 | `FN.vu.thuong-bang-hanh-dong` | `function` | `locked` | `world/characters/vu/mechanics/FN.vu.thuong-bang-hanh-dong.md` | in Vũ thích một cô gái, hoặc thương một người bạn |
@@ -224,7 +226,7 @@ Có phần đầu (frontmatter): 380 file. Chưa chuyển sang khuôn mới (leg
 | `PROP-030` | `proposal` | `agreed` | `proposals/thuat-toan-tu-phuc-bien-phap.md` | Event là dữ liệu thô: chuyện gì xảy ra, ai, giá gì. Câu chữ là **lớp hiển thị** (render) của dữ liệu ấy, và chất liệu để render nằm **ngo… |
 | `PROP-031` | `proposal` | `agreed` | `proposals/harvest-bien-phap.md` | Ba chỗ cho ba loại thứ. **Biện pháp nghệ thuật** là tập đóng, nên là code: mỗi biện pháp một operator trong [[OP]], có chiều sinh và chiề… |
 | `PROP-032` | `proposal` | `proposed` | `proposals/past-t-q1-la-niem-tin.md` | Chặng 1 của việc lồng [[PAST.T]] vào các storyline hiện tại, bản 3. Lịch sử: bản 1 (tám lá chuyển tiếp, `ca529ef`) không duyệt; bản 2 (ha… |
-| `PROP-033` | `proposal` | `proposed` | `proposals/past-don-vi-ke-thuat-toan.md` | Bản 2. Bản 1 (`c5d46d1`) viết mọi thứ thành luật kiểm của `canon:check`, vì nhánh khi ấy chưa có engine. Bản này tách theo [[docs/framewo… |
+| `PROP-033` | `proposal` | `proposed` | `proposals/past-don-vi-ke-thuat-toan.md` | Bổ sung cho pivot đã ráp; chưa sửa schema, engine hay code. |
 | `PROP-034` | `proposal` | `proposed` | `proposals/past-t-q1-plan-su-kien.md` | Kế hoạch dựng từ bản đề xuất sự kiện Q1 ([[PROP-003]]) và kho học liệu: mỗi lá có **vòng của lá** ([[SCH.event]]: `values` → `event` → `o… |
 | `PROP-035` | `proposal` | `proposed` | `proposals/eval-phi-tuyen-past-t.md` | Bài thử nhỏ: hai cụm (cảnh hiện tại khai báo niềm tin → interlude giải thích), kể ngược thứ tự sống (lớp 7 trước, lớp 4 sau), một câu móc… |
 | `PROP-036` | `proposal` | `proposed` | `proposals/past-t-q1-don-vi-ke.md` | Bản 4 (7/12). Q1 không sinh niềm tin. Trước pivot lớp 7, anh tính để qua chuyện, không rút ra quy luật; niềm tin phải từ chính anh nghiệm… |
@@ -327,7 +329,7 @@ Có phần đầu (frontmatter): 380 file. Chưa chuyển sang khuôn mới (leg
 | `TEC.humor.want-clash` | `style` | `proposed` | `lib/humor/TEC.humor.want-clash.md` | Rút ra khi so bản Claude (viết theo `assets/kho/hai-ky-thuat.md`) với bản tác giả sửa, hai cảnh mẫu 05/11: [[ROM.TN-001]] (dòng 1–7) và [… |
 | `TEC.interiority.ideal-self` | `style` | `proposed` | `lib/interiority/TEC.interiority.ideal-self.md` | Đưa lực kéo ([[B.thuyen-034]]) lên trang qua lời người kể. Phục vụ register R10 ([[REG.noi-tam]], khối nội tâm, `rules/registers.md` §2.6… |
 | `TEC.interiority.modes` | `style` | `agreed` | `lib/interiority/TEC.interiority.modes.md` | Theo cách chia của Dorrit Cohn (*Transparent Minds*, 1978). Khối nội tâm dày (gián tiếp tự do toàn phần) là register [[REG.noi-tam]]; kỹ … |
-| `TEC.interiority.nen-hoi-tuong` | `style` | `agreed` | `lib/interiority/TEC.interiority.nen-hoi-tuong.md` | Trước pivot lớp 7, anh chưa tự nghiệm lý: anh tính để qua chuyện, không rút ra quy luật. Vì vậy mảnh của `NEN` chỉ ghi dữ kiện, không có … |
+| `TEC.interiority.nen-hoi-tuong` | `style` | `agreed` | `lib/interiority/TEC.interiority.nen-hoi-tuong.md` | Trước Switch lớp 6 (*Cách ngắn*, [[PAST.T-008]]; sửa 10/12, [[PROP-037]] §4), anh chưa tự nghiệm lý: anh tính để qua chuyện, không rút ra… |
 | `TEC.interiority.purposeful-drift` | `style` | `locked` | `lib/interiority/TEC.interiority.purposeful-drift.md` | Ý lan man phải cài cắm điều gì đó về nhân vật hoặc cốt truyện. Thuộc [[STY.default]], bật mặc định; register của tuyến, node hoặc event đ… |
 | `TEC.interiority.reasoning-chain` | `style` | `proposed` | `lib/interiority/TEC.interiority.reasoning-chain.md` | Kỹ thuật cho ba trường hợp của [[LAW.naming.pov-thuyen]]. Luật nói khi nào được gọi tên; kỹ thuật này nói gọi tên, hoặc không gọi tên, bằ… |
 | `TEC.interiority.self-inference` | `style` | `agreed` | `lib/interiority/TEC.interiority.self-inference.md` | Nhân vật tự dựng một lời giải thích từ dữ kiện thiếu: về động cơ người khác ("bố không muốn biết"), về chính mình ("mình nhìn sai"), hay … |

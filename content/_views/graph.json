@@ -4621,6 +4621,16 @@
    "effective": ""
   },
   {
+   "id": "FN.thuyen.nhuong",
+   "path": "world/characters/thuyen/mechanics/FN.thuyen.nhuong.md",
+   "title": "FN.thuyen.nhuong",
+   "layer": "world",
+   "kind": "function",
+   "status": "proposed",
+   "weight": {},
+   "effective": ""
+  },
+  {
    "id": "FN.thuyen.phong-kin",
    "path": "world/characters/thuyen/mechanics/FN.thuyen.phong-kin.md",
    "title": "FN.thuyen.phong-kin",
@@ -4667,6 +4677,16 @@
    "layer": "world",
    "kind": "function",
    "status": "agreed",
+   "weight": {},
+   "effective": ""
+  },
+  {
+   "id": "FN.thuyen.ung-pho",
+   "path": "world/characters/thuyen/mechanics/FN.thuyen.ung-pho.md",
+   "title": "FN.thuyen.ung-pho",
+   "layer": "world",
+   "kind": "function",
+   "status": "proposed",
    "weight": {},
    "effective": ""
   },
@@ -6314,6 +6334,16 @@
   },
   {
    "s": "TEC.interiority.nen-hoi-tuong",
+   "t": "PAST.T-008",
+   "type": "link"
+  },
+  {
+   "s": "TEC.interiority.nen-hoi-tuong",
+   "t": "PROP-037",
+   "type": "link"
+  },
+  {
+   "s": "TEC.interiority.nen-hoi-tuong",
    "t": "LAW.naming.emotion",
    "type": "link"
   },
@@ -6335,6 +6365,11 @@
   {
    "s": "TEC.interiority.nen-hoi-tuong",
    "t": "REG.hoi-tuong",
+   "type": "link"
+  },
+  {
+   "s": "TEC.interiority.nen-hoi-tuong",
+   "t": "LAW.naming.pov-thuyen",
    "type": "link"
   },
   {
@@ -7484,6 +7519,16 @@
   },
   {
    "s": "PROP-037",
+   "t": "FN.thuyen.nhuong",
+   "type": "link"
+  },
+  {
+   "s": "PROP-037",
+   "t": "FN.thuyen.ung-pho",
+   "type": "link"
+  },
+  {
+   "s": "PROP-037",
    "t": "PAST.T-012",
    "type": "link"
   },
@@ -7674,6 +7719,21 @@
   },
   {
    "s": "PROP-033",
+   "t": "PROP-037",
+   "type": "touches"
+  },
+  {
+   "s": "PROP-033",
+   "t": "FN.thuyen.nhuong",
+   "type": "touches"
+  },
+  {
+   "s": "PROP-033",
+   "t": "FN.thuyen.ung-pho",
+   "type": "touches"
+  },
+  {
+   "s": "PROP-033",
    "t": "PROP-032",
    "type": "sources"
   },
@@ -7696,6 +7756,41 @@
    "s": "PROP-033",
    "t": "GEN.embed",
    "type": "sources"
+  },
+  {
+   "s": "PROP-033",
+   "t": "PROP-037",
+   "type": "link"
+  },
+  {
+   "s": "PROP-033",
+   "t": "FN.thuyen.nhuong",
+   "type": "link"
+  },
+  {
+   "s": "PROP-033",
+   "t": "FN.thuyen.ung-pho",
+   "type": "link"
+  },
+  {
+   "s": "PROP-033",
+   "t": "PAST.T-008",
+   "type": "link"
+  },
+  {
+   "s": "PROP-033",
+   "t": "B.thuyen-021",
+   "type": "link"
+  },
+  {
+   "s": "PROP-033",
+   "t": "PAST.T.Q1",
+   "type": "link"
+  },
+  {
+   "s": "PROP-033",
+   "t": "PAST.T-009",
+   "type": "link"
   },
   {
    "s": "PROP-033",
@@ -7750,11 +7845,6 @@
   {
    "s": "PROP-033",
    "t": "PROP-032",
-   "type": "link"
-  },
-  {
-   "s": "PROP-033",
-   "t": "PAST.T.Q1",
    "type": "link"
   },
   {
@@ -15238,6 +15328,21 @@
    "type": "link"
   },
   {
+   "s": "CH.thuyen.mechanics",
+   "t": "FN.thuyen.nhuong",
+   "type": "link"
+  },
+  {
+   "s": "CH.thuyen.mechanics",
+   "t": "PROP-037",
+   "type": "link"
+  },
+  {
+   "s": "CH.thuyen.mechanics",
+   "t": "FN.thuyen.ung-pho",
+   "type": "link"
+  },
+  {
    "s": "FN.thuyen.adhd",
    "t": "CH.thuyen.mechanics",
    "type": "parent"
@@ -15463,6 +15568,41 @@
    "type": "link"
   },
   {
+   "s": "FN.thuyen.nhuong",
+   "t": "CH.thuyen.mechanics",
+   "type": "parent"
+  },
+  {
+   "s": "FN.thuyen.nhuong",
+   "t": "PROP-037",
+   "type": "sources"
+  },
+  {
+   "s": "FN.thuyen.nhuong",
+   "t": "PROP-036",
+   "type": "sources"
+  },
+  {
+   "s": "FN.thuyen.nhuong",
+   "t": "PAST",
+   "type": "sources"
+  },
+  {
+   "s": "FN.thuyen.nhuong",
+   "t": "PROP-037",
+   "type": "link"
+  },
+  {
+   "s": "FN.thuyen.nhuong",
+   "t": "FN.thuyen.ung-pho",
+   "type": "link"
+  },
+  {
+   "s": "FN.thuyen.nhuong",
+   "t": "PROP-033",
+   "type": "link"
+  },
+  {
    "s": "FN.thuyen.phong-kin",
    "t": "CH.thuyen.mechanics",
    "type": "parent"
@@ -15541,6 +15681,46 @@
    "s": "FN.thuyen.thieu",
    "t": "CH.thuyen.mechanics",
    "type": "parent"
+  },
+  {
+   "s": "FN.thuyen.ung-pho",
+   "t": "CH.thuyen.mechanics",
+   "type": "parent"
+  },
+  {
+   "s": "FN.thuyen.ung-pho",
+   "t": "PROP-037",
+   "type": "sources"
+  },
+  {
+   "s": "FN.thuyen.ung-pho",
+   "t": "PROP-036",
+   "type": "sources"
+  },
+  {
+   "s": "FN.thuyen.ung-pho",
+   "t": "PAST",
+   "type": "sources"
+  },
+  {
+   "s": "FN.thuyen.ung-pho",
+   "t": "B.thuyen-029",
+   "type": "link"
+  },
+  {
+   "s": "FN.thuyen.ung-pho",
+   "t": "PROP-037",
+   "type": "link"
+  },
+  {
+   "s": "FN.thuyen.ung-pho",
+   "t": "FN.thuyen.nhuong",
+   "type": "link"
+  },
+  {
+   "s": "FN.thuyen.ung-pho",
+   "t": "PROP-033",
+   "type": "link"
   },
   {
    "s": "FN.thuyen.vo-cam",

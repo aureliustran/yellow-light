@@ -3,7 +3,7 @@ id: TEC.interiority.nen-hoi-tuong
 kind: style
 grain: move
 status: agreed
-updated: 2026-12-07
+updated: 2026-12-10
 aspect: interiority
 force: bat-buoc
 applies-to: "mảnh của [[PAST.T.Q1]] `NEN`; mảnh chỉ ghi dữ kiện, không có kết luận nhân sinh"
@@ -19,7 +19,7 @@ sources:
 ---
 # TEC.interiority.nen-hoi-tuong · Khuôn bốn bước của NEN
 
-Trước pivot lớp 7, anh chưa tự nghiệm lý: anh tính để qua chuyện, không rút ra quy luật. Vì vậy mảnh của `NEN` chỉ ghi dữ kiện, không có kết luận nhân sinh; không có kết luận thì không gọi tên cảm xúc ([[LAW.naming.emotion]] C1: gọi tên phải có mục đích; `rules/naming/goi-ten-cam-xuc.md` §4a luật 1). Người đọc nhận ra cảm xúc; nhân vật thì không.
+Trước Switch lớp 6 (*Cách ngắn*, [[PAST.T-008]]; sửa 10/12, [[PROP-037]] §4), anh chưa tự nghiệm lý: anh tính để qua chuyện, không rút ra quy luật. Vì vậy mảnh của `NEN` chỉ ghi dữ kiện, không có kết luận nhân sinh; không có kết luận thì không gọi tên cảm xúc ([[LAW.naming.emotion]] C1: gọi tên phải có mục đích; `rules/naming/goi-ten-cam-xuc.md` §4a luật 1). Người đọc nhận ra cảm xúc; nhân vật thì không.
 
 ## steps
 
@@ -48,7 +48,7 @@ Viết không in nghiêng, theo gián tiếp tự do; đại từ trong đầu l
 - **Luật pha** của [[TEC.interiority.modes]] (trong đầu tối đa ba câu, tối đa một câu in nghiêng) nới cho vòng tự thoại: tới khoảng mười câu, không in nghiêng.
 - **R6** ([[REG.hoi-tuong]]) "nội tâm ít": ở `NEN`, ngoại cảnh mở mảnh, tự thoại gánh mảnh.
 - Liều: mỗi mảnh một hoặc hai vòng.
-- **Sau pivot** (đối chiếu, không thuộc kỹ thuật này): câu hỏi đổi từ "tại sao" sang "làm gì"; vòng đóng bằng kết luận; cảm xúc được gọi tên theo §4a.
+- **Sau Switch** (đối chiếu, không thuộc kỹ thuật này): câu hỏi đổi từ "tại sao" sang "lúc ấy đáng lẽ phải làm gì"; vòng đóng bằng kết luận; cảm xúc được gọi tên theo §4a và [[LAW.naming.pov-thuyen]].
 
 ## fails
 
