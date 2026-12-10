@@ -2,7 +2,7 @@
 id: CH.thuyen.values
 kind: character
 status: agreed
-updated: 2026-11-15
+updated: 2026-12-10
 aliases: [hệ giá trị Thuyên, value system Thuyên, giá trị Thuyên]
 exports:
   - "[[V.thuyen-001]]"
@@ -18,6 +18,7 @@ exports:
   - "[[V.thuyen-011]]"
   - "[[V.thuyen-012]]"
   - "[[V.thuyen-013]]"
+  - "[[V.thuyen-014]]"
 parent: "[[CH.thuyen]]"
 sources:
   - "tác giả 13/11 (trục → niềm tin → value system; vòng vận hành; ranh giới; tách 035, 020, 016)"
@@ -47,7 +48,7 @@ Giới hạn của việc tự soi; công cụ tự soi là [[FN.thuyen.lang-kin
 - Nhu cầu được thương (cụm C7) vẫn nuôi lựa chọn của anh, nhưng anh nêu sai lý do, vì anh không nhìn thấy nó.
 
 ## values
-- **members:** [[V.thuyen-001]], [[V.thuyen-002]], [[V.thuyen-003]], [[V.thuyen-004]], [[V.thuyen-005]], [[V.thuyen-006]], [[V.thuyen-007]], [[V.thuyen-008]], [[V.thuyen-009]], [[V.thuyen-010]], [[V.thuyen-011]], [[V.thuyen-012]], [[V.thuyen-013]]
+- **members:** [[V.thuyen-001]], [[V.thuyen-002]], [[V.thuyen-003]], [[V.thuyen-004]], [[V.thuyen-005]], [[V.thuyen-006]], [[V.thuyen-007]], [[V.thuyen-008]], [[V.thuyen-009]], [[V.thuyen-010]], [[V.thuyen-011]], [[V.thuyen-012]], [[V.thuyen-013]], [[V.thuyen-014]] (`proposed` 10/12)
 
 ## rank
 
@@ -55,7 +56,7 @@ none: chưa xếp thứ bậc khi các value va nhau (chờ tác giả).
 
 ## gaps
 
-- Thứ bậc (`rank`).
+- Thứ bậc (`rank`). Gợi ý 10/12: [[V.thuyen-014]] quyết **ai chọn** (anh tự chọn), [[V.thuyen-007]] quyết **đi đường nào**; hai value nối tiếp, không va nhau.
 - Value theo giai đoạn của việc dùng lăng kính vào đâu (`_archive/nguon-v2/M-he-gia-tri.md` §3c): chưa viết thành value.
 - Value của anh đối với Nhi và với tình thương: chưa có; cụm C7 không có niềm tin đánh số để làm `from` (V.thuyen-010, 011 chỉ che nó).
 - V.thuyen-002: niềm tin nguồn hiện là B.thuyen-021; B.thuyen-020 chỉ còn giữ số.

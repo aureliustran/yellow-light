@@ -4831,6 +4831,16 @@
    "effective": ""
   },
   {
+   "id": "V.thuyen-014",
+   "path": "world/characters/thuyen/values/V.thuyen-014.md",
+   "title": "V.thuyen-014 · Tự chọn phần thiệt",
+   "layer": "world",
+   "kind": "value",
+   "status": "proposed",
+   "weight": {},
+   "effective": ""
+  },
+  {
    "id": "CH.vu.beliefs",
    "path": "world/characters/vu/CH.vu.beliefs.md",
    "title": "CH.vu.beliefs · Niềm tin của Vũ",
@@ -7525,6 +7535,11 @@
   {
    "s": "PROP-037",
    "t": "FN.thuyen.ung-pho",
+   "type": "link"
+  },
+  {
+   "s": "PROP-037",
+   "t": "V.thuyen-014",
    "type": "link"
   },
   {
@@ -14119,6 +14134,11 @@
   },
   {
    "s": "CH.thuyen.values",
+   "t": "V.thuyen-014",
+   "type": "exports"
+  },
+  {
+   "s": "CH.thuyen.values",
    "t": "CH.thuyen",
    "type": "parent"
   },
@@ -14220,6 +14240,11 @@
   {
    "s": "CH.thuyen.values",
    "t": "V.thuyen-013",
+   "type": "link"
+  },
+  {
+   "s": "CH.thuyen.values",
+   "t": "V.thuyen-014",
    "type": "link"
   },
   {
@@ -15343,6 +15368,11 @@
    "type": "link"
   },
   {
+   "s": "CH.thuyen.mechanics",
+   "t": "V.thuyen-014",
+   "type": "link"
+  },
+  {
    "s": "FN.thuyen.adhd",
    "t": "CH.thuyen.mechanics",
    "type": "parent"
@@ -15689,6 +15719,11 @@
   },
   {
    "s": "FN.thuyen.ung-pho",
+   "t": "V.thuyen-014",
+   "type": "from"
+  },
+  {
+   "s": "FN.thuyen.ung-pho",
    "t": "PROP-037",
    "type": "sources"
   },
@@ -15704,7 +15739,7 @@
   },
   {
    "s": "FN.thuyen.ung-pho",
-   "t": "B.thuyen-029",
+   "t": "V.thuyen-014",
    "type": "link"
   },
   {
@@ -16055,6 +16090,56 @@
   {
    "s": "V.thuyen-013",
    "t": "V.thuyen-003",
+   "type": "link"
+  },
+  {
+   "s": "V.thuyen-014",
+   "t": "CH.thuyen",
+   "type": "character"
+  },
+  {
+   "s": "V.thuyen-014",
+   "t": "B.thuyen-029",
+   "type": "from"
+  },
+  {
+   "s": "V.thuyen-014",
+   "t": "B.thuyen-021",
+   "type": "from"
+  },
+  {
+   "s": "V.thuyen-014",
+   "t": "CH.thuyen.values",
+   "type": "index"
+  },
+  {
+   "s": "V.thuyen-014",
+   "t": "PROP-037",
+   "type": "sources"
+  },
+  {
+   "s": "V.thuyen-014",
+   "t": "PAST.T-008",
+   "type": "link"
+  },
+  {
+   "s": "V.thuyen-014",
+   "t": "PAST.T-009",
+   "type": "link"
+  },
+  {
+   "s": "V.thuyen-014",
+   "t": "V.thuyen-007",
+   "type": "link"
+  },
+  {
+   "s": "V.thuyen-014",
+   "t": "B.thuyen-006",
+   "type": "link"
+  },
+  {
+   "s": "V.thuyen-014",
+   "t": "FN.thuyen.ung-pho",
    "type": "link"
   },
   {

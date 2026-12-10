@@ -4,6 +4,9 @@ kind: function
 status: proposed
 updated: 2026-12-10
 parent: "[[CH.thuyen.mechanics]]"
+type: method
+from:
+  - "[[V.thuyen-014]]"
 aliases: [fn.thuyen.ung-pho, ứng phó]
 sources:
   - "[[PROP-037]] §4.1 (ráp 10/12: hai hàm, một operator)"
@@ -29,5 +32,5 @@ render    từ Switch, gọi tên theo [[LAW.naming.pov-thuyen]]; đỉnh suy lu
 
 ## notes
 
-- Chưa xếp kiểu: nếu là `method` thì cần một value sinh từ [[B.thuyen-029]] (chọn phần thiệt của mình đáng hơn để người khác chọn hộ); gói value hiện chưa có value ấy. Thân hàm do Claude dựng từ R5 và [[PROP-037]] §4, chờ tác giả.
+- Kiểu `method`, sinh từ `tactics` của [[V.thuyen-014]] (10/12). Thân hàm do Claude dựng từ R5 và [[PROP-037]] §4, chờ tác giả.
 - Vào chỗ của [[FN.thuyen.nhuong]] qua operator `Switch` ([[PROP-033]] bản 3).

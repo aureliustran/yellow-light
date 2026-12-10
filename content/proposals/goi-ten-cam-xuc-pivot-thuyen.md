@@ -160,7 +160,7 @@ Giữ "Thi có ra không?" (cố định bởi cảnh nhận lab); đặt cạnh
 | [[PAST.T-009]] | 10/12: ghi chú chuỗi đối ứng thay sổ hai cột |
 | [[PROP-036]] §3 | 10/12: trỏ về §4 |
 
-**Đã sửa 10/12** (tác giả duyệt câu chữ): [[PAST]] R5; [[B.thuyen-001]], [[B.thuyen-002]] (cả `dien-giai`), [[B.thuyen-033]] (`ngo-nhan`, `age`, `origin`); [[B.thuyen-029]] (`origin`, ngộ nhận mới `locked`, *Yếu là có tội* `superseded`); [[CH.thuyen.voice]] `existential`; [[PAST.T.Q1]] (G1, `beliefs`, `baseline`); [[PROP-003]] dòng 34. Cũng đã làm 10/12: [[TEC.interiority.nen-hoi-tuong]] ("trước Switch lớp 6"), [[PROP-033]] bản 3 (`Switch`, `Turn: none` cho Q1), [[FN.thuyen.nhuong]] và [[FN.thuyen.ung-pho]] (`proposed`, chưa xếp kiểu).
+**Đã sửa 10/12** (tác giả duyệt câu chữ): [[PAST]] R5; [[B.thuyen-001]], [[B.thuyen-002]] (cả `dien-giai`), [[B.thuyen-033]] (`ngo-nhan`, `age`, `origin`); [[B.thuyen-029]] (`origin`, ngộ nhận mới `locked`, *Yếu là có tội* `superseded`); [[CH.thuyen.voice]] `existential`; [[PAST.T.Q1]] (G1, `beliefs`, `baseline`); [[PROP-003]] dòng 34. Cũng đã làm 10/12: [[TEC.interiority.nen-hoi-tuong]] ("trước Switch lớp 6"), [[PROP-033]] bản 3 (`Switch`, `Turn: none` cho Q1), [[FN.thuyen.nhuong]] (`proposed`, chưa xếp kiểu) và [[FN.thuyen.ung-pho]] (`method` của [[V.thuyen-014]] *Tự chọn phần thiệt*, `proposed`).
 
 Bảng gốc:
 
