@@ -4,6 +4,8 @@ Oct 28, 2026 · @aureliustran. Sửa Oct 28, 2026 (13:22: thêm §4a, QK.T quãn
 
 **Nhãn:** `[chốt dd/mm]` tác giả duyệt · `[đề xuất]` chưa duyệt.
 
+> `[đề xuất 09/12]` ([[PROP-032]]): điều kiện gọi tên ở toàn POV Thuyên chuyển sang [[LAW.naming.pov-thuyen]] (gọi tên theo **thời điểm**: nhận diện rõ, xen lẫn, đỉnh suy luận); cách viết ở [[TEC.interiority.reasoning-chain]]. Chữ đã chốt bên dưới giữ nguyên tới khi tác giả duyệt; các chỗ bị ảnh hưởng có ghi chú `[đề xuất 09/12]` ngay sau.
+
 ## 1. Luật `[chốt 26/10]`
 
 Lời kể POV Thuyên **được gọi tên cảm xúc và dùng chất ngôn tình** khi có ít nhất một trong ba điều kiện:
@@ -13,6 +15,8 @@ Lời kể POV Thuyên **được gọi tên cảm xúc và dùng chất ngôn t
 3. **Nói ra cảm xúc không gây hậu quả nghiêm trọng:** đời thường, với Vũ, sân bóng, lúc anh lỏng.
 
 Vì vậy luật này **không hiếm**. Ở POV Thuyên, gọi tên là mặc định; không gọi tên là ngoại lệ (§4).
+
+`[đề xuất 09/12]` Ba điều kiện trên xét theo cảnh; [[LAW.naming.pov-thuyen]] C1–C2 xét theo thời điểm: ngoài đỉnh, chỉ gọi tên thẳng khi cảm xúc tới có trật tự và xác nhận được; xen lẫn thì cách hành văn gánh.
 
 Lý do của tác giả: luật cũ có vì Thuyên là người kiểm soát cảm xúc. Khi anh không kiểm soát, hoặc kiểm soát được bề ngoài, lời kể khô là nói dối về anh.
 
@@ -61,16 +65,20 @@ Khi một cảnh có cả nhịp được gọi tên và nhịp R8, chuyển b�
 
 1. **Phạm vi:** QK.T quãng 1 (mầm non → lớp 9), lớp quá khứ; từ 28/10 14:15 kể ở năm interlude sau summit (plan v3 §0.4), không còn ở ch.2–6. Không ảnh hưởng tuyến khác và lớp người lớn: khung hiện tại theo §1; khối R9 theo §4; TH.LAB GĐ2, GÃY giữ R8 không gọi tên. Lý do giữ được: QK là phiên bản trẻ con của anh, trước khi cỗ máy phủ nhận chạy đủ; người lớn kiểm soát được, đứa trẻ thì không. **Sửa 7/12 (tác giả: "kết luận nhân sinh là criteria, nếu k có kết luận đấy thì gọi tên cảm xúc làm gì?"):** luật này áp ở cảnh có kết luận nhân sinh (từ pivot lớp 7). Mảnh chỉ ghi dữ kiện, không có kết luận (`PAST.T.Q1.NEN`, [[PROP-036]]) thì không gọi tên cảm xúc; cảm xúc hiện qua ngoại cảnh, tự thoại và thân thể theo [[TEC.interiority.nen-hoi-tuong]].
 2. **Gọi tên mãnh liệt, bằng chữ của đứa trẻ.** Cảm xúc của trẻ chiếm cả người và cả thế giới (bảng *Chuyển dạng theo tuổi*: hồi bé khóc cả người, run cả người). Chữ đơn, tuyệt đối, đúng tuổi: *sợ, tủi, tức, ghét, thèm, xấu hổ, muốn mạ ôm, muốn chết đi cho rồi* (lời trẻ con, không phải ý định thật), *không ai cả*. Được phóng đại kiểu trẻ con, được hành động tưởng tượng (muốn đập, muốn chạy, muốn biến mất). Không thuật ngữ tâm lý, không chữ người lớn (*thiếu thốn tình thương, tổn thương, cô độc*). Cơ thể vẫn đi trước tên (registers §2.5-C), nhưng tên phải đến.
+   `[đề xuất 09/12]` "tên phải đến" thành: tên đến khi nhận diện rõ (C1) hoặc ở đỉnh suy luận (C3); ở chỗ xen lẫn (C2), cách hành văn gánh ([[LAW.naming.pov-thuyen]]).
 3. **Kèm nhân sinh quan.** Mỗi cảnh đỉnh đi đủ chuỗi: sự việc → cảm xúc gọi tên → câu hỏi của đứa trẻ → **kết luận về đời, về người lớn, về mình**, nói như một chân lý (có thể sai) → hành vi lần sau. Kết luận là niềm tin (NT) của bảng neo, viết bằng lời trẻ con và đúng Dạng câu hiện sinh của tuổi (`CH.thuyen.voice` mục `existential`; trước 13/11 là Nấc-HS): nấc 1 hỏi *vì sao*; nấc 2 hỏi tình thương có điều kiện; nấc 3 lập luận *Nếu… thì…*; nấc 4 lập barem cho mọi thứ. Người kể không xác nhận, không sửa; người đọc thấy chỗ nó sai. **Luật đủ** (registers §2.5-A) giữ: kết luận không vượt sự việc đã có trên trang.
+   `[đề xuất 09/12]` Bỏ trình tự cứng sự việc → tên → hỏi → kết luận: mạch suy luận làm xương sống, câu biểu cảm và câu xác nhận niềm tin đan vào nhau theo luồng ([[TEC.interiority.reasoning-chain]] S1–S2).
 4. **Cảnh đỉnh phải dựng, không tóm.** Mỗi chương ít nhất một cảnh kéo vài giây thành thời gian tâm lý (khoảng cách Gardner mức 4–5). Lời người lớn được nói đủ câu, bằng giọng Hà Tĩnh thật; không đếm thay câu mắng ("'Ngu': bốn" chỉ được dùng *sau* khi người đọc đã nghe đủ một lần). Đứa trẻ phản ứng theo từng câu.
 5. **R8 đổi vai.** Ở quãng 1, R8 không còn là giọng của cả cảnh đòn. Nó là dư chấn sau cảnh nóng: chuỗi đếm của đứa trẻ trong lúc bị đánh, một danh sách kiểm kê, một dòng sổ năm. Riêng mảnh sổ cái không gọi tên. Giữa nhịp gọi tên và mảnh sổ cái: ngắt dòng hoặc `---`.
 6. **Đường mất lời** `[đề xuất]`. Lời kể gọi tên suốt quãng 1. Cái đổi theo tuổi là đứa trẻ có *nói ra miệng* và có *để mình nhận* hay không:
    - lớp 1–2: nói ra (*"Con sợ."*, *"Mạ ôm con."*), và bị đáp bằng luật nhà;
    - lớp 3–5: lời kể gọi tên, miệng không nói nữa;
    - lớp 6–9: lời kể gọi tên, ngay sau đó đứa trẻ tự gạt bằng bộ kết quả (§5: phủ định đứng cạnh một lần gọi tên thật): *Anh muốn mạ ôm. Không. Lớn rồi. Mười điểm thì không cần.*
+   - `[đề xuất 09/12]` gạt chỉ khi cảm xúc bất chợt đi trước suy nghĩ; khi suy luận đi trước và ra niềm tin thì cảm xúc được xác nhận, không gạt ([[TEC.interiority.reasoning-chain]] S7).
 
    TB-1 luật khóa giữ nguyên: không nhân vật nào nói câu thuộc bộ chịu đựng với anh; cái gối vẫn là nơi duy nhất có giọng ấy.
 7. **Liều.** Khác §3: ở cảnh đỉnh của quãng 1, được một đoạn gọi tên dồn (câu dài, điệp, khối trữ tình kiểu Nguyên Hồng), tối đa hai đỉnh mỗi chương. Ngoài đỉnh, theo §3 (một câu ngắn sau một chi tiết).
+   `[đề xuất 09/12]` Đoạn dồn ở đỉnh là chuỗi gọi tên theo trật tự mạch suy luận ([[LAW.naming.pov-thuyen]] C3); ngoài đỉnh, gọi tên thẳng không khuyến nghị (C2).
 8. **Giữ:** người kể không bao giờ nói mạ thương ai hơn. Đứa trẻ kết luận bằng phép đo của cái cân (thước, vạch, khuyết chưa sửa), không bằng câu so sánh tình thương của mẹ. Sửa 11/11: bỏ phương trình *giỏi thì được thương*.
 9. **An toàn, không đổi:** Thuyên dưới 18 trong quãng 1–2. Gọi tên cảm xúc không kéo theo chi tiết cơ thể nhạy cảm. Cảnh đòn giữ khoảng cách, không tả vết, không máu. Khuôn tràn chỉ dùng cấu trúc và chi tiết của chính cơn khóc (registers §2.5, ranh cứng).
 

@@ -2,7 +2,7 @@
 id: B.thuyen-029
 kind: belief
 status: proposed
-updated: 2026-11-13
+updated: 2026-12-10
 character: "[[CH.thuyen]]"
 aliases: ["NT-29", "Yếu là có tội"]
 cluster: C5
@@ -19,7 +19,8 @@ Cụm: [[CH.thuyen.beliefs#C5 · Sức mạnh|C5 · Sức mạnh]]
 - **deviation:** câu ngạn ngữ nói về kỷ luật; với Thuyên, chọn đau là **giành lại quyền tự quyết từ tay người khác** (nét không chịu bị xếp, nét thực dụng).
 - **seen:** `thay`
 - **monologue:**
-  - `ngo-nhan` · lớp 7, đêm bẻ roi: **Yếu là có tội.** *Thằng bé ấy không có gì để người ta sợ, nên người ta đánh.* (`locked 28/10`)
+  - `ngo-nhan` · lớp 7, đêm bẻ roi, kết luận của chuỗi đối ứng ([[TEC.interiority.reasoning-chain]] S8): *Thằng bé ấy không thua vì sức nó nhỏ. Nó thua vì nó đứng yên chờ người khác quyết định nó phải gánh bao nhiêu. Sự thiệt thòi thì không ai tránh được; để người khác chọn hộ phần thiệt của mình, rồi cho không, mới là sự dại dột. Phần thiệt của mình, từ nay mình tự chọn.* (`proposed 10/12`, tác giả: "giữ B (có thể C làm kết luận B)"; [[PROP-032]] §4.4)
+  - ~~`ngo-nhan` · lớp 7, đêm bẻ roi: **Yếu là có tội.** *Thằng bé ấy không có gì để người ta sợ, nên người ta đánh.* (`locked 28/10`)~~ `superseded` khi câu trên được duyệt (tác giả 10/12: "Yếu là có tội nghe quá nông"). Vế sau đề xuất chuyển sang [[B.thuyen-027]] ([[PROP-032]] §6).
   - `dien-giai` · về sau, qua lăng kính khách quan (giọng phòng kín, xưng "tao"): *Không ai được chọn đau hay không đau. Chỉ được chọn đau cái nào. Sợ là cái thân không muốn đau; nghe nó là đưa cái quyền chọn cho người khác, rồi cuối cùng vẫn đau, mà đau cho lợi của họ. Vậy thì tao chọn. Cái đau nào lời nhất cho tao.* (`locked 10/11`; hình thành ở lớp 11 `locked 11/11`)
 - **expression** `locked 11/11` (tác giả): lực kéo có ở mọi thời điểm, lực đẩy có ở lúc cực đoan; vì vậy biểu hiện của niềm tin **dàn trải suốt câu chuyện**, mỗi chặng một cách, **mức độ luôn cao**:
   - lớp 11 (hình thành dạng diễn giải): tương đối thô, biểu hiện trực tiếp;
@@ -28,7 +29,7 @@ Cụm: [[CH.thuyen.beliefs#C5 · Sức mạnh|C5 · Sức mạnh]]
   - GĐ2 → điểm gãy: tinh vi, thao túng.
 - **amplified:** [[X-011-001]] (đêm say): vạch của Thuyên đã được nâng lên (cái ghế 50 triệu…), nên cái đau "lời nhất" phải chọn cũng nặng hơn `locked 11/11`.
 - **other-face:** none
-- **origin:** PAST.T: đêm bẻ roi, sổ hai cột (lớp 7, ngộ nhận); dạng diễn giải hình thành ở lớp 11
+- **origin:** PAST.T: đêm bẻ roi, sổ hai cột (lớp 7, ngộ nhận); dạng diễn giải hình thành ở lớp 11. `proposed 10/12`: sổ hai cột thành **chuỗi đối ứng** tự liệt kê trong đầu, làm dữ liệu cho ngộ nhận ([[PROP-032]] §4.4)
 - **children:** B.thuyen-027 *Sợ còn hơn thương*, B.thuyen-006 *Cãi thì tốn, lách thì không*
 - **consumed (nguồn cũ):** *Hoan hỉ* (cột điện), *Hụt hẫng* ("Gà vcl"), P2; FN.thuyen.phong-kin, FN.thuyen.lang-kinh
 - **status-note:** định nghĩa và hai nấc `locked 10/11` · alias `NT-29`, "Yếu là có tội"

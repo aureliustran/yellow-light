@@ -88,6 +88,8 @@ Người kể đi theo Thuyên bằng gián tiếp tự do. Ba lớp:
 
    Ranh: không thay tên cảm xúc bằng tính từ màu ("buồn bã", "u ám"); phủ định của chính anh ("Không buồn.") được giữ, vì là hành vi gạt đi trong gián tiếp tự do; thoại được nói tên; lời kể biểu cảm (dò, lật) dẫn tới chỗ anh đoán nguyên nhân, không tới tên cảm xúc; ngoại lệ là tiêu đề interlude của Thuyên.
 
+   `proposed 09/12` ([[PROP-032]]): điều kiện gọi tên ở lời kể POV Thuyên theo [[LAW.naming.pov-thuyen]] (theo thời điểm: nhận diện rõ, xen lẫn, đỉnh suy luận); cách viết ở [[TEC.interiority.reasoning-chain]]. Cột *Anh xử lý bằng*, dòng lớp 6–9 (lý luận hóa để gạt đi): chỉ khi cảm xúc đi trước suy nghĩ; khi suy luận đi trước, cảm xúc được xác nhận (S7).
+
 **Theo giai đoạn** (giá trị theo giai đoạn thuộc `SELF.thuyen`, B3c): tự thoại từ hỏi ngây thơ về vũ trụ (lớp 3–7) → lần đầu hỏi về cây thước (lớp 11) → lời thề lạnh (lớp 12) → vô hình giữa đám đông (đại học) → tự đẻ việc (P1) → thưa dần, thay bằng danh sách (P2) → quay lại dồn dập (đổ vỡ). Dò/lật: nhiều và ngây thơ (mầm non – lớp 5) → lý luận (lớp 6–9) → ít dò, *À.* (lớp 10–12) → cú lật biến mất (đại học → lab) → dò quay lại mà không có *Hóa ra* nào đến (đổ vỡ).
 
 **Dò, lật theo tuổi** `agreed 28/11` (chuyển từ `_archive/nguon-v2/M-dien-bien-cam-xuc.md` §2.3; đi cùng `narration` 2, 4):

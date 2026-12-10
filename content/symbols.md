@@ -2,7 +2,7 @@
 
 Sinh bởi `npm run canon:check`. Không sửa tay. Mã → file → một câu. Mã viết trong backtick để file này không tạo cạnh trong đồ thị.
 
-Có phần đầu (frontmatter): 379 file. Chưa chuyển sang khuôn mới (legacy): 112 file.
+Có phần đầu (frontmatter): 383 file. Chưa chuyển sang khuôn mới (legacy): 112 file.
 
 | Mã | Loại | Trạng thái | File | Tóm tắt |
 | --- | --- | --- | --- | --- |
@@ -137,6 +137,7 @@ Có phần đầu (frontmatter): 379 file. Chưa chuyển sang khuôn mới (leg
 | `LAW.harm.pain` | `law` | `proposed` | `rules/harm/LAW.harm.pain.md` | Thuộc [[LAW.default]], phần **cứng**: không node nào bỏ được; luật riêng chỉ làm cụ thể thêm. Basis ART.0.8 đang `proposed`, nên luật này… |
 | `LAW.intimacy.limits` | `law` | `proposed` | `rules/intimacy/LAW.intimacy.limits.md` | Thuộc [[LAW.default]], phần **cứng**: không node nào bỏ được; luật riêng chỉ làm cụ thể thêm. Basis ART.0.9 đang `proposed`, nên luật này… |
 | `LAW.naming.emotion` | `law` | `locked` | `rules/naming/LAW.naming.emotion.md` | Thuộc [[LAW.default]], phần **mềm**: node hoặc luật hẹp hơn thay được bằng `supersedes`, kèm lý do. Lời kể POV Thuyên thay luật này bằng … |
+| `LAW.naming.pov-thuyen` | `law` | `proposed` | `rules/naming/LAW.naming.pov-thuyen.md` | Thay [[LAW.naming.emotion]] cho lời kể POV Thuyên. Lý do: điều kiện gọi tên của Thuyên không xét theo cảnh mà xét theo **thời điểm**: cảm… |
 | `LAW.places.real-fiction` | `law` | `locked` | `rules/places/LAW.places.real-fiction.md` | Thuộc [[LAW.default]], phần **cứng**: không node nào bỏ được; luật riêng chỉ làm cụ thể thêm. |
 | `LAW.pov.narrator-knowledge` | `law` | `proposed` | `rules/pov/LAW.pov.narrator-knowledge.md` | Thuộc [[LAW.default]], phần **mềm**: node hoặc luật hẹp hơn thay được bằng `supersedes`, kèm lý do. Basis ART.0.7 đang `proposed`. |
 | `LAW.swearing.levels` | `law` | `proposed` | `rules/swearing/LAW.swearing.levels.md` | Thuộc [[LAW.default]], phần **mềm**: node hoặc luật hẹp hơn thay được bằng `supersedes`, kèm lý do. Basis ART.0.8 đang `proposed`. Cách d… |
@@ -225,6 +226,7 @@ Có phần đầu (frontmatter): 379 file. Chưa chuyển sang khuôn mới (leg
 | `PROP-029` | `proposal` | `agreed` | `proposals/thuat-toan-mac-dinh.md` | Bước 2 của [[PROP-025]]. Định nghĩa thân của các hàm mà `run` trong [workflow](../../docs/framework/workflow.md) mới chỉ khai báo: `dispa… |
 | `PROP-030` | `proposal` | `agreed` | `proposals/thuat-toan-tu-phuc-bien-phap.md` | Event là dữ liệu thô: chuyện gì xảy ra, ai, giá gì. Câu chữ là **lớp hiển thị** (render) của dữ liệu ấy, và chất liệu để render nằm **ngo… |
 | `PROP-031` | `proposal` | `agreed` | `proposals/harvest-bien-phap.md` | Ba chỗ cho ba loại thứ. **Biện pháp nghệ thuật** là tập đóng, nên là code: mỗi biện pháp một operator trong [[OP]], có chiều sinh và chiề… |
+| `PROP-032` | `proposal` | `proposed` | `proposals/goi-ten-cam-xuc-pivot-thuyen.md` | Hai phần đi cùng nhau. **Phần văn phong** (§1–§3): luật gọi tên cảm xúc ở POV Thuyên xét theo thời điểm, có ba trường hợp; kỹ thuật đan m… |
 | `PROP-032` | `proposal` | `proposed` | `proposals/past-t-q1-la-niem-tin.md` | Chặng 1 của việc lồng [[PAST.T]] vào các storyline hiện tại, bản 3. Lịch sử: bản 1 (tám lá chuyển tiếp, `ca529ef`) không duyệt; bản 2 (ha… |
 | `PROP-033` | `proposal` | `proposed` | `proposals/past-don-vi-ke-thuat-toan.md` | Bản 2. Bản 1 (`c5d46d1`) viết mọi thứ thành luật kiểm của `canon:check`, vì nhánh khi ấy chưa có engine. Bản này tách theo [[docs/framewo… |
 | `PROP-034` | `proposal` | `proposed` | `proposals/past-t-q1-plan-su-kien.md` | Kế hoạch dựng từ bản đề xuất sự kiện Q1 ([[PROP-003]]) và kho học liệu: mỗi lá có **vòng của lá** ([[SCH.event]]: `values` → `event` → `o… |
@@ -309,6 +311,7 @@ Có phần đầu (frontmatter): 379 file. Chưa chuyển sang khuôn mới (leg
 | `SPEC.storylines` | `spec` | `draft` | `docs/framework/storylines.md` | Fields: `content/schemas/node.md`, `goal.md`, `event.md`, `intersection.md`. |
 | `SPEC.tooling` | `spec` | `draft` | `docs/framework/tooling.md` | `npm run canon:check` (`scripts/canon-check.mjs`, no dependencies) is the rule runner. It reads every entity under `content/` and every p… |
 | `SPEC.workflow` | `spec` | `agreed` | `docs/framework/workflow.md` | How an agent turns a request into events. **Entities are models**: static factors of the story (definitions, state, laws, style, publishe… |
+| `STO.chui` | `store` | `proposed` | `storage/STO.chui.md` | Bảng tra thuần ([[SCH.store]]): chữ nào là chữ tục, dùng được từ mức nào, đi được kênh nào, viết tắt thế nào, chạm vào đâu. Cách dùng là … |
 | `STO.display-blocks` | `store` | `locked` | `storage/STO.display-blocks.md` | Bảng tra: loại tài liệu nhân vật nhìn thấy nguyên văn → khối viết trên trang → giao diện trang đọc dựng. Luật buộc dùng khối: [[LAW.displ… |
 | `STO.ha-tinh` | `store` | `locked` | `storage/STO.ha-tinh.md` | Nov 1, 2026 · @aureliustran. Nguồn: tác giả bổ sung 01/11 `[stated]`; các mục ở §2 rút từ chữ đã có trên trang (ch.2–5, interlude). Khi v… |
 | `STO.tu-phuc` | `store` | `proposed` | `storage/STO.tu-phuc.md` | Bảng tra thuần ([[SCH.store]]): từ phức xếp theo **trường** (`Field` của [[REN.prose]]), không theo vần. Dòng mới đến từ `Harvest` ([[OP]… |
@@ -329,6 +332,7 @@ Có phần đầu (frontmatter): 379 file. Chưa chuyển sang khuôn mới (leg
 | `TEC.interiority.modes` | `style` | `agreed` | `lib/interiority/TEC.interiority.modes.md` | Theo cách chia của Dorrit Cohn (*Transparent Minds*, 1978). Khối nội tâm dày (gián tiếp tự do toàn phần) là register [[REG.noi-tam]]; kỹ … |
 | `TEC.interiority.nen-hoi-tuong` | `style` | `agreed` | `lib/interiority/TEC.interiority.nen-hoi-tuong.md` | Trước pivot lớp 7, anh chưa tự nghiệm lý: anh tính để qua chuyện, không rút ra quy luật. Vì vậy mảnh của `NEN` chỉ ghi dữ kiện, không có … |
 | `TEC.interiority.purposeful-drift` | `style` | `locked` | `lib/interiority/TEC.interiority.purposeful-drift.md` | Ý lan man phải cài cắm điều gì đó về nhân vật hoặc cốt truyện. Thuộc [[STY.default]], bật mặc định; register của tuyến, node hoặc event đ… |
+| `TEC.interiority.reasoning-chain` | `style` | `proposed` | `lib/interiority/TEC.interiority.reasoning-chain.md` | Kỹ thuật cho ba trường hợp của [[LAW.naming.pov-thuyen]]. Luật nói khi nào được gọi tên; kỹ thuật này nói gọi tên, hoặc không gọi tên, bằ… |
 | `TEC.interiority.self-inference` | `style` | `agreed` | `lib/interiority/TEC.interiority.self-inference.md` | Nhân vật tự dựng một lời giải thích từ dữ kiện thiếu: về động cơ người khác ("bố không muốn biết"), về chính mình ("mình nhìn sai"), hay … |
 | `TEC.intimacy.gaze` | `style` | `agreed` | `lib/intimacy/TEC.intimacy.gaze.md` | Chỉ cho nhân vật trưởng thành ở mạch hiện tại. Người đọc nhìn qua mắt nhân vật đang bị cuốn hút, không phải người kể đứng ngoài liệt kê c… |
 | `TEC.intimacy.scene` | `style` | `agreed` | `lib/intimacy/TEC.intimacy.scene.md` | Truyện có cảnh thân mật và fan service, gắn nhãn 18+ khi đăng. Mục tiêu là kích thích người đọc, nhưng cảnh nào cũng phải làm được việc c… |
