@@ -2,7 +2,7 @@
 id: LAW.dialect.ha-tinh
 kind: law
 status: locked
-updated: 2026-12-09
+updated: 2026-12-10
 aspect: dialect
 tier: cung
 basis: "[[ART.0#ART.0.4 · Giọng địa phương]]"
@@ -68,7 +68,7 @@ Một câu = **[xưng hô theo vai] + [lõi nói thẳng, ngắn] + [hư từ cu
 | 0 · hiền | từ địa phương, không hạ; gọi "con, cháu" | nhân vật hiền |
 | 1 · than | phủ định toàn thể, kể công, hỏi tu từ | mẹ lúc thường |
 | 2 · hạ (lèm bèm) | thêm so con vật, láy khinh, lượng từ khinh, bậc thang "rồi", lệnh lạc đề | mẹ khi ngứa mắt |
-| 3 · lệnh cụt | một câu, không giải thích | bố ("Đem bỏ đi.") |
+| 3 · lệnh cụt | một câu, không giải thích | bố ("Cầm đi bỏ.") |
 | 4 · chửi vui | chêm tục, không ác ý | bọn trẻ xóm |
 
 **Khung lèm bèm (mức 2):** [hạ nền] rồi, [so sánh hạ] rồi thì lo mà [việc "đúng"]. [Việc đang làm] mần chi? → [lệnh lạc đề]. Không chờ trả lời, nhảy đề tài, không nhắc nội dung vật bị chê, nối bằng dấu phẩy một hơi. Mẫu: "[[ht: Mi đạ nỏ có trự chi trong đầu rồi, trốc như trốc tru rồi thì lo mà in đề, in bài tập ra mà làm. In mấy cấy ni mần chi? || Mày đã chẳng có chữ gì trong đầu rồi, đầu như đầu trâu rồi thì lo mà in đề, in bài tập ra mà làm. In mấy cái này làm gì?]]"

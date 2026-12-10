@@ -3,7 +3,7 @@ id: TEC.interiority.reasoning-chain
 kind: style
 grain: move
 status: proposed
-updated: 2026-12-09
+updated: 2026-12-10
 aspect: interiority
 force: tuy-chon
 applies-to: "lời kể POV Thuyên, đoạn nội tâm"
@@ -46,7 +46,8 @@ Kỹ thuật cho ba trường hợp của [[LAW.naming.pov-thuyen]]. Luật nói
    - các câu ghép thành một hoặc nhiều đoạn tự liệt kê; cảm xúc dồn lên khi từng dữ kiện được gọi tên;
    - chuỗi dẫn tới chỗ mạch suy luận chạm niềm tin (S6); kết luận đứng sau chuỗi;
    - được có cặp làm lệch phép đếm bằng chiều gạt (S7);
-   - trên trang không gọi là bảng hay cột, không trình bày thành danh sách. ^S8
+   - trên trang không gọi là bảng hay cột, không trình bày thành danh sách;
+   - không dùng chữ *chịu* trên trang: tên *Chịu đựng / Nhận lại* chỉ ở tầng thiết kế; chữ của bộ chịu đựng vẫn chỉ cái gối được nói ([[CH.thuyen.voice]] `lexicon`) (chốt 10/12). ^S8
 
 ## dials
 

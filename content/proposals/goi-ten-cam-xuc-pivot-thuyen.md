@@ -94,20 +94,19 @@ Trước Switch, mọi dữ kiện mang **cùng một màu** trên trang; nhãn 
 
 ### 4.3 Kho dữ kiện
 
-Lá rút từ nền theo [[PAST]] R5. Loại: **A** bị coi như cứt · **B** người khác lợi, mình thiệt · **C** đúng vẫn thua.
+Lá rút từ nền theo [[PAST]] R5. Dữ kiện 5 bỏ (tác giả 10/12); số thứ tự giữ để không lệch các chỗ đã dẫn. Mỗi vế **nên** có ít nhất hai bối cảnh, không bắt buộc (chốt 10/12): 029.a (cả ba dữ kiện với Khánh) và 021.b chỉ ở nhà, vì "anh lớn phải nhường" và mâm cơm là vai con cả trong nhà; 021.d chỉ ở trường vì nó là chính cú Switch. Loại: **A** bị coi như cứt · **B** người khác lợi, mình thiệt · **C** đúng vẫn thua.
 
 | # | Lớp | Dữ kiện | Loại | Vế | Ghi chú |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 4 | phích vỡ: nói thật vẫn bị đánh, phải xin lỗi thằng Bo trước mặt khách; người lớn tin Bo vì Bo lanh | C | 029.b | mảnh (cảnh cũ của [[B.thuyen-033]] không còn) |
 | 2 | 4 | anh lớn phải nhường: kẹo lạc | B | 029.a | |
 | 3 | 4 | "ăn cho hết" / "béo rứa bớt ăn" | A | 021.a, 021.b | mới |
-| 4 | 4–5 | "khóc thì đứng ngoài" → "lì như cục đất" | A | 021.b | |
-| 5 | 4–5 | "có chi không hiểu thì cứ hỏi" → "nại chừ không nghe à" | A | 021.b | [[B.thuyen-026]] |
+| 4 | 1 → 4–5 | "khóc thì đứng ngoài" (cảnh cổng, `NEN` N5, lớp 1) → "lì như cục đất" (lớp 4–5, khi anh đã thôi khóc ra tiếng); người nói: mẹ | A | 021.b | nhà |
 | 6 | 4–5 | Văn mà bảy; bài chép mẫu được tám | C | 021.c | |
 | 7 | 5 | học theo anh Nam | A | 021.a | mới |
-| 8 | | tiền mừng tuổi: "mẹ giữ cho" | B | 029.c | K14 |
-| 9 | | đứng gôn | B | 029.c | `NEN` |
-| 10 | | trực nhật; tên tổ trưởng lên bảng | B | 029.c | mới |
+| 8 | 4 | tiền mừng tuổi: "mẹ giữ cho" | B | 029.c | K14 |
+| 9 | 4–5 | đứng gôn | B | 029.c | `NEN` |
+| 10 | 5 | trực nhật; tên tổ trưởng lên bảng | B | 029.c | mới |
 | 11 | 6 | Toán làm theo sách, dài gấp ba | A | 021.d | mới |
 | 12 | 6 | học thuộc "cái lá trôi" | A | 021.a | |
 | 13 | 6 | Lâm học thêm, trùng đề | C | 021.c | [[B.thuyen-030]] |
@@ -120,7 +119,7 @@ Lá rút từ nền theo [[PAST]] R5. Loại: **A** bị coi như cứt · **B**
 | Niềm tin | Vế | Dữ kiện |
 | --- | --- | --- |
 | [[B.thuyen-021]] (ráp ở *Cách ngắn*) | 021.a | 3, 7, 12 |
-| | 021.b | 3, 4, 5 |
+| | 021.b | 3, 4 |
 | | 021.c | 6, 13, 16 |
 | | 021.d | 11 ↔ *Cách ngắn* (cặp trước, sau) |
 | [[B.thuyen-029]] | a · nhường cũng thiệt | 2, 15, cái điều khiển |
@@ -146,7 +145,7 @@ Lá rút từ nền theo [[PAST]] R5. Loại: **A** bị coi như cứt · **B**
 
 ### 4.7 *Mười hai ngày* nhịp 4: lèm bèm
 
-Giữ "Thi có ra không?" (cố định bởi cảnh nhận lab); đặt cạnh nó lời lèm bèm của mẹ: "[[ht: Mi đạ nỏ có trự chi trong đầu rồi, trốc như trốc tru rồi thì lo mà in đề, in bài tập ra mà làm. In mấy cấy ni mần chi? || Mày đã chẳng có chữ gì trong đầu rồi, đầu như đầu trâu rồi thì lo mà in đề, in bài tập ra mà làm. In mấy cái này làm gì?]]", rồi một lệnh lạc đề: "ra quét cấy sân tê". Bố: "Đem bỏ đi." (chưa quyết "Cầm đi bỏ.").
+Giữ "Thi có ra không?" (cố định bởi cảnh nhận lab); đặt cạnh nó lời lèm bèm của mẹ: "[[ht: Mi đạ nỏ có trự chi trong đầu rồi, trốc như trốc tru rồi thì lo mà in đề, in bài tập ra mà làm. In mấy cấy ni mần chi? || Mày đã chẳng có chữ gì trong đầu rồi, đầu như đầu trâu rồi thì lo mà in đề, in bài tập ra mà làm. In mấy cái này làm gì?]]", rồi một lệnh lạc đề: "ra quét cấy sân tê". Bố: "[[ht: Cầm đi bỏ. || Đem đi bỏ.]]" (chốt 10/12; "cầm" = mang, [[STO.ha-tinh]]; động tác của bàn tay dẫn vào nhịp tự tay đưa).
 
 ## 5 · Đã đưa vào framework
 
@@ -181,7 +180,7 @@ Giữ "Thi có ra không?" (cố định bởi cảnh nhận lab); đặt cạnh
 
 1. ~~Chữ "tờ thứ hai"~~: giữ (tác giả 10/12), là cách anh gọi bản giữ lại của [[FN.thuyen.hai-to-nhap]] ở mạch hiện tại (ROM.TN P2, [[PAST.T-017]], Q-053 thư mục *nhap*).
 2. ~~Lịch lớp 6~~ (bỏ tờ nháp thì hết ràng buộc `2015-12`; chỉ cần dữ kiện 11 đứng trước *Cách ngắn*). ~~"Không ở lớp học"~~: chỉ áp cho Turn; Switch ở lớp học (tác giả 10/12 chọn sự kiện trong giờ kiểm tra).
-3. **Khoảng trống bối cảnh** (mỗi vế cần ít nhất hai bối cảnh): 029.a có thể nghiêng hết về nhà; 021.b có thể chỉ ở nhà; 021.d chỉ ở trường. Lớp của dữ kiện 8, 9, 10 chưa ghi.
-4. [[B.thuyen-029]]: chữ *chịu* trên trang (tên thiết kế *Chịu đựng / Nhận lại* dùng chữ của bộ chịu đựng, vốn chỉ cái gối được nói; [[CH.thuyen.voice]] `lexicon`, DV-001): (a) đêm bẻ roi là lần đầu anh lấy chữ của cái gối đem vào phép tính, hay (b) không dùng chữ ấy trên trang? Vế *Thằng bé ấy không có gì để người ta sợ, nên người ta đánh* chuyển sang [[B.thuyen-027]] làm mầm?
-5. Liều của chuỗi gọi tên (C3) ngoài QK.T quãng 1.
-6. *Mười hai ngày* nhịp 4: "Đem bỏ đi." hay "Cầm đi bỏ."?
+3. ~~Khoảng trống bối cảnh~~ (chốt 10/12): hai bối cảnh thành điều nên có; 029.a, 021.b chỉ ở nhà, 021.d chỉ ở trường; dữ kiện 5 bỏ; dữ kiện 4 nối từ cảnh cổng; lớp của 8, 9, 10 là 4, 4–5, 5.
+4. ~~Chữ *chịu*~~ (chốt 10/12): không dùng trên trang ([[TEC.interiority.reasoning-chain]] S8); tên *Chịu đựng / Nhận lại* chỉ ở tầng thiết kế. Vế *Thằng bé ấy không có gì để người ta sợ, nên người ta đánh* chuyển sang [[B.thuyen-027]] (`ngo-nhan` lớp 7, đêm bẻ roi); 027 `locked`, chờ duyệt câu chữ.
+5. ~~Liều C3 ngoài QK.T quãng 1~~ (chốt 10/12): tối đa một đỉnh mỗi chương, chỉ ở chỗ mạch suy luận chạm một niềm tin; chuỗi đối ứng tính là một đỉnh ([[LAW.naming.pov-thuyen]] C3).
+6. ~~*Mười hai ngày* nhịp 4~~ (chốt 10/12): "[[ht: Cầm đi bỏ. || Đem đi bỏ.]]"; ví dụ ở [[LAW.dialect.ha-tinh]] đổi theo.

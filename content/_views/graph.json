@@ -7444,12 +7444,12 @@
   },
   {
    "s": "PROP-037",
-   "t": "B.thuyen-026",
+   "t": "B.thuyen-030",
    "type": "link"
   },
   {
    "s": "PROP-037",
-   "t": "B.thuyen-030",
+   "t": "STO.ha-tinh",
    "type": "link"
   },
   {
@@ -7500,6 +7500,11 @@
   {
    "s": "PROP-037",
    "t": "B.thuyen-027",
+   "type": "link"
+  },
+  {
+   "s": "PROP-037",
+   "t": "LAW.dialect.ha-tinh",
    "type": "link"
   },
   {
