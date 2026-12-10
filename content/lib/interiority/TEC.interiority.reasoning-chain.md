@@ -68,12 +68,14 @@ Mẫu ngoài truyện (đã tra 09/12; câu chữ trích dịch cần đối chi
 | S6 | Camus, *Người xa lạ*, cuối phần II | Meursault và linh mục: *"il y a quelque chose qui a crevé en moi"*, rồi gào lên | lời kể phẳng suốt truyện, vỡ thành một mạch vừa lý lẽ vừa cảm xúc ở đỉnh |
 | S6–S7 | Ishiguro, *Tàn ngày để lại* (1989), buổi tối ngày thứ sáu, trạm xe buýt | *"Indeed — why should I not admit it? — at that moment, my heart was breaking."* (có bản in ghi *in that moment*) | cả truyện gạt bằng lý lẽ (S7, chiều gạt), đến đỉnh thì xác nhận |
 
-Cấu trúc câu ở đỉnh suy luận (tác giả 09/12 mô tả cấu trúc, không đưa câu cho truyện; 10/12: không dùng câu minh họa của tác giả làm mẫu hay nội dung):
+Cấu trúc câu ở đỉnh suy luận. Câu minh họa của tác giả (09/12) là **sample cấu trúc**: dùng để hiểu bước, **không viết vào truyện**, không làm lời hay tự thoại của nhân vật, không gắn vào cảnh, lá hay niềm tin nào (tác giả 10/12).
 
-| Đoạn | Bước | Việc làm |
-| --- | --- | --- |
-| một mệnh đề giả định về mình | giải thích | giả thuyết, giọng phẳng |
-| một chữ chửi hoặc một nhịp gãy | vỡ | cảm xúc bật ra, không tên gọi |
-| cùng mệnh đề, đổi chữ giả định thành khẳng định | lặp có biến | vừa xác nhận niềm tin vừa biểu cảm |
-| *và* + hệ quả, nối dồn | chuỗi | gọi tên phán xét và hình thái |
-| dấu lửng | rơi | quay về vật hoặc hành động |
+> *Mình nghĩ mình yếu. Địt mẹ, mình yếu thật, và cho mọi người thấy nó chả đem lại gì ngoài thiệt thòi...*
+
+| Đoạn | Trong câu minh họa | Bước | Việc làm |
+| --- | --- | --- | --- |
+| một mệnh đề giả định về mình | *Mình nghĩ mình yếu.* | giải thích | giả thuyết, giọng phẳng |
+| một chữ chửi hoặc một nhịp gãy | *Địt mẹ,* | vỡ | cảm xúc bật ra, không tên gọi |
+| cùng mệnh đề, đổi chữ giả định thành khẳng định | *mình yếu thật* | lặp có biến | vừa xác nhận niềm tin vừa biểu cảm |
+| *và* + hệ quả, nối dồn | *và… chả đem lại gì ngoài thiệt thòi* | chuỗi | gọi tên phán xét và hình thái |
+| dấu lửng | *...* | rơi | quay về vật hoặc hành động |
