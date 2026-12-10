@@ -186,3 +186,4 @@ Bảng gốc:
 4. ~~Chữ *chịu*~~ (chốt 10/12): không dùng trên trang ([[TEC.interiority.reasoning-chain]] S8); tên *Chịu đựng / Nhận lại* chỉ ở tầng thiết kế. Vế *Thằng bé ấy không có gì để người ta sợ, nên người ta đánh* đã chuyển sang [[B.thuyen-027]] (`ngo-nhan` lớp 7, đêm bẻ roi; tác giả duyệt 10/12).
 5. ~~Liều C3 ngoài QK.T quãng 1~~ (chốt 10/12): tối đa một đỉnh mỗi chương, chỉ ở chỗ mạch suy luận chạm một niềm tin; chuỗi đối ứng tính là một đỉnh ([[LAW.naming.pov-thuyen]] C3).
 6. ~~*Mười hai ngày* nhịp 4~~ (chốt 10/12): "[[ht: Cầm đi bỏ. || Đem đi bỏ.]]"; ví dụ ở [[LAW.dialect.ha-tinh]] đổi theo.
+7. ~~Trước khi viết node và event Q1~~ (tác giả 10/12): (a) viết tay `PAST.T.Q1.NEN` và `PAST.T.Q1-001` theo schema hiện có, engine của [[PROP-033]] để sau; (b) kho dữ kiện lớp 4–6 (§4.3) vào một node cụm nền mới ở đầu `PAST.T.Q2`, trước *Cách ngắn*; (c) đêm bẻ roi chuyển id sang Q2.

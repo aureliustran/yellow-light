@@ -81,5 +81,5 @@ Ráp 10/12 với bản pivot của [[PROP-037]] (tác giả duyệt cách ráp 1
 
 ## questions
 
-1. ~~Pivot: *Mười hai ngày lần hai* hay *Cái kính tủ*~~ (10/12: pivot là quá trình, Turn ở [[PAST.T-009]]; xem [[PROP-037]] §4). Còn: giữ id [[PAST.T-009]] hay chuyển sang `PAST.T.Q2`?
+1. ~~Pivot: *Mười hai ngày lần hai* hay *Cái kính tủ*~~ (10/12: pivot là quá trình, Turn ở [[PAST.T-009]]; xem [[PROP-037]] §4). ~~Còn: giữ id [[PAST.T-009]] hay chuyển sang `PAST.T.Q2`?~~ Chuyển sang Q2 (tác giả 10/12).
 2. 04c: đổi chữ "cột điện" khi nào và sang gì?
