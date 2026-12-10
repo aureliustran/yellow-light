@@ -1,5 +1,5 @@
 ---
-id: PROP-032
+id: PROP-037
 kind: proposal
 status: proposed
 updated: 2026-12-09
@@ -16,7 +16,7 @@ sources:
   - "tác giả 09/12: \"một cảm xúc k phải theo cảnh, mà theo thời điểm đó nó tới 1 cách có trật tự và dễ dàng xác nhận. Tức là vẫn có thể 1s trước thấy vui, 1s sau thấy buồn, miễn là cảm xúc đặt trong bối cảnh nhận diện rõ ràng dc\""
   - "tác giả 09/12: \"về gạt, thường thì suy luận trước, có kết quả => niềm tin, cảm xúc có thể xác nhận. Nhưng cảm xúc bất chợt, đi trước suy nghĩ thì lại dùng suy luận để gạt. trước mắt chắc là vậy\""
   - "tác giả 09/12: \"toàn POV Thuyên, ghi proposed đi. xem cách đưa chỉnh sửa vào content framework 1 cách phù hợp\""
-  - "tác giả 09/12: \"tra lại nguồn rồi ghi vào TEC và PROP-032\""
+  - "tác giả 09/12: \"tra lại nguồn rồi ghi vào TEC và PROP-037\""
   - "Barrett, L. F., Gross, J., Christensen, T. C., Benvenuto, M. (2001), Knowing what you're feeling and knowing what to do about it, Cognition and Emotion 15(6), 713–724, doi:10.1080/02699930143000239 (độ phân giải cảm xúc)"
   - "Zajonc (1980), Lazarus (1984), Anna Freud (1936), Lieberman và cộng sự (2007): xem sources của [[TEC.interiority.reasoning-chain]]"
   - "tác giả 10/12: \"bàn tiếp câu hỏi mở số 1. Yếu là có tội nghe quá nông\""
@@ -24,7 +24,7 @@ sources:
   - "tác giả 10/12: \"Dĩ nhiên cách diễn đạt 1 cặp đối ứng k phải theo công thức. dùng 1 câu có sử dụng kĩ thuật biểu cảm cho từng cặp, và ghép thành 1 đoạn/ nhiều đoạn tự liệt kê, thể hiện cảm xúc dồn vào khi từng dữ kiện được gọi tên.\""
   - "tác giả 10/12, về bản viết thử chuỗi đối ứng: \"Ok r đấy. nhưng các sự kiện đã nêu theo thiết kế cũ\"; rồi: \"Giữ quy tắc t vừa đưa, bỏ sample\" (bản viết thử không lưu)"
 ---
-# PROP-032 · Gọi tên cảm xúc theo thời điểm, và pivot của Thuyên (lớp 3–7)
+# PROP-037 · Gọi tên cảm xúc theo thời điểm, và pivot của Thuyên (lớp 3–7)
 
 ## summary
 

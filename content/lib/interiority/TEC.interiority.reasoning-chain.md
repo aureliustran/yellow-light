@@ -11,7 +11,7 @@ effective: "OPEN → POST"
 check: human
 aliases: [mạch suy luận và câu biểu cảm, gọi tên chuỗi, chiều gạt]
 sources:
-  - "[[PROP-032]] §1–§3 (tác giả 09/12)"
+  - "[[PROP-037]] §1–§3 (tác giả 09/12)"
   - "S7, hai chiều: Zajonc, R. B. (1980), Feeling and thinking: Preferences need no inferences, American Psychologist 35, 151–175 (cảm xúc đi trước nhận thức); Lazarus, R. S. (1984), On the primacy of cognition, American Psychologist 39, 124–129 (đánh giá đi trước cảm xúc); Zajonc đáp ở cùng số: On the primacy of affect, 39, 117–123"
   - "S7, chiều gạt: Anna Freud, Das Ich und die Abwehrmechanismen (1936; bản Anh 1937), chương Intellectualization at Puberty: lý trí hóa, dùng lập luận để giữ cảm xúc ở xa"
   - "S6, gọi tên ở đỉnh là xác nhận: Lieberman, M. D. và cộng sự (2007), Putting feelings into words: Affect labeling disrupts amygdala activity in response to affective stimuli, Psychological Science 18(5), 421–428, doi:10.1111/j.1467-9280.2007.01916.x"

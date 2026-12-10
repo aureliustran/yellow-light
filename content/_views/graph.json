@@ -2010,9 +2010,9 @@
    "effective": ""
   },
   {
-   "id": "PROP-032",
+   "id": "PROP-037",
    "path": "proposals/goi-ten-cam-xuc-pivot-thuyen.md",
-   "title": "PROP-032 · Gọi tên cảm xúc theo thời điểm, và pivot của Thuyên (lớp 3–7)",
+   "title": "PROP-037 · Gọi tên cảm xúc theo thời điểm, và pivot của Thuyên (lớp 3–7)",
    "layer": "proposals",
    "kind": "proposal",
    "status": "proposed",
@@ -6314,7 +6314,7 @@
   },
   {
    "s": "TEC.interiority.reasoning-chain",
-   "t": "PROP-032",
+   "t": "PROP-037",
    "type": "sources"
   },
   {
@@ -7033,147 +7033,147 @@
    "type": "link"
   },
   {
-   "s": "PROP-032",
+   "s": "PROP-037",
    "t": "LAW.naming.pov-thuyen",
    "type": "touches"
   },
   {
-   "s": "PROP-032",
+   "s": "PROP-037",
    "t": "TEC.interiority.reasoning-chain",
    "type": "touches"
   },
   {
-   "s": "PROP-032",
+   "s": "PROP-037",
    "t": "LAW.naming.emotion",
    "type": "touches"
   },
   {
-   "s": "PROP-032",
+   "s": "PROP-037",
    "t": "CH.thuyen.voice",
    "type": "touches"
   },
   {
-   "s": "PROP-032",
+   "s": "PROP-037",
    "t": "PAST.T",
    "type": "touches"
   },
   {
-   "s": "PROP-032",
+   "s": "PROP-037",
    "t": "B.thuyen-021",
    "type": "touches"
   },
   {
-   "s": "PROP-032",
+   "s": "PROP-037",
    "t": "B.thuyen-029",
    "type": "touches"
   },
   {
-   "s": "PROP-032",
+   "s": "PROP-037",
    "t": "TEC.interiority.reasoning-chain",
    "type": "sources"
   },
   {
-   "s": "PROP-032",
+   "s": "PROP-037",
    "t": "LAW.naming.pov-thuyen",
    "type": "link"
   },
   {
-   "s": "PROP-032",
+   "s": "PROP-037",
    "t": "TEC.interiority.reasoning-chain",
    "type": "link"
   },
   {
-   "s": "PROP-032",
+   "s": "PROP-037",
    "t": "PAST.T",
    "type": "link"
   },
   {
-   "s": "PROP-032",
+   "s": "PROP-037",
    "t": "LAW.swearing.levels",
    "type": "link"
   },
   {
-   "s": "PROP-032",
+   "s": "PROP-037",
    "t": "B.thuyen-021",
    "type": "link"
   },
   {
-   "s": "PROP-032",
+   "s": "PROP-037",
    "t": "PAST.T-001",
    "type": "link"
   },
   {
-   "s": "PROP-032",
+   "s": "PROP-037",
    "t": "PAST.T-002",
    "type": "link"
   },
   {
-   "s": "PROP-032",
+   "s": "PROP-037",
    "t": "PAST.T-003",
    "type": "link"
   },
   {
-   "s": "PROP-032",
+   "s": "PROP-037",
    "t": "PAST.T-004",
    "type": "link"
   },
   {
-   "s": "PROP-032",
+   "s": "PROP-037",
    "t": "PAST.T-005",
    "type": "link"
   },
   {
-   "s": "PROP-032",
+   "s": "PROP-037",
    "t": "PAST.T-006",
    "type": "link"
   },
   {
-   "s": "PROP-032",
+   "s": "PROP-037",
    "t": "PAST.T-007",
    "type": "link"
   },
   {
-   "s": "PROP-032",
+   "s": "PROP-037",
    "t": "PAST.T-008",
    "type": "link"
   },
   {
-   "s": "PROP-032",
+   "s": "PROP-037",
    "t": "PAST.T-009",
    "type": "link"
   },
   {
-   "s": "PROP-032",
+   "s": "PROP-037",
    "t": "B.thuyen-029",
    "type": "link"
   },
   {
-   "s": "PROP-032",
+   "s": "PROP-037",
    "t": "B.thuyen-024",
    "type": "link"
   },
   {
-   "s": "PROP-032",
+   "s": "PROP-037",
    "t": "B.thuyen-006",
    "type": "link"
   },
   {
-   "s": "PROP-032",
+   "s": "PROP-037",
    "t": "PROP-003",
    "type": "link"
   },
   {
-   "s": "PROP-032",
+   "s": "PROP-037",
    "t": "LAW.naming.emotion",
    "type": "link"
   },
   {
-   "s": "PROP-032",
+   "s": "PROP-037",
    "t": "CH.thuyen.voice",
    "type": "link"
   },
   {
-   "s": "PROP-032",
+   "s": "PROP-037",
    "t": "B.thuyen-027",
    "type": "link"
   },
@@ -7529,6 +7529,11 @@
   },
   {
    "s": "PROP-032",
+   "t": "PAST.T",
+   "type": "touches"
+  },
+  {
+   "s": "PROP-032",
    "t": "PAST",
    "type": "touches"
   },
@@ -7546,6 +7551,11 @@
    "s": "PROP-032",
    "t": "PROP-034",
    "type": "sources"
+  },
+  {
+   "s": "PROP-032",
+   "t": "PAST.T",
+   "type": "link"
   },
   {
    "s": "PROP-032",
@@ -7594,6 +7604,11 @@
   },
   {
    "s": "PROP-032",
+   "t": "B.thuyen-024",
+   "type": "link"
+  },
+  {
+   "s": "PROP-032",
    "t": "ROM.TN",
    "type": "link"
   },
@@ -7620,6 +7635,21 @@
   {
    "s": "PROP-032",
    "t": "B.thuyen-033",
+   "type": "link"
+  },
+  {
+   "s": "PROP-032",
+   "t": "PROP-003",
+   "type": "link"
+  },
+  {
+   "s": "PROP-032",
+   "t": "PAST.T-001",
+   "type": "link"
+  },
+  {
+   "s": "PROP-032",
+   "t": "PAST.T-006",
    "type": "link"
   },
   {
@@ -8704,7 +8734,7 @@
   },
   {
    "s": "goi-ten-cam-xuc",
-   "t": "PROP-032",
+   "t": "PROP-037",
    "type": "link"
   },
   {
@@ -8779,7 +8809,7 @@
   },
   {
    "s": "LAW.naming.pov-thuyen",
-   "t": "PROP-032",
+   "t": "PROP-037",
    "type": "sources"
   },
   {
@@ -8799,7 +8829,7 @@
   },
   {
    "s": "LAW.naming.pov-thuyen",
-   "t": "PROP-032",
+   "t": "PROP-037",
    "type": "link"
   },
   {
@@ -10654,7 +10684,7 @@
   },
   {
    "s": "PAST.T-009",
-   "t": "PROP-032",
+   "t": "PROP-037",
    "type": "link"
   },
   {
@@ -11054,7 +11084,7 @@
   },
   {
    "s": "PAST.T",
-   "t": "PROP-032",
+   "t": "PROP-037",
    "type": "link"
   },
   {
@@ -13979,7 +14009,7 @@
   },
   {
    "s": "B.thuyen-029",
-   "t": "PROP-032",
+   "t": "PROP-037",
    "type": "link"
   },
   {
@@ -14969,7 +14999,7 @@
   },
   {
    "s": "CH.thuyen.voice",
-   "t": "PROP-032",
+   "t": "PROP-037",
    "type": "link"
   },
   {
@@ -17338,7 +17368,7 @@
    "type": "ref"
   },
   {
-   "s": "PROP-032",
+   "s": "PROP-037",
    "t": "goi-ten-cam-xuc",
    "type": "ref"
   },

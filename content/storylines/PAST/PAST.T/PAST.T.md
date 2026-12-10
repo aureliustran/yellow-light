@@ -85,7 +85,7 @@ Chưa được tác giả trả lời riêng; không dùng như canon.
 
 ### pivot lớp 3–7 · Đề xuất của Claude `proposed 09/12`
 
-Pivot trải từ lớp 3 tới lớp 7 (năm pha; Switch là tờ nháp lớp 6, Turn là bẻ roi lớp 7). Trước pivot, đau khổ là một khối chưa phân loại; ở lớp 6, soát lại dữ kiện là phép tách khối ấy thành hình thái (bị khinh, thiệt, thua oan, dại); lớp 7, chuỗi kết bằng chữ *ghét*. Chi tiết, câu hỏi mở: [[PROP-032]] §4, §6.
+Pivot trải từ lớp 3 tới lớp 7 (năm pha; Switch là tờ nháp lớp 6, Turn là bẻ roi lớp 7). Trước pivot, đau khổ là một khối chưa phân loại; ở lớp 6, soát lại dữ kiện là phép tách khối ấy thành hình thái (bị khinh, thiệt, thua oan, dại); lớp 7, chuỗi kết bằng chữ *ghét*. Chi tiết, câu hỏi mở: [[PROP-037]] §4, §6.
 
 ### hai-cai-toi §1 · Hướng của tác giả `hướng tác giả 27/10`
 

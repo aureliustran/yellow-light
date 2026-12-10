@@ -4,7 +4,7 @@ Oct 28, 2026 · @aureliustran. Sửa Oct 28, 2026 (13:22: thêm §4a, QK.T quãn
 
 **Nhãn:** `[chốt dd/mm]` tác giả duyệt · `[đề xuất]` chưa duyệt.
 
-> `[đề xuất 09/12]` ([[PROP-032]]): điều kiện gọi tên ở toàn POV Thuyên chuyển sang [[LAW.naming.pov-thuyen]] (gọi tên theo **thời điểm**: nhận diện rõ, xen lẫn, đỉnh suy luận); cách viết ở [[TEC.interiority.reasoning-chain]]. Chữ đã chốt bên dưới giữ nguyên tới khi tác giả duyệt; các chỗ bị ảnh hưởng có ghi chú `[đề xuất 09/12]` ngay sau.
+> `[đề xuất 09/12]` ([[PROP-037]]): điều kiện gọi tên ở toàn POV Thuyên chuyển sang [[LAW.naming.pov-thuyen]] (gọi tên theo **thời điểm**: nhận diện rõ, xen lẫn, đỉnh suy luận); cách viết ở [[TEC.interiority.reasoning-chain]]. Chữ đã chốt bên dưới giữ nguyên tới khi tác giả duyệt; các chỗ bị ảnh hưởng có ghi chú `[đề xuất 09/12]` ngay sau.
 
 ## 1. Luật `[chốt 26/10]`
 

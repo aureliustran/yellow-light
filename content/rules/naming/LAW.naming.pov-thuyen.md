@@ -15,7 +15,7 @@ check: human
 severity: error
 aliases: [gọi tên theo thời điểm, ba trường hợp gọi tên]
 sources:
-  - "[[PROP-032]] §1 (tác giả 09/12: ba trường hợp, phạm vi toàn POV Thuyên, ghi proposed)"
+  - "[[PROP-037]] §1 (tác giả 09/12: ba trường hợp, phạm vi toàn POV Thuyên, ghi proposed)"
   - "rules/naming/goi-ten-cam-xuc.md §1, §2, §3, §4a (chốt 26/10, 28/10): luật này là dạng luật riêng mà LAW.naming.emotion đã báo trước"
 ---
 # LAW.naming.pov-thuyen · Gọi tên cảm xúc theo thời điểm, ở POV Thuyên
@@ -32,4 +32,4 @@ Thay [[LAW.naming.emotion]] cho lời kể POV Thuyên. Lý do: điều kiện g
 
 ### C3
 
-**Đỉnh suy luận thì gọi tên cả chuỗi một lần.** Khi mạch suy luận chạm tới một niềm tin, lời kể được gọi tên cả chuỗi trong một lần, theo trật tự của mạch suy luận. Chữ trong chuỗi chủ yếu là phán xét về chính mình và hình thái của nỗi đau; cảm xúc thật nằm trong nhịp câu, cú lặp và câu chửi (theo [[LAW.swearing.levels]], chửi đi theo cảm xúc phù hợp). Liều: theo §4a.7 của `goi-ten-cam-xuc.md` ở QK.T quãng 1 (tối đa hai đỉnh một chương); ở các quãng khác, liều chưa định ([[PROP-032]] câu hỏi 3). ^C3
+**Đỉnh suy luận thì gọi tên cả chuỗi một lần.** Khi mạch suy luận chạm tới một niềm tin, lời kể được gọi tên cả chuỗi trong một lần, theo trật tự của mạch suy luận. Chữ trong chuỗi chủ yếu là phán xét về chính mình và hình thái của nỗi đau; cảm xúc thật nằm trong nhịp câu, cú lặp và câu chửi (theo [[LAW.swearing.levels]], chửi đi theo cảm xúc phù hợp). Liều: theo §4a.7 của `goi-ten-cam-xuc.md` ở QK.T quãng 1 (tối đa hai đỉnh một chương); ở các quãng khác, liều chưa định ([[PROP-037]] câu hỏi 3). ^C3
