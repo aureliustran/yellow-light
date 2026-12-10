@@ -83,9 +83,9 @@ Chưa được tác giả trả lời riêng; không dùng như canon.
 - **Còn mở:** kẻ chế giễu sau cú trượt có mặt người hay chỉ là tiếng xì xào; anh Long thuộc nhóm nào; Hiếu (lá cũ [[PAST.T-019]]) giữ, bỏ, hay đổi vai; ràng buộc sang THR.LAB (phía đối diện phải sai thật ở một điểm để "anh đúng" đứng được).
 - **Phải sửa kèm khi viết lại:** [[CH.thuyen]] (thân thể hồi bé), [[FAM.T]] (chức danh của bố, bố mẹ bị đàn áp, cơ chế thể diện), [[B.thuyen-022]] (mặt nạ vô cảm che cái thích), [[B.thuyen-027]], [[B.thuyen-029]] (chặng lớp 11 "thô, trực tiếp" đọc là công khai), các trang đã đăng có quá khứ.
 
-### pivot lớp 3–7 · Đề xuất của Claude `proposed 09/12`
+### pivot lớp 4–7 · Bản ráp `proposed 10/12`
 
-Pivot trải từ lớp 3 tới lớp 7 (năm pha; Switch là tờ nháp lớp 6, Turn là bẻ roi lớp 7). Trước pivot, đau khổ là một khối chưa phân loại; ở lớp 6, soát lại dữ kiện là phép tách khối ấy thành hình thái (bị khinh, thiệt, thua oan, dại); lớp 7, chuỗi kết bằng chữ *ghét*. Chi tiết, câu hỏi mở: [[PROP-037]] §4, §6.
+Pivot là quá trình lớp 4 → 7, dữ kiện tích từ lớp 3–4. Switch ở tờ nháp lớp 6 ([[PAST.T-007]]: [[B.thuyen-021]] ráp từ bốn vế; [[B.thuyen-029]] vế a–d); Turn ở đêm bẻ roi lớp 7 ([[PAST.T-009]]: chuỗi đối ứng, 029 vế e *tự chọn*). Từ Switch, soát lại dữ kiện cũ bằng câu hỏi "lúc ấy đáng lẽ phải làm gì"; các hình thái (bị khinh, thiệt, thua oan, dại) lộ ra ở đó. Nền, kho 16 dữ kiện, vế, câu hỏi mở: [[PROP-037]] §4–§6.
 
 ### hai-cai-toi §1 · Hướng của tác giả `hướng tác giả 27/10`
 

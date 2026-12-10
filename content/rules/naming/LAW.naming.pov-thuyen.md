@@ -2,13 +2,13 @@
 id: LAW.naming.pov-thuyen
 kind: law
 status: proposed
-updated: 2026-12-09
+updated: 2026-12-10
 aspect: naming
 tier: mem
 basis: "[[ART.0#ART.0.1 · Hình thức]]"
 effective: "OPEN → POST"
 applies-to: "lời kể POV Thuyên (mọi tuyến, mọi quãng)"
-except: "khối R8 Sổ cái, khối R9 Đắng, tiêu đề interlude của Thuyên → rules/naming/goi-ten-cam-xuc.md §4"
+except: "khối R8 Sổ cái, khối R9 Đắng, tiêu đề interlude của Thuyên → rules/naming/goi-ten-cam-xuc.md §4; mảnh chỉ ghi dữ kiện, không có kết luận nhân sinh (PAST.T trước Switch lớp 6) → [[TEC.interiority.nen-hoi-tuong]], không gọi tên (goi-ten-cam-xuc.md §4a sửa 7/12)"
 supersedes: "[[LAW.naming.emotion]]"
 technique: "[[TEC.interiority.reasoning-chain]]"
 check: human
@@ -16,6 +16,7 @@ severity: error
 aliases: [gọi tên theo thời điểm, ba trường hợp gọi tên]
 sources:
   - "[[PROP-037]] §1 (tác giả 09/12: ba trường hợp, phạm vi toàn POV Thuyên, ghi proposed)"
+  - "[[PROP-037]] §4.5 (ráp 10/12: §4a cho điều kiện, luật này cho cách)"
   - "rules/naming/goi-ten-cam-xuc.md §1, §2, §3, §4a (chốt 26/10, 28/10): luật này là dạng luật riêng mà LAW.naming.emotion đã báo trước"
 ---
 # LAW.naming.pov-thuyen · Gọi tên cảm xúc theo thời điểm, ở POV Thuyên

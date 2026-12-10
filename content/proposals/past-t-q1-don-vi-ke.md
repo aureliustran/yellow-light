@@ -2,10 +2,10 @@
 id: PROP-036
 kind: proposal
 status: proposed
-updated: 2026-12-07
+updated: 2026-12-10
 by: PAST
 aliases: ["past-t-q1-don-vi-ke", "Q1 theo đơn vị kể"]
-touches: ["[[PAST.T.Q1]]", "[[PAST.T.Q2]]", "[[PAST.T-009]]", "[[B.thuyen-029]]", "[[TEC.interiority.nen-hoi-tuong]]"]
+touches: ["[[PAST.T.Q1]]", "[[PAST.T.Q2]]", "[[PAST.T-009]]", "[[B.thuyen-029]]", "[[TEC.interiority.nen-hoi-tuong]]", "[[PROP-037]]"]
 sources:
   - "tác giả 5/12: \"đề xuất các node cụm của q1 và event nhỏ trong đấy sử dụng trạng thái nền. có thể thiết kế event cụ thể nếu cần thiết, chẳng hạn như event cho pivot\""
   - "tác giả 5/12 (bản 2): \"q1 chỉ có 4 event/cụm. Có thể thể hiện nhiều niềm tin trong 1 event/cụm\""
@@ -68,23 +68,18 @@ Event riêng, không theo khuôn của `NEN` (tác giả 7/12). Là động lự
 - **Mẫu:** `assets/samples/mau-muoi-hai-ngay-trang-cuoi.md` (nhịp 1, lần 4).
 - **Thay chương đã đăng:** 05c *Tiếc nuối* (cốt mua sách, có kết luận, gọi tên cảm xúc); giữ các móc: mười hai ngày, tám tuổi, ngôi sao đã chết, lịch họp của mẹ, con thạch sùng, ba tờ pơ-luya, hai mươi ba bước, "con bổ xe".
 
-### 3 · Pivot (đang bàn, chưa chốt)
+### 3 · Pivot → [[PROP-037]] §4
 
-Hướng hiện tại, chờ tác giả nắn:
-
-- **Hai hàm, một operator.** `FN.thuyen.nhuong` (tới đêm pivot) và `FN.thuyen.ung-pho` (từ đêm pivot: chọn cái đau lời nhất, về sau tinh thành lách, [[B.thuyen-006]]); operator `Switch(from, to)` trong slot `act` của `GEN.form`.
-- **Không ở lớp học** (tác giả 7/12). Ứng viên: *Mười hai ngày lần hai*: cùng áp lực của đơn vị 2 (thứ anh yêu, "Thi có ra không?"), lần này anh nhường rồi vẫn đau, rồi ứng phó; đêm sổ hai cột. Ứng viên khác: *Cái kính tủ* (Tết, trước họ hàng).
-- **Niềm tin ở pivot:** [[B.thuyen-029]] đầy đủ (`locked`); bản `ngo-nhan` của 002, 001; còn lại về sau.
-- **Đổi giọng:** pivot là lần đầu cảm xúc được gọi tên và vòng tự thoại đóng bằng kết luận; câu hỏi đổi từ "tại sao" sang "làm gì"; anh cứng lên.
+Ráp 10/12 với bản pivot của [[PROP-037]] (tác giả duyệt cách ráp 10/12); nội dung đầy đủ, câu hỏi còn mở và danh sách sửa ở [[PROP-037]] §4–§6. Tóm tắt: pivot là quá trình lớp 4 → 7; Switch ở tờ nháp lớp 6 ([[B.thuyen-021]], [[B.thuyen-029]] vế a–d), Turn ở đêm bẻ roi lớp 7 ([[PAST.T-009]], 029 vế e); hai hàm `FN.thuyen.nhuong`, `FN.thuyen.ung-pho`, operator `Switch`; "sổ hai cột" thành chuỗi đối ứng.
 
 ## impact
 
 - **Đã ghi (7/12):** [[TEC.interiority.nen-hoi-tuong]]; [[OBJ-002]] (bài đăng dán cuối sách, mục `talks`); `assets/samples/mau-muoi-hai-ngay-trang-cuoi.md`; `assets/samples/mau-nen-q1.md`; phạm vi `rules/naming/goi-ten-cam-xuc.md` §4a luật 1 (cảnh có kết luận nhân sinh; mảnh chỉ ghi dữ kiện không gọi tên).
-- **Khi pivot chốt:** [[PAST.T.Q1]] (`goals`, `beliefs`: Q1 không còn chốt 001, 002, 033, 024); `origin` của [[B.thuyen-001]] (`locked 28/11`, hiện là cái cổng), [[B.thuyen-002]] (lớp 3), [[B.thuyen-033]] (phích vỡ lớp 4, cảnh không còn); [[PAST.T-009]]; [[PROP-033]] (`Switch`, slot `Turn: none`).
+- **Khi pivot chốt** (danh sách đầy đủ: [[PROP-037]] §5): [[PAST.T.Q1]] (`goals`, `beliefs`: Q1 không còn chốt 001, 002, 033, 024); `origin` của [[B.thuyen-001]] (`locked 28/11`, hiện là cái cổng), [[B.thuyen-002]] (lớp 3), [[B.thuyen-033]] (phích vỡ lớp 4, cảnh không còn); [[PAST.T-009]]; [[PROP-033]] (`Switch`, slot `Turn: none`).
 - **Chương đã đăng:** 04c còn chữ "cột điện"; 05b *Sợ* viết theo §4a cũ (trong quyền xóa 5/12).
 - **Ràng buộc:** K14 (không tiền tiêu vặt) vẫn đề xuất.
 
 ## questions
 
-1. Pivot: *Mười hai ngày lần hai* hay *Cái kính tủ*; giữ id [[PAST.T-009]] hay chuyển sang `PAST.T.Q2`?
+1. ~~Pivot: *Mười hai ngày lần hai* hay *Cái kính tủ*~~ (10/12: pivot là quá trình, Turn ở [[PAST.T-009]]; xem [[PROP-037]] §4). Còn: giữ id [[PAST.T-009]] hay chuyển sang `PAST.T.Q2`?
 2. 04c: đổi chữ "cột điện" khi nào và sang gì?
