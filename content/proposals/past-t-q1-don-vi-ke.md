@@ -70,7 +70,7 @@ Event riêng, không theo khuôn của `NEN` (tác giả 7/12). Là động lự
 
 ### 3 · Pivot → [[PROP-037]] §4
 
-Ráp 10/12 với bản pivot của [[PROP-037]] (tác giả duyệt cách ráp 10/12); nội dung đầy đủ, câu hỏi còn mở và danh sách sửa ở [[PROP-037]] §4–§6. Tóm tắt: pivot là quá trình lớp 4 → 7; Switch ở tờ nháp lớp 6 ([[B.thuyen-021]], [[B.thuyen-029]] vế a–d), Turn ở đêm bẻ roi lớp 7 ([[PAST.T-009]], 029 vế e); hai hàm `FN.thuyen.nhuong`, `FN.thuyen.ung-pho`, operator `Switch`; "sổ hai cột" thành chuỗi đối ứng.
+Ráp 10/12 với bản pivot của [[PROP-037]] (tác giả duyệt cách ráp 10/12); nội dung đầy đủ, câu hỏi còn mở và danh sách sửa ở [[PROP-037]] §4–§6. Tóm tắt: pivot là quá trình lớp 4 → 7; Switch ở *Cách ngắn* lớp 6, thay hai tờ nháp ([[B.thuyen-021]], [[B.thuyen-029]] vế a–d), Turn ở đêm bẻ roi lớp 7 ([[PAST.T-009]], 029 vế e); hai hàm `FN.thuyen.nhuong`, `FN.thuyen.ung-pho`, operator `Switch`; "sổ hai cột" thành chuỗi đối ứng.
 
 ## impact
 

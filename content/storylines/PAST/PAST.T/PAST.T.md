@@ -85,7 +85,7 @@ Chưa được tác giả trả lời riêng; không dùng như canon.
 
 ### pivot lớp 4–7 · Bản ráp `proposed 10/12`
 
-Pivot là quá trình lớp 4 → 7, dữ kiện tích từ lớp 3–4. Switch ở tờ nháp lớp 6 ([[PAST.T-007]]: [[B.thuyen-021]] ráp từ bốn vế; [[B.thuyen-029]] vế a–d); Turn ở đêm bẻ roi lớp 7 ([[PAST.T-009]]: chuỗi đối ứng, 029 vế e *tự chọn*). Từ Switch, soát lại dữ kiện cũ bằng câu hỏi "lúc ấy đáng lẽ phải làm gì"; các hình thái (bị khinh, thiệt, thua oan, dại) lộ ra ở đó. Nền, kho 16 dữ kiện, vế, câu hỏi mở: [[PROP-037]] §4–§6.
+Pivot là quá trình lớp 4 → 7, dữ kiện tích từ lớp 3–4. Switch ở *Cách ngắn* lớp 6 ([[PAST.T-008]], thay hai tờ nháp [[PAST.T-007]]: [[B.thuyen-021]] ráp từ bốn vế, nghi ngờ rồi đếm; [[B.thuyen-029]] vế a–d); Turn ở đêm bẻ roi lớp 7 ([[PAST.T-009]]: chuỗi đối ứng, 029 vế e *tự chọn*). Từ Switch, soát lại dữ kiện cũ bằng câu hỏi "lúc ấy đáng lẽ phải làm gì"; các hình thái (bị khinh, thiệt, thua oan, dại) lộ ra ở đó. Nền, kho 16 dữ kiện, vế, câu hỏi mở: [[PROP-037]] §4–§6.
 
 ### hai-cai-toi §1 · Hướng của tác giả `hướng tác giả 27/10`
 

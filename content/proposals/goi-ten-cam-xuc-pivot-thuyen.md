@@ -30,7 +30,7 @@ sources:
 
 ## summary
 
-Hai phần đi cùng nhau. **Phần văn phong** (§1–§3): luật gọi tên cảm xúc ở POV Thuyên xét theo thời điểm, có ba trường hợp; kỹ thuật đan mạch suy luận với câu biểu cảm; hai chiều xác nhận và gạt. Đã ghi thành entity `proposed`: [[LAW.naming.pov-thuyen]], [[TEC.interiority.reasoning-chain]]. **Phần cốt truyện** (§4, ráp 10/12): pivot của Thuyên là quá trình lớp 4 → 7; Switch ở tờ nháp lớp 6, Turn ở đêm bẻ roi lớp 7; nền ba trạng thái, kho 16 dữ kiện, vế của [[B.thuyen-021]] và [[B.thuyen-029]]. Phần này chưa xuống entity; các file `locked` chờ tác giả duyệt câu chữ (§5).
+Hai phần đi cùng nhau. **Phần văn phong** (§1–§3): luật gọi tên cảm xúc ở POV Thuyên xét theo thời điểm, có ba trường hợp; kỹ thuật đan mạch suy luận với câu biểu cảm; hai chiều xác nhận và gạt. Đã ghi thành entity `proposed`: [[LAW.naming.pov-thuyen]], [[TEC.interiority.reasoning-chain]]. **Phần cốt truyện** (§4, ráp 10/12): pivot của Thuyên là quá trình lớp 4 → 7; Switch ở *Cách ngắn* lớp 6, Turn ở đêm bẻ roi lớp 7; nền ba trạng thái, kho 16 dữ kiện, vế của [[B.thuyen-021]] và [[B.thuyen-029]]. Phần này chưa xuống entity; các file `locked` chờ tác giả duyệt câu chữ (§5).
 
 Chỗ nối hai phần: trước Switch, dữ kiện lên trang thành mảnh không gọi tên ([[TEC.interiority.nen-hoi-tuong]]); từ Switch, soát lại dữ kiện là lúc ba trường hợp gọi tên bắt đầu dùng được.
 
@@ -67,9 +67,14 @@ Pivot là một **quá trình** lớp 4 → 7, dữ kiện tích từ lớp 3–
 | Pha | Lớp | Trên trang | Node |
 | --- | --- | --- | --- |
 | nền | 1–6 | ba trạng thái nền (§4.2); dữ kiện của kho (§4.3) lên trang thành mảnh theo [[TEC.interiority.nen-hoi-tuong]]: không gọi tên, vòng "tại sao" không đóng | [[PAST.T.Q1]] `NEN`, `PAST.T.Q1-001` ([[PROP-036]] §2) |
-| chuỗi *tố chất* | 6 | cô Toán: "thằng ni có tố chất" → cô hỏi cách giải, khen cách ngoài sách ("Cả lớp xem bạn Thuyên giải.") → anh đọc thành "hay cô nói cho vui" → đếm vở bạn: **dữ kiện đầu tiên anh đếm** | [[PAST.T-008]] (người khen là **cô**, theo [[B.thuyen-034]] `origin` `locked`) |
-| **Switch** | 6 | tờ nháp; [[B.thuyen-021]] ráp ở đây từ bốn vế (§4.4); [[B.thuyen-029]] vế a–d thành `ngo-nhan` lớp 6; soát lại các dữ kiện cũ | [[PAST.T-007]] |
+| **Switch** · *Cách ngắn* | 6 | bài kiểm tra Toán hết giờ, anh buộc phải làm tắt theo cách của mình → cô Toán giơ bài lên trước lớp, "Cả lớp xem bạn Thuyên giải.", hỏi cách giải, khen cách ngoài sách ("thằng ni có tố chất") → anh **nghi ngờ** ("hay cô nói cho vui") → đếm vở bạn: không phải ai cũng làm được, **dữ kiện đầu tiên anh đếm** → soát lại các cặp dữ kiện cũ trong đầu; [[B.thuyen-021]] ráp ở đây từ bốn vế (§4.4), [[B.thuyen-005]] sinh ra cùng lúc; [[B.thuyen-029]] vế a–d thành `ngo-nhan` lớp 6 | [[PAST.T-008]] (người khen là **cô**, theo [[B.thuyen-034]] `origin` `locked`); thay [[PAST.T-007]] |
 | **Turn** | 7 | đêm bẻ roi: chuỗi đối ứng, vế e *tự chọn*, ra mặt | [[PAST.T-009]] |
+
+***Cách ngắn* thay hai tờ nháp** (tác giả 10/12). Thứ đổi là **hình tượng** hai tờ nháp, không phải niềm tin sinh ra từ nó: [[B.thuyen-005]] giữ nguyên định nghĩa và `ngo-nhan`, chỉ đổi `origin` và hình tượng. Khác tờ nháp ở hai chỗ: kết quả **phơi ra trước cả lớp** (tờ nháp thì giấu tờ của mình), và cảm xúc lúc ấy là **nghi ngờ**, không phải ngại. Hình tượng mới (đề xuất): **hai cách giải**, cách sách giáo khoa cho người chấm (dữ kiện 11, dài gấp ba) và cách ngắn của mình. "Như cứt" chỉ là chữ tác giả dùng để định vị sự kiện này; trên trang nó là một câu biểu cảm, đặt ở chỗ nào trong chuỗi soát lại cho hợp thì đặt, không phải neo cấu trúc.
+
+Cảm xúc nghi ngờ: tới có trật tự, nguyên nhân rõ (lăng kính N2: ai cũng tài hơn mình, nên lời khen là lời nói chơi), ở thời điểm đã có kết luận nhân sinh, nên được gọi tên theo [[LAW.naming.pov-thuyen]] C1. Lần nghi ngờ đẩy anh tới phép đếm: anh không tin cả cái gật đầu tích cực, phải đếm rồi mới nhận; đó là lõi của 021.
+
+TB-13 (cảnh 0 ↔ cảnh 1, [[PAST.T]] bảng thiết bị) đổi theo: cảnh 0 là dữ kiện 11 (bài theo sách dài gấp ba, không ai nhìn), cảnh 1 là *Cách ngắn* (bài được giơ lên trước lớp); cùng vật là tờ bài kiểm tra.
 
 **Soát lại** (từ Switch): câu hỏi đổi từ "tại sao" sang "**lúc ấy đáng lẽ phải làm gì**". Mỗi dữ kiện cũ được soát thành một mảnh, khép bằng một câu kết luận ngắn; tự thoại được dùng chữ "như cứt". Cột *dại dột* (phần tự mình để người ta lấy) sinh ra từ chính câu hỏi ấy, nên chỉ lộ khi soát lại, không có trước lớp 6.
 
@@ -114,10 +119,10 @@ Lá rút từ nền theo [[PAST]] R5. Loại: **A** bị coi như cứt · **B**
 
 | Niềm tin | Vế | Dữ kiện |
 | --- | --- | --- |
-| [[B.thuyen-021]] (ráp ở tờ nháp) | 021.a | 3, 7, 12 |
+| [[B.thuyen-021]] (ráp ở *Cách ngắn*) | 021.a | 3, 7, 12 |
 | | 021.b | 3, 4, 5 |
 | | 021.c | 6, 13, 16 |
-| | 021.d | 11, chuỗi *tố chất* |
+| | 021.d | 11 ↔ *Cách ngắn* (cặp trước, sau) |
 | [[B.thuyen-029]] | a · nhường cũng thiệt | 2, 15, cái điều khiển |
 | | b · nói thật cũng thiệt | 1, 16 |
 | | b′ · mềm thì bị đè | N3 |
@@ -168,12 +173,17 @@ Giữ "Thi có ra không?" (cố định bởi cảnh nhận lab); đặt cạnh
 | [[TEC.interiority.nen-hoi-tuong]] | "trước pivot lớp 7" → "trước Switch lớp 6" | `agreed` |
 | [[PROP-033]] | `Switch`, slot `Turn: none` | `proposed` |
 | `FN.thuyen.nhuong`, `FN.thuyen.ung-pho` | tạo mới, `proposed` | mới |
-| [[PAST.T-008]], [[PAST.T-007]] | thứ tự (chuỗi *tố chất* trước tờ nháp) và ngày | xem §6 |
+| [[PAST.T-008]] | thành Switch *Cách ngắn* (§4.1); bỏ "sau tờ nháp" và "tai nóng, tay run" (ngại), thay bằng nghi ngờ, đếm vở | `proposed` |
+| [[PAST.T-007]] | `superseded` bởi [[PAST.T-008]]; móc hiện tại (THR lõi chỉ Thuyên hiểu; ROM.TN P2 tờ thứ hai) chuyển theo hình tượng mới | `agreed` |
+| [[B.thuyen-005]] | `origin` → *Cách ngắn*; hình tượng hai tờ nháp → hai cách giải; định nghĩa, `ngo-nhan` giữ | `locked` |
+| [[B.thuyen-021]] | `origin` "PAST.T 1.5, 1.6, 1.9" → "PAST.T 1.6 (*Cách ngắn*), 1.9" | `locked` |
+| [[B.thuyen-034]] `behavior`, [[B.thuyen-008]], [[FN.thuyen.hai-to-nhap]], [[FN.thuyen.cai-toi]], [[FN.thuyen.nang-khieu]], [[ROM.TN]], [[PAST.T-015]], [[PAST.T-017]], Q-053 | chữ "hai tờ nháp", "tờ thứ hai" → hình tượng mới; id [[FN.thuyen.hai-to-nhap]] giữ để liên kết cũ còn dùng | 034, 008 `locked` |
+| [[PAST.T]] TB-13 | cảnh 0 → dữ kiện 11 | `agreed` |
 
 ## 6 · Câu hỏi còn mở
 
-1. **Lịch lớp 6.** Tờ nháp [[PAST.T-007]] ghi `2015-12`. Dữ kiện nuôi 021 ở lớp 6 (11, 12, 13, 16 và chuỗi *tố chất*) phải rơi vào 9–12/2015, hoặc dời ngày tờ nháp. [[PAST.T-008]] hiện ghi "sau tờ nháp"; bản ráp đặt chuỗi *tố chất* trước.
-2. **"Không ở lớp học"** (tác giả 7/12): đề xuất chỉ áp cho Turn (đêm bẻ roi); Switch và chuỗi *tố chất* ở trường.
+1. **Hình tượng thay hai tờ nháp:** *hai cách giải* (cách sách cho người chấm, cách ngắn của mình) có được không? Nó quyết chữ ở các móc hiện tại (ROM.TN P2 "tờ thứ hai", Q-053 thư mục *nhap*).
+2. ~~Lịch lớp 6~~ (bỏ tờ nháp thì hết ràng buộc `2015-12`; chỉ cần dữ kiện 11 đứng trước *Cách ngắn*). ~~"Không ở lớp học"~~: chỉ áp cho Turn; Switch ở lớp học (tác giả 10/12 chọn sự kiện trong giờ kiểm tra).
 3. **Khoảng trống bối cảnh** (mỗi vế cần ít nhất hai bối cảnh): 029.a có thể nghiêng hết về nhà; 021.b có thể chỉ ở nhà; 021.d chỉ ở trường. Lớp của dữ kiện 8, 9, 10 chưa ghi.
 4. [[B.thuyen-029]]: chữ *chịu* trên trang (tên thiết kế *Chịu đựng / Nhận lại* dùng chữ của bộ chịu đựng, vốn chỉ cái gối được nói; [[CH.thuyen.voice]] `lexicon`, DV-001): (a) đêm bẻ roi là lần đầu anh lấy chữ của cái gối đem vào phép tính, hay (b) không dùng chữ ấy trên trang? Vế *Thằng bé ấy không có gì để người ta sợ, nên người ta đánh* chuyển sang [[B.thuyen-027]] làm mầm?
 5. Liều của chuỗi gọi tên (C3) ngoài QK.T quãng 1.

@@ -7439,6 +7439,11 @@
   },
   {
    "s": "PROP-037",
+   "t": "B.thuyen-005",
+   "type": "link"
+  },
+  {
+   "s": "PROP-037",
    "t": "PAST.T-008",
    "type": "link"
   },
@@ -7455,6 +7460,11 @@
   {
    "s": "PROP-037",
    "t": "PAST.T-009",
+   "type": "link"
+  },
+  {
+   "s": "PROP-037",
+   "t": "PAST.T",
    "type": "link"
   },
   {
@@ -7499,11 +7509,6 @@
   },
   {
    "s": "PROP-037",
-   "t": "PAST.T",
-   "type": "link"
-  },
-  {
-   "s": "PROP-037",
    "t": "B.thuyen-001",
    "type": "link"
   },
@@ -7515,6 +7520,41 @@
   {
    "s": "PROP-037",
    "t": "PROP-003",
+   "type": "link"
+  },
+  {
+   "s": "PROP-037",
+   "t": "B.thuyen-008",
+   "type": "link"
+  },
+  {
+   "s": "PROP-037",
+   "t": "FN.thuyen.hai-to-nhap",
+   "type": "link"
+  },
+  {
+   "s": "PROP-037",
+   "t": "FN.thuyen.cai-toi",
+   "type": "link"
+  },
+  {
+   "s": "PROP-037",
+   "t": "FN.thuyen.nang-khieu",
+   "type": "link"
+  },
+  {
+   "s": "PROP-037",
+   "t": "ROM.TN",
+   "type": "link"
+  },
+  {
+   "s": "PROP-037",
+   "t": "PAST.T-015",
+   "type": "link"
+  },
+  {
+   "s": "PROP-037",
+   "t": "PAST.T-017",
    "type": "link"
   },
   {
@@ -10829,6 +10869,11 @@
   },
   {
    "s": "PAST.T",
+   "t": "PAST.T-008",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T",
    "t": "PAST.T-007",
    "type": "link"
   },
@@ -10920,11 +10965,6 @@
   {
    "s": "PAST.T",
    "t": "PAST.T-006",
-   "type": "link"
-  },
-  {
-   "s": "PAST.T",
-   "t": "PAST.T-008",
    "type": "link"
   },
   {
