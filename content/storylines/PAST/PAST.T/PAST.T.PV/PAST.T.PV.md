@@ -41,4 +41,4 @@ Pivot **không** nối thẳng sau Q1: mạch hiện tại giữ khoảng cách 
 
 - `weight`, `style`, `laws`: chưa ghi, theo [[PAST.T]].
 - Cảnh xé trang (lớp 3) là hồi tưởng mở đầu: chưa có lá (có thể là mảnh đầu của `NEN` hoặc lá riêng; chờ tác giả).
-- Cách viết nối bài đăng với 021, 029, 027: đề xuất trong chat 10/12, chưa ghi.
+- ~~Cách viết nối bài đăng với 021, 029, 027~~: duyệt 10/12, ở [[PROP-037]] §4.8 và [[PAST.T.PV-002]].

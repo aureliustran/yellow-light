@@ -7554,6 +7554,11 @@
   },
   {
    "s": "PROP-037",
+   "t": "B.thuyen-027",
+   "type": "link"
+  },
+  {
+   "s": "PROP-037",
    "t": "LAW.naming.emotion",
    "type": "link"
   },
@@ -7605,11 +7610,6 @@
   {
    "s": "PROP-037",
    "t": "PAST.T-017",
-   "type": "link"
-  },
-  {
-   "s": "PROP-037",
-   "t": "B.thuyen-027",
    "type": "link"
   },
   {

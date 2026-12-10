@@ -157,6 +157,17 @@ Tác giả 10/12. Mạch hiện tại **giữ khoảng cách kể** giữa Q1 v�
 4. **Về sau, đi cùng Nhi:** anh đã đi rồi nên thuộc lối đi và biết góc chụp nào đẹp; người đọc biết vì sao, Nhi thì không.
 5. **Hạt giống:** bản đẹp ghi tên thật của ông, bản cũ ghi `hanhtinh_nho`; hai cái tên cho phép một **cuộc gặp gỡ sau này** (tác giả 10/12, chưa thiết kế).
 
+**Cách viết đêm bẻ roi: nối bài đăng với 021, 029, 027** (tác giả duyệt 10/12). Chữ "giá" của bài đăng làm tên cột cho chuỗi đối ứng, thay chữ *chịu* (cấm trên trang, [[TEC.interiority.reasoning-chain]] S8). Sáu nhịp:
+
+1. **021 chạy bằng hành động**, không gọi tên: bài chín điểm, anh cãi đến cùng vì phép tính của mình đúng (cái cân ráp ở lớp 6). Roi gãy.
+2. **Cầu bằng vật:** đêm ấy anh lấy tờ đã xé ra; mép xé nham nhở soi với góc dán bong của bản gốc lớp 3.
+3. **Đọc ở chế độ "nhìn":** chỉ trích nguyên văn, theo thứ tự trong bài: "Mọi giấc mơ lớn đều có cái giá của nó" → "những người chỉ mong bạn sống yên ổn như họ" → "Người mơ hiếm khi là người trả giá một mình" → "Hãy cứ mơ". Ngón tay trượt qua "đừng bao giờ quên ai đang cùng bạn trả giá" (lặp lớp 3). Không gọi tên cảm xúc ở nhịp này: đỉnh duy nhất của chương ([[LAW.naming.pov-thuyen]] C3) để cho nhịp 6. Vế "người xung quanh" hiểu một nửa: người cầm roi ([[OBJ-002]] `meaning`, phương án a).
+4. **Bản lề:** câu hỏi lớp 3 ("Mơ ước thì phải mặc cả với ai… Mà người đi cùng mình trả giá là ai.") tự có lời đáp; "trả giá là mặc cả ở chợ" thành đúng một cách méo: không trốn được cái giá, chỉ mặc cả được trả cái nào ([[V.thuyen-014]]).
+5. **Chuỗi đối ứng bằng từ vựng của bài:** mỗi dòng một dữ kiện của kho (§4.3), cặp **giá đã trả ↔ đổi được gì**, theo hình thái (bị khinh ↔ A, thiệt ↔ B, thua oan ↔ C, dại ↔ dại dột); cột "đổi được gì" trống dần; dòng cuối là đêm nay.
+6. **Khép bằng hai ngộ nhận cùng chủ thể "thằng bé ấy":** câu của [[B.thuyen-027]] ("Thằng bé ấy không có gì để người ta sợ, nên người ta đánh.") là dòng quan sát cuối của chuỗi; câu `locked` của [[B.thuyen-029]] khép, kết ở "Phần thiệt của mình, từ nay mình tự chọn." (Turn đứng cuối).
+
+**Khép khung:** về triển lãm thật ngắn, anh gấp bản in đẹp; thứ nó thiếu là thứ đã làm nên anh; tên Thống Hà ở trang cuối để yên, không bình. **Không dùng bài đăng ở *Cách ngắn*** (021 ráp bằng phép đếm; hai lần trong PV làm mất sức lần ở đêm bẻ roi).
+
 ## 5 · Đã đưa vào framework
 
 | Chỗ | Việc |
