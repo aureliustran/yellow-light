@@ -181,6 +181,6 @@ Giữ "Thi có ra không?" (cố định bởi cảnh nhận lab); đặt cạnh
 1. ~~Chữ "tờ thứ hai"~~: giữ (tác giả 10/12), là cách anh gọi bản giữ lại của [[FN.thuyen.hai-to-nhap]] ở mạch hiện tại (ROM.TN P2, [[PAST.T-017]], Q-053 thư mục *nhap*).
 2. ~~Lịch lớp 6~~ (bỏ tờ nháp thì hết ràng buộc `2015-12`; chỉ cần dữ kiện 11 đứng trước *Cách ngắn*). ~~"Không ở lớp học"~~: chỉ áp cho Turn; Switch ở lớp học (tác giả 10/12 chọn sự kiện trong giờ kiểm tra).
 3. ~~Khoảng trống bối cảnh~~ (chốt 10/12): hai bối cảnh thành điều nên có; 029.a, 021.b chỉ ở nhà, 021.d chỉ ở trường; dữ kiện 5 bỏ; dữ kiện 4 nối từ cảnh cổng; lớp của 8, 9, 10 là 4, 4–5, 5.
-4. ~~Chữ *chịu*~~ (chốt 10/12): không dùng trên trang ([[TEC.interiority.reasoning-chain]] S8); tên *Chịu đựng / Nhận lại* chỉ ở tầng thiết kế. Vế *Thằng bé ấy không có gì để người ta sợ, nên người ta đánh* chuyển sang [[B.thuyen-027]] (`ngo-nhan` lớp 7, đêm bẻ roi); 027 `locked`, chờ duyệt câu chữ.
+4. ~~Chữ *chịu*~~ (chốt 10/12): không dùng trên trang ([[TEC.interiority.reasoning-chain]] S8); tên *Chịu đựng / Nhận lại* chỉ ở tầng thiết kế. Vế *Thằng bé ấy không có gì để người ta sợ, nên người ta đánh* đã chuyển sang [[B.thuyen-027]] (`ngo-nhan` lớp 7, đêm bẻ roi; tác giả duyệt 10/12).
 5. ~~Liều C3 ngoài QK.T quãng 1~~ (chốt 10/12): tối đa một đỉnh mỗi chương, chỉ ở chỗ mạch suy luận chạm một niềm tin; chuỗi đối ứng tính là một đỉnh ([[LAW.naming.pov-thuyen]] C3).
 6. ~~*Mười hai ngày* nhịp 4~~ (chốt 10/12): "[[ht: Cầm đi bỏ. || Đem đi bỏ.]]"; ví dụ ở [[LAW.dialect.ha-tinh]] đổi theo.
