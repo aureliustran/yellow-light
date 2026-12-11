@@ -13126,6 +13126,91 @@
    "type": "link"
   },
   {
+   "s": "PAST.T.Q2",
+   "t": "B.thuyen-024",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.Q2",
+   "t": "B.thuyen-031",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.Q2",
+   "t": "PAST",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.Q2",
+   "t": "FN.thuyen.di-vong",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.Q2",
+   "t": "FN.thuyen.quan-su",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.Q2",
+   "t": "B.thuyen-009",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.Q2",
+   "t": "B.thuyen-040",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.Q2",
+   "t": "FN.thuyen.ung-pho",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.Q2",
+   "t": "FN.thuyen.hai-to-nhap",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.Q2",
+   "t": "FN.thuyen.luoi-co-chon-loc",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.Q2",
+   "t": "FN.thuyen.tu-quyet",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.Q2",
+   "t": "PAST.T.Q3",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.Q2",
+   "t": "B.thuyen-029",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.Q2",
+   "t": "B.thuyen-006",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.Q2",
+   "t": "PAST.T.PV.NEN-008",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.Q2",
+   "t": "CH.thuyen",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.Q2",
+   "t": "PAST.T.PV.NEN-004",
+   "type": "link"
+  },
+  {
    "s": "PAST.T.Q3",
    "t": "PAST.T",
    "type": "parent"

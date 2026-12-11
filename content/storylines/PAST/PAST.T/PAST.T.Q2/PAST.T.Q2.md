@@ -3,7 +3,7 @@ id: PAST.T.Q2
 kind: node
 parent: "[[PAST.T]]"
 status: proposed
-updated: 2026-12-10
+updated: 2026-12-11
 participants: ["[[CH.thuyen]]"]
 axes: [AX3, AX9, AX5, AX7, AX4]
 beliefs: ["[[B.thuyen-037]]", "[[B.thuyen-038]]", "[[B.thuyen-022]]", "[[B.thuyen-014]]"]
@@ -28,8 +28,47 @@ Từ đứa trẻ vừa thấy cái cân của mình đo được thước của
 - **done-when:** mỗi chặng Q2 của xương sống chuyển tiếp ([[PROP-003]]) có đúng một lá `belief-out`: [[B.thuyen-037]] (lớp 6 → 7), [[B.thuyen-038]] bậc cấp 2, [[B.thuyen-022]] (lớp 8–9), [[B.thuyen-014]] dự đoán (lớp 9) (021, 029, 027, neo cô Toán, đêm bẻ roi, "cục đất" sang [[PAST.T.PV]] 10/12); ít nhất một đấu trường ngoài học hành và ít nhất một lần thua thật.
 - **status:** `proposed`
 
+## direction `proposed 11/12`
+
+Ghi 11/12 (tác giả chốt "ghi vào"). Ý của tác giả ghi theo lời tác giả; phần ghi "Claude đề xuất" chưa được duyệt riêng.
+
+### Quyền lực mềm
+
+- **Định nghĩa** (tác giả 11/12): không phải kẻ mạnh nhất sân, nhưng sự góp mặt của anh quyết định tồn vong của tập thể; anh làm cho người khác thấy điều đó rồi **bắt họ thừa nhận** giá trị của anh. Thừa nhận là cái giá để có anh.
+- **Chế độ PAST, không phải GĐ2:** ở cấp 2 anh đòi sự công nhận ra miệng (đàn áp, có cái thích, [[PAST.T]] hướng 6; [[B.thuyen-024]]); im lặng giữ cái biết cho mình là cách của GĐ2.
+- **Nguồn** (Claude đề xuất): tin về người (hai danh sách mong muốn, nỗi sợ, [[B.thuyen-031]]); góc nhìn của người xem; tín nhiệm (học giỏi, lăng kính được tin là khách quan); uy với bạn cùng lứa (game, sân bóng). Đặc điểm: việc ác do người khác hoặc luật làm thay ([[PAST]] R6).
+- **Ba chế độ** (Claude đề xuất): phòng thủ với người mạnh hơn hẳn ([[FN.thuyen.di-vong]], bộ phòng thủ với bố mẹ); dẫn dắt người anh cần dùng ([[FN.thuyen.quan-su]], [[B.thuyen-009]]); hạ kẻ dùng sức đè người (gài thế, [[B.thuyen-037]], [[V.thuyen-013]]). Quy trình chung: đặt mục đích có hình hài ([[B.thuyen-040]]) → đọc người và đọc luật → tính lợi, mất, chọn phần thiệt lời nhất ([[FN.thuyen.ung-pho]]) → chọn chế độ → lộ trình và dự phòng ([[FN.thuyen.hai-to-nhap]]) → tay sạch.
+- **Đọc luật ngầm của trường** (tác giả 11/12): chạy vài môn quan trọng thì trường nâng điểm và ngó lơ gian lận (xem sách) ở môn phụ, vì học sinh đội tuyển mang thành tích về cho trường; anh làm theo [[FN.thuyen.luoi-co-chon-loc]] và [[FN.thuyen.tu-quyet]] (không sợ sai). Claude đề xuất: đối với lá 5b Q1 (cho xem bài thì bị thu); ưu ái đến từ thành tích của anh, không từ chức danh của bố; mất ở lớp 11 khi trượt giải.
+
+### Đấu trường và thân thể (tác giả 11/12)
+
+| Lớp | Thân thể | Đấu trường |
+| --- | --- | --- |
+| 7 (2016–17) | thử nhiều môn: chạy bộ vì nghe bảo giảm cân nhanh, nguyền rủa chính mình (nặng, chậm, quãng ngắn, về còn ăn; sau khi biết chế độ ăn ảnh hưởng); chuyển đạp xe; hè có thể học bơi ở hồ bơi mới mở ở trường | phản kháng mãnh liệt, chưa có kết quả |
+| 8 (2017–18) | duy trì đạp xe; ăn nhiều đã có chỗ tiêu, người cao lên nên bắt đầu bớt; vẫn bế tắc | Liên Quân (ra 2016, hot từ 2017); sân bóng |
+| 9 (2018–19) | bóng rổ ở sân vận động trường cấp 2 thị trấn: bảng rổ dựng lại, vạch không kẻ | thi chuyên |
+| 10 | vẫn chơi gà ([[PAST.T.Q3]]) | |
+
+- **Vì sao bế tắc** (tác giả): anh quá mạnh thì thành quyền lực tuyệt đối.
+- **Tập luyện trả quả khác dự định** (tác giả): chưa giảm cân ngay, nhưng chân theo kịp suy nghĩ, cơ thể linh hoạt hơn, cảm được sự di chuyển. Claude đề xuất: tập luyện cho nền, đá nhiều trận mài bước chân; chạy bộ "nghe bảo" trước đêm bẻ roi, bơi sau, đối chiếu ước mơ và tham vọng ([[B.thuyen-040]]).
+- **Liên Quân** (tác giả): kẻ mạnh được định nghĩa theo lý tưởng trẻ con: kỹ năng, di chuyển, đọc tình huống, call team, team không nghe thì chửi, rồi dùng kỹ năng và đọc vị đàn áp đối phương. Gán được "kẻ mạnh" thì các quyền lực mềm khác (học lực…) dễ được củng cố. Claude đề xuất: game có bảng điểm nên đóng góp đo được, không bị đổ lỗi bừa; acc nối sang bán acc ở lớp 10 ([[PAST.T.Q3]]).
+
+### Sân bóng (tác giả 11/12)
+
+- **Thích nghi:** đá bóng là cách anh trả lời "nếu mình không mạnh ở sân chơi này thì làm gì". Biết mình đá không hay, anh đá không bóng: di chuyển, chuyền, tạt, chơi một chạm, trước khi nhận bóng luôn nhìn toàn sân. Người khác muốn đá cùng anh vì có bóng chơi và được thể hiện cái tôi, kỹ năng cá nhân.
+- **Phòng ngự:** to, đọc tình huống tốt, đọc đúng tọa độ đường chuyền, kèm được nhiều người một lúc. Dạt cánh thì khép góc và đứng chắn đường chuyền từ trung tuyến xâm nhập; người đá hay nhất ở trung tuyến cầm bóng thì thủ rát, ép nó chuyền ra cánh hoặc chuyền về; ra cánh thì khép góc, chuyền về thì kẹp tiền đạo và để đồng đội xử lý đường chuyền về. To và linh hoạt nên thủ được cả người công lắt léo.
+- **Đọc người qua bóng (lớp 7–8):** qua những lần bị qua người, anh đọc được động tác: đẩy trái, đẩy phải, xâu háng, hoặc dùng người thủ làm trụ để xoay hông. Người công hay nhìn sườn (trọng tâm) và cách đặt hai chân của người thủ, kéo trọng tâm lệch sang hướng ngược với hướng sẽ đẩy bóng. Trẻ con qua người bằng bản năng, qua được thì vui và oai như cóc; với anh đó là phân tích, và bản năng càng dễ bị khai thác ([[B.thuyen-029]]: đi theo bản năng là bỏ quyền tự quyết).
+- **Điểm yếu:** chơi đồng đội nên đồng đội kém hoặc dễ tự ái thì thua, và anh dễ bị đánh giá tệ vì đồng đội không muốn bị blame. Bất đối xứng: anh đá không hay thì cả đội thua toàn tập, người khác hay đến đâu cũng vậy, và anh bị blame; anh đá hay cùng vài đứa hay thì tập thể mạnh, vững, và hào quang thuộc về những đứa đá hay khác.
+- **Cảnh quyền lực mềm:** anh cãi bằng lý vài câu, thấy chúng cãi theo cảm xúc, cãi cùn, nên tự rút ra cho chúng tự thấy kết quả. Không có anh thì không ai chịu nhường ai, không ai kiến thiết, mỗi đứa chơi một kiểu nên vấp nhau, và không ai xử lý sai lầm của chúng. Sau cùng chúng vẫn phải rủ anh; chúng biết chúng thích có anh trong sân nhưng không muốn thừa nhận, và anh biết điều đó. Anh vào sân và nhắc lại, bắt chúng thừa nhận giá trị của anh.
+- **Nối** (Claude đề xuất): rút ra là món "vắng mặt" của bộ phòng thủ dùng lên bạn bè ([[B.thuyen-006]], [[FN.thuyen.ung-pho]]); đối với *Đứng gôn* ([[PAST.T.PV.NEN-008]]); bất đối xứng công và lỗi là vị trí quân sư ([[FN.thuyen.quan-su]]) và lý do anh đòi thừa nhận ([[B.thuyen-024]]).
+- **Sang bóng rổ** (tác giả chốt 11/12): bóng đá là môn mắt xích yếu, bóng rổ là môn mắt xích mạnh (tham chiếu kiểm độ thật: Anderson và Sally, *The Numbers Game*, 2013). Ở sân bóng anh là mắt xích quyết định mà hào quang đi về người khác; lớp 9 tập một mình trên sân không kẻ vạch thì không ai đổ lỗi được; lối isolate, bait ở lớp 10 ([[CH.thuyen]] thân thể) là chỗ anh đòi lại hào quang. Sân không vạch cũng là lý do lớp 10 anh gà khi vào sân có luật. Anh Long ([[PAST.T.Q3]]) kéo anh về chơi đồng đội.
+
 ## gaps
 
 - `weight`, `style`, `laws`: chưa ghi, theo [[PAST.T]]. Đề xuất ở [[PROP-003]]: R10 cộng bộ kỹ thuật nội tâm (câu 3 chưa trả lời).
-- Đấu trường giữ lại và mức "leo có thua" chờ tác giả ([[PROP-003]] câu 15).
+- Đấu trường: đã có hướng 11/12 (mục `direction`); mức "leo có thua" còn mở.
+- Chờ tác giả (11/12): cách bắt thừa nhận ((a) ra điều kiện xếp đội, (b) bắt nói ra miệng, (c) cả hai; Claude nghiêng (c)); cái giá "để lại oán" (đứa phải thừa nhận chờ lúc anh sai để đổ lỗi to hơn); nấc "đọc → mồi" (bait) ở sân bóng; giữ chỗ thiếu "nhịp và tốc độ" làm bế tắc hay không; phản ứng khi bị đổ lỗi (chửi lại, im lặng, bỏ đội).
+- Chờ tác giả: nguồn quyền lực mềm (ba nguồn + uy với bạn cùng lứa; chức danh của bố); FN gài thế (tactics của [[V.thuyen-013]]); mốc quyền lực cứng (G1 "mềm rồi cứng" trong Q2 hay 15–16 tuổi theo [[PAST.T]] hướng 20); thân [[FN.thuyen.di-vong]].
+- Chờ tác giả: lớp 7 cãi mẹ chuyện ăn ([[PAST.T.PV.NEN-004]]) rồi thua; hồ bơi (bể bơi lắp ghép dạy bơi hè, kiểm bối cảnh); từ video vũ trụ sang NBA (K12); sân thị trấn là trường anh học hay chỗ anh đạp xe tới; bóng rổ lớp 9 là chỗ xả hay việc tính có lời khi cùng năm thi chuyên; môn chuyên cấp 2; cảnh xem sách bị thầy lờ đi.
+- Kiểm bối cảnh: ngày Liên Quân ra mắt ở Việt Nam.
 - Chưa có lá.
