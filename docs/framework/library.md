@@ -79,7 +79,7 @@ When an event resolves to R0, `canon:check` reports it by the level of the owner
 | --- | --- | --- |
 | `C`, `D` | minor | `info` (R0 allowed, listed) |
 | `A`, `B`, `pending`, none | support, unknown | `warn` |
-| `S`, `SS`, `SS+`, `SSS` | main, lead | `error` |
+| `S`, `S+`, `SS`, `SS+`, `SSS` | main, lead | `error` |
 
 ## Checks
 

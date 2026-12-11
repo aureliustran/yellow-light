@@ -24,7 +24,7 @@ Sinh bởi `npm run canon:check` từ `beliefs` của node, tình tiết và `be
 | `B.thuyen-021` | `PAST.T.PV`, `PAST.T.Q3`, `PAST.T.Q4`, `ROM.TN` | `PAST.T-016` | `PAST.T.PV-001`, `PAST.T.PV.NEN-001`, `PAST.T.PV.NEN-004`, `PAST.T.PV.NEN-006`, `PAST.T.PV.NEN-007`, `PAST.T.PV.NEN-009`, `PAST.T.PV.NEN-011`, `PAST.T.PV.NEN-012`, `PAST.T.PV.NEN-015` |  |
 | `B.thuyen-022` | `PAST.T.Q2`, `PAST.T.Q5` | — | — |  |
 | `B.thuyen-023` | `PAST.T.Q4` | `PAST.T-024`, `THR.LAB-001` | — |  |
-| `B.thuyen-024` | `PAST.T.Q4`, `ROM.TN` | `FAM.T-001` | `PAST.T.PV.NEN-001`, `PAST.T.Q1-001` |  |
+| `B.thuyen-024` | `PAST.T.Q4`, `ROM.TN` | `FAM.T-001` | `PAST.T.PV.NEN-001`, `PAST.T.PV.NEN-009`, `PAST.T.Q1-001`, `PAST.T.Q1.NEN-004` |  |
 | `B.thuyen-025` | — | `PAST.T.PV-001` | — |  |
 | `B.thuyen-026` | — | — | — | chờ |
 | `B.thuyen-027` | `PAST.T.PV` | — | `PAST.T.PV-002` |  |

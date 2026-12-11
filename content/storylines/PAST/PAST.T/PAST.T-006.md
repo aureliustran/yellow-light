@@ -2,8 +2,8 @@
 id: PAST.T-006
 kind: event
 parent: "[[PAST.T]]"
-status: proposed
-updated: 2026-11-10
+status: superseded
+updated: 2026-12-11
 span: "lớp 4–5 (2013–15)"
 serves: ["[[PAST.T#^G1]]"]
 event: "Mẹ khen Nam. Đêm ấy anh hỏi gối 'nếu con giỏi như anh Nam thì…', gối không trả lời (DV-016 bậc 1)."
@@ -17,6 +17,8 @@ sources:
   - "_archive/tuyen/qua-khu/thuyen.md §6.2 (T3b)"
 ---
 # PAST.T-006 · 1.4b
+
+`superseded 11/12`: gộp vào [[PAST.T.PV.NEN-009]] (cảnh chính, lớp 5); mầm ở [[PAST.T.Q1.NEN-004]]. Câu gối và phần gọi tên bỏ. Giữ để tra lịch sử.
 
 Mẹ khen Nam. Đêm ấy anh hỏi gối "nếu con giỏi như anh Nam thì…", gối không trả lời (DV-016 bậc 1).
 

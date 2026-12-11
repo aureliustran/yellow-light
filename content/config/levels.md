@@ -3,7 +3,7 @@ id: CFG.levels
 aliases: [config.levels]
 kind: config
 status: proposed
-updated: 2026-11-08
+updated: 2026-12-11
 sources:
   - "_archive/tuyen/README.md §3"
 ---
@@ -13,13 +13,13 @@ Mức đo **độ cần thiết** của một tuyến, node hoặc giao điểm 
 
 ## Thang
 
-`D < C < B < A < S < SS < SS+ < SSS`
+`D < C < B < A < S < S+ < SS < SS+ < SSS`
 
 | Mức | Nghĩa | Vai |
 | --- | --- | --- |
 | `SSS` | Xương sống của cả truyện | `lead` |
 | `SS+` | Đồng dẫn: một trong các động cơ chính của giai đoạn | `lead` |
-| `SS`, `S` | Node chính, có cung riêng trọn vẹn | `main` |
+| `SS`, `S+`, `S` | Node chính, có cung riêng trọn vẹn. `S+` (tác giả 11/12): node chính trải dài nhiều giai đoạn, kể gián tiếp (interlude), nặng hơn `S` | `main` |
 | `A`, `B` | Có cung riêng hoặc hỗ trợ, dựng bối cảnh | `support` |
 | `C`, `D` | Gương nhỏ, tùy chọn | `minor` |
 
@@ -36,7 +36,7 @@ Vai `lead` (cũ: DẪN) đổi tên từ TRỤC để khỏi lẫn với trục 
 | Mức của node chủ ở giai đoạn của việc | Quy trình | Phản biện độc lập |
 | --- | --- | --- |
 | `SSS`, `SS+` | tổng hợp cốt truyện đầy đủ (pattern, tìm kiếm, phương án, phản biện) trước khi viết | bắt buộc |
-| `SS`, `S` | đề xuất theo khuôn phương án theo mức can thiệp | bắt buộc nếu đổi nhân quả của nhiều chương |
+| `SS`, `S+`, `S` | đề xuất theo khuôn phương án theo mức can thiệp | bắt buộc nếu đổi nhân quả của nhiều chương |
 | `A`, `B` | ghi thẳng vào node, đánh dấu `proposed`, báo tác giả | không |
 | `C`, `D` | ghi thẳng vào node | không |
 

@@ -288,7 +288,7 @@ law('LAW.check.style-ref', () => {
 
 law('LAW.check.default-style', () => {
   // tình tiết rơi về R0 (REG.default): báo theo mức của node chủ ở giai đoạn của tình tiết
-  const RANK = ['D', 'C', 'B', 'A', 'S', 'SS', 'SS+', 'SSS'];
+  const RANK = ['D', 'C', 'B', 'A', 'S', 'S+', 'SS', 'SS+', 'SSS'];
   const parentOf = (it) => {
     const raw = it.props.parent || '';
     const l = (raw.match(LINK_RE) || [])[0];
@@ -479,7 +479,7 @@ law('LAW.check.weekday', () => {
 
 law('LAW.check.level-parent', () => {
   // node con không vượt mức của cha (khi cả hai khai `weight: {P1: S, …}` ở frontmatter)
-  const RANK = ['D', 'C', 'B', 'A', 'S', 'SS', 'SS+', 'SSS'];
+  const RANK = ['D', 'C', 'B', 'A', 'S', 'S+', 'SS', 'SS+', 'SSS'];
   const w = (it) => parseWeight(it.props.weight);
   for (const it of items) {
     if (it.props.kind !== 'node' || !it.props.parent) continue;
