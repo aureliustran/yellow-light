@@ -3521,7 +3521,10 @@
    "layer": "storylines",
    "kind": "node",
    "status": "proposed",
-   "weight": {},
+   "weight": {
+    "OPEN": "SS",
+    "P1": "S+"
+   },
    "effective": ""
   },
   {
@@ -3642,8 +3645,8 @@
    "kind": "node",
    "status": "agreed",
    "weight": {
-    "OPEN": "SSS",
-    "P1": "A",
+    "OPEN": "SS",
+    "P1": "S+",
     "P2": "B",
     "BREAK": "A",
     "AFTER": "S"
@@ -3658,8 +3661,8 @@
    "kind": "node",
    "status": "agreed",
    "weight": {
-    "OPEN": "SSS",
-    "P1": "A",
+    "OPEN": "SS",
+    "P1": "S+",
     "P2": "B",
     "BREAK": "A",
     "AFTER": "S"
@@ -13539,6 +13542,11 @@
   },
   {
    "s": "PAST",
+   "t": "PAST.T",
+   "type": "link"
+  },
+  {
+   "s": "PAST",
    "t": "SCH.event",
    "type": "link"
   },
@@ -13620,11 +13628,6 @@
   {
    "s": "PAST",
    "t": "LAW.default",
-   "type": "link"
-  },
-  {
-   "s": "PAST",
-   "t": "PAST.T",
    "type": "link"
   },
   {

@@ -7,6 +7,7 @@ updated: 2026-12-11
 participants: ["[[CH.thuyen]]"]
 axes: [AX3, AX9, AX7]
 beliefs: ["[[B.thuyen-021]]", "[[B.thuyen-029]]", "[[B.thuyen-027]]", "[[B.thuyen-034]]"]
+weight: {OPEN: SS, P1: S+}
 aliases: [PV · Pivot]
 sources:
   - "tác giả 10/12: \"Q1 -> chuỗi event cho pivot -> Q2\"; node riêng; duyệt câu chữ chỗ `locked` của [[PAST.T]] `goals`"
@@ -39,7 +40,7 @@ Pivot **không** nối thẳng sau Q1: mạch hiện tại giữ khoảng cách 
 
 ## gaps
 
-- `weight` (tác giả chốt 11/12): OPEN SS, P1 S+ (interlude trải dài, kể gián tiếp). Chưa ghi vào frontmatter: P1 S+ vượt mức cha (PAST.T và PAST đang P1 A), `LAW.check.level-parent` báo lỗi; chờ tác giả quyết nâng P1 của cha. `laws`: chưa ghi, theo [[PAST.T]]. `style` (11/12): độ phức của chữ mở từ Switch; trước đó (mảnh NEN) chữ của đứa trẻ ([[CH.thuyen.voice]] `lexicon`).
+- `weight` (tác giả chốt 11/12): OPEN SS, P1 S+, bằng mức của [[PAST.T]]. `laws`: chưa ghi, theo [[PAST.T]]. `style` (11/12): độ phức của chữ mở từ Switch; trước đó (mảnh NEN) chữ của đứa trẻ ([[CH.thuyen.voice]] `lexicon`).
 - Học liệu (tác giả chốt 11/12): [[assets/kho/hoc-lieu-pv|hoc-lieu-pv]] (R1–R7, tiêu chí P1–P4); phần đau của đêm lớp 3 dùng M1–M8 ở [[assets/kho/hoc-lieu-q1|hoc-lieu-q1]]. Chưa chạy `GEN.embed`.
 - ~~Cảnh mở~~: **mảnh đầu** của [[PAST.T.PV.NEN]] là đêm sau trận đòn (tác giả 11/12); câu chữ chưa viết.
 - ~~Cách viết nối bài đăng với 021, 029, 027~~: duyệt 10/12, ở [[PROP-037]] §4.8 và [[PAST.T.PV-002]].

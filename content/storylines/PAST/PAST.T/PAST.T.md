@@ -6,7 +6,7 @@ status: agreed
 updated: 2026-12-11
 participants: ["[[CH.thuyen]]"]
 axes: [AX1, AX2, AX3, AX4, AX5, AX7, AX9]
-weight: {OPEN: SSS, P1: A, P2: B, BREAK: A, AFTER: S}
+weight: {OPEN: SS, P1: S+, P2: B, BREAK: A, AFTER: S}
 aliases: [QK.T, bảng neo Thuyên]
 sources:
   - "_archive/tuyen/qua-khu/thuyen.md §0–3, §5 (bảng neo)"
@@ -194,7 +194,9 @@ Chuyển 14/11 từ `rules/registers.md` §3 (ma trận node × giai đoạn). M
 
 | OPEN | P1 | P2 | BREAK | AFTER | POST |
 | --- | --- | --- | --- | --- | --- |
-| SSS | A | B | A | S |  |
+| SS | S+ | B | A | S |  |
+
+**Sửa 11/12** (OPEN SSS → SS, P1 A → S+): tác giả 11/12: S+ là mức của toàn bộ PAST.T ở P1, SS ở OPEN; interlude trải dài, kể gián tiếp.
 
 Từ ma trận `_archive/tuyen/README.md` §4. Dấu `†`: mức tác giả đặt (25/10); ô không có `†`: Claude gán, chốt 26/10 (Q-028). Cột POST (hậu sân bay) `pending` tới khi "Phần" được định nghĩa (Q-043). Bảng được kiểm bằng `LAW.check.level-parent` (node con không vượt mức cha).
 

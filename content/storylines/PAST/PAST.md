@@ -3,10 +3,10 @@ id: PAST
 kind: node
 parent: "[[TREE]]"
 status: agreed
-updated: 2026-12-10
+updated: 2026-12-11
 participants: []
 axes: [AX2, AX3, AX4, AX7, AX9]
-weight: {OPEN: SSS, P1: A, P2: B, BREAK: A, AFTER: S}
+weight: {OPEN: SS, P1: S+, P2: B, BREAK: A, AFTER: S}
 style: {default: REG.hoi-tuong}
 aliases: [QK, tuyến quá khứ]
 sources:
@@ -32,7 +32,9 @@ Gốc của các node quá khứ. QK phát triển nhân vật qua hồi tưởn
 
 | OPEN | P1 | P2 | BREAK | AFTER | POST |
 | --- | --- | --- | --- | --- | --- |
-| SSS | A | B | A | S |  |
+| SS | S+ | B | A | S |  |
+
+**Sửa 11/12** (OPEN SSS → SS, P1 A → S+): theo [[PAST.T]] (levels luật 2: mức của tuyến cha bằng mức cao nhất của node con).
 
 Từ ma trận `_archive/tuyen/README.md` §4. Dấu `†`: mức tác giả đặt (25/10); ô không có `†`: Claude gán, chốt 26/10 (Q-028). Cột POST (hậu sân bay) `pending` tới khi "Phần" được định nghĩa (Q-043). Bảng được kiểm bằng `LAW.check.level-parent` (node con không vượt mức cha).
 
