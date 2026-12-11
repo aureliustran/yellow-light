@@ -2,7 +2,7 @@
 id: PROP-003
 kind: proposal
 status: proposed
-updated: 2026-11-28
+updated: 2026-12-11
 by: PAST
 aliases: [past-t-khung-viet-lai, khung PAST.T, bảng khung PAST.T]
 touches: ["[[PAST.T]]", "[[CH.thuyen.beliefs]]", "[[CH.thuyen.values]]", "[[FAM.T]]", "[[CH.thuyen]]", "[[rules/registers|registers.md]]"]
@@ -202,7 +202,7 @@ Tác giả 28/11: sự tự diễn giải có thể khởi đầu từ các sự
 | 0c · Chiều không ai đón | 2009–10, mầm non lớn | sợ: lớp về hết, chỉ còn anh | mẹ bận em, đón muộn; cô trông lớp dỗ một câu rồi nghe điện thoại (hết giờ làm) | đếm xe máy qua cổng; tiếng xe mẹ khác các xe khác, nghe ra từ đầu ngõ; đếm thì thời gian đi nhanh | đếm, không khóc; lần sau tự đứng ra cổng trước khi mẹ tới | (thói quen đếm: gốc của motif đếm ở *Sợ*) |
 | 0d · Thiệp 8/3 | 3/2010 | tự hào: thiệp tự vẽ tặng mẹ ở lớp mầm non | mẹ cảm ơn, để lên nóc tủ lạnh; tuần sau thiệp nằm trong sọt rác cùng giấy gói quà khách tặng (dọn nhà đón khách) | thứ mẹ giữ là thứ có chữ của cô giáo, có dấu đỏ (giấy khen chị họ trong tủ kính); thứ mình làm thì không | vào lớp 1, anh muốn có một tờ có dấu đỏ | tấm thiệp (mầm của [[B.thuyen-024]] `ngo-nhan` lớp 1, cầu sang tủ kính ở *Sợ*) |
 
-Kiểm: mỗi nhịp có cảm xúc bộc lộ thật → người lớn bận theo logic bình thường của họ (hướng 19: không ai ác) → anh tự quan sát, tự kết luận kiểu trẻ con → hành động theo kết luận (R5) → mất một thứ nhỏ. Đến lớp 1, khi anh xin "Mẹ ôm con" ở cái cổng, đó là lần anh **bỏ** thói quen tự đọc để thử lại cách cũ, và bị đẩy ra: cái cổng thành chỗ thói quen ấy khóa lại.
+Kiểm: mỗi nhịp có cảm xúc bộc lộ thật → người lớn bận theo logic bình thường của họ (hướng 19: ác mà không ai nhận, [[PAST]] R6, sửa 11/12) → anh tự quan sát, tự kết luận kiểu trẻ con → hành động theo kết luận (R5) → mất một thứ nhỏ. Đến lớp 1, khi anh xin "Mẹ ôm con" ở cái cổng, đó là lần anh **bỏ** thói quen tự đọc để thử lại cách cũ, và bị đẩy ra: cái cổng thành chỗ thói quen ấy khóa lại.
 
 #### Chặng A · [[B.thuyen-001]] · lớp 1–2: người ta kết luận trước khi mình mở lời
 
@@ -282,7 +282,7 @@ Ngây thơ: *cố thì được khen.* Cơ chế: cố gắng thật bị đo b�
 - **Đồng ca:** A (người lạ, họ nội, người nhờ việc bố, xóm, trường, y tế); B (bạn lớn tuổi, bố mẹ kẻ bắt nạt, Đội, xóm); C (người lạ có học, Đội, họ nội, lao công, trẻ con xóm); D (trường, ban giám hiệu, người dựa vào chức bố, họ nội); E (thầy, họ nội, mạng xã hội, thầy tử vi).
 - **Nhãn đi qua các tầng:** "nói điêu" (họ → xóm → trường), "thằng neutron" (Đội → trẻ con → mâm giỗ; người lớn ở mâm giỗ nói thành "hố đen", vì không biết neutron là gì; sửa 11/12), "gian lận" (lớp → học bạ → mâm giỗ).
 - **Lá cuối được thưởng:** A5 (khen biết điều), B5 (khen biết tự lo), C4 (khen học lên), D4 (hạnh kiểm Tốt), E3 (ảnh lần đầu lên Facebook).
-- **Bố mẹ là người thường:** phạt theo luật nhà; xã hội đứng về phía họ (hướng 19). Không bỏ đói kéo dài, không tra tấn.
+- **Bố mẹ là người thường:** phạt theo luật nhà; xã hội đứng về phía họ (hướng 19, [[PAST]] R6). Không bỏ đói kéo dài, không tra tấn.
 - **[[PAST]] R5 (không chịu trận, 28/11):** mỗi lá có nhịp tự diễn giải trước hành động. Kiểu *sai*: A1, A3, D1; kiểu *chậm*: B1, D2; diễn giải đúng mà vẫn mất hoặc chỉ cứu được một phần: C4, E3; lá cuối A5, B5, D4 là lựa chọn im có lý do riêng. Nhịp 004 miễn (`seen: khong`).
 - **Bạn cùng lứa:** đơn giản, không mưu (hướng 21): Hòe, Cường, lớp trưởng làm đau vì lợi, vì sợ, vì vui.
 - **Chưa kiểm:** các chương đã đăng ngoài *Sợ*, *Tiếc nuối*; khớp với [[FAM.T]] (chức danh của bố, câu 11); mật độ (khoảng hai mươi sáu lá); vị trí lên trang trong chuỗi interlude (câu 10).

@@ -82,7 +82,16 @@ Mảnh hồi tưởng được chèn khi hiện tại chạm niềm tin của n�
 - **Thất bại hợp lệ** (nhiều ở quãng đầu): *chậm*, nghĩ quá nhiều nên cửa đóng trước khi kịp làm; *sai*, suy luận sai, sai hợp tuổi (bảng lệch nhận thức của [[TEC.interiority.self-inference]]).
 - **Hai tốc độ** (Thuyên, [[FN.thuyen.adhd]]): cược thấp hoặc đang hứng thú thì bật ra quá nhanh (nói leo); cược cao trước người lớn, trước đám đông thì đứng hình vì nghĩ quá nhiều.
 - **Ngoại lệ:** diễn giải không chạm nhu cầu được thương (cụm C7 của [[CH.thuyen.beliefs]], [[FN.thuyen.gat-tinh-thuong]]: `seen: khong`); luật áp cho diễn giải về người khác và về luật lệ.
-- **Cân với hướng 19:** cái sai của đứa trẻ chỉ mở cửa cho chuyện xảy ra; phán quyết của người lớn vẫn có trước khi họ nghe, và cái giá luôn lớn hơn lỗi.
+- **Cân với hướng 19** ([[PAST]] R6): cái sai của đứa trẻ chỉ mở cửa cho chuyện xảy ra; phán quyết của người lớn vẫn có trước khi họ nghe, và cái giá luôn lớn hơn lỗi.
+
+### PAST.R6 `11/12`
+**Ác mà không ai nhận** (hướng 19; tác giả chốt 11/12, thay "không ai ác"). Người lớn và bạn cùng lứa có thể làm điều ác với Thuyên, nhưng làm theo logic bình thường của mình (luật nhà, thói quen, đùa, lo cho con thiết thực) và không nhận ra đó là ác. Người ngoài (xóm, họ, trường) coi là chuyện thường, hoặc thấy nặng tay nhưng không đáng nói. Chỉ người bị hại nhận ra: trước Switch nhận bằng cơ thể, không gọi tên, không kết luận; từ Switch, khi soát lại, anh gọi đúng tên điều người khác coi là thường.
+
+- **Trên trang:** người làm không có ác ý, không bị tả như kẻ ác, làm xong quay sang việc khác; người kể không phán xét (R8); cái ác nằm ở khoảng chênh giữa bề mặt bình thường của cảnh và cơ thể anh.
+- **Một trường hợp:** khuôn người lớn khen ước mơ bằng lời, ép bỏ khi trẻ hành động vì nó ([[PAST.T.PV.NEN-001]]).
+- **Đối ở lớp 7:** người lớn ác mà không nhận; anh chọn tham vọng, nhận trước cái giá có phần người khác trả ([[B.thuyen-029]] vế f).
+- **Giới hạn giữ nguyên:** không bỏ đói kéo dài, không tra tấn.
+- **Nguồn rải rác trước 11/12:** [[PROP-003]] ("không ai ác", "xã hội đứng về phía họ"), [[PAST.T]] "Hệ quả của hướng 19 (đề xuất 19/11)".
 
 ## beliefs
 

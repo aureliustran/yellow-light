@@ -13,7 +13,7 @@ values: []
 outcome: "Tờ của anh nằm phía trong tủ kính, chỉ còn thấy chữ 'tiên' và nửa cái hoa văn vàng."
 reflect: "Dữ kiện, không gọi tên, không kết luận ([[TEC.interiority.nen-hoi-tuong]])."
 belief-out: ["[[B.thuyen-024]] (piece)"]
-must-hide: "câu gọi tên cảm xúc; câu kết luận nhân sinh; người lớn ác (hướng 19)"
+must-hide: "câu gọi tên cảm xúc; câu kết luận nhân sinh; ác ý trên trang; người kể phán xét ([[PAST]] R6)"
 sources:
   - "[[PAST.T-002]] (lá cũ, dùng lại 11/12)"
   - "[[PAST.T-006]] (mầm 'mẹ khen Nam', lồng vào 11/12)"

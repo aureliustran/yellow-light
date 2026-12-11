@@ -2,7 +2,7 @@
 id: B.thuyen-006
 kind: belief
 status: locked
-updated: 2026-11-13
+updated: 2026-12-11
 character: "[[CH.thuyen]]"
 aliases: ["NT-06"]
 cluster: C3
@@ -21,6 +21,6 @@ Cụm: [[CH.thuyen.beliefs#C3 · Lời nói|C3 · Lời nói]]
 - **parent:** B.thuyen-029, B.thuyen-033
 - **other-face:** none
 - **age:** lớp 6 đến 7 (chặng hiện sinh 3, bảng `existential` của [[CH.thuyen.voice]]; trước 13/11: `EXL 3`)
-- **origin:** PAST.T 1.7: bẻ roi, lớp 7
+- **origin:** sau đêm bẻ roi ([[PAST.T.PV-002]]); ráp ở đầu [[PAST.T.Q2]] (lớp 7–8), từ cái giá của lần ra mặt; là tham vọng của [[B.thuyen-029]] vế f (lộ trình, phương án dự phòng) áp vào người có quyền (sửa 11/12; bản trước: PAST.T 1.7: bẻ roi, lớp 7)
 - **consumed (nguồn cũ):** AX1: lùi thay vì tranh (thấy Phong là lùi); THR: đối phó nhẹ ở P1
-- **status-note:** `locked 10/11` · alias `NT-06`
+- **status-note:** `locked 10/11`; `origin` sửa 11/12 · alias `NT-06`

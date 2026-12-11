@@ -2,7 +2,7 @@
 id: B.thuyen-010
 kind: belief
 status: locked
-updated: 2026-11-13
+updated: 2026-12-11
 character: "[[CH.thuyen]]"
 aliases: ["NT-10"]
 cluster: C2
@@ -21,6 +21,6 @@ Cụm: [[CH.thuyen.beliefs#C2 · Cái cân|C2 · Cái cân]]
 - **monologue:**
   - `dien-giai` · lớp 11: *Không có thứ gì hoàn hảo; mọi sự vật, mọi lập luận, mọi con người đều có ưu điểm và khuyết điểm, và cả hai đều đo lường được. Không có lý do gì để tao tự miễn trừ khỏi phép đo ấy. Người ta né tránh việc soi xét bản thân vì sợ nhìn thấy khuyết điểm; tao thì không sợ, vì khuyết điểm chỉ là dữ kiện. Nhìn khuyết điểm trước ưu điểm cũng không phải bi quan, mà là thứ tự ưu tiên: ưu điểm không cần xử lý, khuyết điểm thì cần.*
 - **other-face:** none
-- **origin:** PAST.T quãng 1 (xuyên suốt); kết tinh lớp 11
+- **origin:** PAST.T quãng 1 (xuyên suốt); mầm đo từ Switch: dữ kiện đầu tiên anh đếm ([[PAST.T.PV-001]]), chuỗi đối ứng ([[PAST.T.PV-002]]); kết tinh lớp 11 (sửa 11/12)
 - **consumed (nguồn cũ):** mọi node
-- **status-note:** `locked 10/11` · alias `NT-10`
+- **status-note:** `locked 10/11`; `origin` sửa 11/12 · alias `NT-10`

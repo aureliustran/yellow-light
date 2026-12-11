@@ -10942,16 +10942,6 @@
   },
   {
    "s": "PAST.T.PV-002",
-   "t": "B.thuyen-006",
-   "type": "beliefs"
-  },
-  {
-   "s": "PAST.T.PV-002",
-   "t": "B.thuyen-010",
-   "type": "beliefs"
-  },
-  {
-   "s": "PAST.T.PV-002",
    "t": "V.thuyen-014",
    "type": "values"
   },
@@ -11006,6 +10996,21 @@
    "type": "link"
   },
   {
+   "s": "PAST.T.PV-002",
+   "t": "B.thuyen-006",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.PV-002",
+   "t": "PAST.T.Q2",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.PV-002",
+   "t": "B.thuyen-010",
+   "type": "link"
+  },
+  {
    "s": "PAST.T.PV.NEN-001",
    "t": "PAST.T.PV.NEN",
    "type": "parent"
@@ -11049,6 +11054,11 @@
    "s": "PAST.T.PV.NEN-001",
    "t": "TEC.senses.intensity",
    "type": "must-show"
+  },
+  {
+   "s": "PAST.T.PV.NEN-001",
+   "t": "PAST",
+   "type": "must-hide"
   },
   {
    "s": "PAST.T.PV.NEN-001",
@@ -11187,6 +11197,11 @@
   },
   {
    "s": "PAST.T.PV.NEN-002",
+   "t": "PAST",
+   "type": "must-hide"
+  },
+  {
+   "s": "PAST.T.PV.NEN-002",
    "t": "PROP-037",
    "type": "sources"
   },
@@ -11267,6 +11282,11 @@
   },
   {
    "s": "PAST.T.PV.NEN-003",
+   "t": "PAST",
+   "type": "must-hide"
+  },
+  {
+   "s": "PAST.T.PV.NEN-003",
    "t": "PROP-037",
    "type": "sources"
   },
@@ -11332,6 +11352,11 @@
   },
   {
    "s": "PAST.T.PV.NEN-004",
+   "t": "PAST",
+   "type": "must-hide"
+  },
+  {
+   "s": "PAST.T.PV.NEN-004",
    "t": "PROP-037",
    "type": "sources"
   },
@@ -11392,6 +11417,11 @@
   },
   {
    "s": "PAST.T.PV.NEN-005",
+   "t": "PAST",
+   "type": "must-hide"
+  },
+  {
+   "s": "PAST.T.PV.NEN-005",
    "t": "PROP-037",
    "type": "sources"
   },
@@ -11449,6 +11479,11 @@
    "s": "PAST.T.PV.NEN-006",
    "t": "B.thuyen-021",
    "type": "belief-out"
+  },
+  {
+   "s": "PAST.T.PV.NEN-006",
+   "t": "PAST",
+   "type": "must-hide"
   },
   {
    "s": "PAST.T.PV.NEN-006",
@@ -11517,6 +11552,11 @@
   },
   {
    "s": "PAST.T.PV.NEN-007",
+   "t": "PAST",
+   "type": "must-hide"
+  },
+  {
+   "s": "PAST.T.PV.NEN-007",
    "t": "PROP-037",
    "type": "sources"
   },
@@ -11574,6 +11614,11 @@
    "s": "PAST.T.PV.NEN-008",
    "t": "B.thuyen-029",
    "type": "belief-out"
+  },
+  {
+   "s": "PAST.T.PV.NEN-008",
+   "t": "PAST",
+   "type": "must-hide"
   },
   {
    "s": "PAST.T.PV.NEN-008",
@@ -11644,6 +11689,11 @@
    "s": "PAST.T.PV.NEN-009",
    "t": "B.thuyen-024",
    "type": "belief-out"
+  },
+  {
+   "s": "PAST.T.PV.NEN-009",
+   "t": "PAST",
+   "type": "must-hide"
   },
   {
    "s": "PAST.T.PV.NEN-009",
@@ -11732,6 +11782,11 @@
   },
   {
    "s": "PAST.T.PV.NEN-010",
+   "t": "PAST",
+   "type": "must-hide"
+  },
+  {
+   "s": "PAST.T.PV.NEN-010",
    "t": "PROP-037",
    "type": "sources"
   },
@@ -11789,6 +11844,11 @@
    "s": "PAST.T.PV.NEN-011",
    "t": "B.thuyen-021",
    "type": "belief-out"
+  },
+  {
+   "s": "PAST.T.PV.NEN-011",
+   "t": "PAST",
+   "type": "must-hide"
   },
   {
    "s": "PAST.T.PV.NEN-011",
@@ -11857,6 +11917,11 @@
   },
   {
    "s": "PAST.T.PV.NEN-012",
+   "t": "PAST",
+   "type": "must-hide"
+  },
+  {
+   "s": "PAST.T.PV.NEN-012",
    "t": "PROP-037",
    "type": "sources"
   },
@@ -11917,6 +11982,11 @@
   },
   {
    "s": "PAST.T.PV.NEN-013",
+   "t": "PAST",
+   "type": "must-hide"
+  },
+  {
+   "s": "PAST.T.PV.NEN-013",
    "t": "PROP-037",
    "type": "sources"
   },
@@ -11974,6 +12044,11 @@
    "s": "PAST.T.PV.NEN-014",
    "t": "B.thuyen-029",
    "type": "belief-out"
+  },
+  {
+   "s": "PAST.T.PV.NEN-014",
+   "t": "PAST",
+   "type": "must-hide"
   },
   {
    "s": "PAST.T.PV.NEN-014",
@@ -12039,6 +12114,11 @@
    "s": "PAST.T.PV.NEN-015",
    "t": "B.thuyen-029",
    "type": "belief-out"
+  },
+  {
+   "s": "PAST.T.PV.NEN-015",
+   "t": "PAST",
+   "type": "must-hide"
   },
   {
    "s": "PAST.T.PV.NEN-015",
@@ -12492,6 +12572,11 @@
   },
   {
    "s": "PAST.T.Q1.NEN-001",
+   "t": "PAST",
+   "type": "must-hide"
+  },
+  {
+   "s": "PAST.T.Q1.NEN-001",
    "t": "PROP-036",
    "type": "sources"
   },
@@ -12547,6 +12632,11 @@
   },
   {
    "s": "PAST.T.Q1.NEN-002",
+   "t": "PAST",
+   "type": "must-hide"
+  },
+  {
+   "s": "PAST.T.Q1.NEN-002",
    "t": "PROP-036",
    "type": "sources"
   },
@@ -12599,6 +12689,11 @@
    "s": "PAST.T.Q1.NEN-003",
    "t": "B.thuyen-029",
    "type": "belief-out"
+  },
+  {
+   "s": "PAST.T.Q1.NEN-003",
+   "t": "PAST",
+   "type": "must-hide"
   },
   {
    "s": "PAST.T.Q1.NEN-003",
@@ -12659,6 +12754,11 @@
    "s": "PAST.T.Q1.NEN-004",
    "t": "B.thuyen-024",
    "type": "belief-out"
+  },
+  {
+   "s": "PAST.T.Q1.NEN-004",
+   "t": "PAST",
+   "type": "must-hide"
   },
   {
    "s": "PAST.T.Q1.NEN-004",
@@ -13297,6 +13397,11 @@
   },
   {
    "s": "PAST.T",
+   "t": "PAST",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T",
    "t": "FN.thuyen.gat-tinh-thuong",
    "type": "link"
   },
@@ -13378,11 +13483,6 @@
   {
    "s": "PAST.T",
    "t": "PAST.T.Q5",
-   "type": "link"
-  },
-  {
-   "s": "PAST.T",
-   "t": "PAST",
    "type": "link"
   },
   {
@@ -13618,6 +13718,16 @@
   {
    "s": "PAST",
    "t": "FN.thuyen.gat-tinh-thuong",
+   "type": "link"
+  },
+  {
+   "s": "PAST",
+   "t": "PAST.T.PV.NEN-001",
+   "type": "link"
+  },
+  {
+   "s": "PAST",
+   "t": "PROP-003",
    "type": "link"
   },
   {
@@ -16996,6 +17106,21 @@
    "type": "link"
   },
   {
+   "s": "B.thuyen-006",
+   "t": "PAST.T.PV-002",
+   "type": "link"
+  },
+  {
+   "s": "B.thuyen-006",
+   "t": "PAST.T.Q2",
+   "type": "link"
+  },
+  {
+   "s": "B.thuyen-006",
+   "t": "B.thuyen-029",
+   "type": "link"
+  },
+  {
    "s": "B.thuyen-007",
    "t": "CH.thuyen",
    "type": "character"
@@ -17068,6 +17193,16 @@
   {
    "s": "B.thuyen-010",
    "t": "FN.thuyen.lang-kinh",
+   "type": "link"
+  },
+  {
+   "s": "B.thuyen-010",
+   "t": "PAST.T.PV-001",
+   "type": "link"
+  },
+  {
+   "s": "B.thuyen-010",
+   "t": "PAST.T.PV-002",
    "type": "link"
   },
   {

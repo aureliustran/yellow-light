@@ -14,7 +14,7 @@ outcome: "Anh giữ nhúm giấy; chuỗi suy luận thành hình rồi bị g�
 reflect: "Nối rồi gạt (tác giả 11/12). Lý do gạt: nhận quy luật thì chỉ còn hai đường, tự mình ác (mà trong thế giới đứa trẻ, ác với ai cũng là với bố mẹ) hoặc bị ác (người ác với anh đêm nay là bố mẹ), và vế ba bịt lối ra cuối; cách gạt: mọi bằng chứng để gạt là lời nói, mọi bằng chứng cho quy luật là hành động; người đọc thấy, anh không cho mình thấy. Không gọi tên cảm xúc: kết luận bị rút lại, đỉnh gọi tên dời sang [[PAST.T.PV-001]]."
 belief-out: ["[[B.thuyen-002]] (mầm)", "[[B.thuyen-024]] (mầm)", "[[B.thuyen-021]] (mầm)"]
 must-show: "trận đòn kể gần, bằng giác quan ([[TEC.senses.intensity]]); nhúm giấy trong tay; câu trích bài văn đặt cạnh dữ kiện của cơ thể (lưng, tay, giấy); danh sách gạt"
-must-hide: "câu gọi tên cảm xúc; kết luận được giữ lại; bố mẹ ác (hướng 19); chữ không có trong bài văn `locked`"
+must-hide: "câu gọi tên cảm xúc; kết luận được giữ lại; ác ý trên trang; người kể phán xét ([[PAST]] R6); chữ không có trong bài đăng `locked`"
 sources:
   - "[[PROP-037]] §4.8 mục 2 (chốt 11/12)"
   - "tác giả 11/12: mảnh đầu mở bằng trận đòn; nối belief rồi không muốn công nhận; gạt bằng cảnh người lớn ủng hộ ước mơ"

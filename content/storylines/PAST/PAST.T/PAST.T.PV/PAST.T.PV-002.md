@@ -10,7 +10,7 @@ event: "Bài chín điểm, cãi đến cùng, bẻ roi, lớp 7. Đêm ấy: ch
 participants: ["[[CH.thuyen]]"]
 axis: [AX1, AX4, AX9]
 calls: ["[[FN.thuyen.ung-pho]]"]
-beliefs: ["[[B.thuyen-006]]", "[[B.thuyen-010]]"]
+beliefs: []
 values: ["[[V.thuyen-014]] (lần đầu ra mặt)"]
 outcome: "Anh cãi đến cùng với người có quyền quyết thay anh; cây roi gãy."
 reflect: "Chuỗi đối ứng tự liệt kê trong đầu ([[TEC.interiority.reasoning-chain]] S8), cùng bài văn đọc lại; kết bằng ngộ nhận mới của 029 và ngộ nhận của 027."
@@ -31,5 +31,5 @@ Bài chín điểm, cãi đến cùng, bẻ roi, lớp 7. Đêm ấy: sổ hai c
 - **ghi chú** `proposed 10/12`: "sổ hai cột" thành chuỗi đối ứng tự liệt kê trong đầu, kết bằng ngộ nhận mới của [[B.thuyen-029]] ([[PROP-037]] §4.4; [[TEC.interiority.reasoning-chain]] S8). Dữ kiện của chuỗi lấy theo thiết kế mới ([[PROP-003]]), không theo các lá cũ.
 - **mở đầu pivot** `proposed 10/12`: bài văn của [[OBJ-002]] được đọc lại đêm ấy, trên chính tờ anh đã xé giữ ở lớp 3 ([[PROP-037]] §4.8); đọc chọn lọc như lớp 3.
 - **nhịp 4, tham vọng** `11/12` (tác giả chốt): lời người kể, trước câu kết của 029: *Anh dừng lại ở chữ "tham vọng". Chữ ấy cũng chỉ về thứ anh muốn, như chữ ước mơ. Nhưng nó có chủ đích. Nó có mục đích, có hình hài rõ ràng; lợi ích và mất mát của nó xác định được; lộ trình của nó hoạch định được, cùng cả phương án dự phòng. Tham vọng không đưa anh tới ước mơ. Nó chỉ giữ cho một ước mơ sống sót, và giữ cho người mang nó bớt mơ mộng, bớt hão huyền. Anh chấp nhận sẽ không bao giờ chạm tới ước mơ của mình. Điều anh không chấp nhận là sống tầm thường như một người chưa từng có ước mơ. Anh chọn tham vọng.* Chữ "tham vọng" có trong bài đăng, nên vẫn đúng chế độ "nhìn". Ngón tay trượt qua "đừng bao giờ quên ai đang cùng bạn trả giá" có chủ đích.
-- **beliefs của lá cũ** (`B.thuyen-006`, `B.thuyen-010`): giữ trong `beliefs`, chờ soát theo thiết kế mới.
+- **beliefs của lá cũ** (`B.thuyen-006`, `B.thuyen-010`): đã soát 11/12 (tác giả chốt): [[B.thuyen-006]] sang đầu [[PAST.T.Q2]]; [[B.thuyen-010]] là mầm đo, không phải đầu ra của đêm này.
 - **cách viết** `proposed 10/12` (tác giả duyệt): sáu nhịp ở [[PROP-037]] §4.8: 021 bằng hành động → tờ đã xé → đọc bài văn ở chế độ "nhìn" (trích nguyên văn, ngón tay trượt qua "đừng bao giờ quên…") → bản lề "mặc cả" → chuỗi đối ứng cột **giá đã trả ↔ đổi được gì** → khép bằng câu của 027 rồi câu `locked` của 029. Một đỉnh gọi tên duy nhất, ở nhịp khép. Khép khung về triển lãm.

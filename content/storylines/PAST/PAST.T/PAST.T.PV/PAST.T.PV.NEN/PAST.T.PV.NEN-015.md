@@ -13,7 +13,7 @@ values: []
 outcome: "Phép tính sai vẫn đứng; anh bị mắng."
 reflect: "Dữ kiện, không gọi tên, không kết luận ([[TEC.interiority.nen-hoi-tuong]]); dữ kiện khớp thêm với lời giải anh đã có từ đêm lớp 3 ([[PAST.T.PV.NEN-001]]) mà anh gạt ([[FN.thuyen.cai-goi]] khóa 1); soát lại ở [[PAST.T.PV-001]]."
 belief-out: ["[[B.thuyen-021]] (piece, vế c)", "[[B.thuyen-029]] (piece, vế b)"]
-must-hide: "câu gọi tên cảm xúc; câu kết luận nhân sinh; nhãn loại A, B, C; người lớn ác (hướng 19: người làm theo logic bình thường)"
+must-hide: "câu gọi tên cảm xúc; câu kết luận nhân sinh; nhãn loại A, B, C; ác ý trên trang; người kể phán xét ([[PAST]] R6)"
 sources:
   - "[[PROP-037]] §4.3 dữ kiện 16 (chốt 10/12)"
 ---
