@@ -6444,6 +6444,11 @@
   },
   {
    "s": "TEC.interiority.nen-hoi-tuong",
+   "t": "PAST.T.PV.NEN",
+   "type": "link"
+  },
+  {
+   "s": "TEC.interiority.nen-hoi-tuong",
    "t": "LAW.naming.emotion",
    "type": "link"
   },
@@ -7134,6 +7139,21 @@
   },
   {
    "s": "PROP-003",
+   "t": "FN.thuyen.adhd",
+   "type": "link"
+  },
+  {
+   "s": "PROP-003",
+   "t": "PAST.T.PV.NEN",
+   "type": "link"
+  },
+  {
+   "s": "PROP-003",
+   "t": "PAST.T.Q1-001",
+   "type": "link"
+  },
+  {
+   "s": "PROP-003",
    "t": "FAM.T",
    "type": "link"
   },
@@ -7155,11 +7175,6 @@
   {
    "s": "PROP-003",
    "t": "PAST.T.Q2",
-   "type": "link"
-  },
-  {
-   "s": "PROP-003",
-   "t": "FN.thuyen.adhd",
    "type": "link"
   },
   {
@@ -10749,6 +10764,31 @@
   },
   {
    "s": "PAST.T.PV.NEN",
+   "t": "PROP-003",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.PV.NEN",
+   "t": "FN.thuyen.cai-goi",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.PV.NEN",
+   "t": "B.thuyen-002",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.PV.NEN",
+   "t": "B.thuyen-024",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.PV.NEN",
+   "t": "B.thuyen-021",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.PV.NEN",
    "t": "TEC.senses.intensity",
    "type": "link"
   },
@@ -11995,6 +12035,21 @@
   {
    "s": "PAST",
    "t": "PROP-037",
+   "type": "link"
+  },
+  {
+   "s": "PAST",
+   "t": "PAST.T.PV.NEN",
+   "type": "link"
+  },
+  {
+   "s": "PAST",
+   "t": "OBJ-002",
+   "type": "link"
+  },
+  {
+   "s": "PAST",
+   "t": "FN.thuyen.cai-goi",
    "type": "link"
   },
   {
@@ -15324,6 +15379,11 @@
   },
   {
    "s": "B.thuyen-002",
+   "t": "PAST.T.Q1-001",
+   "type": "link"
+  },
+  {
+   "s": "B.thuyen-002",
    "t": "OBJ-002",
    "type": "link"
   },
@@ -15335,6 +15395,16 @@
   {
    "s": "B.thuyen-002",
    "t": "CH.thuyen.voice",
+   "type": "link"
+  },
+  {
+   "s": "B.thuyen-002",
+   "t": "PAST.T.PV.NEN",
+   "type": "link"
+  },
+  {
+   "s": "B.thuyen-002",
+   "t": "FN.thuyen.cai-goi",
    "type": "link"
   },
   {
@@ -15563,6 +15633,21 @@
    "type": "link"
   },
   {
+   "s": "B.thuyen-021",
+   "t": "PAST.T.PV.NEN",
+   "type": "link"
+  },
+  {
+   "s": "B.thuyen-021",
+   "t": "OBJ-002",
+   "type": "link"
+  },
+  {
+   "s": "B.thuyen-021",
+   "t": "PAST.T.PV-001",
+   "type": "link"
+  },
+  {
    "s": "B.thuyen-022",
    "t": "CH.thuyen",
    "type": "character"
@@ -15670,6 +15755,16 @@
   {
    "s": "B.thuyen-024",
    "t": "CH.thuyen.voice",
+   "type": "link"
+  },
+  {
+   "s": "B.thuyen-024",
+   "t": "PAST.T.PV.NEN",
+   "type": "link"
+  },
+  {
+   "s": "B.thuyen-024",
+   "t": "OBJ-002",
    "type": "link"
   },
   {
@@ -16291,6 +16386,21 @@
    "s": "FN.thuyen.cai-goi",
    "t": "V.thuyen-011",
    "type": "from"
+  },
+  {
+   "s": "FN.thuyen.cai-goi",
+   "t": "PAST.T.PV.NEN",
+   "type": "link"
+  },
+  {
+   "s": "FN.thuyen.cai-goi",
+   "t": "PAST",
+   "type": "link"
+  },
+  {
+   "s": "FN.thuyen.cai-goi",
+   "t": "PAST.T.PV-001",
+   "type": "link"
   },
   {
    "s": "FN.thuyen.cai-goi",

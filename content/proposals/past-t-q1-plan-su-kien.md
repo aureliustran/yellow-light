@@ -136,7 +136,7 @@ Viết lại 1/12 theo cách bộ công cụ (tác giả 30/11: "framework là c
 | Thiệp 8/3 | việc của nó (thứ mẹ giữ là thứ có dấu đỏ) được cảnh 9 làm mạnh hơn |
 | Ông đi (riêng) | gộp vào 16 (ràng buộc mười hai ngày) |
 | Facebook (riêng) | không có lựa chọn của anh; ghép vào cảnh 27 |
-| Tranh treo cuối hành lang (vật mang nhãn) | cảnh 17 dùng bức tranh làm nguyên do mẹ biết bản photo; nhãn "sao béo" thừa |
+| Tranh treo cuối hành lang (vật mang nhãn) | cảnh 17 dùng bức tranh làm nguyên do mẹ biết bản photo; nhãn "sao béo" thừa (11/12: tranh chuyển sang bảng tin, được khen, nhãn đổi thành "thằng neutron", [[PROP-003]] C1; mẹ biết qua cái tên chị Quyên kể ở mâm giỗ, không qua chỗ treo tranh) |
 | Các trang sách Galileo, Sao Diêm Vương, bốn trang thiên văn khác | tác giả không duyệt (28/11) |
 
 ### 3. Từng cảnh
@@ -214,7 +214,7 @@ Công cụ dùng chung: niềm tin (tiêu chí: đủ *đúng một nửa / che 
 
 #### Cảnh 18 · Xe rác (chặng C, lá cuối)
 
-- **Hiệu quả:** neo của 002: tự tay vứt thứ mình yêu; diễn giải trúng đầu tiên trước mẹ dạy anh cách giấu.
+- **Hiệu quả:** neo của 002: thứ mình yêu bị vứt (11/12: bỏ "tự tay", [[B.thuyen-002]]); diễn giải trúng đầu tiên trước mẹ dạy anh cách giấu.
 - **Công cụ:** [[B.thuyen-002]]; [[OBJ-002]] (bản photo vào xe rác, `locked`); *Tiếc nuối* (ba tờ pơ-luya trong hộp bút; cuối chương, cuốn sách nằm ở bãi rác, màu nhòe ra) để gọi tiếp; sự thật đọc ra (mẹ cần thấy anh không khóc); phần thưởng đóng niềm tin.
 - **Lõi:** mẹ bắt anh tự tay mang bản photo ra xe rác đầu ngõ → dự đoán (*trúng*): vứt nhanh, không khóc thì mẹ không lục hộp bút → vứt, không khóc, giữ ba tờ pơ-luya → chị lao công: "giấy ni bán ve chai được đó" → cuối kỳ Tiếng Việt lên tám, mẹ khen ở mâm "bỏ cái của nợ đi là học lên liền" → đêm, cái gối: "Mười hai ngày." (đã đăng). Ảnh bãi rác của *Tiếc nuối* viết lại: bản photo xám; màu chỉ còn trong trí nhớ anh.
 - **Đánh giá:** 002 đủ ba phần (đúng một nửa: thứ không đem lại điểm thì người lớn vứt; che: không ai hỏi anh yêu nó vì sao; giá: anh giấu mọi thứ mình yêu từ đây); muối: chị lao công, lời khen ở mâm.

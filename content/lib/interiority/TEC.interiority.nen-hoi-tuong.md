@@ -3,7 +3,7 @@ id: TEC.interiority.nen-hoi-tuong
 kind: style
 grain: move
 status: agreed
-updated: 2026-12-10
+updated: 2026-12-11
 aspect: interiority
 force: bat-buoc
 applies-to: "mảnh của [[PAST.T.Q1]] `NEN`; mảnh chỉ ghi dữ kiện, không có kết luận nhân sinh"
@@ -19,7 +19,7 @@ sources:
 ---
 # TEC.interiority.nen-hoi-tuong · Khuôn bốn bước của NEN
 
-Trước Switch lớp 6 (*Cách ngắn*, [[PAST.T.PV-001]]; sửa 10/12, [[PROP-037]] §4), anh chưa tự nghiệm lý: anh tính để qua chuyện, không rút ra quy luật. Vì vậy mảnh của `NEN` chỉ ghi dữ kiện, không có kết luận nhân sinh; không có kết luận thì không gọi tên cảm xúc ([[LAW.naming.emotion]] C1: gọi tên phải có mục đích; `rules/naming/goi-ten-cam-xuc.md` §4a luật 1). Người đọc nhận ra cảm xúc; nhân vật thì không.
+Trước Switch lớp 6 (*Cách ngắn*, [[PAST.T.PV-001]]; sửa 10/12, [[PROP-037]] §4), anh đã có cách đọc (đêm lớp 3, [[PAST.T.PV.NEN]] mảnh đầu; sửa 11/12) nhưng gạt nó đi: anh tính để qua chuyện, không thừa nhận quy luật. Vì vậy mảnh của `NEN` chỉ ghi dữ kiện, không có kết luận nhân sinh; không có kết luận thì không gọi tên cảm xúc ([[LAW.naming.emotion]] C1: gọi tên phải có mục đích; `rules/naming/goi-ten-cam-xuc.md` §4a luật 1). Người đọc nhận ra cảm xúc; nhân vật thì không.
 
 ## steps
 

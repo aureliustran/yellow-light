@@ -2,7 +2,7 @@
 id: B.thuyen-024
 kind: belief
 status: locked
-updated: 2026-11-13
+updated: 2026-12-11
 character: "[[CH.thuyen]]"
 aliases: ["NT-24"]
 cluster: C1
@@ -28,6 +28,6 @@ Cụm: [[CH.thuyen.beliefs#C1 · Công nhận|C1 · Công nhận]]
 - **children:** none (B.thuyen-004 xóa 6/12; B.thuyen-007 chuyển sang con của B.thuyen-034, 11/11)
 - **other-face:** khao khát được ôm, được nghe khóc, được thừa nhận vì đã cố và đã chịu (cái gối, FN.thuyen.cai-goi)
 - **age:** lớp 3 đến 5 (chặng hiện sinh 2, bảng `existential` của [[CH.thuyen.voice]]; trước 13/11: `EXL 2`)
-- **origin:** mầm PAST.T 1.1b (lớp 1); kết tinh 1.4b (mẹ công nhận Nam, lớp 4–5); thành chữ ở [[PAST.T-011]] (bài văn, lớp 9)
+- **origin:** mầm PAST.T 1.1b (lớp 1); `11/12` đêm sau trận đòn (lớp 3, [[PAST.T.PV.NEN]] mảnh đầu, [[OBJ-002]]): anh nối được khuôn người lớn (khen ước mơ bằng lời, ép bỏ khi trẻ hành động vì nó) rồi tự gạt; bài văn lớp 9 viết thành chữ đúng chuỗi ấy; kết tinh 1.4b (mẹ công nhận Nam, lớp 4–5); thành chữ ở [[PAST.T-011]] (bài văn, lớp 9)
 - **consumed (nguồn cũ):** FN.thuyen.phuong-trinh; mọi node
 - **status-note:** `locked 10/11`; tầng không thấy sửa 11/11 · alias `NT-24`

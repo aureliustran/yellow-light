@@ -75,6 +75,7 @@ Mảnh hồi tưởng được chèn khi hiện tại chạm niềm tin của n�
 
 - **Bản 28/11 (thay 5/12):** "ngay từ quãng đầu, không nằm im chịu trận và không làm theo luật ngay từ đầu".
 
+- **Tiền đề lớp 3** (tác giả 11/12): từ đêm sau trận đòn ([[PAST.T.PV.NEN]] mảnh đầu, [[OBJ-002]]), anh có sẵn cách đọc quy luật nhưng tự gạt, vì thừa nhận thì đau (khóa 1 của [[FN.thuyen.cai-goi]]); Switch lớp 6 là lúc anh thôi gạt. Chuyện tồi tệ trong quãng pivot vẫn đến theo quy luật cũ; khác Q1 ở chỗ trong đầu anh đã có lời giải mà anh không nhận.
 - **Gốc** (tác giả 28/11): sự tự diễn giải có thể khởi đầu từ những lần bộc lộ cảm xúc mà không ai quan tâm; đứa trẻ tự quan sát từ bé. Không ai đáp, nên nó tự đọc người lớn để đoán lúc nào được nghe, rồi tự trả lời câu hỏi của mình. Lời kể vẫn không tả hành vi quan sát ([[FN.thuyen.lang-kinh]] `locked 19/10`): hiện bằng kết luận và hành động.
 - **Thất bại hợp lệ** (nhiều ở quãng đầu): *chậm*, nghĩ quá nhiều nên cửa đóng trước khi kịp làm; *sai*, suy luận sai, sai hợp tuổi (bảng lệch nhận thức của [[TEC.interiority.self-inference]]).
 - **Hai tốc độ** (Thuyên, [[FN.thuyen.adhd]]): cược thấp hoặc đang hứng thú thì bật ra quá nhanh (nói leo); cược cao trước người lớn, trước đám đông thì đứng hình vì nghĩ quá nhiều.

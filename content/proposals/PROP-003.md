@@ -233,17 +233,17 @@ Ngây thơ: *người lớn biết thì sẽ giúp.* Cơ chế: nỗi đau bị 
 
 Độc thoại đề xuất cho chặng nâng cấp (trình trước khi ghi): *Người lớn có nghe. Nhưng câu trả lời có sẵn trước khi mình kể: thằng ni sướng, bố làm to, thì đau chi mà kêu. Kêu thì người làm mình đau đổi thành người khác, và đau gấp đôi. Nhà mình có, nên mình không được đau.*
 
-#### Chặng C · [[B.thuyen-002]] · lớp 3: thứ vô ích thì bị vứt, người yêu nó phải tự tay vứt
+#### Chặng C · [[B.thuyen-002]] · lớp 3: thứ vô ích thì bị vứt
 
 Ngây thơ: *thứ mình yêu là tốt.* Cơ chế: thứ mình yêu thành cái cớ để làm nhục (cái nhãn ghép thân hình với vũ trụ), rồi anh tự tay hủy và được khen. Giữ khung [[OBJ-002]] (`locked 22/11`): chủ hiệu không bán, ông kỹ sư cho photo, ông đi và không quay lại.
 
 | Lá | Thời gian | Thành phần, logic | Sự việc, lựa chọn của anh | Giá | Phán quyết |
 | --- | --- | --- | --- | --- | --- |
 | C0 · Ông kỹ sư (cược) | sau Tết 2013 | Người lạ có học | Như [[OBJ-002]]: đứng đọc ở hiệu, ông hỏi, nghe, bảo photo | (không) | Có người lớn coi trọng thứ mình yêu |
-| C1 · Tranh "Ước mơ của em" | 3/2013 | Đội; thi đua | Cuộc thi vẽ của Đội. Anh vẽ tinh vân con cua và mình đứng cạnh kính thiên văn. Cô Vân chấm: "vẽ chi đen xì, ước mơ phải có ích cho xã hội"; tranh treo ở cuối hành lang cùng mấy bức bị loại. Bọn lớp trên thấy, đặt tên "thằng sao béo" | cái tên | Thứ mình yêu không phải ước mơ |
+| C1 · Tranh "Ước mơ của em" | 3/2013 | Đội; thi đua | Cuộc thi vẽ của Đội. Anh vẽ tinh vân con cua và mình đứng cạnh kính thiên văn, dưới tranh chú thích về sao neutron ở tâm. Cô Vân khen trước lớp: ước mơ đẹp, bay cao; dặn có ước mơ thì phải hành động vì nó, rồi cho anh giải thích ([[FN.thuyen.adhd]]: cược thấp, đang hứng, nói một mạch). Tranh treo ở bảng tin. Bọn lớp trên đọc chú thích, đặt tên "thằng neutron, một thìa nặng bằng quả núi". Trước đêm sau trận đòn: là một bằng chứng anh dùng để gạt ([[PAST.T.PV.NEN]]) (sửa 11/12, tác giả; lời người kể giữ chữ "neutron"; bản trước: cô chê "vẽ chi đen xì", tranh treo cùng bức bị loại, nhãn "sao béo") | cái tên | Người lớn khen ước mơ, dặn phải làm vì nó |
 | C2 · Mâm giỗ | 3/2013 | Họ nội; thể diện | Chị Quyên kể chuyện cái tên; mẹ thêm: "đọc sao với trăng mà Tiếng Việt sáu điểm"; bác Hùng: "ngắm sao thì ra đồng mà ngắm"; cả mâm cười | (không) | Yêu thứ vô ích là chuyện để cười |
 | C3 · Ông đi | 4/2013 | (vắng) | Hiệu sách đóng cửa; ông mang cuốn gốc đi công tác ([[OBJ-002]]). Anh đứng trước cửa cuốn ba buổi chiều | người nghe duy nhất | (không ai thay chỗ) |
-| C4 · Xe rác (cuối) | 4/2013 | Mẹ; lao công; trẻ con xóm | Mẹ bắt **anh tự tay** mang bản photo ra xe rác đầu ngõ, trước bọn trẻ đang hô "sao béo". **Tự diễn giải (đúng, lần đầu):** vứt nhanh, không khóc thì mẹ yên lòng, sẽ không lục hộp bút; ba tờ pơ-luya là của mình vẽ, không phải của sách. Anh vứt, không khóc, giấu ba tờ pơ-luya trong hộp bút (chi tiết đã đăng); mẹ không lục. Chị lao công: "giấy ni bán ve chai được đó". Cuối kỳ Tiếng Việt lên tám; mẹ khen ở mâm: "bỏ cái của nợ đi là học lên liền" | bản photo | Bỏ thứ mình yêu thì được khen; muốn giữ thì giấu (diễn giải đúng đầu tiên dạy anh cách giấu) |
+| C4 · Xe rác (cuối) `superseded 11/12` bởi [[PAST.T.Q1-001]] (bố giằng bản photo) | 4/2013 | Mẹ; lao công; trẻ con xóm | Mẹ bắt **anh tự tay** mang bản photo ra xe rác đầu ngõ, trước bọn trẻ đang hô "neutron". **Tự diễn giải (đúng, lần đầu):** vứt nhanh, không khóc thì mẹ yên lòng, sẽ không lục hộp bút; ba tờ pơ-luya là của mình vẽ, không phải của sách. Anh vứt, không khóc, giấu ba tờ pơ-luya trong hộp bút (chi tiết đã đăng); mẹ không lục. Chị lao công: "giấy ni bán ve chai được đó". Cuối kỳ Tiếng Việt lên tám; mẹ khen ở mâm: "bỏ cái của nợ đi là học lên liền" | bản photo | Bỏ thứ mình yêu thì được khen; muốn giữ thì giấu (diễn giải đúng đầu tiên dạy anh cách giấu) |
 
 #### Chặng D · [[B.thuyen-033]] · lớp 4: sự thật có bằng chứng vẫn bị phạt; cần chỗ cao
 
@@ -280,7 +280,7 @@ Ngây thơ: *cố thì được khen.* Cơ chế: cố gắng thật bị đo b�
 #### Kiểm
 
 - **Đồng ca:** A (người lạ, họ nội, người nhờ việc bố, xóm, trường, y tế); B (bạn lớn tuổi, bố mẹ kẻ bắt nạt, Đội, xóm); C (người lạ có học, Đội, họ nội, lao công, trẻ con xóm); D (trường, ban giám hiệu, người dựa vào chức bố, họ nội); E (thầy, họ nội, mạng xã hội, thầy tử vi).
-- **Nhãn đi qua các tầng:** "nói điêu" (họ → xóm → trường), "sao béo" (Đội → trẻ con → mâm giỗ), "gian lận" (lớp → học bạ → mâm giỗ).
+- **Nhãn đi qua các tầng:** "nói điêu" (họ → xóm → trường), "thằng neutron" (Đội → trẻ con → mâm giỗ; người lớn ở mâm giỗ nói thành "hố đen", vì không biết neutron là gì; sửa 11/12), "gian lận" (lớp → học bạ → mâm giỗ).
 - **Lá cuối được thưởng:** A5 (khen biết điều), B5 (khen biết tự lo), C4 (khen học lên), D4 (hạnh kiểm Tốt), E3 (ảnh lần đầu lên Facebook).
 - **Bố mẹ là người thường:** phạt theo luật nhà; xã hội đứng về phía họ (hướng 19). Không bỏ đói kéo dài, không tra tấn.
 - **[[PAST]] R5 (không chịu trận, 28/11):** mỗi lá có nhịp tự diễn giải trước hành động. Kiểu *sai*: A1, A3, D1; kiểu *chậm*: B1, D2; diễn giải đúng mà vẫn mất hoặc chỉ cứu được một phần: C4, E3; lá cuối A5, B5, D4 là lựa chọn im có lý do riêng. Nhịp 004 miễn (`seen: khong`).

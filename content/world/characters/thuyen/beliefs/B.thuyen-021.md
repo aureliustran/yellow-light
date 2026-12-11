@@ -2,7 +2,7 @@
 id: B.thuyen-021
 kind: belief
 status: locked
-updated: 2026-11-13
+updated: 2026-12-11
 character: "[[CH.thuyen]]"
 aliases: ["NT-21"]
 cluster: C2
@@ -24,6 +24,6 @@ Cụm: [[CH.thuyen.beliefs#C2 · Cái cân|C2 · Cái cân]]
 - **children:** none (B.thuyen-005 xóa 10/12)
 - **other-face:** none
 - **age:** lớp 6 đến 7 (chặng hiện sinh 3, bảng `existential` của [[CH.thuyen.voice]]; trước 13/11: `EXL 3`)
-- **origin:** PAST.T 1.6, 1.9
+- **origin:** PAST.T 1.6, 1.9; `11/12` mầm ở đêm sau trận đòn (lớp 3, [[PAST.T.PV.NEN]] mảnh đầu, [[OBJ-002]]): chuỗi suy luận đã có, anh gạt đi; [[PAST.T.PV-001]] (*Cách ngắn*) là lúc anh thôi gạt
 - **consumed (nguồn cũ):** Ngạo; THR: lõi chỉ Thuyên hiểu; FN.thuyen.cai-toi (cái tôi lành)
 - **status-note:** `locked 10/11` · alias `NT-21`
