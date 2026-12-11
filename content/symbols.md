@@ -2,7 +2,7 @@
 
 Sinh bởi `npm run canon:check`. Không sửa tay. Mã → file → một câu. Mã viết trong backtick để file này không tạo cạnh trong đồ thị.
 
-Có phần đầu (frontmatter): 410 file. Chưa chuyển sang khuôn mới (legacy): 113 file.
+Có phần đầu (frontmatter): 411 file. Chưa chuyển sang khuôn mới (legacy): 113 file.
 
 | Mã | Loại | Trạng thái | File | Tóm tắt |
 | --- | --- | --- | --- | --- |
@@ -205,6 +205,7 @@ Có phần đầu (frontmatter): 410 file. Chưa chuyển sang khuôn mới (leg
 | `PAST.T.PV.NEN-013` | `event` | `proposed` | `storylines/PAST/PAST.T/PAST.T.PV/PAST.T.PV.NEN/PAST.T.PV.NEN-013.md` | Loại **B** (chỉ ở tầng thiết kế), vế **029.c** ([[PROP-037]] §4.4). Hành động: tính rồi nhường: cả nhóm được điểm. |
 | `PAST.T.PV.NEN-014` | `event` | `proposed` | `storylines/PAST/PAST.T/PAST.T.PV/PAST.T.PV.NEN/PAST.T.PV.NEN-014.md` | Loại **B** (chỉ ở tầng thiết kế), vế **029.a** ([[PROP-037]] §4.4). Hành động: tính rồi nhường. |
 | `PAST.T.PV.NEN-015` | `event` | `proposed` | `storylines/PAST/PAST.T/PAST.T.PV/PAST.T.PV.NEN/PAST.T.PV.NEN-015.md` | Loại **C** (chỉ ở tầng thiết kế), vế **021.c, 029.b** ([[PROP-037]] §4.4). Hành động: **sai**: anh tưởng đúng thì được nghe. |
+| `PAST.T.PV.NEN-016` | `event` | `proposed` | `storylines/PAST/PAST.T/PAST.T.PV/PAST.T.PV.NEN/PAST.T.PV.NEN-016.md` | Mảnh không thuộc kho dữ kiện 1–16 của [[PROP-037]] §4.3; thêm 11/12. Không nằm trong ba loại A, B, C: không phải một lần nhường, mà là lố… |
 | `PAST.T.Q1` | `node` | `proposed` | `storylines/PAST/PAST.T/PAST.T.Q1/PAST.T.Q1.md` | Quãng 1 của [[PAST.T]] viết lại theo hướng 15/11. Từ 10/12 Q1 dừng ở lớp 3 (*Mười hai ngày*); kho dữ kiện lớp 4–6 sang [[PAST.T.PV]] (tác… |
 | `PAST.T.Q1-001` | `event` | `proposed` | `storylines/PAST/PAST.T/PAST.T.Q1/PAST.T.Q1-001.md` | Event riêng, không theo khuôn của `NEN` (tác giả 7/12). Động lực dịch chuyển của pivot: lần đầu anh có một thứ của mình, một người nghe m… |
 | `PAST.T.Q1.NEN` | `node` | `proposed` | `storylines/PAST/PAST.T/PAST.T.Q1/PAST.T.Q1.NEN/PAST.T.Q1.NEN.md` | Node cụm, điểm nhấn thứ nhất của [[PAST.T.Q1]]. Bốn mảnh (tủ kính thêm 11/12), đều chỉ ghi dữ kiện: không mảnh nào chốt niềm tin. |

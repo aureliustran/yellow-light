@@ -2,7 +2,7 @@
 id: PROP-032
 kind: proposal
 status: proposed
-updated: 2026-12-05
+updated: 2026-12-11
 by: PAST
 aliases: ["past-t-q1-la-niem-tin", "lá Q1 theo niềm tin", "Q1 hai lớp"]
 touches: ["[[PAST.T.Q1]]", "[[PAST.T]]", "[[PAST]]"]
@@ -120,7 +120,7 @@ Lồng phi tuyến vẫn đụng bốn luật `locked` (mục *Mở khóa*).
 | K9 | Bố mẹ là người thường, phạt theo luật nhà; không lời bào chữa trên trang (hướng 19). Hậu chấn thương của bố mẹ: chưa chốt, chưa dùng |
 | K10 | Mẹ đã thấy Khánh làm vỡ phích: `must-hide` suốt Phần 1 |
 | K11 | Ở mọi interlude Q1 anh biết đúng những gì cột *Trạng thái* ghi tới thời điểm ấy (lăng kính chỉ lệch khi thiếu dữ kiện) |
-| K12 | Sau xe rác, Q1 không có cảnh anh công khai yêu vũ trụ; thói quen học tiếng Anh bằng video vũ trụ trên máy tính "để học tiếng Anh online" ([[ROM.TN]] seed) bắt đầu ở Q2. Q1-006 dùng quán net cho Toán, không trái điều này |
+| K12 | Sau xe rác, Q1 không có cảnh anh công khai yêu vũ trụ; thói quen học tiếng Anh bằng video vũ trụ trên máy tính "để học tiếng Anh online" ([[ROM.TN]] seed) ~~bắt đầu ở Q2~~ (sửa 11/12, tác giả: máy tính từ đầu lớp 3; xem trộm từ *Mười hai ngày*, [[PAST.T.Q1-001]]; từ khóa từ bài đăng ở pivot, [[PAST.T.PV.NEN-016]]; vẫn không công khai, chỉ xem trộm). Ghi chú: cảnh Violympic ở quán net, nếu dùng lại, cần lý do ra quán net khi nhà đã có máy (ví dụ bố mẹ chỉ cho dùng máy trong giờ học). Q1-006 dùng quán net cho Toán, không trái điều này |
 | K13 | Mọi cảnh hiện tại nhớ về cuốn sách theo canon mới: **bản photo** vào xe rác, ba tờ pơ-luya tinh vân con cua trong hộp bút sắt, người bắt vứt là bố. Cảnh nhận lab của ch.10 cũ ("cuốn sách vũ trụ bìa xanh trong cái bao giấy vụn", "trang tinh vân xé vội… dưới đáy ngăn kéo") phải sửa theo khi viết lại |
 
 ### Lớp 2 · Lá kể

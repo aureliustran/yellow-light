@@ -39,6 +39,6 @@ Sinh bởi `npm run canon:check` từ `beliefs` của node, tình tiết và `be
 | `B.thuyen-037` | `PAST.T.Q2`, `PAST.T.Q3` | `ROM.TN-003`, `THR.LAB-001` | — |  |
 | `B.thuyen-038` | `PAST.T.Q2`, `PAST.T.Q3`, `PAST.T.Q5` | — | `PAST.T.Q1.NEN-002`, `PAST.T.Q1.NEN-003` |  |
 | `B.thuyen-039` | `PAST.T.Q3`, `PAST.T.Q5` | — | — |  |
-| `B.thuyen-040` | — | — | `PAST.T.PV-002` | chờ |
+| `B.thuyen-040` | — | — | `PAST.T.PV-002`, `PAST.T.PV.NEN-016` | chờ |
 | `B.thuyen-041` | — | — | — | chờ |
 | `B.vu-001` | — | — | — | chờ |
