@@ -89,7 +89,7 @@ Mảnh hồi tưởng được chèn khi hiện tại chạm niềm tin của n�
 
 - **Trên trang:** người làm không có ác ý, không bị tả như kẻ ác, làm xong quay sang việc khác; người kể không phán xét (R8); cái ác nằm ở khoảng chênh giữa bề mặt bình thường của cảnh và cơ thể anh.
 - **Một trường hợp:** khuôn người lớn khen ước mơ bằng lời, ép bỏ khi trẻ hành động vì nó ([[PAST.T.PV.NEN-001]]).
-- **Đối ở lớp 7:** người lớn ác mà không nhận; anh chọn tham vọng, nhận trước cái giá có phần người khác trả ([[B.thuyen-029]] vế f).
+- **Đối ở lớp 7:** người lớn ác mà không nhận; anh chọn tham vọng, nhận trước cái giá có phần người khác trả ([[B.thuyen-040]], tách từ [[B.thuyen-029]] vế f 11/12).
 - **Giới hạn giữ nguyên:** không bỏ đói kéo dài, không tra tấn.
 - **Nguồn rải rác trước 11/12:** [[PROP-003]] ("không ai ác", "xã hội đứng về phía họ"), [[PAST.T]] "Hệ quả của hướng 19 (đề xuất 19/11)".
 

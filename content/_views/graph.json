@@ -4744,6 +4744,16 @@
    "effective": ""
   },
   {
+   "id": "B.thuyen-040",
+   "path": "world/characters/thuyen/beliefs/B.thuyen-040.md",
+   "title": "B.thuyen-040",
+   "layer": "world",
+   "kind": "belief",
+   "status": "proposed",
+   "weight": {},
+   "effective": ""
+  },
+  {
    "id": "CH.thuyen.mechanics",
    "path": "world/characters/thuyen/mechanics/CH.thuyen.mechanics.md",
    "title": "CH.thuyen.mechanics · Cỗ máy hiện sinh của Thuyên",
@@ -10972,6 +10982,11 @@
   },
   {
    "s": "PAST.T.PV-002",
+   "t": "B.thuyen-040",
+   "type": "belief-out"
+  },
+  {
+   "s": "PAST.T.PV-002",
    "t": "hoc-lieu-pv",
    "type": "sources"
   },
@@ -11003,6 +11018,11 @@
   {
    "s": "PAST.T.PV-002",
    "t": "OBJ-002",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.PV-002",
+   "t": "B.thuyen-040",
    "type": "link"
   },
   {
@@ -13733,6 +13753,11 @@
   {
    "s": "PAST",
    "t": "PAST.T.PV.NEN-001",
+   "type": "link"
+  },
+  {
+   "s": "PAST",
+   "t": "B.thuyen-040",
    "type": "link"
   },
   {
@@ -16582,6 +16607,11 @@
   },
   {
    "s": "CH.thuyen.beliefs",
+   "t": "B.thuyen-040",
+   "type": "link"
+  },
+  {
+   "s": "CH.thuyen.beliefs",
    "t": "X-011-001",
    "type": "link"
   },
@@ -16992,6 +17022,11 @@
   },
   {
    "s": "CH.thuyen.voice",
+   "t": "B.thuyen-040",
+   "type": "link"
+  },
+  {
+   "s": "CH.thuyen.voice",
    "t": "OBJ-002",
    "type": "link"
   },
@@ -17123,6 +17158,11 @@
   {
    "s": "B.thuyen-006",
    "t": "PAST.T.Q2",
+   "type": "link"
+  },
+  {
+   "s": "B.thuyen-006",
+   "t": "B.thuyen-040",
    "type": "link"
   },
   {
@@ -17567,12 +17607,7 @@
   },
   {
    "s": "B.thuyen-029",
-   "t": "OBJ-002",
-   "type": "link"
-  },
-  {
-   "s": "B.thuyen-029",
-   "t": "PAST.T.PV.NEN-001",
+   "t": "B.thuyen-040",
    "type": "link"
   },
   {
@@ -17948,6 +17983,56 @@
   {
    "s": "B.thuyen-039",
    "t": "PROP-003",
+   "type": "link"
+  },
+  {
+   "s": "B.thuyen-040",
+   "t": "CH.thuyen",
+   "type": "character"
+  },
+  {
+   "s": "B.thuyen-040",
+   "t": "CH.thuyen.beliefs",
+   "type": "index"
+  },
+  {
+   "s": "B.thuyen-040",
+   "t": "CH.thuyen.beliefs",
+   "type": "link"
+  },
+  {
+   "s": "B.thuyen-040",
+   "t": "B.thuyen-024",
+   "type": "link"
+  },
+  {
+   "s": "B.thuyen-040",
+   "t": "OBJ-002",
+   "type": "link"
+  },
+  {
+   "s": "B.thuyen-040",
+   "t": "B.thuyen-034",
+   "type": "link"
+  },
+  {
+   "s": "B.thuyen-040",
+   "t": "B.thuyen-029",
+   "type": "link"
+  },
+  {
+   "s": "B.thuyen-040",
+   "t": "B.thuyen-018",
+   "type": "link"
+  },
+  {
+   "s": "B.thuyen-040",
+   "t": "PAST.T.PV-002",
+   "type": "link"
+  },
+  {
+   "s": "B.thuyen-040",
+   "t": "PAST.T.PV.NEN-001",
    "type": "link"
   },
   {
@@ -19148,6 +19233,11 @@
   {
    "s": "OBJ-002",
    "t": "FN.thuyen.gat-tinh-thuong",
+   "type": "link"
+  },
+  {
+   "s": "OBJ-002",
+   "t": "B.thuyen-040",
    "type": "link"
   },
   {

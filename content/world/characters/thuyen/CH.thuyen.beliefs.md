@@ -2,7 +2,7 @@
 id: CH.thuyen.beliefs
 kind: character
 status: agreed
-updated: 2026-11-19
+updated: 2026-12-11
 aliases:
   - niềm tin Thuyên
   - NT Thuyên
@@ -111,7 +111,7 @@ Trạng thái: `agreed` cho NT-01 … NT-10 (đã lên trang ở bản v2 cũ, n
 - **root:** B.thuyen-002
 - **axes:** AX2, AX6
 - **definition:** Thứ anh yêu không có chỗ trong thước của người khác: hoặc bị vứt, hoặc phải khoác một công dụng, hoặc được cất "cho sau này" ở một nơi không ai xếp hạng. Chỗ của AX6: ai có quyền tạo ra thị trường cho thứ mình yêu.
-- **members:** [[B.thuyen-002]], [[B.thuyen-018]]
+- **members:** [[B.thuyen-002]], [[B.thuyen-018]], [[B.thuyen-040]] (`proposed 11/12`: tham vọng thay ước mơ, ước mơ khoác chủ đích; con của 029, đối thủ của 018)
 
 ## C7 · Tình thương
 
