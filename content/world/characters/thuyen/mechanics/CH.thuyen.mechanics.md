@@ -59,6 +59,7 @@ Bản đầy đủ: `_archive/tuyen/qua-khu/thuyen-co-may.md` §2 (nguồn cho t
 | [[FN.thuyen.gat-tinh-thuong]] | gán tình thương cho thói quen | B.thuyen-004 (13/11) |
 | [[FN.thuyen.nhuong]] | trước Switch: tính rồi mới nhường | [[PROP-037]] §4.1 (10/12) |
 | [[FN.thuyen.ung-pho]] | từ Switch: tự chọn phần thiệt lời nhất | [[PROP-037]] §4.1; [[V.thuyen-014]] (10/12) |
+| [[FN.thuyen.tu-quyet]] | không sợ sai: làm theo cách mình, lời người khác là tham khảo | tác giả 11/12; [[V.thuyen-014]] |
 
 ## Kiểu hàm `locked 13/11`
 
@@ -67,7 +68,7 @@ Chuỗi: trục → niềm tin → value → tactics → method. Một hành đ�
 | Kiểu | Hàm |
 | --- | --- |
 | `innate` (bẩm sinh, không sinh từ value) | adhd, nang-khieu, lang-kinh |
-| `method` (cách đối phó, trỏ về value) | teu, phong-kin, cai-goi, quan-su, luoi-co-chon-loc, hai-to-nhap, di-vong, hoi-chon-loc, vo-cam, gat-tinh-thuong, ung-pho (10/12) |
+| `method` (cách đối phó, trỏ về value) | teu, phong-kin, cai-goi, quan-su, luoi-co-chon-loc, hai-to-nhap, di-vong, hoi-chon-loc, vo-cam, gat-tinh-thuong, ung-pho (10/12), tu-quyet (11/12) |
 | chưa xếp (bộ phận của cỗ máy: đầu vào, bộ chuyển đổi, động cơ, nhiên liệu) | thieu, phuong-trinh, cai-toi, nhien-lieu; nhuong (10/12, chạy trước khi có niềm tin) |
 
 ## Thiết bị trên trang (DV-, cũ TB-) `locked 28/10`

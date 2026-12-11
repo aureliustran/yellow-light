@@ -2,7 +2,7 @@
 
 Sinh bởi `npm run canon:check`. Không sửa tay. Mã → file → một câu. Mã viết trong backtick để file này không tạo cạnh trong đồ thị.
 
-Có phần đầu (frontmatter): 407 file. Chưa chuyển sang khuôn mới (legacy): 113 file.
+Có phần đầu (frontmatter): 408 file. Chưa chuyển sang khuôn mới (legacy): 113 file.
 
 | Mã | Loại | Trạng thái | File | Tóm tắt |
 | --- | --- | --- | --- | --- |
@@ -102,6 +102,7 @@ Có phần đầu (frontmatter): 407 file. Chưa chuyển sang khuôn mới (leg
 | `FN.thuyen.quan-su` | `function` | `agreed` | `world/characters/thuyen/mechanics/FN.thuyen.quan-su.md` | Quân sư giỏi cho người khác, mù cho chính mình. |
 | `FN.thuyen.teu` | `function` | `proposed` | `world/characters/thuyen/mechanics/FN.thuyen.teu.md` | Van xả: tếu. Giải tỏa áp lực bên cạnh người thân mà không phải mở khóa. Ba số: Ngạo, Trào, Song. |
 | `FN.thuyen.thieu` | `function` | `agreed` | `world/characters/thuyen/mechanics/FN.thuyen.thieu.md` | Đầu vào của cỗ máy: cái thiếu bị chối hai lần: người trong gia đình không nhận ra, người ngoài cho rằng anh sung sướng. |
+| `FN.thuyen.tu-quyet` | `function` | `proposed` | `world/characters/thuyen/mechanics/FN.thuyen.tu-quyet.md` | Không sợ sai: tự tin làm theo cách của mình; khi sai sót lộ ra, lời người khác chỉ là tham khảo, còn sửa thế nào vẫn do anh quyết. |
 | `FN.thuyen.ung-pho` | `function` | `agreed` | `world/characters/thuyen/mechanics/FN.thuyen.ung-pho.md` | Từ Switch: anh không nhường theo quán tính nữa; anh tự chọn phần thiệt của mình, phần lời nhất. |
 | `FN.thuyen.vo-cam` | `function` | `proposed` | `world/characters/thuyen/mechanics/FN.thuyen.vo-cam.md` | Tỏ ra vô cảm để thứ mình chia sẻ không bị dùng làm mình đau. |
 | `FN.vu.lat` | `function` | `proposed` | `world/characters/vu/mechanics/FN.vu.lat.md` | Vũ không tính toán; Vũ nói thẳng. Thuyên đưa ra một cái cớ hợp lý, Vũ lật ngược nó bằng một câu duy nhất. |

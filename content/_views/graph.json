@@ -4934,6 +4934,16 @@
    "effective": ""
   },
   {
+   "id": "FN.thuyen.tu-quyet",
+   "path": "world/characters/thuyen/mechanics/FN.thuyen.tu-quyet.md",
+   "title": "FN.thuyen.tu-quyet",
+   "layer": "world",
+   "kind": "function",
+   "status": "proposed",
+   "weight": {},
+   "effective": ""
+  },
+  {
    "id": "FN.thuyen.ung-pho",
    "path": "world/characters/thuyen/mechanics/FN.thuyen.ung-pho.md",
    "title": "FN.thuyen.ung-pho",
@@ -18061,6 +18071,11 @@
    "type": "link"
   },
   {
+   "s": "CH.thuyen.mechanics",
+   "t": "FN.thuyen.tu-quyet",
+   "type": "link"
+  },
+  {
    "s": "FN.thuyen.adhd",
    "t": "CH.thuyen.mechanics",
    "type": "parent"
@@ -18414,6 +18429,41 @@
    "s": "FN.thuyen.thieu",
    "t": "CH.thuyen.mechanics",
    "type": "parent"
+  },
+  {
+   "s": "FN.thuyen.tu-quyet",
+   "t": "CH.thuyen.mechanics",
+   "type": "parent"
+  },
+  {
+   "s": "FN.thuyen.tu-quyet",
+   "t": "V.thuyen-014",
+   "type": "from"
+  },
+  {
+   "s": "FN.thuyen.tu-quyet",
+   "t": "PAST.T",
+   "type": "sources"
+  },
+  {
+   "s": "FN.thuyen.tu-quyet",
+   "t": "V.thuyen-014",
+   "type": "link"
+  },
+  {
+   "s": "FN.thuyen.tu-quyet",
+   "t": "B.thuyen-009",
+   "type": "link"
+  },
+  {
+   "s": "FN.thuyen.tu-quyet",
+   "t": "B.thuyen-021",
+   "type": "link"
+  },
+  {
+   "s": "FN.thuyen.tu-quyet",
+   "t": "PAST.T.Q4",
+   "type": "link"
   },
   {
    "s": "FN.thuyen.ung-pho",
@@ -18843,6 +18893,11 @@
   {
    "s": "V.thuyen-014",
    "t": "FN.thuyen.ung-pho",
+   "type": "link"
+  },
+  {
+   "s": "V.thuyen-014",
+   "t": "FN.thuyen.tu-quyet",
    "type": "link"
   },
   {
