@@ -63,6 +63,15 @@ Ghi 11/12 (tác giả chốt "ghi vào"). Ý của tác giả ghi theo lời tá
 - **Điểm yếu:** chơi đồng đội nên đồng đội kém hoặc dễ tự ái thì thua, và anh dễ bị đánh giá tệ vì đồng đội không muốn bị blame. Bất đối xứng: anh đá không hay thì cả đội thua toàn tập, người khác hay đến đâu cũng vậy, và anh bị blame; anh đá hay cùng vài đứa hay thì tập thể mạnh, vững, và hào quang thuộc về những đứa đá hay khác.
 - **Cảnh quyền lực mềm:** anh cãi bằng lý vài câu, thấy chúng cãi theo cảm xúc, cãi cùn, nên tự rút ra cho chúng tự thấy kết quả. Không có anh thì không ai chịu nhường ai, không ai kiến thiết, mỗi đứa chơi một kiểu nên vấp nhau, và không ai xử lý sai lầm của chúng. Sau cùng chúng vẫn phải rủ anh; chúng biết chúng thích có anh trong sân nhưng không muốn thừa nhận, và anh biết điều đó. Anh vào sân và nhắc lại, bắt chúng thừa nhận giá trị của anh.
 - **Nối** (Claude đề xuất): rút ra là món "vắng mặt" của bộ phòng thủ dùng lên bạn bè ([[B.thuyen-006]], [[FN.thuyen.ung-pho]]); đối với *Đứng gôn* ([[PAST.T.PV.NEN-008]]); bất đối xứng công và lỗi là vị trí quân sư ([[FN.thuyen.quan-su]]) và lý do anh đòi thừa nhận ([[B.thuyen-024]]).
+- **Với đối thủ** (tác giả chốt 11/12; sân bóng và Liên Quân):
+
+  | | chơi hay | chơi kém, yếu |
+  | --- | --- | --- |
+  | **khiêm nhường** | nghe ý kiến của họ; trong trận vẫn chơi gắt | nói chuyện; đối đầu ở mức vừa đủ |
+  | **cái tôi cao** | im lặng, chơi trọn vai trò của mình; có thể tiểu xảo, gắt | bully trong trận; cười nhạo lạnh lùng khi nó nằm sân, nó không làm gì được vì anh chơi đúng luật |
+
+  Claude đề xuất: trục là cái tôi, không phải trình độ; cùng điều luật với đồng đội (đánh đứa chối lỗi, không đánh đứa chơi dở): anh không đè kẻ yếu, anh đè kẻ kiêu ([[PAST.T]] hướng 7, 14; [[B.thuyen-037]]). Tiểu xảo khi cần lợi thế trước kẻ ngang mình; đúng luật tuyệt đối trước kẻ kém, và chính việc giữ luật là vũ khí ([[V.thuyen-013]]: để luật ra tay thay mình). Nghe ý kiến người khiêm nhường chơi hay là [[FN.thuyen.tu-quyet]]: chỉ nhận tham khảo từ người anh nể. Anh Long thuộc ô "khiêm nhường, chơi hay" (tác giả 11/12; chưa viết đến).
+- **Cách dựng cảnh cười nhạo** (tác giả 11/12; cách dựng event có thể tham khảo, không phải luật chung): ít câu nhưng hàm ý xúc tích; không cắt nghĩa; dài hay ngắn tùy ý.
 - **Sang bóng rổ** (tác giả chốt 11/12): bóng đá là môn mắt xích yếu, bóng rổ là môn mắt xích mạnh (tham chiếu kiểm độ thật: Anderson và Sally, *The Numbers Game*, 2013). Ở sân bóng anh là mắt xích quyết định mà hào quang đi về người khác; lớp 9 tập một mình trên sân không kẻ vạch thì không ai đổ lỗi được; lối isolate, bait ở lớp 10 ([[CH.thuyen]] thân thể) là chỗ anh đòi lại hào quang. Sân không vạch cũng là lý do lớp 10 anh gà khi vào sân có luật. Anh Long ([[PAST.T.Q3]]) kéo anh về chơi đồng đội. Liên Quân cùng loại với bóng rổ (tác giả 11/12): anh thắng ở đấu trường mắt xích mạnh (Liên Quân lớp 8, bóng rổ từ lớp 9) và bế tắc ở đấu trường mắt xích yếu (sân bóng).
 
 ## gaps
