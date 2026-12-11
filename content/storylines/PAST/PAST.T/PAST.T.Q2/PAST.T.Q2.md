@@ -52,6 +52,8 @@ Ghi 11/12 (tác giả chốt "ghi vào"). Ý của tác giả ghi theo lời tá
 - **Vì sao bế tắc** (tác giả): anh quá mạnh thì thành quyền lực tuyệt đối.
 - **Tập luyện trả quả khác dự định** (tác giả): chưa giảm cân ngay, nhưng chân theo kịp suy nghĩ, cơ thể linh hoạt hơn, cảm được sự di chuyển. Claude đề xuất: tập luyện cho nền, đá nhiều trận mài bước chân; chạy bộ "nghe bảo" trước đêm bẻ roi, bơi sau, đối chiếu ước mơ và tham vọng ([[B.thuyen-040]]).
 - **Liên Quân** (tác giả): kẻ mạnh được định nghĩa theo lý tưởng trẻ con: kỹ năng, di chuyển, đọc tình huống, call team, team không nghe thì chửi, rồi dùng kỹ năng và đọc vị đàn áp đối phương. Gán được "kẻ mạnh" thì các quyền lực mềm khác (học lực…) dễ được củng cố. Tác giả 11/12: Liên Quân giống bóng rổ ở điểm mắt xích mạnh (xem *Sang bóng rổ*): một người gánh được cả trận, hào quang về người gánh. Claude đề xuất: game có bảng điểm nên đóng góp đo được, không bị đổ lỗi bừa; acc nối sang bán acc ở lớp 10 ([[PAST.T.Q3]]).
+- **Replay** (tác giả chốt 11/12): bảng điểm, replay trận đấu là cơ sở để anh blame đồng đội. Anh sẵn sàng đàn áp, chửi những đứa cái tôi cao, hay tự ái; đứa tự nhận lỗi thì anh nói nhẹ nhàng hơn. Claude đề xuất (tác giả lấy): lăng kính khách quan thành vũ khí ([[PAST.T]] hướng 3, [[B.thuyen-021]]); lật ngược sân bóng: không có replay thì anh bị blame, có replay thì anh blame (hướng 16 ở hai đầu); anh bắt người khác theo luật của chính mình ([[FN.thuyen.tu-quyet]]: sai thì nhận, không chối), một điều luật của bộ luật riêng: mục tiêu là đứa không nhận lỗi, không phải đứa chơi dở.
+- **Đối thủ tự ái xuyên hai đấu trường** (tác giả lấy 11/12): đứa tự ái ở sân bóng (chờ lúc anh sai để đổ lỗi) và đứa tự ái trong game là cùng một kiểu người, có thể cùng một người: ở sân bóng anh bị nó đè, trong game anh hạ nó (leo có thua).
 
 ### Sân bóng (tác giả 11/12)
 
@@ -70,5 +72,5 @@ Ghi 11/12 (tác giả chốt "ghi vào"). Ý của tác giả ghi theo lời tá
 - Chờ tác giả (11/12): cách bắt thừa nhận ((a) ra điều kiện xếp đội, (b) bắt nói ra miệng, (c) cả hai; Claude nghiêng (c)); cái giá "để lại oán" (đứa phải thừa nhận chờ lúc anh sai để đổ lỗi to hơn); nấc "đọc → mồi" (bait) ở sân bóng; giữ chỗ thiếu "nhịp và tốc độ" làm bế tắc hay không; phản ứng khi bị đổ lỗi (chửi lại, im lặng, bỏ đội).
 - Chờ tác giả: nguồn quyền lực mềm (ba nguồn + uy với bạn cùng lứa; chức danh của bố); FN gài thế (tactics của [[V.thuyen-013]]); mốc quyền lực cứng (G1 "mềm rồi cứng" trong Q2 hay 15–16 tuổi theo [[PAST.T]] hướng 20); thân [[FN.thuyen.di-vong]].
 - Chờ tác giả: lớp 7 cãi mẹ chuyện ăn ([[PAST.T.PV.NEN-004]]) rồi thua; hồ bơi (bể bơi lắp ghép dạy bơi hè, kiểm bối cảnh); từ video vũ trụ sang NBA (K12); sân thị trấn là trường anh học hay chỗ anh đạp xe tới; bóng rổ lớp 9 là chỗ xả hay việc tính có lời khi cùng năm thi chuyên; môn chuyên cấp 2; cảnh xem sách bị thầy lờ đi.
-- Kiểm bối cảnh: ngày Liên Quân ra mắt ở Việt Nam.
+- Kiểm bối cảnh: ngày Liên Quân ra mắt ở Việt Nam; chức năng xem lại trận của Liên Quân có từ 2017–18 chưa (nếu chưa: quay màn hình).
 - Chưa có lá.
