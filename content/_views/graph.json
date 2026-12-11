@@ -8054,6 +8054,16 @@
   },
   {
    "s": "PROP-036",
+   "t": "PAST.T.PV-002",
+   "type": "link"
+  },
+  {
+   "s": "PROP-036",
+   "t": "PAST.T.PV.NEN",
+   "type": "link"
+  },
+  {
+   "s": "PROP-036",
    "t": "B.thuyen-021",
    "type": "link"
   },
@@ -10739,6 +10749,11 @@
   },
   {
    "s": "PAST.T.PV.NEN",
+   "t": "TEC.senses.intensity",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.PV.NEN",
    "t": "PAST.T.PV-001",
    "type": "link"
   },
@@ -10914,6 +10929,11 @@
   },
   {
    "s": "PAST.T.Q1-001",
+   "t": "PAST.T.PV.NEN",
+   "type": "must-hide"
+  },
+  {
+   "s": "PAST.T.Q1-001",
    "t": "PROP-037",
    "type": "must-hide"
   },
@@ -10965,6 +10985,11 @@
   {
    "s": "PAST.T.Q1-001",
    "t": "PAST.T.PV-002",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.Q1-001",
+   "t": "PAST.T.PV.NEN",
    "type": "link"
   },
   {

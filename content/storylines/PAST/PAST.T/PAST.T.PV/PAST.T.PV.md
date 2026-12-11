@@ -31,7 +31,7 @@ Từ một đứa trẻ tính rồi **nhường** ([[FN.thuyen.nhuong]]), gom d�
 
 ## entry `proposed 10/12`
 
-Pivot **không** nối thẳng sau Q1: mạch hiện tại giữ khoảng cách kể. Điểm vào là một cảnh hiện tại ở [[SOL.DT]] (`seed`, P1): triển lãm thiên văn, bản in đẹp của cuốn tinh vân thiếu bài đăng → hồi tưởng cảnh xé trang (lớp 3, mảnh đầu của `NEN`) → kho → *Cách ngắn* → đêm bẻ roi ([[PROP-037]] §4.8).
+Pivot **không** nối thẳng sau Q1: mạch hiện tại giữ khoảng cách kể. Điểm vào là một cảnh hiện tại ở [[SOL.DT]] (`seed`, P1): triển lãm thiên văn, bản in đẹp của cuốn tinh vân thiếu bài đăng → hồi tưởng đêm sau trận đòn, nhúm giấy có bài văn (lớp 3, mảnh đầu của `NEN`) → kho → *Cách ngắn* → đêm bẻ roi ([[PROP-037]] §4.8).
 
 ## children
 
@@ -40,5 +40,5 @@ Pivot **không** nối thẳng sau Q1: mạch hiện tại giữ khoảng cách 
 ## gaps
 
 - `weight`, `style`, `laws`: chưa ghi, theo [[PAST.T]].
-- ~~Cảnh xé trang~~: **mảnh đầu** của [[PAST.T.PV.NEN]] (tác giả 11/12); câu chữ chưa viết.
+- ~~Cảnh mở~~: **mảnh đầu** của [[PAST.T.PV.NEN]] là đêm sau trận đòn (tác giả 11/12); câu chữ chưa viết.
 - ~~Cách viết nối bài đăng với 021, 029, 027~~: duyệt 10/12, ở [[PROP-037]] §4.8 và [[PAST.T.PV-002]].

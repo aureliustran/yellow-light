@@ -52,7 +52,7 @@ Bản 4 (7/12). Q1 không sinh niềm tin. Trước pivot lớp 7, anh tính đ�
 
 ### 2 · `PAST.T.Q1-001` · *Mười hai ngày* `chốt 7/12`
 
-Event riêng, không theo khuôn của `NEN` (tác giả 7/12). Là động lực dịch chuyển của pivot: lần đầu anh có một thứ của mình, một người nghe mình, một kế hoạch thành công; rồi anh tự tay đưa nó đi. Trọng tâm (tác giả 7/12): **nội dung cuốn sách, cách anh hiểu nó, và hội thoại với ông trông hiệu**.
+Event riêng, không theo khuôn của `NEN` (tác giả 7/12). Là động lực dịch chuyển của pivot: lần đầu anh có một thứ của mình, một người nghe mình, một kế hoạch thành công; rồi nó bị giằng khỏi tay anh (chốt 11/12; bản trước: anh tự tay đưa). Trọng tâm (tác giả 7/12): **nội dung cuốn sách, cách anh hiểu nó, và hội thoại với ông trông hiệu**.
 
 - **engine:** `GEN.form`, slot `Turn` để trống (không sinh niềm tin; 002 bản `ngo-nhan` dời về pivot); `move` = nhường; `obj` = [[OBJ-002]]; `pieces` = 002, 001, 024.
 - **style:** `REG.hoi-tuong`, dựng cảnh (không mảnh), khoảng 2.000–2.500 chữ chưa kể bài đăng; không gọi tên cảm xúc, không kết luận (§4a sửa 7/12); từ phức theo [[TEC.lexicon.compound]].
@@ -62,8 +62,8 @@ Event riêng, không theo khuôn của `NEN` (tác giả 7/12). Là động lự
 | 1. Hiệu sách | bốn lần nói chuyện với ông trông hiệu ([[OBJ-002]] mục `talks`); lần 4 là cảnh đọc trang cuối (bài đăng dán vào sách), "Hiểu một nửa ạ", "Cái giá của bầu trời là bao nhiêu tiền?" / "Ông cũng chưa trả xong."; ông bảo đi photo, mang cuốn sách đi; anh trả tiền photo bằng phong bao của mình |
 | 2. Mười hai ngày | đọc lén bản photo theo lịch họp tổ dân phố của mẹ (kế hoạch chạy trơn mười một ngày); con thạch sùng; ba tờ pơ-luya đồ con cua; trong đầu ông kỹ sư vẫn trả lời |
 | 3. Kể ba người | mẹ nhặt rau, cô chấm vở, bố xem thời sự; không ai nghe; đặt sát nhịp 1 để thấy đối lập với ông |
-| 4. Ngày thứ mười hai | xe bố thủng săm, không có tiếng máy; "Thi có ra không?" (cố định bởi cảnh nhận lab); "[[ht: Cầm đi bỏ. || Đem đi bỏ.]]" (chốt 10/12, [[PROP-037]] §4.7); hai mươi ba bước, tự tay đưa; trước khi đưa, một ý "phải làm gì đó", không nói là gì (cảnh xé trang không lên trang ở Q1, kể ở cảnh mở pivot, chốt 10/12, [[PROP-037]] §4.8); một câu cãi bố soạn đủ trong miệng mà không nói (câu pivot sẽ nói thành tiếng) |
-| 5. Sau đó | trận đòn, ngắn, giữ khoảng cách; sáng sau "con bổ xe", cô không hỏi tiếp; ba tờ pơ-luya còn trong hộp bút |
+| 4. Ngày thứ mười hai | xe bố thủng săm, không có tiếng máy; "Thi có ra không?" (cố định bởi cảnh nhận lab); lèm bèm của mẹ ([[PROP-037]] §4.7); bố: "[[ht: Cầm đi bỏ. || Đem đi bỏ.]]"; anh không cầm, **xin** thành tiếng (lời xin, không phải câu cãi: câu cãi soạn đủ trong miệng vẫn không nói, câu ấy nói thành tiếng ở đêm bẻ roi, [[PAST.T.PV-002]]); xin là kêu, kêu thì bị phạt nặng hơn; **bố giằng** bản photo, trong lúc giằng tay anh giữ được **một nhúm giấy** (người kể không nói là trang nào); bố tự tay mang ra xe rác, anh đứng ở cửa đếm hai mươi ba bước của bố; người ngoài nhìn một giây rồi quay đi; mẹ quay lại việc, lệnh lạc đề "ra quét cấy sân tê" (chốt 11/12) |
+| 5. Sau đó | trận đòn vì đã xin, đã giằng, đã làm rách; ngắn, giữ khoảng cách; nhúm giấy ở đâu đó, không nói chỗ; sáng sau "con bổ xe", cô không hỏi tiếp; ba tờ pơ-luya còn trong hộp bút. Đêm sau trận đòn **không kể ở Q1**: là mảnh đầu của [[PAST.T.PV.NEN]] (chốt 11/12) |
 
 - **Mẫu:** `assets/samples/mau-muoi-hai-ngay-trang-cuoi.md` (nhịp 1, lần 4).
 - **Thay chương đã đăng:** 05c *Tiếc nuối* (cốt mua sách, có kết luận, gọi tên cảm xúc); giữ các móc: mười hai ngày, tám tuổi, ngôi sao đã chết, lịch họp của mẹ, con thạch sùng, ba tờ pơ-luya, hai mươi ba bước, "con bổ xe".
