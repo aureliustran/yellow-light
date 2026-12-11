@@ -40,6 +40,15 @@ Ghi 11/12 (tác giả chốt "ghi vào"). Ý của tác giả ghi theo lời tá
 - **Ba chế độ** (Claude đề xuất): phòng thủ với người mạnh hơn hẳn ([[FN.thuyen.di-vong]], bộ phòng thủ với bố mẹ); dẫn dắt người anh cần dùng ([[FN.thuyen.quan-su]], [[B.thuyen-009]]); hạ kẻ dùng sức đè người (gài thế, [[B.thuyen-037]], [[V.thuyen-013]]). Quy trình chung: đặt mục đích có hình hài ([[B.thuyen-040]]) → đọc người và đọc luật → tính lợi, mất, chọn phần thiệt lời nhất ([[FN.thuyen.ung-pho]]) → chọn chế độ → lộ trình và dự phòng ([[FN.thuyen.hai-to-nhap]]) → tay sạch.
 - **Đọc luật ngầm của trường** (tác giả 11/12): chạy vài môn quan trọng thì trường nâng điểm và ngó lơ gian lận (xem sách) ở môn phụ, vì học sinh đội tuyển mang thành tích về cho trường; anh làm theo [[FN.thuyen.luoi-co-chon-loc]] và [[FN.thuyen.tu-quyet]] (không sợ sai). Claude đề xuất: đối với lá 5b Q1 (cho xem bài thì bị thu); ưu ái đến từ thành tích của anh, không từ chức danh của bố; mất ở lớp 11 khi trượt giải.
 
+### Học tập (tác giả chốt 11/12)
+
+- **Hai tầng:** học chính quy dễ (tư duy logic; khả năng bị khóa trước lớp 7 nay được thả ra; cái giá đã trả trước, [[B.thuyen-041]]); đội tuyển và thi chuyên vừa sức, phải cố. Ôn chuyên cật lực như ch.6 đã đăng.
+- **Mốc:** lớp 7 thi thử vào đội tuyển trường hai môn Toán và tiếng Anh; lớp 7 và 8 giải huyện cả hai môn (giải huyện lớp 7 đầu 2017, trước đêm bẻ roi: vào chuỗi đối ứng của [[PAST.T.PV-002]]); lớp 9 ôn thi tỉnh Toán, **giải ba tỉnh**, kiến thức dùng lại cho thi chuyên Toán (đỗ thứ tư, [[PAST.T-013]]). Lý học tốt từ lớp 7, Hóa từ lớp 8, nhờ logic. Vì ở đội tuyển nên nhà trường nâng điểm.
+- **Vì sao chuyên Toán, không chuyên Anh:** anh giỏi tiếng Anh đến mức nhìn ra tiếng Anh là công cụ giao tiếp; anh học tốt nhờ tự tạo môi trường dùng tiếng Anh (video vũ trụ từ lớp 3, [[PAST.T.PV.NEN-016]]), thuần thục nghe, nói, đọc, viết, dùng cho mục đích riêng, không ham đào sâu học thuật ngôn ngữ. Tiếng Anh là công cụ, không phải chuyên môn. Claude đề xuất: ôn tỉnh Toán kiêm ôn chuyên là một lộ trình cho hai mục tiêu ([[FN.thuyen.luoi-co-chon-loc]], [[B.thuyen-040]]); khớp [[ROM.TN]] (dạy tiếng Anh bằng trải nghiệm thật).
+- **Văn lớp 9:** lấy barem ra học (như cũ), dùng tư duy logic bóc barem ra nối lại thành một bài nghị luận văn học. Nghị luận xã hội và đọc hiểu như cũ. Toán, tiếng Anh anh trùm nên không lo.
+- **Bài văn *Ước mơ của em*** (nghị luận xã hội; [[PAST.T-011]], 6,5): như bản cũ, có lời phê; chữ "trần tục" là cô nói với mẹ, mẹ kể lại. Gốc văn phong trần tục ([[CH.thuyen.voice]]).
+- Claude đề xuất: giải ba tỉnh lớp 9 đứng đối với "con bác năm ngoái giải tỉnh rồi đó" ([[PAST.T-010]]); người kể không so.
+
 ### Đấu trường và thân thể (tác giả 11/12)
 
 | Lớp | Thân thể | Đấu trường |
@@ -81,5 +90,6 @@ Ghi 11/12 (tác giả chốt "ghi vào"). Ý của tác giả ghi theo lời tá
 - Chờ tác giả (11/12): cách bắt thừa nhận ((a) ra điều kiện xếp đội, (b) bắt nói ra miệng, (c) cả hai; Claude nghiêng (c)); cái giá "để lại oán" (đứa phải thừa nhận chờ lúc anh sai để đổ lỗi to hơn); nấc "đọc → mồi" (bait) ở sân bóng; giữ chỗ thiếu "nhịp và tốc độ" làm bế tắc hay không; phản ứng khi bị đổ lỗi (chửi lại, im lặng, bỏ đội).
 - Chờ tác giả: nguồn quyền lực mềm (ba nguồn + uy với bạn cùng lứa; chức danh của bố); FN gài thế (tactics của [[V.thuyen-013]]); mốc quyền lực cứng (G1 "mềm rồi cứng" trong Q2 hay 15–16 tuổi theo [[PAST.T]] hướng 20); thân [[FN.thuyen.di-vong]].
 - Chờ tác giả: lớp 7 cãi mẹ chuyện ăn ([[PAST.T.PV.NEN-004]]) rồi thua; hồ bơi (bể bơi lắp ghép dạy bơi hè, kiểm bối cảnh); từ video vũ trụ sang NBA (K12; gốc video vũ trụ từ lớp 3, [[PAST.T.PV.NEN-016]]); sân thị trấn là trường anh học hay chỗ anh đạp xe tới; bóng rổ lớp 9 là chỗ xả hay việc tính có lời khi cùng năm thi chuyên; môn chuyên cấp 2; cảnh xem sách bị thầy lờ đi.
+- Chờ tác giả (Claude đề xuất 11/12): bài *Ước mơ của em* là lần duy nhất anh không theo barem: viết theo cách của mình ([[FN.thuyen.tu-quyet]]), nộp bản thật thay vì bản khớp barem (chiều ngược của [[FN.thuyen.hai-to-nhap]]), chọn phần thiệt 6,5 ([[V.thuyen-014]]); ruột bài là tham vọng ([[B.thuyen-040]]), chữ "ước mơ" chỉ còn ở tên đề.
 - Kiểm bối cảnh: ngày Liên Quân ra mắt ở Việt Nam; chức năng xem lại trận của Liên Quân có từ 2017–18 chưa (nếu chưa: quay màn hình).
 - Chưa có lá.

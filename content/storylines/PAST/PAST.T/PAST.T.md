@@ -243,10 +243,11 @@ Mỗi bậc: công sức thấp, kết quả cao; tỷ số ấy là tư chất.
 | --- | --- | --- | --- |
 | 6 (ch.4 *Tờ nháp*) | Nhẩm, bỏ bước | Đúng | Bài ngắn nhất lớp. Cái cân ra đời; cảnh khai sinh (2.1) |
 | 6–7 | Không học thêm | Toán cao nhất lớp | Bạn học thêm ba buổi một tuần vẫn thua |
-| 7 (ch.4, bài chín điểm) | Ít | 9 | Ở nhà chỉ hỏi một điểm kia. Bậc thang vẫn tăng dù không ai công nhận |
-| 8 (ch.5) | Nghỉ dịch, thời gian chủ yếu cho video vũ trụ | **Giải huyện** `proposed vị trí` | Đứa ôn lò cả năm được giải thấp hơn. Giấy khen vào tủ kính (đã có) |
-| 9 (ch.6) | Barem Văn trong một tối; ôn thi chuyên ngắn | Văn 7,5–8; đỗ chuyên thứ tư | Bạn cùng phòng thi ôn từ hè |
+| 7 (ch.4, bài chín điểm) | Ít ở học chính quy; đội tuyển trường Toán và tiếng Anh, vừa sức, phải cố (sửa 11/12) | 9; **giải huyện cả hai môn** (đầu 2017, trước đêm bẻ roi; sửa 11/12) | Ở nhà chỉ hỏi một điểm kia. Bậc thang vẫn tăng dù không ai công nhận |
+| 8 (ch.5) | Ít ở học chính quy; đội tuyển Toán và tiếng Anh; Hóa học tốt nhờ logic (sửa 11/12; bỏ "nghỉ dịch": lớp 8 là 2017–18) | **Giải huyện cả hai môn** (sửa 11/12) | Đứa ôn lò cả năm được giải thấp hơn. Giấy khen vào tủ kính (đã có) |
+| 9 (ch.6) | Ôn thi tỉnh Toán, kiến thức dùng lại cho thi chuyên; ôn chuyên cật lực như ch.6; Văn bóc barem bằng logic (sửa 11/12) | **Giải ba tỉnh Toán**; Văn 7,5–8; đỗ chuyên Toán thứ tư (sửa 11/12) | Bạn cùng phòng thi ôn từ hè |
 
+- **Sửa 11/12 (tác giả): hai tầng.** "Công sức thấp" chỉ đúng với học chính quy; đội tuyển và thi chuyên vừa sức, phải cố (ch.6 đứng được, đề xuất sửa ch.6 bỏ). Tư chất trả bằng cái giá trước lớp 7 ([[B.thuyen-041]]). Chi tiết: [[PAST.T.Q2]] `direction`, *Học tập*.
 - **Khớp B.thuyen-007 ("làm tốt mà không vui"):** cái tôi lành không cần ai vui cùng vì nó ăn số liệu. "Không có gì đến" nói về hơi ấm, không nói về cột bằng chứng.
 - **Lớp 9, "thiên tài lười":** người ngoài khen thông minh, tư chất; anh sướng. Đây là kiêu hãnh kiểu năng lực cố định, và là chỗ bắt đầu để cấp 3 đổi nó thành kiêu hãnh kiểu công sức (mục 9).
 - **Mâu thuẫn với trang:** ch.6 (đã lên trang) có "Một tháng ôn thi, anh không lười lấy một ngày… dậy năm giờ, làm đề đến mười một giờ đêm." Đề xuất **sửa** thành ôn theo đường ngắn nhất (đọc thang điểm, khoanh chỗ mất, vẫn có thời gian nằm). Chờ tác giả: đây là sửa canon cứng.
@@ -257,7 +258,7 @@ Mỗi bậc: công sức thấp, kết quả cao; tỷ số ấy là tư chất.
 
 | Lần | Công nhận từ ngoài | Cách đối kháng | Kết quả |
 | --- | --- | --- | --- |
-| Lớp 7 (ch.4) | Chưa có, chỉ có cái cân | Cãi phản xạ, lý lẽ trần | Roi; "cãi thì tốn" (B.thuyen-006) |
+| Lớp 7 (ch.4) | Giải huyện Toán và tiếng Anh (đầu 2017), ở nhà không tính (sửa 11/12; bản trước: chưa có, chỉ có cái cân) | Cãi phản xạ, lý lẽ trần | Roi; "cãi thì tốn" (B.thuyen-006) |
 | Lớp 8–9 (ch.5–6) | Giải huyện đọc tên ở chào cờ; cô chủ nhiệm "mi học được"; bạn gọi là "thần" | Không cãi, nhưng cái im là **không cần**, không phải thua: đã có tòa án thứ hai. "Dạ" thành tấm kính (đã có) | Im mà không thua |
 | Lớp 11, lần 1 | Thầy Quang; giải tỉnh; đứng đầu đội Tin | Một câu có lý lẽ, có người đỡ lưng. Bị dập bằng câu nhị nguyên ("Thầy nói thì thầy nuôi mi à") | Thua ở mâm cơm, cái tôi không trầy; chỉ hơi ấm mất. Không "khinh", không bỏ mâm |
 | Lớp 12, lần 2 | Thư nhận từ Mỹ | Cãi đa chiều, có bằng chứng ngoài; bố mẹ đáp nhị nguyên. **Thứ bị chặn là mong muốn đầu tiên thật sự của anh** (8.6) | "Lần sau không hỏi ai nữa", nặng hơn hẳn |

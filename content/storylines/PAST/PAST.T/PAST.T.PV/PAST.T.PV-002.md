@@ -20,6 +20,7 @@ sources:
   - "ref R2 (đảo), R7 ở [[assets/kho/hoc-lieu-pv|hoc-lieu-pv]] (tác giả chốt 11/12)"
   - "[[PAST.T-009]] (lá cũ `agreed`, dùng lại 10/12)"
   - "_archive/tuyen/qua-khu/thuyen.md §1–3"
+  - "tác giả 11/12: giải huyện Toán và tiếng Anh lớp 7 (đầu 2017) vào chuỗi đối ứng: ở trường đã có bằng chứng anh giỏi, ở nhà vẫn bị roi ([[PAST.T.Q2]] `direction`, *Học tập*)"
 ---
 # PAST.T.PV-002 · Đêm bẻ roi (Turn)
 

@@ -21,3 +21,4 @@ Bài văn *Ước mơ của em*, 6,5; họp phụ huynh, "cục đất".
 
 - **cầu bằng vật:** bài làm gấp làm tư
 - **móc hiện tại:** Trào-thước; đáy Phần 1; gốc văn phong trần tục
+- **Ghi chú 11/12:** bài văn thuộc phần nghị luận xã hội; có lời phê; chữ "trần tục" là cô nói với mẹ, mẹ kể lại (tác giả). "Cục đất" đã sang pivot ([[PAST.T.PV.NEN-006]], 10/12): khi làm lá lớp 9, bỏ hoặc chuyển phần này. Thiết kế học tập lớp 9: [[PAST.T.Q2]] `direction`.
