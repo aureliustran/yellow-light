@@ -25,9 +25,9 @@ Node cụm: mỗi dữ kiện của kho ([[PROP-037]] §4.3, dữ kiện 1–16,
 
 ## children
 
-[[PAST.T.PV.NEN-001]] *Đêm sau trận đòn* (lớp 3, mảnh đầu) · kho theo thứ tự thời gian: [[PAST.T.PV.NEN-002]] · [[PAST.T.PV.NEN-003]] · [[PAST.T.PV.NEN-004]] · [[PAST.T.PV.NEN-005]] · [[PAST.T.PV.NEN-006]] · [[PAST.T.PV.NEN-007]] · [[PAST.T.PV.NEN-008]] · [[PAST.T.PV.NEN-009]] · [[PAST.T.PV.NEN-010]] · [[PAST.T.PV.NEN-011]] · [[PAST.T.PV.NEN-012]] · [[PAST.T.PV.NEN-013]] · [[PAST.T.PV.NEN-014]] · [[PAST.T.PV.NEN-015]]. Dữ kiện 11 là cảnh 0 của [[PAST.T.PV-001]], không có lá riêng. `proposed 11/12`
+[[PAST.T.PV.NEN-001]] *Đêm sau trận đòn* (lớp 3, mảnh đầu) · kho theo thứ tự thời gian: [[PAST.T.PV.NEN-002]] · [[PAST.T.PV.NEN-003]] · [[PAST.T.PV.NEN-004]] · [[PAST.T.PV.NEN-005]] · [[PAST.T.PV.NEN-006]] · [[PAST.T.PV.NEN-007]] · [[PAST.T.PV.NEN-008]] · [[PAST.T.PV.NEN-009]] · [[PAST.T.PV.NEN-010]] · [[PAST.T.PV.NEN-011]] · [[PAST.T.PV.NEN-012]] · [[PAST.T.PV.NEN-013]] · [[PAST.T.PV.NEN-014]] · [[PAST.T.PV.NEN-015]]. Dữ kiện 11 là cảnh 0 của [[PAST.T.PV-001]], không có lá riêng. `proposed 11/12` · [[PAST.T.PV.NEN-016]] *Từ khóa* (lớp 4–6, thêm 11/12; ngoài kho: lối giữ được sau xe rác)
 
-**Gạt trong kho:** chuyện tồi tệ vẫn đến theo quy luật cũ; mỗi mảnh khớp thêm với lời giải đã có từ [[PAST.T.PV.NEN-001]], và anh gạt (khóa 1 của [[FN.thuyen.cai-goi]]). Không mảnh nào cũng gạt; gạt hiện ở bước 4 của khuôn (tự thoại, thân thể), mỗi lần tốn hơn lần trước. · [[PAST.T.PV.NEN-016]] *Từ khóa* (lớp 4–6, thêm 11/12; ngoài kho: lối giữ được sau xe rác)
+**Gạt trong kho:** chuyện tồi tệ vẫn đến theo quy luật cũ; mỗi mảnh khớp thêm với lời giải đã có từ [[PAST.T.PV.NEN-001]], và anh gạt (khóa 1 của [[FN.thuyen.cai-goi]]). Không mảnh nào cũng gạt; gạt hiện ở bước 4 của khuôn (tự thoại, thân thể), mỗi lần tốn hơn lần trước.
 
 ## gaps
 
