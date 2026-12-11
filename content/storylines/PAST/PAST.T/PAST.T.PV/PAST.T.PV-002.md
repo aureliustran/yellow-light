@@ -3,7 +3,7 @@ id: PAST.T.PV-002
 kind: event
 parent: "[[PAST.T.PV]]"
 status: proposed
-updated: 2026-12-10
+updated: 2026-12-11
 date: "2017-04"
 serves: ["[[PAST.T.PV#^G1]]"]
 event: "Bài chín điểm, cãi đến cùng, bẻ roi, lớp 7. Đêm ấy: chuỗi đối ứng trong đầu (thay sổ hai cột), ghét thằng bé cột điện, đọc lại bài văn trên tờ đã xé."
@@ -17,6 +17,7 @@ reflect: "Chuỗi đối ứng tự liệt kê trong đầu ([[TEC.interiority.r
 belief-out: ["[[B.thuyen-029]] (upgrade, vế e)", "[[B.thuyen-027]] (new)"]
 aliases: [QK.T 1.7]
 sources:
+  - "ref R2 (đảo), R7 ở [[assets/kho/hoc-lieu-pv|hoc-lieu-pv]] (tác giả chốt 11/12)"
   - "[[PAST.T-009]] (lá cũ `agreed`, dùng lại 10/12)"
   - "_archive/tuyen/qua-khu/thuyen.md §1–3"
 ---

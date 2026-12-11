@@ -2,8 +2,8 @@
 id: PAST.T-004
 kind: event
 parent: "[[PAST.T]]"
-status: agreed
-updated: 2026-11-10
+status: superseded
+updated: 2026-12-11
 span: "lớp 4 (2013–14)"
 serves: ["[[PAST.T#^G1]]"]
 event: "Cái phích vỡ; roi, nằm sấp. Ôm gối dưới ngực, cái gối 'nói' (phần gối: proposed)."
@@ -16,6 +16,8 @@ sources:
   - "_archive/tuyen/qua-khu/thuyen.md §1–3"
 ---
 # PAST.T-004 · 1.3
+
+`superseded 11/12`: dùng lại ở [[PAST.T.PV.NEN-002]] *Phích vỡ* (dữ kiện 1 của kho, [[PROP-037]] §4.3). Phần gối chưa chuyển sang lá mới. Giữ để tra lịch sử.
 
 Cái phích vỡ; roi, nằm sấp. Ôm gối dưới ngực, cái gối "nói" (phần gối: proposed).
 

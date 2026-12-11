@@ -11,7 +11,7 @@ Sinh bởi `npm run canon:check` từ `beliefs` của node, tình tiết và `be
 | `B.nhi-005` | — | — | — | chờ |
 | `B.nhi-006` | `ROM.TN` | — | — |  |
 | `B.thuyen-001` | `ROM.TN` | `PAST.T-001` | `PAST.T.PV-001`, `PAST.T.Q1-001`, `PAST.T.Q1.NEN-001`, `PAST.T.Q1.NEN-003` |  |
-| `B.thuyen-002` | — | — | `PAST.T.PV-001`, `PAST.T.Q1-001` | chờ |
+| `B.thuyen-002` | — | — | `PAST.T.PV-001`, `PAST.T.PV.NEN-001`, `PAST.T.Q1-001` | chờ |
 | `B.thuyen-006` | — | `PAST.T.PV-002` | — |  |
 | `B.thuyen-007` | — | `PAST.T-010` | — |  |
 | `B.thuyen-009` | — | — | — | chờ |
@@ -21,15 +21,15 @@ Sinh bởi `npm run canon:check` từ `beliefs` của node, tình tiết và `be
 | `B.thuyen-016` | `PAST.T.Q4` | — | — |  |
 | `B.thuyen-018` | `PAST.T.Q4` | `PAST.T-020` | — |  |
 | `B.thuyen-020` | — | — | — | chờ |
-| `B.thuyen-021` | `PAST.T.PV`, `PAST.T.Q3`, `PAST.T.Q4`, `ROM.TN` | `PAST.T-016` | `PAST.T.PV-001` |  |
+| `B.thuyen-021` | `PAST.T.PV`, `PAST.T.Q3`, `PAST.T.Q4`, `ROM.TN` | `PAST.T-016` | `PAST.T.PV-001`, `PAST.T.PV.NEN-001`, `PAST.T.PV.NEN-004`, `PAST.T.PV.NEN-006`, `PAST.T.PV.NEN-007`, `PAST.T.PV.NEN-009`, `PAST.T.PV.NEN-011`, `PAST.T.PV.NEN-012`, `PAST.T.PV.NEN-015` |  |
 | `B.thuyen-022` | `PAST.T.Q2`, `PAST.T.Q5` | — | — |  |
 | `B.thuyen-023` | `PAST.T.Q4` | `PAST.T-024`, `THR.LAB-001` | — |  |
-| `B.thuyen-024` | `PAST.T.Q4`, `ROM.TN` | `FAM.T-001` | `PAST.T.Q1-001` |  |
+| `B.thuyen-024` | `PAST.T.Q4`, `ROM.TN` | `FAM.T-001` | `PAST.T.PV.NEN-001`, `PAST.T.Q1-001` |  |
 | `B.thuyen-025` | — | `PAST.T.PV-001` | — |  |
 | `B.thuyen-026` | — | — | — | chờ |
 | `B.thuyen-027` | `PAST.T.PV` | — | `PAST.T.PV-002` |  |
-| `B.thuyen-029` | `PAST.T.PV`, `PAST.T.Q3`, `PAST.T.Q4`, `ROM.TN` | — | `PAST.T.PV-001`, `PAST.T.PV-002`, `PAST.T.Q1.NEN-002`, `PAST.T.Q1.NEN-003` |  |
-| `B.thuyen-030` | `ROM.TN` | — | — |  |
+| `B.thuyen-029` | `PAST.T.PV`, `PAST.T.Q3`, `PAST.T.Q4`, `ROM.TN` | — | `PAST.T.PV-001`, `PAST.T.PV-002`, `PAST.T.PV.NEN-002`, `PAST.T.PV.NEN-003`, `PAST.T.PV.NEN-005`, `PAST.T.PV.NEN-008`, `PAST.T.PV.NEN-010`, `PAST.T.PV.NEN-013`, `PAST.T.PV.NEN-014`, `PAST.T.PV.NEN-015`, `PAST.T.Q1.NEN-002`, `PAST.T.Q1.NEN-003` |  |
+| `B.thuyen-030` | `ROM.TN` | — | `PAST.T.PV.NEN-012` |  |
 | `B.thuyen-031` | — | `THR.LAB-001` | — |  |
 | `B.thuyen-032` | — | — | — | chờ |
 | `B.thuyen-033` | — | — | `PAST.T.PV-001` | chờ |

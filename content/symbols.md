@@ -2,7 +2,7 @@
 
 Sinh bởi `npm run canon:check`. Không sửa tay. Mã → file → một câu. Mã viết trong backtick để file này không tạo cạnh trong đồ thị.
 
-Có phần đầu (frontmatter): 392 file. Chưa chuyển sang khuôn mới (legacy): 113 file.
+Có phần đầu (frontmatter): 407 file. Chưa chuyển sang khuôn mới (legacy): 113 file.
 
 | Mã | Loại | Trạng thái | File | Tóm tắt |
 | --- | --- | --- | --- | --- |
@@ -161,7 +161,7 @@ Có phần đầu (frontmatter): 392 file. Chưa chuyển sang khuôn mới (leg
 | `PAST.T-001` | `event` | `agreed` | `storylines/PAST/PAST.T/PAST.T-001.md` | Đếm bánh chưng; đếm đúng mà không ai tin. |
 | `PAST.T-002` | `event` | `agreed` | `storylines/PAST/PAST.T/PAST.T-002.md` | Tủ kính: tờ của chị họ đẩy tờ *tiên tiến* của anh vào trong. "Có tờ mới thì ra." |
 | `PAST.T-003` | `event` | `superseded` | `storylines/PAST/PAST.T/PAST.T-003.md` | `superseded 10/12`: thay bằng [[PAST.T.Q1-001]] *Mười hai ngày* (tác giả duyệt 10/12). Phần "đêm ấy cắn gối khóc", ôm gối chưa chuyển san… |
-| `PAST.T-004` | `event` | `agreed` | `storylines/PAST/PAST.T/PAST.T-004.md` | Cái phích vỡ; roi, nằm sấp. Ôm gối dưới ngực, cái gối "nói" (phần gối: proposed). |
+| `PAST.T-004` | `event` | `superseded` | `storylines/PAST/PAST.T/PAST.T-004.md` | `superseded 11/12`: dùng lại ở [[PAST.T.PV.NEN-002]] *Phích vỡ* (dữ kiện 1 của kho, [[PROP-037]] §4.3). Phần gối chưa chuyển sang lá mới.… |
 | `PAST.T-005` | `event` | `agreed` | `storylines/PAST/PAST.T/PAST.T-005.md` | Mẹ gỡ xương cá. |
 | `PAST.T-006` | `event` | `proposed` | `storylines/PAST/PAST.T/PAST.T-006.md` | Mẹ khen Nam. Đêm ấy anh hỏi gối "nếu con giỏi như anh Nam thì…", gối không trả lời (DV-016 bậc 1). |
 | `PAST.T-008` | `event` | `superseded` | `storylines/PAST/PAST.T/PAST.T-008.md` | `superseded 10/12`: dùng lại thành [[PAST.T.PV-001]] (node [[PAST.T.PV]], tác giả 10/12). Giữ để tra lịch sử. |
@@ -188,6 +188,21 @@ Có phần đầu (frontmatter): 392 file. Chưa chuyển sang khuôn mới (leg
 | `PAST.T.PV-001` | `event` | `proposed` | `storylines/PAST/PAST.T/PAST.T.PV/PAST.T.PV-001.md` | **`proposed 10/12` · Switch *Cách ngắn*** ([[PROP-037]] §4.1; thay hai tờ nháp, `PAST.T-007` xóa 10/12). Bài kiểm tra Toán hết giờ, anh b… |
 | `PAST.T.PV-002` | `event` | `proposed` | `storylines/PAST/PAST.T/PAST.T.PV/PAST.T.PV-002.md` | Bài chín điểm, cãi đến cùng, bẻ roi, lớp 7. Đêm ấy: sổ hai cột, ghét thằng bé cột điện. |
 | `PAST.T.PV.NEN` | `node` | `proposed` | `storylines/PAST/PAST.T/PAST.T.PV/PAST.T.PV.NEN/PAST.T.PV.NEN.md` | Node cụm: mỗi dữ kiện của kho ([[PROP-037]] §4.3, dữ kiện 1–16, bỏ 5) là một mảnh, viết theo [[TEC.interiority.nen-hoi-tuong]]: trước Swi… |
+| `PAST.T.PV.NEN-001` | `event` | `proposed` | `storylines/PAST/PAST.T/PAST.T.PV/PAST.T.PV.NEN/PAST.T.PV.NEN-001.md` | Mảnh đầu của pivot, hồi tưởng mở từ cảnh triển lãm ([[PROP-037]] §4.8: bản in đẹp thiếu bài đăng). Đỉnh đau của PAST.T quãng 1 ([[PAST.T.… |
+| `PAST.T.PV.NEN-002` | `event` | `proposed` | `storylines/PAST/PAST.T/PAST.T.PV/PAST.T.PV.NEN/PAST.T.PV.NEN-002.md` | Loại **C** (chỉ ở tầng thiết kế), vế **029.b** ([[PROP-037]] §4.4). Hành động: **sai**: anh tưởng nói thật là đủ. |
+| `PAST.T.PV.NEN-003` | `event` | `proposed` | `storylines/PAST/PAST.T/PAST.T.PV/PAST.T.PV.NEN/PAST.T.PV.NEN-003.md` | Loại **B** (chỉ ở tầng thiết kế), vế **029.a** ([[PROP-037]] §4.4). Hành động: tính rồi nhường ([[PAST]] R5): nhường thì êm. |
+| `PAST.T.PV.NEN-004` | `event` | `proposed` | `storylines/PAST/PAST.T/PAST.T.PV/PAST.T.PV.NEN/PAST.T.PV.NEN-004.md` | Loại **A** (chỉ ở tầng thiết kế), vế **021.a, 021.b** ([[PROP-037]] §4.4). Hành động: **lỡ**: anh soạn câu hỏi lại xem phải làm theo câu … |
+| `PAST.T.PV.NEN-005` | `event` | `proposed` | `storylines/PAST/PAST.T/PAST.T.PV/PAST.T.PV.NEN/PAST.T.PV.NEN-005.md` | Loại **B** (chỉ ở tầng thiết kế), vế **029.c** ([[PROP-037]] §4.4). Hành động: tính rồi nhường: đưa ngay thì mẹ vui, khách khen ngoan. |
+| `PAST.T.PV.NEN-006` | `event` | `proposed` | `storylines/PAST/PAST.T/PAST.T.PV/PAST.T.PV.NEN/PAST.T.PV.NEN-006.md` | Loại **A** (chỉ ở tầng thiết kế), vế **021.b** ([[PROP-037]] §4.4). Hành động: **sai**: anh làm đúng luật cũ (khóc thì đứng ngoài) và bị … |
+| `PAST.T.PV.NEN-007` | `event` | `proposed` | `storylines/PAST/PAST.T/PAST.T.PV/PAST.T.PV.NEN/PAST.T.PV.NEN-007.md` | Loại **C** (chỉ ở tầng thiết kế), vế **021.c** ([[PROP-037]] §4.4). Hành động: **sai**: anh viết theo ý mình, tưởng điểm đi theo bài. |
+| `PAST.T.PV.NEN-008` | `event` | `proposed` | `storylines/PAST/PAST.T/PAST.T.PV/PAST.T.PV.NEN/PAST.T.PV.NEN-008.md` | Loại **B** (chỉ ở tầng thiết kế), vế **029.c** ([[PROP-037]] §4.4). Hành động: tính rồi nhường: vô gôn thì được chơi. |
+| `PAST.T.PV.NEN-009` | `event` | `proposed` | `storylines/PAST/PAST.T/PAST.T.PV/PAST.T.PV.NEN/PAST.T.PV.NEN-009.md` | Loại **A** (chỉ ở tầng thiết kế), vế **021.a** ([[PROP-037]] §4.4). Hành động: **sai**: anh chép cách học của Nam. |
+| `PAST.T.PV.NEN-010` | `event` | `proposed` | `storylines/PAST/PAST.T/PAST.T.PV/PAST.T.PV.NEN/PAST.T.PV.NEN-010.md` | Loại **B** (chỉ ở tầng thiết kế), vế **029.c** ([[PROP-037]] §4.4). Hành động: tính rồi nhường: làm cho xong, khỏi bị phê cả tổ. |
+| `PAST.T.PV.NEN-011` | `event` | `proposed` | `storylines/PAST/PAST.T/PAST.T.PV/PAST.T.PV.NEN/PAST.T.PV.NEN-011.md` | Loại **A** (chỉ ở tầng thiết kế), vế **021.a** ([[PROP-037]] §4.4). Hành động: **sai**: anh học thuộc thay vì hiểu theo cách mình. |
+| `PAST.T.PV.NEN-012` | `event` | `proposed` | `storylines/PAST/PAST.T/PAST.T.PV/PAST.T.PV.NEN/PAST.T.PV.NEN-012.md` | Loại **C** (chỉ ở tầng thiết kế), vế **021.c** ([[PROP-037]] §4.4). Hành động: **lỡ**: anh định nói đề trùng, rồi thôi. |
+| `PAST.T.PV.NEN-013` | `event` | `proposed` | `storylines/PAST/PAST.T/PAST.T.PV/PAST.T.PV.NEN/PAST.T.PV.NEN-013.md` | Loại **B** (chỉ ở tầng thiết kế), vế **029.c** ([[PROP-037]] §4.4). Hành động: tính rồi nhường: cả nhóm được điểm. |
+| `PAST.T.PV.NEN-014` | `event` | `proposed` | `storylines/PAST/PAST.T/PAST.T.PV/PAST.T.PV.NEN/PAST.T.PV.NEN-014.md` | Loại **B** (chỉ ở tầng thiết kế), vế **029.a** ([[PROP-037]] §4.4). Hành động: tính rồi nhường. |
+| `PAST.T.PV.NEN-015` | `event` | `proposed` | `storylines/PAST/PAST.T/PAST.T.PV/PAST.T.PV.NEN/PAST.T.PV.NEN-015.md` | Loại **C** (chỉ ở tầng thiết kế), vế **021.c, 029.b** ([[PROP-037]] §4.4). Hành động: **sai**: anh tưởng đúng thì được nghe. |
 | `PAST.T.Q1` | `node` | `proposed` | `storylines/PAST/PAST.T/PAST.T.Q1/PAST.T.Q1.md` | Quãng 1 của [[PAST.T]] viết lại theo hướng 15/11. Từ 10/12 Q1 dừng ở lớp 3 (*Mười hai ngày*); kho dữ kiện lớp 4–6 sang [[PAST.T.PV]] (tác… |
 | `PAST.T.Q1-001` | `event` | `proposed` | `storylines/PAST/PAST.T/PAST.T.Q1/PAST.T.Q1-001.md` | Event riêng, không theo khuôn của `NEN` (tác giả 7/12). Động lực dịch chuyển của pivot: lần đầu anh có một thứ của mình, một người nghe m… |
 | `PAST.T.Q1.NEN` | `node` | `proposed` | `storylines/PAST/PAST.T/PAST.T.Q1/PAST.T.Q1.NEN/PAST.T.Q1.NEN.md` | Node cụm, điểm nhấn thứ nhất của [[PAST.T.Q1]]. Ba mảnh, đều chỉ ghi dữ kiện: không mảnh nào chốt niềm tin. |

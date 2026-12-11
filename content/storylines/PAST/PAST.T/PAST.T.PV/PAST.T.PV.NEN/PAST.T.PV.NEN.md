@@ -23,6 +23,15 @@ Node cụm: mỗi dữ kiện của kho ([[PROP-037]] §4.3, dữ kiện 1–16,
 - **serves:** [[PAST.T.PV#^G1]]
 - **status:** `proposed`
 
+## children
+
+[[PAST.T.PV.NEN-001]] *Đêm sau trận đòn* (lớp 3, mảnh đầu) · kho theo thứ tự thời gian: [[PAST.T.PV.NEN-002]] · [[PAST.T.PV.NEN-003]] · [[PAST.T.PV.NEN-004]] · [[PAST.T.PV.NEN-005]] · [[PAST.T.PV.NEN-006]] · [[PAST.T.PV.NEN-007]] · [[PAST.T.PV.NEN-008]] · [[PAST.T.PV.NEN-009]] · [[PAST.T.PV.NEN-010]] · [[PAST.T.PV.NEN-011]] · [[PAST.T.PV.NEN-012]] · [[PAST.T.PV.NEN-013]] · [[PAST.T.PV.NEN-014]] · [[PAST.T.PV.NEN-015]]. Dữ kiện 11 là cảnh 0 của [[PAST.T.PV-001]], không có lá riêng. `proposed 11/12`
+
+**Gạt trong kho:** chuyện tồi tệ vẫn đến theo quy luật cũ; mỗi mảnh khớp thêm với lời giải đã có từ [[PAST.T.PV.NEN-001]], và anh gạt (khóa 1 của [[FN.thuyen.cai-goi]]). Không mảnh nào cũng gạt; gạt hiện ở bước 4 của khuôn (tự thoại, thân thể), mỗi lần tốn hơn lần trước.
+
 ## gaps
 
-- Chưa có mảnh nào thành event. Câu chữ của từng mảnh chờ viết.
+- Câu chữ của từng mảnh chờ viết; `GEN.embed` chưa chạy ([[assets/kho/hoc-lieu-pv|hoc-lieu-pv]]).
+- Hành động *sai* / *lỡ* và chi tiết cảnh của các mảnh kho là đề xuất của Claude (11/12), ngoài dữ kiện của [[PROP-037]] §4.3.
+- N3 (Cường mượn bút, lớp trên giành chỗ; vế 029.b′) chưa có mảnh riêng; bác Hùng nằm ở [[PAST.T.PV.NEN-015]].
+- Phần gối của lá cũ [[PAST.T-004]] chưa chuyển sang [[PAST.T.PV.NEN-002]].

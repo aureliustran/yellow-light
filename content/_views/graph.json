@@ -3120,7 +3120,7 @@
    "title": "PAST.T-004 · 1.3",
    "layer": "storylines",
    "kind": "event",
-   "status": "agreed",
+   "status": "superseded",
    "weight": {},
    "effective": ""
   },
@@ -3358,6 +3358,156 @@
    "id": "PAST.T.PV-002",
    "path": "storylines/PAST/PAST.T/PAST.T.PV/PAST.T.PV-002.md",
    "title": "PAST.T.PV-002 · Đêm bẻ roi (Turn)",
+   "layer": "storylines",
+   "kind": "event",
+   "status": "proposed",
+   "weight": {},
+   "effective": ""
+  },
+  {
+   "id": "PAST.T.PV.NEN-001",
+   "path": "storylines/PAST/PAST.T/PAST.T.PV/PAST.T.PV.NEN/PAST.T.PV.NEN-001.md",
+   "title": "PAST.T.PV.NEN-001 · Đêm sau trận đòn (lớp 3, 3/2013)",
+   "layer": "storylines",
+   "kind": "event",
+   "status": "proposed",
+   "weight": {},
+   "effective": ""
+  },
+  {
+   "id": "PAST.T.PV.NEN-002",
+   "path": "storylines/PAST/PAST.T/PAST.T.PV/PAST.T.PV.NEN/PAST.T.PV.NEN-002.md",
+   "title": "PAST.T.PV.NEN-002 · Phích vỡ (lớp 4 (2013–14); dữ kiện 1)",
+   "layer": "storylines",
+   "kind": "event",
+   "status": "proposed",
+   "weight": {},
+   "effective": ""
+  },
+  {
+   "id": "PAST.T.PV.NEN-003",
+   "path": "storylines/PAST/PAST.T/PAST.T.PV/PAST.T.PV.NEN/PAST.T.PV.NEN-003.md",
+   "title": "PAST.T.PV.NEN-003 · Kẹo lạc (lớp 4 (2013–14); dữ kiện 2)",
+   "layer": "storylines",
+   "kind": "event",
+   "status": "proposed",
+   "weight": {},
+   "effective": ""
+  },
+  {
+   "id": "PAST.T.PV.NEN-004",
+   "path": "storylines/PAST/PAST.T/PAST.T.PV/PAST.T.PV.NEN/PAST.T.PV.NEN-004.md",
+   "title": "PAST.T.PV.NEN-004 · Ăn cho hết (lớp 4 (2013–14); dữ kiện 3)",
+   "layer": "storylines",
+   "kind": "event",
+   "status": "proposed",
+   "weight": {},
+   "effective": ""
+  },
+  {
+   "id": "PAST.T.PV.NEN-005",
+   "path": "storylines/PAST/PAST.T/PAST.T.PV/PAST.T.PV.NEN/PAST.T.PV.NEN-005.md",
+   "title": "PAST.T.PV.NEN-005 · Tiền mừng tuổi (Tết lớp 4 (1–2/2014); dữ kiện 8)",
+   "layer": "storylines",
+   "kind": "event",
+   "status": "proposed",
+   "weight": {},
+   "effective": ""
+  },
+  {
+   "id": "PAST.T.PV.NEN-006",
+   "path": "storylines/PAST/PAST.T/PAST.T.PV/PAST.T.PV.NEN/PAST.T.PV.NEN-006.md",
+   "title": "PAST.T.PV.NEN-006 · Cục đất (lớp 4–5 (2013–15); dữ kiện 4)",
+   "layer": "storylines",
+   "kind": "event",
+   "status": "proposed",
+   "weight": {},
+   "effective": ""
+  },
+  {
+   "id": "PAST.T.PV.NEN-007",
+   "path": "storylines/PAST/PAST.T/PAST.T.PV/PAST.T.PV.NEN/PAST.T.PV.NEN-007.md",
+   "title": "PAST.T.PV.NEN-007 · Văn bảy, chép mẫu tám (lớp 4–5 (2013–15); dữ kiện 6)",
+   "layer": "storylines",
+   "kind": "event",
+   "status": "proposed",
+   "weight": {},
+   "effective": ""
+  },
+  {
+   "id": "PAST.T.PV.NEN-008",
+   "path": "storylines/PAST/PAST.T/PAST.T.PV/PAST.T.PV.NEN/PAST.T.PV.NEN-008.md",
+   "title": "PAST.T.PV.NEN-008 · Đứng gôn (lớp 4–5 (2013–15); dữ kiện 9)",
+   "layer": "storylines",
+   "kind": "event",
+   "status": "proposed",
+   "weight": {},
+   "effective": ""
+  },
+  {
+   "id": "PAST.T.PV.NEN-009",
+   "path": "storylines/PAST/PAST.T/PAST.T.PV/PAST.T.PV.NEN/PAST.T.PV.NEN-009.md",
+   "title": "PAST.T.PV.NEN-009 · Học theo anh Nam (lớp 5 (2014–15); dữ kiện 7)",
+   "layer": "storylines",
+   "kind": "event",
+   "status": "proposed",
+   "weight": {},
+   "effective": ""
+  },
+  {
+   "id": "PAST.T.PV.NEN-010",
+   "path": "storylines/PAST/PAST.T/PAST.T.PV/PAST.T.PV.NEN/PAST.T.PV.NEN-010.md",
+   "title": "PAST.T.PV.NEN-010 · Trực nhật (lớp 5 (2014–15); dữ kiện 10)",
+   "layer": "storylines",
+   "kind": "event",
+   "status": "proposed",
+   "weight": {},
+   "effective": ""
+  },
+  {
+   "id": "PAST.T.PV.NEN-011",
+   "path": "storylines/PAST/PAST.T/PAST.T.PV/PAST.T.PV.NEN/PAST.T.PV.NEN-011.md",
+   "title": "PAST.T.PV.NEN-011 · Cái lá trôi (lớp 6 (2015–16); dữ kiện 12)",
+   "layer": "storylines",
+   "kind": "event",
+   "status": "proposed",
+   "weight": {},
+   "effective": ""
+  },
+  {
+   "id": "PAST.T.PV.NEN-012",
+   "path": "storylines/PAST/PAST.T/PAST.T.PV/PAST.T.PV.NEN/PAST.T.PV.NEN-012.md",
+   "title": "PAST.T.PV.NEN-012 · Lâm học thêm (lớp 6 (2015–16); dữ kiện 13)",
+   "layer": "storylines",
+   "kind": "event",
+   "status": "proposed",
+   "weight": {},
+   "effective": ""
+  },
+  {
+   "id": "PAST.T.PV.NEN-013",
+   "path": "storylines/PAST/PAST.T/PAST.T.PV/PAST.T.PV.NEN/PAST.T.PV.NEN-013.md",
+   "title": "PAST.T.PV.NEN-013 · Bài nhóm (lớp 6 (2015–16); dữ kiện 14)",
+   "layer": "storylines",
+   "kind": "event",
+   "status": "proposed",
+   "weight": {},
+   "effective": ""
+  },
+  {
+   "id": "PAST.T.PV.NEN-014",
+   "path": "storylines/PAST/PAST.T/PAST.T.PV/PAST.T.PV.NEN/PAST.T.PV.NEN-014.md",
+   "title": "PAST.T.PV.NEN-014 · Máy tính bỏ túi (lớp 6 (2015–16); dữ kiện 15)",
+   "layer": "storylines",
+   "kind": "event",
+   "status": "proposed",
+   "weight": {},
+   "effective": ""
+  },
+  {
+   "id": "PAST.T.PV.NEN-015",
+   "path": "storylines/PAST/PAST.T/PAST.T.PV/PAST.T.PV.NEN/PAST.T.PV.NEN-015.md",
+   "title": "PAST.T.PV.NEN-015 · Láo (lớp 6 (2015–16); dữ kiện 16)",
    "layer": "storylines",
    "kind": "event",
    "status": "proposed",
@@ -7694,6 +7844,16 @@
   },
   {
    "s": "PROP-037",
+   "t": "FN.thuyen.cai-goi",
+   "type": "link"
+  },
+  {
+   "s": "PROP-037",
+   "t": "PAST.T.PV.NEN-001",
+   "type": "link"
+  },
+  {
+   "s": "PROP-037",
    "t": "V.thuyen-014",
    "type": "link"
   },
@@ -10228,6 +10388,16 @@
    "type": "participants"
   },
   {
+   "s": "PAST.T-004",
+   "t": "PAST.T.PV.NEN-002",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T-004",
+   "t": "PROP-037",
+   "type": "link"
+  },
+  {
    "s": "PAST.T-005",
    "t": "PAST.T",
    "type": "parent"
@@ -10714,6 +10884,16 @@
   },
   {
    "s": "PAST.T.PV-001",
+   "t": "PAST.T.PV.NEN-001",
+   "type": "sources"
+  },
+  {
+   "s": "PAST.T.PV-001",
+   "t": "hoc-lieu-pv",
+   "type": "sources"
+  },
+  {
+   "s": "PAST.T.PV-001",
    "t": "PROP-037",
    "type": "link"
   },
@@ -10789,6 +10969,11 @@
   },
   {
    "s": "PAST.T.PV-002",
+   "t": "hoc-lieu-pv",
+   "type": "sources"
+  },
+  {
+   "s": "PAST.T.PV-002",
    "t": "PAST.T-009",
    "type": "sources"
   },
@@ -10815,6 +11000,1021 @@
   {
    "s": "PAST.T.PV-002",
    "t": "OBJ-002",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.PV.NEN-001",
+   "t": "PAST.T.PV.NEN",
+   "type": "parent"
+  },
+  {
+   "s": "PAST.T.PV.NEN-001",
+   "t": "PAST.T.PV.NEN",
+   "type": "serves"
+  },
+  {
+   "s": "PAST.T.PV.NEN-001",
+   "t": "CH.thuyen",
+   "type": "participants"
+  },
+  {
+   "s": "PAST.T.PV.NEN-001",
+   "t": "FN.thuyen.cai-goi",
+   "type": "calls"
+  },
+  {
+   "s": "PAST.T.PV.NEN-001",
+   "t": "PAST.T.PV-001",
+   "type": "reflect"
+  },
+  {
+   "s": "PAST.T.PV.NEN-001",
+   "t": "B.thuyen-002",
+   "type": "belief-out"
+  },
+  {
+   "s": "PAST.T.PV.NEN-001",
+   "t": "B.thuyen-024",
+   "type": "belief-out"
+  },
+  {
+   "s": "PAST.T.PV.NEN-001",
+   "t": "B.thuyen-021",
+   "type": "belief-out"
+  },
+  {
+   "s": "PAST.T.PV.NEN-001",
+   "t": "TEC.senses.intensity",
+   "type": "must-show"
+  },
+  {
+   "s": "PAST.T.PV.NEN-001",
+   "t": "PROP-037",
+   "type": "sources"
+  },
+  {
+   "s": "PAST.T.PV.NEN-001",
+   "t": "hoc-lieu-q1",
+   "type": "sources"
+  },
+  {
+   "s": "PAST.T.PV.NEN-001",
+   "t": "hoc-lieu-pv",
+   "type": "sources"
+  },
+  {
+   "s": "PAST.T.PV.NEN-001",
+   "t": "PROP-037",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.PV.NEN-001",
+   "t": "PAST.T.PV.NEN",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.PV.NEN-001",
+   "t": "PAST.T.Q1-001",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.PV.NEN-001",
+   "t": "FN.thuyen.cai-goi",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.PV.NEN-001",
+   "t": "OBJ-002",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.PV.NEN-001",
+   "t": "PROP-003",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.PV.NEN-001",
+   "t": "PAST",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.PV.NEN-001",
+   "t": "B.thuyen-002",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.PV.NEN-001",
+   "t": "B.thuyen-024",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.PV.NEN-001",
+   "t": "B.thuyen-021",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.PV.NEN-001",
+   "t": "PAST.T.PV-001",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.PV.NEN-001",
+   "t": "hoc-lieu-q1",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.PV.NEN-001",
+   "t": "hoc-lieu-pv",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.PV.NEN-002",
+   "t": "PAST.T.PV.NEN",
+   "type": "parent"
+  },
+  {
+   "s": "PAST.T.PV.NEN-002",
+   "t": "PAST.T.PV.NEN",
+   "type": "serves"
+  },
+  {
+   "s": "PAST.T.PV.NEN-002",
+   "t": "CH.thuyen",
+   "type": "participants"
+  },
+  {
+   "s": "PAST.T.PV.NEN-002",
+   "t": "FN.thuyen.nhuong",
+   "type": "calls"
+  },
+  {
+   "s": "PAST.T.PV.NEN-002",
+   "t": "TEC.interiority.nen-hoi-tuong",
+   "type": "reflect"
+  },
+  {
+   "s": "PAST.T.PV.NEN-002",
+   "t": "PAST.T.PV.NEN-001",
+   "type": "reflect"
+  },
+  {
+   "s": "PAST.T.PV.NEN-002",
+   "t": "FN.thuyen.cai-goi",
+   "type": "reflect"
+  },
+  {
+   "s": "PAST.T.PV.NEN-002",
+   "t": "PAST.T.PV-001",
+   "type": "reflect"
+  },
+  {
+   "s": "PAST.T.PV.NEN-002",
+   "t": "B.thuyen-029",
+   "type": "belief-out"
+  },
+  {
+   "s": "PAST.T.PV.NEN-002",
+   "t": "PROP-037",
+   "type": "sources"
+  },
+  {
+   "s": "PAST.T.PV.NEN-002",
+   "t": "PAST.T-004",
+   "type": "sources"
+  },
+  {
+   "s": "PAST.T.PV.NEN-002",
+   "t": "PROP-037",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.PV.NEN-002",
+   "t": "PAST.T-004",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.PV.NEN-002",
+   "t": "PAST.T",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.PV.NEN-002",
+   "t": "B.thuyen-033",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.PV.NEN-002",
+   "t": "TEC.interiority.nen-hoi-tuong",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.PV.NEN-003",
+   "t": "PAST.T.PV.NEN",
+   "type": "parent"
+  },
+  {
+   "s": "PAST.T.PV.NEN-003",
+   "t": "PAST.T.PV.NEN",
+   "type": "serves"
+  },
+  {
+   "s": "PAST.T.PV.NEN-003",
+   "t": "CH.thuyen",
+   "type": "participants"
+  },
+  {
+   "s": "PAST.T.PV.NEN-003",
+   "t": "FN.thuyen.nhuong",
+   "type": "calls"
+  },
+  {
+   "s": "PAST.T.PV.NEN-003",
+   "t": "TEC.interiority.nen-hoi-tuong",
+   "type": "reflect"
+  },
+  {
+   "s": "PAST.T.PV.NEN-003",
+   "t": "PAST.T.PV.NEN-001",
+   "type": "reflect"
+  },
+  {
+   "s": "PAST.T.PV.NEN-003",
+   "t": "FN.thuyen.cai-goi",
+   "type": "reflect"
+  },
+  {
+   "s": "PAST.T.PV.NEN-003",
+   "t": "PAST.T.PV-001",
+   "type": "reflect"
+  },
+  {
+   "s": "PAST.T.PV.NEN-003",
+   "t": "B.thuyen-029",
+   "type": "belief-out"
+  },
+  {
+   "s": "PAST.T.PV.NEN-003",
+   "t": "PROP-037",
+   "type": "sources"
+  },
+  {
+   "s": "PAST.T.PV.NEN-003",
+   "t": "PROP-037",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.PV.NEN-003",
+   "t": "PAST",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.PV.NEN-003",
+   "t": "TEC.interiority.nen-hoi-tuong",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.PV.NEN-004",
+   "t": "PAST.T.PV.NEN",
+   "type": "parent"
+  },
+  {
+   "s": "PAST.T.PV.NEN-004",
+   "t": "PAST.T.PV.NEN",
+   "type": "serves"
+  },
+  {
+   "s": "PAST.T.PV.NEN-004",
+   "t": "CH.thuyen",
+   "type": "participants"
+  },
+  {
+   "s": "PAST.T.PV.NEN-004",
+   "t": "FN.thuyen.nhuong",
+   "type": "calls"
+  },
+  {
+   "s": "PAST.T.PV.NEN-004",
+   "t": "TEC.interiority.nen-hoi-tuong",
+   "type": "reflect"
+  },
+  {
+   "s": "PAST.T.PV.NEN-004",
+   "t": "PAST.T.PV.NEN-001",
+   "type": "reflect"
+  },
+  {
+   "s": "PAST.T.PV.NEN-004",
+   "t": "FN.thuyen.cai-goi",
+   "type": "reflect"
+  },
+  {
+   "s": "PAST.T.PV.NEN-004",
+   "t": "PAST.T.PV-001",
+   "type": "reflect"
+  },
+  {
+   "s": "PAST.T.PV.NEN-004",
+   "t": "B.thuyen-021",
+   "type": "belief-out"
+  },
+  {
+   "s": "PAST.T.PV.NEN-004",
+   "t": "PROP-037",
+   "type": "sources"
+  },
+  {
+   "s": "PAST.T.PV.NEN-004",
+   "t": "PROP-037",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.PV.NEN-004",
+   "t": "TEC.interiority.nen-hoi-tuong",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.PV.NEN-005",
+   "t": "PAST.T.PV.NEN",
+   "type": "parent"
+  },
+  {
+   "s": "PAST.T.PV.NEN-005",
+   "t": "PAST.T.PV.NEN",
+   "type": "serves"
+  },
+  {
+   "s": "PAST.T.PV.NEN-005",
+   "t": "CH.thuyen",
+   "type": "participants"
+  },
+  {
+   "s": "PAST.T.PV.NEN-005",
+   "t": "FN.thuyen.nhuong",
+   "type": "calls"
+  },
+  {
+   "s": "PAST.T.PV.NEN-005",
+   "t": "TEC.interiority.nen-hoi-tuong",
+   "type": "reflect"
+  },
+  {
+   "s": "PAST.T.PV.NEN-005",
+   "t": "PAST.T.PV.NEN-001",
+   "type": "reflect"
+  },
+  {
+   "s": "PAST.T.PV.NEN-005",
+   "t": "FN.thuyen.cai-goi",
+   "type": "reflect"
+  },
+  {
+   "s": "PAST.T.PV.NEN-005",
+   "t": "PAST.T.PV-001",
+   "type": "reflect"
+  },
+  {
+   "s": "PAST.T.PV.NEN-005",
+   "t": "B.thuyen-029",
+   "type": "belief-out"
+  },
+  {
+   "s": "PAST.T.PV.NEN-005",
+   "t": "PROP-037",
+   "type": "sources"
+  },
+  {
+   "s": "PAST.T.PV.NEN-005",
+   "t": "PROP-037",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.PV.NEN-005",
+   "t": "TEC.interiority.nen-hoi-tuong",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.PV.NEN-006",
+   "t": "PAST.T.PV.NEN",
+   "type": "parent"
+  },
+  {
+   "s": "PAST.T.PV.NEN-006",
+   "t": "PAST.T.PV.NEN",
+   "type": "serves"
+  },
+  {
+   "s": "PAST.T.PV.NEN-006",
+   "t": "CH.thuyen",
+   "type": "participants"
+  },
+  {
+   "s": "PAST.T.PV.NEN-006",
+   "t": "FN.thuyen.nhuong",
+   "type": "calls"
+  },
+  {
+   "s": "PAST.T.PV.NEN-006",
+   "t": "TEC.interiority.nen-hoi-tuong",
+   "type": "reflect"
+  },
+  {
+   "s": "PAST.T.PV.NEN-006",
+   "t": "PAST.T.PV.NEN-001",
+   "type": "reflect"
+  },
+  {
+   "s": "PAST.T.PV.NEN-006",
+   "t": "FN.thuyen.cai-goi",
+   "type": "reflect"
+  },
+  {
+   "s": "PAST.T.PV.NEN-006",
+   "t": "PAST.T.PV-001",
+   "type": "reflect"
+  },
+  {
+   "s": "PAST.T.PV.NEN-006",
+   "t": "B.thuyen-021",
+   "type": "belief-out"
+  },
+  {
+   "s": "PAST.T.PV.NEN-006",
+   "t": "PROP-037",
+   "type": "sources"
+  },
+  {
+   "s": "PAST.T.PV.NEN-006",
+   "t": "PROP-037",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.PV.NEN-006",
+   "t": "PAST.T.Q1.NEN-001",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.PV.NEN-006",
+   "t": "TEC.interiority.nen-hoi-tuong",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.PV.NEN-007",
+   "t": "PAST.T.PV.NEN",
+   "type": "parent"
+  },
+  {
+   "s": "PAST.T.PV.NEN-007",
+   "t": "PAST.T.PV.NEN",
+   "type": "serves"
+  },
+  {
+   "s": "PAST.T.PV.NEN-007",
+   "t": "CH.thuyen",
+   "type": "participants"
+  },
+  {
+   "s": "PAST.T.PV.NEN-007",
+   "t": "FN.thuyen.nhuong",
+   "type": "calls"
+  },
+  {
+   "s": "PAST.T.PV.NEN-007",
+   "t": "TEC.interiority.nen-hoi-tuong",
+   "type": "reflect"
+  },
+  {
+   "s": "PAST.T.PV.NEN-007",
+   "t": "PAST.T.PV.NEN-001",
+   "type": "reflect"
+  },
+  {
+   "s": "PAST.T.PV.NEN-007",
+   "t": "FN.thuyen.cai-goi",
+   "type": "reflect"
+  },
+  {
+   "s": "PAST.T.PV.NEN-007",
+   "t": "PAST.T.PV-001",
+   "type": "reflect"
+  },
+  {
+   "s": "PAST.T.PV.NEN-007",
+   "t": "B.thuyen-021",
+   "type": "belief-out"
+  },
+  {
+   "s": "PAST.T.PV.NEN-007",
+   "t": "PROP-037",
+   "type": "sources"
+  },
+  {
+   "s": "PAST.T.PV.NEN-007",
+   "t": "PROP-037",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.PV.NEN-007",
+   "t": "TEC.interiority.nen-hoi-tuong",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.PV.NEN-008",
+   "t": "PAST.T.PV.NEN",
+   "type": "parent"
+  },
+  {
+   "s": "PAST.T.PV.NEN-008",
+   "t": "PAST.T.PV.NEN",
+   "type": "serves"
+  },
+  {
+   "s": "PAST.T.PV.NEN-008",
+   "t": "CH.thuyen",
+   "type": "participants"
+  },
+  {
+   "s": "PAST.T.PV.NEN-008",
+   "t": "FN.thuyen.nhuong",
+   "type": "calls"
+  },
+  {
+   "s": "PAST.T.PV.NEN-008",
+   "t": "TEC.interiority.nen-hoi-tuong",
+   "type": "reflect"
+  },
+  {
+   "s": "PAST.T.PV.NEN-008",
+   "t": "PAST.T.PV.NEN-001",
+   "type": "reflect"
+  },
+  {
+   "s": "PAST.T.PV.NEN-008",
+   "t": "FN.thuyen.cai-goi",
+   "type": "reflect"
+  },
+  {
+   "s": "PAST.T.PV.NEN-008",
+   "t": "PAST.T.PV-001",
+   "type": "reflect"
+  },
+  {
+   "s": "PAST.T.PV.NEN-008",
+   "t": "B.thuyen-029",
+   "type": "belief-out"
+  },
+  {
+   "s": "PAST.T.PV.NEN-008",
+   "t": "PROP-037",
+   "type": "sources"
+  },
+  {
+   "s": "PAST.T.PV.NEN-008",
+   "t": "PROP-037",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.PV.NEN-008",
+   "t": "PAST.T.Q1.NEN-002",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.PV.NEN-008",
+   "t": "TEC.interiority.nen-hoi-tuong",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.PV.NEN-009",
+   "t": "PAST.T.PV.NEN",
+   "type": "parent"
+  },
+  {
+   "s": "PAST.T.PV.NEN-009",
+   "t": "PAST.T.PV.NEN",
+   "type": "serves"
+  },
+  {
+   "s": "PAST.T.PV.NEN-009",
+   "t": "CH.thuyen",
+   "type": "participants"
+  },
+  {
+   "s": "PAST.T.PV.NEN-009",
+   "t": "FN.thuyen.nhuong",
+   "type": "calls"
+  },
+  {
+   "s": "PAST.T.PV.NEN-009",
+   "t": "TEC.interiority.nen-hoi-tuong",
+   "type": "reflect"
+  },
+  {
+   "s": "PAST.T.PV.NEN-009",
+   "t": "PAST.T.PV.NEN-001",
+   "type": "reflect"
+  },
+  {
+   "s": "PAST.T.PV.NEN-009",
+   "t": "FN.thuyen.cai-goi",
+   "type": "reflect"
+  },
+  {
+   "s": "PAST.T.PV.NEN-009",
+   "t": "PAST.T.PV-001",
+   "type": "reflect"
+  },
+  {
+   "s": "PAST.T.PV.NEN-009",
+   "t": "B.thuyen-021",
+   "type": "belief-out"
+  },
+  {
+   "s": "PAST.T.PV.NEN-009",
+   "t": "PROP-037",
+   "type": "sources"
+  },
+  {
+   "s": "PAST.T.PV.NEN-009",
+   "t": "PROP-037",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.PV.NEN-009",
+   "t": "PAST.T-006",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.PV.NEN-009",
+   "t": "TEC.interiority.nen-hoi-tuong",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.PV.NEN-010",
+   "t": "PAST.T.PV.NEN",
+   "type": "parent"
+  },
+  {
+   "s": "PAST.T.PV.NEN-010",
+   "t": "PAST.T.PV.NEN",
+   "type": "serves"
+  },
+  {
+   "s": "PAST.T.PV.NEN-010",
+   "t": "CH.thuyen",
+   "type": "participants"
+  },
+  {
+   "s": "PAST.T.PV.NEN-010",
+   "t": "FN.thuyen.nhuong",
+   "type": "calls"
+  },
+  {
+   "s": "PAST.T.PV.NEN-010",
+   "t": "TEC.interiority.nen-hoi-tuong",
+   "type": "reflect"
+  },
+  {
+   "s": "PAST.T.PV.NEN-010",
+   "t": "PAST.T.PV.NEN-001",
+   "type": "reflect"
+  },
+  {
+   "s": "PAST.T.PV.NEN-010",
+   "t": "FN.thuyen.cai-goi",
+   "type": "reflect"
+  },
+  {
+   "s": "PAST.T.PV.NEN-010",
+   "t": "PAST.T.PV-001",
+   "type": "reflect"
+  },
+  {
+   "s": "PAST.T.PV.NEN-010",
+   "t": "B.thuyen-029",
+   "type": "belief-out"
+  },
+  {
+   "s": "PAST.T.PV.NEN-010",
+   "t": "PROP-037",
+   "type": "sources"
+  },
+  {
+   "s": "PAST.T.PV.NEN-010",
+   "t": "PROP-037",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.PV.NEN-010",
+   "t": "TEC.interiority.nen-hoi-tuong",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.PV.NEN-011",
+   "t": "PAST.T.PV.NEN",
+   "type": "parent"
+  },
+  {
+   "s": "PAST.T.PV.NEN-011",
+   "t": "PAST.T.PV.NEN",
+   "type": "serves"
+  },
+  {
+   "s": "PAST.T.PV.NEN-011",
+   "t": "CH.thuyen",
+   "type": "participants"
+  },
+  {
+   "s": "PAST.T.PV.NEN-011",
+   "t": "FN.thuyen.nhuong",
+   "type": "calls"
+  },
+  {
+   "s": "PAST.T.PV.NEN-011",
+   "t": "TEC.interiority.nen-hoi-tuong",
+   "type": "reflect"
+  },
+  {
+   "s": "PAST.T.PV.NEN-011",
+   "t": "PAST.T.PV.NEN-001",
+   "type": "reflect"
+  },
+  {
+   "s": "PAST.T.PV.NEN-011",
+   "t": "FN.thuyen.cai-goi",
+   "type": "reflect"
+  },
+  {
+   "s": "PAST.T.PV.NEN-011",
+   "t": "PAST.T.PV-001",
+   "type": "reflect"
+  },
+  {
+   "s": "PAST.T.PV.NEN-011",
+   "t": "B.thuyen-021",
+   "type": "belief-out"
+  },
+  {
+   "s": "PAST.T.PV.NEN-011",
+   "t": "PROP-037",
+   "type": "sources"
+  },
+  {
+   "s": "PAST.T.PV.NEN-011",
+   "t": "PROP-037",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.PV.NEN-011",
+   "t": "TEC.interiority.nen-hoi-tuong",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.PV.NEN-012",
+   "t": "PAST.T.PV.NEN",
+   "type": "parent"
+  },
+  {
+   "s": "PAST.T.PV.NEN-012",
+   "t": "PAST.T.PV.NEN",
+   "type": "serves"
+  },
+  {
+   "s": "PAST.T.PV.NEN-012",
+   "t": "CH.thuyen",
+   "type": "participants"
+  },
+  {
+   "s": "PAST.T.PV.NEN-012",
+   "t": "FN.thuyen.nhuong",
+   "type": "calls"
+  },
+  {
+   "s": "PAST.T.PV.NEN-012",
+   "t": "TEC.interiority.nen-hoi-tuong",
+   "type": "reflect"
+  },
+  {
+   "s": "PAST.T.PV.NEN-012",
+   "t": "PAST.T.PV.NEN-001",
+   "type": "reflect"
+  },
+  {
+   "s": "PAST.T.PV.NEN-012",
+   "t": "FN.thuyen.cai-goi",
+   "type": "reflect"
+  },
+  {
+   "s": "PAST.T.PV.NEN-012",
+   "t": "PAST.T.PV-001",
+   "type": "reflect"
+  },
+  {
+   "s": "PAST.T.PV.NEN-012",
+   "t": "B.thuyen-021",
+   "type": "belief-out"
+  },
+  {
+   "s": "PAST.T.PV.NEN-012",
+   "t": "B.thuyen-030",
+   "type": "belief-out"
+  },
+  {
+   "s": "PAST.T.PV.NEN-012",
+   "t": "PROP-037",
+   "type": "sources"
+  },
+  {
+   "s": "PAST.T.PV.NEN-012",
+   "t": "PROP-037",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.PV.NEN-012",
+   "t": "TEC.interiority.nen-hoi-tuong",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.PV.NEN-013",
+   "t": "PAST.T.PV.NEN",
+   "type": "parent"
+  },
+  {
+   "s": "PAST.T.PV.NEN-013",
+   "t": "PAST.T.PV.NEN",
+   "type": "serves"
+  },
+  {
+   "s": "PAST.T.PV.NEN-013",
+   "t": "CH.thuyen",
+   "type": "participants"
+  },
+  {
+   "s": "PAST.T.PV.NEN-013",
+   "t": "FN.thuyen.nhuong",
+   "type": "calls"
+  },
+  {
+   "s": "PAST.T.PV.NEN-013",
+   "t": "TEC.interiority.nen-hoi-tuong",
+   "type": "reflect"
+  },
+  {
+   "s": "PAST.T.PV.NEN-013",
+   "t": "PAST.T.PV.NEN-001",
+   "type": "reflect"
+  },
+  {
+   "s": "PAST.T.PV.NEN-013",
+   "t": "FN.thuyen.cai-goi",
+   "type": "reflect"
+  },
+  {
+   "s": "PAST.T.PV.NEN-013",
+   "t": "PAST.T.PV-001",
+   "type": "reflect"
+  },
+  {
+   "s": "PAST.T.PV.NEN-013",
+   "t": "B.thuyen-029",
+   "type": "belief-out"
+  },
+  {
+   "s": "PAST.T.PV.NEN-013",
+   "t": "PROP-037",
+   "type": "sources"
+  },
+  {
+   "s": "PAST.T.PV.NEN-013",
+   "t": "PROP-037",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.PV.NEN-013",
+   "t": "TEC.interiority.nen-hoi-tuong",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.PV.NEN-014",
+   "t": "PAST.T.PV.NEN",
+   "type": "parent"
+  },
+  {
+   "s": "PAST.T.PV.NEN-014",
+   "t": "PAST.T.PV.NEN",
+   "type": "serves"
+  },
+  {
+   "s": "PAST.T.PV.NEN-014",
+   "t": "CH.thuyen",
+   "type": "participants"
+  },
+  {
+   "s": "PAST.T.PV.NEN-014",
+   "t": "FN.thuyen.nhuong",
+   "type": "calls"
+  },
+  {
+   "s": "PAST.T.PV.NEN-014",
+   "t": "TEC.interiority.nen-hoi-tuong",
+   "type": "reflect"
+  },
+  {
+   "s": "PAST.T.PV.NEN-014",
+   "t": "PAST.T.PV.NEN-001",
+   "type": "reflect"
+  },
+  {
+   "s": "PAST.T.PV.NEN-014",
+   "t": "FN.thuyen.cai-goi",
+   "type": "reflect"
+  },
+  {
+   "s": "PAST.T.PV.NEN-014",
+   "t": "PAST.T.PV-001",
+   "type": "reflect"
+  },
+  {
+   "s": "PAST.T.PV.NEN-014",
+   "t": "B.thuyen-029",
+   "type": "belief-out"
+  },
+  {
+   "s": "PAST.T.PV.NEN-014",
+   "t": "PROP-037",
+   "type": "sources"
+  },
+  {
+   "s": "PAST.T.PV.NEN-014",
+   "t": "PROP-037",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.PV.NEN-014",
+   "t": "TEC.interiority.nen-hoi-tuong",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.PV.NEN-015",
+   "t": "PAST.T.PV.NEN",
+   "type": "parent"
+  },
+  {
+   "s": "PAST.T.PV.NEN-015",
+   "t": "PAST.T.PV.NEN",
+   "type": "serves"
+  },
+  {
+   "s": "PAST.T.PV.NEN-015",
+   "t": "CH.thuyen",
+   "type": "participants"
+  },
+  {
+   "s": "PAST.T.PV.NEN-015",
+   "t": "FN.thuyen.nhuong",
+   "type": "calls"
+  },
+  {
+   "s": "PAST.T.PV.NEN-015",
+   "t": "TEC.interiority.nen-hoi-tuong",
+   "type": "reflect"
+  },
+  {
+   "s": "PAST.T.PV.NEN-015",
+   "t": "PAST.T.PV.NEN-001",
+   "type": "reflect"
+  },
+  {
+   "s": "PAST.T.PV.NEN-015",
+   "t": "FN.thuyen.cai-goi",
+   "type": "reflect"
+  },
+  {
+   "s": "PAST.T.PV.NEN-015",
+   "t": "PAST.T.PV-001",
+   "type": "reflect"
+  },
+  {
+   "s": "PAST.T.PV.NEN-015",
+   "t": "B.thuyen-021",
+   "type": "belief-out"
+  },
+  {
+   "s": "PAST.T.PV.NEN-015",
+   "t": "B.thuyen-029",
+   "type": "belief-out"
+  },
+  {
+   "s": "PAST.T.PV.NEN-015",
+   "t": "PROP-037",
+   "type": "sources"
+  },
+  {
+   "s": "PAST.T.PV.NEN-015",
+   "t": "PROP-037",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.PV.NEN-015",
+   "t": "TEC.interiority.nen-hoi-tuong",
    "type": "link"
   },
   {
@@ -10885,6 +12085,91 @@
   {
    "s": "PAST.T.PV.NEN",
    "t": "PAST.T.PV",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.PV.NEN",
+   "t": "PAST.T.PV.NEN-001",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.PV.NEN",
+   "t": "PAST.T.PV.NEN-002",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.PV.NEN",
+   "t": "PAST.T.PV.NEN-003",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.PV.NEN",
+   "t": "PAST.T.PV.NEN-004",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.PV.NEN",
+   "t": "PAST.T.PV.NEN-005",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.PV.NEN",
+   "t": "PAST.T.PV.NEN-006",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.PV.NEN",
+   "t": "PAST.T.PV.NEN-007",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.PV.NEN",
+   "t": "PAST.T.PV.NEN-008",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.PV.NEN",
+   "t": "PAST.T.PV.NEN-009",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.PV.NEN",
+   "t": "PAST.T.PV.NEN-010",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.PV.NEN",
+   "t": "PAST.T.PV.NEN-011",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.PV.NEN",
+   "t": "PAST.T.PV.NEN-012",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.PV.NEN",
+   "t": "PAST.T.PV.NEN-013",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.PV.NEN",
+   "t": "PAST.T.PV.NEN-014",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.PV.NEN",
+   "t": "PAST.T.PV.NEN-015",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.PV.NEN",
+   "t": "hoc-lieu-pv",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.PV.NEN",
+   "t": "PAST.T-004",
    "type": "link"
   },
   {

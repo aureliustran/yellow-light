@@ -3,7 +3,7 @@ id: PAST.T.PV-001
 kind: event
 parent: "[[PAST.T.PV]]"
 status: proposed
-updated: 2026-12-10
+updated: 2026-12-11
 span: "lớp 6 (2015–16)"
 serves: ["[[PAST.T.PV#^G1]]"]
 event: "Cách ngắn (Switch): kiểm tra Toán hết giờ, anh làm tắt theo cách của mình; cô giơ bài lên, 'Cả lớp xem bạn Thuyên giải.'; anh nghi ngờ, đếm vở bạn, rồi soát lại các cặp dữ kiện cũ trong đầu."
@@ -18,6 +18,7 @@ belief-out: ["[[B.thuyen-021]] (new)", "[[B.thuyen-029]] (new, vế a–d)", "[[
 aliases: [QK.T 1.6]
 sources:
   - "[[PAST.T-008]] (lá cũ, dùng lại 10/12)"
+  - "tác giả 11/12: Switch là lúc anh thôi gạt lời giải đã có từ đêm lớp 3 ([[PAST.T.PV.NEN-001]]); ref R6 ở [[assets/kho/hoc-lieu-pv|hoc-lieu-pv]]"
   - "_archive/tuyen/qua-khu/thuyen.md §1–3"
   - "_archive/tuyen/qua-khu/thuyen-hai-cai-toi.md §2.1"
   - "_archive/tuyen/qua-khu/thuyen-hai-cai-toi.md §2.2 (T3b)"
