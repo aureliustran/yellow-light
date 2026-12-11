@@ -11,9 +11,9 @@ sources:
   - "[[PROP-037]] §4.3 (kho dữ kiện, chốt 10/12)"
   - "tác giả 10/12: kho vào node cụm của pivot (node riêng thay cho cụm nền đầu Q2, [[PROP-037]] §6 câu 7–8)"
 ---
-# PAST.T.PV.NEN · Kho dữ kiện (lớp 4 → lớp 6)
+# PAST.T.PV.NEN · Kho dữ kiện (mảnh đầu lớp 3; lớp 4 → lớp 6)
 
-Node cụm: mỗi dữ kiện của kho ([[PROP-037]] §4.3, dữ kiện 1–16, bỏ 5) là một mảnh, viết theo [[TEC.interiority.nen-hoi-tuong]]: trước Switch không gọi tên, vòng "tại sao" không đóng. Dữ kiện 11 là cảnh 0 của [[PAST.T.PV-001]] (tờ nháp gạch chéo). Khi soát lại ở *Cách ngắn*, mỗi mảnh được gọi lại và khép bằng một câu kết luận ngắn.
+Node cụm: mỗi dữ kiện của kho ([[PROP-037]] §4.3, dữ kiện 1–16, bỏ 5) là một mảnh, viết theo [[TEC.interiority.nen-hoi-tuong]]: trước Switch không gọi tên, vòng "tại sao" không đóng. **Mảnh đầu** (tác giả 11/12): *cảnh xé trang*, lớp 3, ngày thứ mười hai của [[PAST.T.Q1-001]]: trước khi tự tay đưa bản photo, anh xé giữ mấy tờ, trong đó có bài văn ([[PROP-037]] §4.8). Đây là hồi tưởng mở pivot, nối ngay sau cảnh triển lãm; cùng khuôn [[TEC.interiority.nen-hoi-tuong]] (trước Switch: không gọi tên, không kết luận). Dữ kiện 11 là cảnh 0 của [[PAST.T.PV-001]] (tờ nháp gạch chéo). Khi soát lại ở *Cách ngắn*, mỗi mảnh được gọi lại và khép bằng một câu kết luận ngắn.
 
 ## goals
 

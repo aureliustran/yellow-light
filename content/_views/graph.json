@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10",
+ "generated": "2026-12-11",
  "phases": [
   "OPEN",
   "P1",
@@ -3357,7 +3357,7 @@
   {
    "id": "PAST.T.PV.NEN",
    "path": "storylines/PAST/PAST.T/PAST.T.PV/PAST.T.PV.NEN/PAST.T.PV.NEN.md",
-   "title": "PAST.T.PV.NEN · Kho dữ kiện (lớp 4 → lớp 6)",
+   "title": "PAST.T.PV.NEN · Kho dữ kiện (mảnh đầu lớp 3; lớp 4 → lớp 6)",
    "layer": "storylines",
    "kind": "node",
    "status": "proposed",
@@ -7604,6 +7604,11 @@
   },
   {
    "s": "PROP-037",
+   "t": "PAST.T",
+   "type": "link"
+  },
+  {
+   "s": "PROP-037",
    "t": "B.thuyen-027",
    "type": "link"
   },
@@ -7615,11 +7620,6 @@
   {
    "s": "PROP-037",
    "t": "CH.thuyen.voice",
-   "type": "link"
-  },
-  {
-   "s": "PROP-037",
-   "t": "PAST.T",
    "type": "link"
   },
   {
@@ -7674,12 +7674,12 @@
   },
   {
    "s": "PROP-037",
-   "t": "PAST.T.PV",
+   "t": "PAST.T.PV.NEN",
    "type": "link"
   },
   {
    "s": "PROP-037",
-   "t": "PAST.T.PV.NEN",
+   "t": "PAST.T.PV",
    "type": "link"
   },
   {
@@ -10730,6 +10730,11 @@
   {
    "s": "PAST.T.PV.NEN",
    "t": "TEC.interiority.nen-hoi-tuong",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.PV.NEN",
+   "t": "PAST.T.Q1-001",
    "type": "link"
   },
   {
