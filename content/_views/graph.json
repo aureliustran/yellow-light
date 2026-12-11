@@ -13387,6 +13387,16 @@
   },
   {
    "s": "PAST.T",
+   "t": "TEC.interiority.nen-hoi-tuong",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T",
+   "t": "LAW.naming.pov-thuyen",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T",
    "t": "CH.thuyen.voice",
    "type": "link"
   },

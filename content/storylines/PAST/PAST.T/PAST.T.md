@@ -202,7 +202,11 @@ Từ ma trận `_archive/tuyen/README.md` §4. Dấu `†`: mức tác giả đ�
 
 ## voice
 
-- **Quãng 1:** lời kể gọi tên cảm xúc mãnh liệt của đứa trẻ, bằng chữ trẻ con, kèm một kết luận nhân sinh ở mỗi cảnh đỉnh `locked 28/10` (`rules/naming/goi-ten-cam-xuc.md` §4a). Cảnh đỉnh dựng, không tóm; R8 chỉ là dư chấn.
+- **Quãng 1** ([[PAST.T.Q1]] và [[PAST.T.PV]], mầm non → lớp 7; sửa 11/12 theo `rules/naming/goi-ten-cam-xuc.md` §4a sửa 7/12):
+  - **Trước Switch** (Q1; các mảnh `NEN` của PV: đêm sau trận đòn, kho lớp 4–6): không gọi tên cảm xúc, không kết luận nhân sinh. Cảm xúc lên trang bằng giác quan, tự thoại và thân thể ([[TEC.interiority.nen-hoi-tuong]]; [[LAW.naming.pov-thuyen]] `except`). Chữ cụ thể, chữ của đứa trẻ.
+  - **Từ Switch** (*Cách ngắn*, đêm bẻ roi): gọi tên ở chỗ có kết luận nhân sinh, mỗi chương một đỉnh ([[LAW.naming.pov-thuyen]] C1–C3). Được dùng chữ phức tạp ([[CH.thuyen.voice]] `lexicon`).
+  - Cảnh đỉnh (*Mười hai ngày*, đêm sau trận đòn, đêm bẻ roi) dựng, không tóm; R8 chỉ là dư chấn.
+  - Bản 28/10 (thay 11/12): "lời kể gọi tên cảm xúc mãnh liệt của đứa trẻ, bằng chữ trẻ con, kèm một kết luận nhân sinh ở mỗi cảnh đỉnh".
 - **Quãng 2:** tên interlude là cảm xúc anh đè xuống; mở bằng một câu anh viết dở; cắt bên trong interlude bằng đổi bộ từ vựng (DV-012).
 - **Quãng 3:** giọng nền ([[CH.thuyen.voice]]), nấc 7.
 
