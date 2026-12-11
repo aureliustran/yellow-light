@@ -2,7 +2,7 @@
 id: CH.thuyen.voice
 kind: character
 status: locked
-updated: 2026-12-10
+updated: 2026-12-11
 aliases: [giọng Thuyên, giọng nền Thuyên, SCALE.exl, EXL, Nấc-HS, thang hiện sinh]
 exports: []
 parent: "[[CH.thuyen]]"
@@ -128,6 +128,9 @@ Cột cuối sinh từ trường `age` của [[CH.thuyen.beliefs]] (13/11); ni�
 - **Đồ vật của quá khứ:** tủ kính, vỏ gối, bể nước, cái Casio dây rộng.
 - **Đơn vị bún riêu:** quy tiền ra bát bún riêu `proposed`.
 - **Gọi Khánh là "nó"** `locked 10/11`: trong tự thoại và lời kể POV Thuyên, em trai là *nó*, không phải *em*.
+- **Độ phức của chữ theo Switch** (tác giả 11/12): trước Switch, tự thoại và lời kể POV Thuyên dùng chữ cụ thể, chữ của đứa trẻ (kể cả các mảnh NEN của [[PAST.T.PV]]: đêm lớp 3 nghĩ bằng chữ "ác"). Từ Switch (*Cách ngắn*, [[PAST.T.PV-001]]) được dùng từ ngữ phức tạp (trừu tượng, Hán Việt, chữ của người lớn: *hoạch định*, *phương án dự phòng*, *tham vọng*), ở lời kể lẫn tự thoại.
+- **Tham vọng thay ước mơ** (tác giả 11/12): từ đêm bẻ roi, mục tiêu của anh là *tham vọng*: ước mơ có chủ đích, có mục đích, có hình hài rõ ràng, xác định được lợi ích và mất mát, hoạch định được lộ trình và phương án dự phòng ([[B.thuyen-029]] *đánh đổi*). *Ước mơ* chỉ còn ở miệng người khác, ở bài văn nộp cho cô, và ở vũ trụ.
+- **Bài đăng** (tác giả 11/12): trên trang, bài của người dịch trong [[OBJ-002]] gọi là *bài đăng* (có thể giới thiệu một lần là lời tự sự của người dịch); *bài văn* để dành cho bài văn ở trường (lớp 9, *Ước mơ của em*). Tài liệu thiết kế cũ còn chữ "bài văn" cho bài đăng; đọc theo nghĩa này.
 - **Công nhận, thừa nhận thay cho khen** `locked 10/11`: trong tự thoại và lời kể POV Thuyên, lời khen là *sự công nhận*, *sự thừa nhận*; *khen* là *công nhận*, *thừa nhận*.
 - Hai bộ từ vựng (DV-001): **bộ kết quả** (giỏi, mười, giải, thứ mấy, khuyết, sửa, đủ, chấm) là tiếng của thế giới và cái tôi; **bộ chịu đựng** (cố, chịu, mấy cái…) bị khóa, chỉ cái gối dùng (xem [[FN.thuyen.cai-goi]]).
 

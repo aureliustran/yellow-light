@@ -7869,6 +7869,11 @@
   },
   {
    "s": "PROP-037",
+   "t": "PAST.T.PV-002",
+   "type": "link"
+  },
+  {
+   "s": "PROP-037",
    "t": "B.thuyen-027",
    "type": "link"
   },
@@ -7945,11 +7950,6 @@
   {
    "s": "PROP-037",
    "t": "PAST.T.PV-001",
-   "type": "link"
-  },
-  {
-   "s": "PROP-037",
-   "t": "PAST.T.PV-002",
    "type": "link"
   },
   {
@@ -11099,6 +11099,16 @@
   },
   {
    "s": "PAST.T.PV.NEN-001",
+   "t": "PAST.T.PV-002",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.PV.NEN-001",
+   "t": "B.thuyen-029",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.PV.NEN-001",
    "t": "B.thuyen-002",
    "type": "link"
   },
@@ -12295,6 +12305,11 @@
   {
    "s": "PAST.T.PV",
    "t": "PAST.T.PV.NEN",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.PV",
+   "t": "CH.thuyen.voice",
    "type": "link"
   },
   {
@@ -16704,6 +16719,21 @@
   },
   {
    "s": "CH.thuyen.voice",
+   "t": "PAST.T.PV",
+   "type": "link"
+  },
+  {
+   "s": "CH.thuyen.voice",
+   "t": "PAST.T.PV-001",
+   "type": "link"
+  },
+  {
+   "s": "CH.thuyen.voice",
+   "t": "OBJ-002",
+   "type": "link"
+  },
+  {
+   "s": "CH.thuyen.voice",
    "t": "FN.thuyen.cai-goi",
    "type": "link"
   },
@@ -17245,6 +17275,16 @@
   {
    "s": "B.thuyen-029",
    "t": "ART.AX3",
+   "type": "link"
+  },
+  {
+   "s": "B.thuyen-029",
+   "t": "OBJ-002",
+   "type": "link"
+  },
+  {
+   "s": "B.thuyen-029",
+   "t": "PAST.T.PV.NEN-001",
    "type": "link"
   },
   {
@@ -18775,6 +18815,11 @@
   {
    "s": "OBJ-002",
    "t": "FN.thuyen.gat-tinh-thuong",
+   "type": "link"
+  },
+  {
+   "s": "OBJ-002",
+   "t": "B.thuyen-029",
    "type": "link"
   },
   {
