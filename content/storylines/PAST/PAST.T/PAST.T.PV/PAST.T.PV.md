@@ -40,5 +40,6 @@ Pivot **không** nối thẳng sau Q1: mạch hiện tại giữ khoảng cách 
 ## gaps
 
 - `weight`, `style`, `laws`: chưa ghi, theo [[PAST.T]].
+- Học liệu (tác giả chốt 11/12): [[assets/kho/hoc-lieu-pv|hoc-lieu-pv]] (R1–R7, tiêu chí P1–P4); phần đau của đêm lớp 3 dùng M1–M8 ở [[assets/kho/hoc-lieu-q1|hoc-lieu-q1]]. Chưa chạy `GEN.embed`.
 - ~~Cảnh mở~~: **mảnh đầu** của [[PAST.T.PV.NEN]] là đêm sau trận đòn (tác giả 11/12); câu chữ chưa viết.
 - ~~Cách viết nối bài đăng với 021, 029, 027~~: duyệt 10/12, ở [[PROP-037]] §4.8 và [[PAST.T.PV-002]].

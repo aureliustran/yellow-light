@@ -100,6 +100,16 @@
    "effective": ""
   },
   {
+   "id": "hoc-lieu-pv",
+   "path": "assets/kho/hoc-lieu-pv.md",
+   "title": "Kho học liệu · Pivot của Thuyên (PAST.T.PV): sự kiện tương tự ở truyện khác",
+   "layer": "assets",
+   "kind": "",
+   "status": "",
+   "weight": {},
+   "effective": ""
+  },
+  {
    "id": "hoc-lieu-q1",
    "path": "assets/kho/hoc-lieu-q1.md",
    "title": "Kho học liệu · Q1 của Thuyên: sự kiện tương tự ở truyện khác",
@@ -5308,6 +5318,56 @@
    "type": "link"
   },
   {
+   "s": "hoc-lieu-pv",
+   "t": "PAST.T.PV",
+   "type": "link"
+  },
+  {
+   "s": "hoc-lieu-pv",
+   "t": "PAST.T.PV.NEN",
+   "type": "link"
+  },
+  {
+   "s": "hoc-lieu-pv",
+   "t": "PAST.T.PV-001",
+   "type": "link"
+  },
+  {
+   "s": "hoc-lieu-pv",
+   "t": "PAST.T.PV-002",
+   "type": "link"
+  },
+  {
+   "s": "hoc-lieu-pv",
+   "t": "hoc-lieu-q1",
+   "type": "link"
+  },
+  {
+   "s": "hoc-lieu-pv",
+   "t": "FN.thuyen.cai-goi",
+   "type": "link"
+  },
+  {
+   "s": "hoc-lieu-pv",
+   "t": "PROP-003",
+   "type": "link"
+  },
+  {
+   "s": "hoc-lieu-pv",
+   "t": "B.thuyen-024",
+   "type": "link"
+  },
+  {
+   "s": "hoc-lieu-pv",
+   "t": "OBJ-002",
+   "type": "link"
+  },
+  {
+   "s": "hoc-lieu-pv",
+   "t": "TEC.interiority.nen-hoi-tuong",
+   "type": "link"
+  },
+  {
    "s": "hoc-lieu-q1",
    "t": "PROP-003",
    "type": "link"
@@ -5340,6 +5400,31 @@
   {
    "s": "hoc-lieu-q1",
    "t": "OBJ-002",
+   "type": "link"
+  },
+  {
+   "s": "hoc-lieu-q1",
+   "t": "PAST.T.PV.NEN",
+   "type": "link"
+  },
+  {
+   "s": "hoc-lieu-q1",
+   "t": "PAST.T.Q1-001",
+   "type": "link"
+  },
+  {
+   "s": "hoc-lieu-q1",
+   "t": "LAW.naming.pov-thuyen",
+   "type": "link"
+  },
+  {
+   "s": "hoc-lieu-q1",
+   "t": "PAST.T.Q1",
+   "type": "link"
+  },
+  {
+   "s": "hoc-lieu-q1",
+   "t": "hoc-lieu-pv",
    "type": "link"
   },
   {
@@ -10925,6 +11010,16 @@
   {
    "s": "PAST.T.PV",
    "t": "PAST.T.PV.NEN",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.PV",
+   "t": "hoc-lieu-pv",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.PV",
+   "t": "hoc-lieu-q1",
    "type": "link"
   },
   {

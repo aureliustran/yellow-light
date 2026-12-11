@@ -174,6 +174,35 @@ Nov 28, 2026 · @aureliustran. Học liệu cho [[PROP-003]] mục *Q1 · Đề 
 
 ---
 
+## Đêm sau trận đòn (lớp 3, mảnh đầu của [[PAST.T.PV.NEN]]) · bộ M1–M8 `[nghiên cứu 11/12]`
+
+Ref cho `GEN.embed` của đêm sau trận đòn ([[PAST.T.Q1-001]] nhịp 5 → [[PAST.T.PV.NEN]] mảnh đầu). Tác giả chốt 11/12. Lọc theo hướng 19 bản sửa (*ác mà không ai nhận*, câu chữ chờ chốt). Mô tả theo trí nhớ, chưa đối chiếu nguyên tác.
+
+| | Tiêu chí | Nguồn |
+| --- | --- | --- |
+| K1 | Người làm theo logic bình thường (luật nhà, dạy con, đùa), không nhận ra mình ác; không biếm họa | hướng 19 sửa |
+| K2 | Người ngoài coi là chuyện thường, hoặc "nặng tay nhưng không đáng nói" | hướng 19 sửa |
+| K3 | Chỉ người bị hại nhận ra, và nhận bằng cơ thể (trước Switch không gọi tên) | §4a, [[LAW.naming.pov-thuyen]] `except` |
+| K4 | Thế giới nhà, xóm, trường; không cái chết, không bỏ đói kéo dài, không tra tấn | [[PROP-003]], Q1 |
+| K5 | Đỉnh đau đi qua luật "không khóc ra tiếng" và cái gối; "kêu thì bị phạt nặng hơn" | [[PAST.T.Q1]] G1 |
+
+| # | Tình huống (tóm bằng lời mình) | Khớp | Slot |
+| --- | --- | --- | --- |
+| M1 | *Cây cam ngọt của tôi* (Vasconcelos): đêm Noel, cậu bé học một bài hát để bố vui, hát lên thì bị đánh liên tiếp vì lời bài hát hư; cả nhà coi đó là dạy con | K1–K5; thứ trân trọng thành cớ | **ref chính, trung thành**: vật là bài hát, ở Q1 là bản photo |
+| M2 | *Oliver Twist* (Dickens): xin thêm một bát, bị coi là hư hỏng nghiêm trọng, bị nhốt một mình trong buồng tối | K1–K5; kêu thì bị phạt nặng hơn | **đảo** quy mô: nhà tế bần thành buồng ngủ; một câu dạy con thường ngày ép anh cắn gối |
+| M3 | *Thời thơ ấu* (Gorky): nhà có "ngày đánh đòn" như nề nếp; ông đánh cháu đến ngất rồi ngồi cạnh giường kể chuyện đời mình, không xin lỗi | K1–K4 | **nước đi**: người làm đau quay lại như thường, nói chuyện khác |
+| M4 | *Jane Eyre* (Brontë): bị nhốt phòng đỏ vì lỗi không phải của mình; người trong nhà bảo "vì tốt cho cô" | K1–K3, K5 | **nước đi**: bóng tối và một âm nhỏ phóng to |
+| M5 | *David Copperfield* (Dickens): dượng tin vào "cứng rắn", mẹ không cản; đứa trẻ bị nhốt, chỉ nghe tiếng nhà sinh hoạt bên ngoài | K1–K3, K5 | **nước đi**: nhà vẫn sinh hoạt ngoài cửa buồng |
+| M6 | *Những ngày thơ ấu* (Nguyên Hồng): bà cô cười cười hỏi chuyện mẹ, giọng như đùa; đứa bé nén đến nghẹn, không ra tiếng | K1–K5; nén không ra tiếng | **ref chính, đảo**: cuối cảnh không có người mẹ để ôm, cái gối thay vào |
+| M7 | *Kẻ trộm siêu thị* (Kore-eda): cô bé bị "trả về" nhà cha mẹ ruột vì giấy tờ; cảnh cuối ngồi một mình ngoài ban công | K1–K4 | **nước đi cho cảnh kết**: một mình, đếm, đợi; không ai đến |
+| M8 | *Những cú đấm bất tận* (Truffaut): bố mẹ giao con cho cảnh sát "để nó chừa"; trên xe ban đêm, nước mắt chảy mà mặt không đổi | K1–K3, K5 | **nước đi**: nước mắt chảy, mặt bất động, nhìn ánh đèn qua khe cửa |
+
+**Loại:** *Cây cam ngọt* phần người bạn lớn chết, *Terabithia*, *Nobody Knows* phần đứa bé chết, *Mộ đom đóm* (cái chết, K4); *Những người khốn khổ* phần Cosette, *Matilda*, nhà Dursley (biếm họa, K1); *The Florida Project*, *Inside Out*, *Không gia đình* (không có cái ác, K1).
+
+**Cách chạy:** ref chính M1 (trung thành) hoặc M6 (đảo); merge nước đi M2, M5, M4, M8, kết bằng M3, M7. Ba nhánh song song: M1 trung thành, M6 đảo, Merge(M6 + M2) đảo. Thêm khuôn người lớn và nước đi "gạt" từ [[assets/kho/hoc-lieu-pv|hoc-lieu-pv]] R1, R5.
+
+---
+
 ## Kỹ thuật chung rút từ các mục
 
 | Kỹ thuật | Rút từ | Dùng ở Q1 |
