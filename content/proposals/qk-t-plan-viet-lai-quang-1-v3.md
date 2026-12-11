@@ -319,7 +319,6 @@ Giữ bản 2 (QT ch.0), với hai đổi:
 - Như bản 2 §5 (bảng neo `thuyen.md` §1, NT-26, NT-27, đánh số lại, interlude quãng 2).
 - **Câu gối ch.2 đổi** từ *Mười một lần…* sang *Bốn bài…*: sửa `thuyen.md` §6.3, `thuyen-co-may.md` (TB-15), ch.0.
 - **Trục Mang về nhà** (nếu duyệt): thêm vào `thuyen-co-may.md` §6 như cột "Mang về".
-- **Vang ở GĐ2** (đề xuất cho session TH): đứa trẻ từng phải tự tay vứt thứ mình yêu, ở GĐ2 bắt người khác tự tay xóa code của họ.
 
 ## 5. Quy trình
 
