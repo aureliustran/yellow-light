@@ -4754,6 +4754,16 @@
    "effective": ""
   },
   {
+   "id": "B.thuyen-041",
+   "path": "world/characters/thuyen/beliefs/B.thuyen-041.md",
+   "title": "B.thuyen-041",
+   "layer": "world",
+   "kind": "belief",
+   "status": "proposed",
+   "weight": {},
+   "effective": ""
+  },
+  {
    "id": "CH.thuyen.mechanics",
    "path": "world/characters/thuyen/mechanics/CH.thuyen.mechanics.md",
    "title": "CH.thuyen.mechanics · Cỗ máy hiện sinh của Thuyên",
@@ -13207,6 +13217,11 @@
   },
   {
    "s": "PAST.T.Q2",
+   "t": "B.thuyen-041",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.Q2",
    "t": "CH.thuyen",
    "type": "link"
   },
@@ -16562,6 +16577,11 @@
   },
   {
    "s": "CH.thuyen.beliefs",
+   "t": "B.thuyen-041",
+   "type": "link"
+  },
+  {
+   "s": "CH.thuyen.beliefs",
    "t": "ART.AX3",
    "type": "link"
   },
@@ -17118,6 +17138,11 @@
   {
    "s": "CH.thuyen.voice",
    "t": "OBJ-002",
+   "type": "link"
+  },
+  {
+   "s": "CH.thuyen.voice",
+   "t": "B.thuyen-041",
    "type": "link"
   },
   {
@@ -18123,6 +18148,46 @@
   {
    "s": "B.thuyen-040",
    "t": "PAST.T.PV.NEN-001",
+   "type": "link"
+  },
+  {
+   "s": "B.thuyen-041",
+   "t": "CH.thuyen",
+   "type": "character"
+  },
+  {
+   "s": "B.thuyen-041",
+   "t": "CH.thuyen.beliefs",
+   "type": "index"
+  },
+  {
+   "s": "B.thuyen-041",
+   "t": "CH.thuyen.beliefs",
+   "type": "link"
+  },
+  {
+   "s": "B.thuyen-041",
+   "t": "B.thuyen-024",
+   "type": "link"
+  },
+  {
+   "s": "B.thuyen-041",
+   "t": "PAST.T",
+   "type": "link"
+  },
+  {
+   "s": "B.thuyen-041",
+   "t": "B.thuyen-021",
+   "type": "link"
+  },
+  {
+   "s": "B.thuyen-041",
+   "t": "PAST.T.Q2",
+   "type": "link"
+  },
+  {
+   "s": "B.thuyen-041",
+   "t": "B.thuyen-037",
    "type": "link"
   },
   {

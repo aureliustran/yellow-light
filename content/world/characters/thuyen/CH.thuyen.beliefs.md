@@ -70,7 +70,7 @@ Trạng thái: `agreed` cho NT-01 … NT-10 (đã lên trang ở bản v2 cũ, n
 - **root:** B.thuyen-024
 - **axes:** AX7, AX5
 - **definition:** Giá trị con người được cấp từ bên ngoài, qua sự công nhận; người cấp là người cầm thước. Anh dịch nhu cầu được thương thành nhu cầu được công nhận, và từ cấp 2 giành sự công nhận bằng cái cân của mình. Đây là chỗ của AX5 (định giá): ai có quyền đặt giá cho anh.
-- **members:** [[B.thuyen-024]], [[B.thuyen-023]], [[B.thuyen-036]] (`locked 14/11`: "Nhi không có lý do gì để thích mình"; dùng phép tính của [[B.thuyen-010]] từ 6/12, trước đó con của 017), [[B.thuyen-038]] (`proposed 15/11`: người ta đối xử với cái vỏ, con của 024)
+- **members:** [[B.thuyen-024]], [[B.thuyen-023]], [[B.thuyen-036]] (`locked 14/11`: "Nhi không có lý do gì để thích mình"; dùng phép tính của [[B.thuyen-010]] từ 6/12, trước đó con của 017), [[B.thuyen-038]] (`proposed 15/11`: người ta đối xử với cái vỏ, con của 024), [[B.thuyen-041]] (`proposed 11/12`: công trình và cái gậy, kiêu ngạo khác ngạo mạn; con của 024 và 021)
 
 ## C2 · Cái cân
 
