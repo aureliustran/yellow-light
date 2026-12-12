@@ -53,7 +53,7 @@ Ghi 11/12 (tác giả chốt "ghi vào"). Ý của tác giả ghi theo lời tá
   - **Tiếng nói cụ thể** (tác giả chốt 12/12):
     - **Thầy cô bộ môn:** không có đặc quyền riêng; bài khó không dùng để dạy học sinh bình thường. Đặc quyền nằm hết ở học thêm (dưới).
     - **Học thêm, bài tập về nhà:** ở quê thì chắc chắn đi học thêm; anh học thêm lớp đội tuyển, và Lý, Hóa. Học thêm khiến nói chuyện với thầy cô dễ hơn; bài thi sát kiến thức học thêm, nên anh không làm bài tập về nhà và thầy cô không để bụng. Đặc quyền mặc định đủ dùng; không miễn trực nhật. Claude ghi: [[PAST.T.PV.NEN-012]] lớp 6 Lâm học thêm, đề trùng bài học thêm, anh thua; từ lớp 7 anh hưởng chính cơ chế ấy. Người kể không nối.
-    - **Bạn hỏi bài:** những đứa giỏi nhất mỗi đứa có một nhúm người hỏi; anh là một trong số đó, không độc quyền. Không chỉ học sinh lớp mình; kiểm tra cuối kỳ thì có cả lớp khác sang hỏi. Anh không làm bài tập về nhà nên chẳng có gì cho chép. Câu chọc khá chí mạng khi trả lời (thoại Hà Tĩnh, [[STO.ha-tinh]], LAW.dialect.ha-tinh C4): *"Mi học nhiều hơn tau, tau tưởng mi phải biết chơ."* Câu lật sự chăm chỉ của đứa hỏi thành bằng chứng chống lại nó; nói từ vị trí người đã trả giá xong ([[B.thuyen-041]]). Đối tượng của câu chọc: chờ tác giả (Claude nghiêng về đứa ngạo mạn, theo bảng "Với đối thủ").
+    - **Bạn hỏi bài:** những đứa giỏi nhất mỗi đứa có một nhúm người hỏi; anh là một trong số đó, không độc quyền. Không chỉ học sinh lớp mình; kiểm tra cuối kỳ thì có cả lớp khác sang hỏi. Anh không làm bài tập về nhà nên chẳng có gì cho chép. Câu chọc khá chí mạng khi trả lời (thoại Hà Tĩnh, [[STO.ha-tinh]], LAW.dialect.ha-tinh C4): *"Mi học nhiều hơn tau, tau tưởng mi phải biết chơ."* Nói với một cơ số đứa; anh nghĩ nó không để tâm nên mới nói vậy. Trẻ con có lúc đùa vô duyên, khịa đến mức người ta cay cú, và anh không ngoại lệ (tác giả 12/12). Claude đọc: câu lật sự chăm chỉ của đứa hỏi thành bằng chứng chống lại nó; nói từ vị trí người đã trả giá xong ([[B.thuyen-041]]); anh không tính trước vết cay ấy.
     - **Xích mích:** anh đã có lý lẽ cho bản thân, thậm chí là lý lẽ anh biết nó lệch lạc nhưng đối phương không cãi được và người khác phải thừa nhận (chế độ PAST).
     - **Chức vụ:** không giữ ghế nào (lớp trưởng là Hà Phương). Anh không phải gánh trách nhiệm mà còn được tiếng nói và đặc quyền lười. Ngược sân bóng: ở đó anh gánh lỗi mà không được công.
   - **Các trần** (Claude đề xuất): trong môn của mỗi đội có người đứng trên anh; xét từng đội anh thay thế được, nên chỉ có đặc quyền mặc định; giải tỉnh lớp 9 là giải ba; sân bóng không phải kẻ mạnh nhất, hào quang thuộc người khác; thân thể chưa áp đảo ([[PAST.T]] hướng 20).
@@ -80,7 +80,7 @@ Ghi 11/12 (tác giả chốt "ghi vào"). Ý của tác giả ghi theo lời tá
   - "Chắc chắn" lùi xuống "khả năng": anh đang tự thuyết phục. "Yêu mình" trượt khỏi xưng "anh", như nhắc lại lời Vũ.
   - Vũ bơm hão huyền là bản đầu của dòng Vũ ở GĐ1 ("Nó bật đèn xanh, mày lại đứng chờ đèn vàng", [[SOL.VU]]).
   - Lâm ở [[PAST.T.PV.NEN-012]] lớp 6 nhận phần anh định nói rồi thôi ([[FN.thuyen.nhuong]]); lớp 9 nhận cô gái qua tay anh. Người kể không nối.
-- Hà Phương không phải đối thủ (không nằm trong bảng "Với đối thủ"; tác giả 12/12). Chờ tác giả: đề debate; kết cảnh debate.
+- Hà Phương không phải đối thủ (không nằm trong bảng "Với đối thủ"; tác giả 12/12). Đề debate: chốt lúc viết event, hoặc lấy đề liên quan tới một niềm tin anh đã có sẵn lúc ấy (tái sử dụng; tác giả 12/12). Chờ tác giả: kết cảnh debate.
 
 ### Đấu trường và thân thể (tác giả 11/12)
 
