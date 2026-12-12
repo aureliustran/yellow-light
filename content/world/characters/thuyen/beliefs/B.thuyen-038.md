@@ -20,6 +20,7 @@ Cụm: [[CH.thuyen.beliefs#C1 · Công nhận|C1 · Công nhận]]
 - **seen:** `thay`
 - **monologue:**
   - `ngo-nhan` · lớp 6 đến 8: *Chúng nó vẫn là chúng nó, mình vẫn là mình. Chỉ có người mình cao lên, điểm mình cao lên, và bố mình có cái ghế mà giờ chúng nó đã đủ lớn để hiểu. Vậy là trước kia chúng nó không ghét mình; chúng nó ghét một thằng béo lùn. Bây giờ chúng nó cũng không nể mình; chúng nó nể một thằng cao to học giỏi.*
+  - `ngo-nhan` · lớp 9 (áp vào tình cảm; câu chữ ở [[PAST.T.Q2]] Lâm, lớp trưởng và lần quân sư đầu): *Tiểu thư nhà thầu đi thích thằng béo như anh?…*
   - `dien-giai` · lớp 10 đến 11 (giọng phòng kín, xưng "tao"): *Không ai nhìn xuyên qua được vẻ ngoài của người khác, và cũng không ai có nhu cầu làm thế. Người ta phản ứng với thứ người ta nhìn thấy: thứ hạng, hình thể, tiếng tăm. Vậy thì chăm chút cho bên trong là việc không ai trả công. Việc có lợi là giữ cho cái vỏ luôn ở mức mà không ai dám coi thường, và đừng nhầm sự chú ý dành cho cái vỏ với sự quan tâm dành cho mình.*
 - **parent:** B.thuyen-024
 - **other-face:** người đối xử với anh như cũ khi cái vỏ đổi, theo cả hai chiều: không sợ "thằng dữ" lúc anh mạnh, không bỏ đi lúc anh trượt
