@@ -80,7 +80,11 @@ Ghi 11/12 (tác giả chốt "ghi vào"). Ý của tác giả ghi theo lời tá
   - "Chắc chắn" lùi xuống "khả năng": anh đang tự thuyết phục. "Yêu mình" trượt khỏi xưng "anh", như nhắc lại lời Vũ.
   - Vũ bơm hão huyền là bản đầu của dòng Vũ ở GĐ1 ("Nó bật đèn xanh, mày lại đứng chờ đèn vàng", [[SOL.VU]]).
   - Lâm ở [[PAST.T.PV.NEN-012]] lớp 6 nhận phần anh định nói rồi thôi ([[FN.thuyen.nhuong]]); lớp 9 nhận cô gái qua tay anh. Người kể không nối.
-- Hà Phương không phải đối thủ (không nằm trong bảng "Với đối thủ"; tác giả 12/12). Đề debate: chốt lúc viết event, hoặc lấy đề liên quan tới một niềm tin anh đã có sẵn lúc ấy (tái sử dụng; tác giả 12/12). Chờ tác giả: kết cảnh debate.
+- Hà Phương không phải đối thủ (không nằm trong bảng "Với đối thủ"; tác giả 12/12). Đề debate và kết cảnh debate: chốt lúc viết event; đề có thể lấy từ một niềm tin anh đã có sẵn lúc ấy (tái sử dụng; tác giả 12/12). Ứng viên (Claude đề xuất 12/12, `proposed`):
+  - [[B.thuyen-040]] Tham vọng thay ước mơ: đề kiểu *"Should we follow our dreams?"*. Hà Phương (yêu văn hóa phương Tây) đứng phía ước mơ, anh đứng phía mốc; nối bài *Ước mơ của em* ("trần tục").
+  - [[B.thuyen-038]] Người ta đối xử với cái vỏ: đề kiểu *"Do appearances matter?"*. Đặt trước độc thoại "tiểu thư nhà thầu, thằng béo", lời debate về sau cắt lại chính anh.
+  - [[B.thuyen-027]] Kiêng nể giữ người chắc hơn tình thương: đề kiểu *"Is it better to be feared or loved?"*; gai nhất, đúng chế độ PAST.
+  - Kết cảnh: Hà Phương không phải đối thủ nên anh không bắt thừa nhận; hai hướng: thầy phán, hoặc dừng ở cả lớp không hiểu.
 
 ### Đấu trường và thân thể (tác giả 11/12)
 
