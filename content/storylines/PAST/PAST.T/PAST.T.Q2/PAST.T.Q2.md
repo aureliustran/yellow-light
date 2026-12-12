@@ -66,7 +66,7 @@ Ghi 11/12 (tác giả chốt "ghi vào"). Ý của tác giả ghi theo lời tá
 
   > *Tiểu thư nhà thầu đi thích thằng béo như anh? Nó quá mơ hồ, và nếu anh tin rằng cô ấy thích anh nhưng thực tế ngược lại thì nhục vãi cứt. Mà, chắc chắn là không có chuyện đấy, khả năng là đang trêu đùa tình cảm thôi. Dù sao cô ấy cũng là kiểu người dễ yêu đương, sống tình cảm. Thằng Vũ thì suốt ngày bên cạnh bơm thêm hão huyền về việc lớp trưởng yêu mình.*
 
-- **Lần quân sư đầu:** Lâm thích lớp trưởng; anh làm quân sư, Lâm và lớp trưởng yêu nhau ([[FN.thuyen.quan-su]]).
+- **Lần quân sư đầu:** Lâm thích lớp trưởng; anh làm quân sư, Lâm và lớp trưởng yêu nhau ([[FN.thuyen.quan-su]]). Lâm không đoán ra lớp trưởng nghiêng về anh (tác giả 12/12).
 - **Cơ chế** (Claude đọc, tác giả ok 12/12):
   - Lý do không tin là nỗi nhục nếu đọc sai: mầm của "không cho phép mình biết" ở GĐ1 (Nhi). Đây là chặng dự đoán lớp 9 của [[B.thuyen-014]]; lớp 11 xác nhận.
   - Anh tự đo mình bằng cái vỏ (tiểu thư nhà thầu cạnh thằng béo) rồi kết luận thay cô: [[B.thuyen-038]] áp vào tình cảm.
@@ -74,7 +74,7 @@ Ghi 11/12 (tác giả chốt "ghi vào"). Ý của tác giả ghi theo lời tá
   - "Chắc chắn" lùi xuống "khả năng": anh đang tự thuyết phục. "Yêu mình" trượt khỏi xưng "anh", như nhắc lại lời Vũ.
   - Vũ bơm hão huyền là bản đầu của dòng Vũ ở GĐ1 ("Nó bật đèn xanh, mày lại đứng chờ đèn vàng", [[SOL.VU]]).
   - Lâm ở [[PAST.T.PV.NEN-012]] lớp 6 nhận phần anh định nói rồi thôi ([[FN.thuyen.nhuong]]); lớp 9 nhận cô gái qua tay anh. Người kể không nối.
-- Chờ tác giả: tên lớp trưởng; đề debate; ô của lớp trưởng trong bảng "Với đối thủ" và kết cảnh debate; Lâm có đoán ra lớp trưởng nghiêng về anh không.
+- Chờ tác giả: tên lớp trưởng; đề debate; ô của lớp trưởng trong bảng "Với đối thủ" và kết cảnh debate.
 
 ### Đấu trường và thân thể (tác giả 11/12)
 
@@ -111,7 +111,7 @@ Ghi 11/12 (tác giả chốt "ghi vào"). Ý của tác giả ghi theo lời tá
 - **Cách dựng cảnh cười nhạo** (tác giả 11/12; cách dựng event có thể tham khảo, không phải luật chung): ít câu nhưng hàm ý xúc tích; không cắt nghĩa; dài hay ngắn tùy ý.
 - **Bộ ba sân bóng** (tác giả chốt 12/12): Lâm bắt gôn, Vũ đá trung vệ ([[CH.vu]]), anh đá tiền vệ giữa lệch trái; ba người phối hợp được với nhau, thường ép góc đối thủ. Cả ba ở nhóm bóng từ các lớp chọn.
   - **Lâm:** tư duy logic tốt, nhanh nhẹn, khá khôn ngoan trong các mối quan hệ. Anh và Lâm phối hợp tốt. Lâm ở học tập: xem Lâm, lớp trưởng và lần quân sư đầu.
-  - **Vũ, lớp 6:** bạn cùng bàn ngày học đầu tiên cấp 2; là người đầu tiên trong đời hỏi bài anh.
+  - **Vũ, lớp 6:** bạn cùng bàn ngày học đầu tiên cấp 2; là người đầu tiên trong đời hỏi bài anh. Cùng lớp năm lớp 6, khác lớp từ lớp 7 vì trường xếp lại lớp chọn ([[CH.vu]], sửa 12/12).
   - **Vũ dám quát:** anh không hiểu vì sao Vũ không có hào quang mà vẫn dám quát tháo bọn kia. Bọn kia đứa nghe đứa không, nhiều khi dỗi thì đá tệ; nhưng nếu nghe Vũ thì cả đội đá rất ăn ý. Nhiều ý kiến của anh phải để Vũ nói hộ.
   - **Vũ và hộp Milo, lớp 8:** Vũ là đứa đầu tiên nói chuyện gái gú, rồi chủ động đi mua Milo tặng một bạn gái và bị chửi, như một kẻ thua cuộc, nhưng vẫn làm. Anh vừa khịa vừa lắc đầu ngao ngán. Vũ tự tin, đủ tự tin để thử và sai ở những thứ người ta sẽ cười vào mặt khi làm.
   - **Cơ chế** (Claude đọc, tác giả ok 12/12):
