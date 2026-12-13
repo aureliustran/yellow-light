@@ -39,6 +39,25 @@ Ghi 11/12 (tác giả chốt "ghi vào"). Ý của tác giả ghi theo lời tá
 - **Nguồn** (Claude đề xuất; sửa 11/12 theo tác giả): **học vấn đội tuyển** là một nguồn nền (tư duy, bản lĩnh, vị thế; *Học tập*); tin về người (hai danh sách mong muốn, nỗi sợ, [[B.thuyen-031]]); góc nhìn của người xem; tín nhiệm (học giỏi, lăng kính được tin là khách quan); uy với bạn cùng lứa (game, sân bóng). Đặc điểm: việc ác do người khác hoặc luật làm thay ([[PAST]] R6).
 - **Ba chế độ** (Claude đề xuất): phòng thủ với người mạnh hơn hẳn ([[FN.thuyen.di-vong]], bộ phòng thủ với bố mẹ); dẫn dắt người anh cần dùng ([[FN.thuyen.quan-su]], [[B.thuyen-009]]); hạ kẻ dùng sức đè người (gài thế, [[B.thuyen-037]], [[V.thuyen-013]]). Quy trình chung: đặt mục đích có hình hài ([[B.thuyen-040]]) → đọc người và đọc luật → tính lợi, mất, chọn phần thiệt lời nhất ([[FN.thuyen.ung-pho]]) → chọn chế độ → lộ trình và dự phòng ([[FN.thuyen.hai-to-nhap]]) → tay sạch.
 - **Đọc luật ngầm của trường** (tác giả 11/12): chạy vài môn quan trọng thì trường nâng điểm và ngó lơ gian lận (xem sách) ở môn phụ, vì học sinh đội tuyển mang thành tích về cho trường; anh làm theo [[FN.thuyen.luoi-co-chon-loc]] và [[FN.thuyen.tu-quyet]] (không sợ sai). Claude đề xuất: đối với lá 5b Q1 (cho xem bài thì bị thu); ưu ái đến từ thành tích của anh, không từ chức danh của bố; mất ở lớp 11 khi trượt giải.
+- **Khuếch đại qua nhiều sân chơi** (tác giả chốt 13/12):
+  - **Tổ hợp:** người ta đánh giá kiểu "thằng này vừa giỏi…, vừa giỏi…, vừa làm được…". Việc giải quyết mọi thứ một cách độc lập, ít khi phụ thuộc người khác và nhiều khi còn phải gánh, tạo nên khí chất. Đứa học giỏi muốn chơi thể thao thường phải phụ thuộc đứa chơi thể thao tốt sẵn và khó hướng dẫn hơn: yếu bẩm sinh do mất cân bằng giữa học và tập luyện từ bé. Anh độc lập, tự học nhiều thứ và giỏi nhiều thứ.
+  - **Lời nói liên lĩnh vực:** khi nói chuyện, anh nối được thông tin từ nhiều sân chơi với nhau; người nghe không phải nghe một thằng mọt sách nói về cách đá bóng. Hiểu biết liên lĩnh vực cho anh giao tiếp được với một lượng lớn người từ nhiều sân chơi; người ở sân này ấn tượng với hiểu biết của anh ở sân khác, vì anh giải thích theo cách hiểu của sân này. Trước đó anh đã có vai trò và vị thế cụ thể ở sân này làm nền móng: người ta đã có sự công nhận cơ bản với anh trong sân.
+  - **Tầng người nghe:** nhiều người, có thể đa số, không làm tốt dù chỉ ở một sân; với họ oách ở một sân đã ấn tượng, nên anh oách ở nhiều sân. Ghép với lượng người anh nói chuyện được ở trên.
+
+    | Tầng | Thấy gì ở anh | Ví dụ |
+    | --- | --- | --- |
+    | Không giỏi sân nào (đa số) | ngước nhìn; một sân đã ấn tượng | phần đông lớp, khối, nhóm bóng |
+    | Giỏi một sân | ấn tượng với hiểu biết sân khác, giải thích theo khung của sân mình; vị thế của anh trong sân làm nền | đứa đá công hay nhất, đứa giỏi Liên Quân |
+    | Giỏi nhiều sân (hiếm) | thấy tổ hợp, và thấy các trần | Lâm, Hà Phương, đàn anh từ lò |
+
+  - **Cơ chế** (Claude đọc, tác giả ok 13/12):
+    - Từng sân anh thay thế được, tổ hợp thì không: "duy nhất, không phải mạnh nhất" kéo từ hai đội tuyển ra mọi sân chơi. Ba mức công nhận (sân bóng ngầm, Liên Quân đo được, học tập thể chế) cộng dồn.
+    - Vòng lặp: vị thế ở sân A → lời về sân B được nghe trong sân A → ấn tượng → vị thế ở A dày thêm. Thằng mọt sách nói đúng về bóng đá không ai nghe vì không có chỗ đứng: bằng chứng cấp 2 của [[B.thuyen-033]].
+    - Nguồn năng lực: Toán (nối thông tin không liên quan), tiếng Anh (nhân sinh quan qua logic), đọc người qua bóng (biết người nghe hiểu theo khung nào); cùng gốc [[FN.thuyen.quan-su]]. Mầm hòa khí về sau (lab, đội bóng, pickup).
+    - Khuếch đại là ấn tượng nhân số người nghe; ba tầng là ba mức công nhận nhìn từ phía người nghe. Đa số ngước nhìn làm khí chất dày, nhưng chỉ tầng 2, 3 thấy anh giỏi đến đâu.
+    - Đúng một nửa: người ta ấn tượng với hiểu biết của anh, không phải với anh ([[B.thuyen-023]]); phản ứng với tổ hợp nhìn thấy ([[B.thuyen-038]]). Hào quang càng rộng càng mỏng: mầm của "thứ dựng bằng hào nhoáng" sụp sau lớp 11 ([[PAST.T]]).
+    - Trên trang, câu "vừa…, vừa…" là lời người khác; người kể không liệt kê.
+  - Chờ tác giả: ai nói câu "vừa…, vừa…" (bạn, thầy cô, phụ huynh); ghép tính độc lập vào nền [[B.thuyen-041]] như một cái giá đã trả (gốc: không ai dạy, PAST R5; lời không được tin, [[B.thuyen-001]]; tự tra từ khóa, [[PAST.T.PV.NEN-016]]); nối "độc lập nên không điều phối" với giải sân 7 (gánh được thì không cần nhờ, không nhờ thì không biết dẫn; mầm lớp 11).
 
 ### Học tập (tác giả chốt 11/12)
 
@@ -160,6 +179,6 @@ Ghi 11/12 (tác giả chốt "ghi vào"). Ý của tác giả ghi theo lời tá
 - Chờ tác giả: lớp 7 cãi mẹ chuyện ăn ([[PAST.T.PV.NEN-004]]) rồi thua; hồ bơi (bể bơi lắp ghép dạy bơi hè, kiểm bối cảnh); từ video vũ trụ sang NBA (K12; gốc video vũ trụ từ lớp 3, [[PAST.T.PV.NEN-016]]); sân thị trấn là trường anh học hay chỗ anh đạp xe tới; bóng rổ lớp 9 là chỗ xả hay việc tính có lời khi cùng năm thi chuyên; môn chuyên cấp 2; cảnh xem sách bị thầy lờ đi.
 - Chờ tác giả (Claude đề xuất 11/12): bảng chuyển năng lực thành quyền lực (nhận dạng pattern → đoán phản ứng, gài thế; kết nối thông tin → nắm tin, định hình góc nhìn; logic, phản biện, diễn đạt → lời có trọng lượng; vị thế đội tuyển → tín nhiệm thể chế; bản lĩnh → uy, người đi theo; tiếng Anh, nhân sinh quan → vốn thông tin) và cảnh mẫu gài thế ghép đủ năng lực; (chia bài giải, sửa sai trước mặt thầy cô: bỏ 12/12, anh không làm bài tập về nhà, thầy cô bộ môn không có đặc quyền riêng); mốc thể diện với bố mẹ (giải lớp 7 chưa thành đòn bẩy, sau đêm bẻ roi mới thành); (miễn trực nhật: bỏ 12/12, không miễn).
 - Tiếng nói trong trường lớp và người đứng trên ở hai đội: đã chốt 12/12 (Học tập, Tiếng nói cụ thể; Lâm, Hà Phương).
-- Để sau (tác giả 12/12): quyền lực mềm từ nhiều sân chơi kết hợp, khuếch đại lẫn nhau.
+- Quyền lực mềm khuếch đại qua nhiều sân chơi: đã chốt 13/12 (Quyền lực mềm, Khuếch đại).
 - Kiểm bối cảnh: ngày Liên Quân ra mắt ở Việt Nam; chức năng xem lại trận của Liên Quân có từ 2017–18 chưa (nếu chưa: quay màn hình).
 - Chưa có lá.
