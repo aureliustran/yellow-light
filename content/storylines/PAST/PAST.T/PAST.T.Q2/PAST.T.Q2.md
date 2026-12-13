@@ -80,10 +80,7 @@ Ghi 11/12 (tác giả chốt "ghi vào"). Ý của tác giả ghi theo lời tá
   - "Chắc chắn" lùi xuống "khả năng": anh đang tự thuyết phục. "Yêu mình" trượt khỏi xưng "anh", như nhắc lại lời Vũ.
   - Vũ bơm hão huyền là bản đầu của dòng Vũ ở GĐ1 ("Nó bật đèn xanh, mày lại đứng chờ đèn vàng", [[SOL.VU]]).
   - Lâm ở [[PAST.T.PV.NEN-012]] lớp 6 nhận phần anh định nói rồi thôi ([[FN.thuyen.nhuong]]); lớp 9 nhận cô gái qua tay anh. Người kể không nối.
-- Hà Phương không phải đối thủ (không nằm trong bảng "Với đối thủ"; tác giả 12/12). Đề debate và kết cảnh debate: chốt lúc viết event; đề có thể lấy từ một niềm tin anh đã có sẵn lúc ấy (tái sử dụng; tác giả 12/12). Ứng viên (Claude đề xuất 12/12, `proposed`):
-  - [[B.thuyen-040]] Tham vọng thay ước mơ: đề kiểu *"Should we follow our dreams?"*. Hà Phương (yêu văn hóa phương Tây) đứng phía ước mơ, anh đứng phía mốc; nối bài *Ước mơ của em* ("trần tục").
-  - [[B.thuyen-038]] Người ta đối xử với cái vỏ: đề kiểu *"Do appearances matter?"*. Đặt trước độc thoại "tiểu thư nhà thầu, thằng béo", lời debate về sau cắt lại chính anh.
-  - [[B.thuyen-027]] Kiêng nể giữ người chắc hơn tình thương: đề kiểu *"Is it better to be feared or loved?"*; gai nhất, đúng chế độ PAST.
+- Hà Phương không phải đối thủ (không nằm trong bảng "Với đối thủ"; tác giả 12/12). Đề debate và kết cảnh debate: chốt lúc viết event (tác giả 12/12). Sửa 13/12 (tác giả): đề **không** liên quan tới niềm tin và không xoáy sâu vào quan điểm nhiều mâu thuẫn, đúng tinh thần debate cấp 2. Hà Phương ngôn ngữ trôi chảy nhưng ý tưởng nông, dễ trình bày, không phản biện sâu được. Chỗ khác là anh: niềm tin của anh làm **cơ sở phản biện**, chọc sâu vào phía mâu thuẫn của đề bằng lý lẽ khách quan và những hành vi đầy mâu thuẫn xảy ra thường ngày mà không ai muốn thừa nhận; giọng phê phán, mỉa mai, châm biếm. Nhiều niềm tin cùng được dùng (ứng viên: [[B.thuyen-038]] cái vỏ, [[B.thuyen-040]] tham vọng thay ước mơ, [[B.thuyen-027]] kiêng nể và tình thương). Ứng viên đề kiểu sách giáo khoa (Claude đề xuất 13/12, `proposed`): *Should homework be banned?* (anh không làm bài tập về nhà); *Is social media good for teenagers?*; *Should students wear uniforms?*; *City life or country life?*
   - Kết cảnh: Hà Phương không phải đối thủ nên anh không bắt thừa nhận; hai hướng: thầy phán, hoặc dừng ở cả lớp không hiểu.
 
 ### Đấu trường và thân thể (tác giả 11/12)
