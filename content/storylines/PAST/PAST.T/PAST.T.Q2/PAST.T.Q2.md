@@ -66,6 +66,14 @@ Ghi 11/12 (tác giả chốt "ghi vào"). Ý của tác giả ghi theo lời tá
     - [[B.thuyen-037]] đổi dạng ở Q2: lớp 6–7 anh làm kẻ trêu mình bẽ mặt; lớp 7–9 khỏi cần hạ. Cái thích trong vế "che" (hạ để bớt đau, [[FN.thuyen.nhien-lieu]]) không được ăn: cái "thiếu thiếu". Đó là lực đẩy sang chặng khuếch đại ở [[PAST.T.Q3]], nơi định nghĩa "kẻ đè người" nở ra theo nhu cầu.
     - Hệ thần kinh chạy bằng thử thách ([[PAST.T]]): chiến lược người lớn gặp trẻ con nghĩ đơn giản thì chán; đẩy về sân khó hơn (thi chuyên, [[B.thuyen-040]]).
     - Bạo lực loại khỏi Q2 vì vị thế; "quyền lực cứng" ở Q2, nếu có, không phải nắm đấm.
+- **Người đi theo** (tác giả chốt 13/12): không thể hoạt động như nhà cầm quân. Người ta thấy quan điểm nhân sinh của anh rất rộng, tư duy liên lĩnh vực của anh phát tác dụng trong vấn đề của họ; hỏi bài sau bài thi là điển hình. Mọi người không coi anh là nhà cầm quân: khi họ có vấn đề thì tìm đến anh, hoặc việc anh làm vô tình giải quyết được vấn đề của người khác, hoặc anh gánh được họ. Bản chất họ không đi theo anh như một thể chế; trong thời điểm phù hợp họ theo anh, vì anh có chìa khóa cho vấn đề của họ, hoặc có khả năng định hướng cho sự mông lung, vô định của họ.
+  - **Cơ chế** (Claude đọc, tác giả ok 13/12):
+    - Khớp: không điều phối (giải sân 7), độc lập (Khuếch đại), không chức vụ, không gánh trách nhiệm (Tiếng nói cụ thể). Người ta theo vấn đề, không theo vị trí.
+    - Mầm cấp 2 của [[B.thuyen-023]] (`locked`, tuổi đại học): dạng thô, anh chưa tự nói ra. Không sửa B-023.
+    - Định hướng cho sự mông lung: anh đưa cho người khác thứ chính anh đã chọn ở lớp 7, tham vọng có mốc ([[B.thuyen-040]]); cùng gốc [[FN.thuyen.quan-su]], lần quân sư cho Lâm; về sau dạy Nhi, giáo án Tin, quân sư cho Phong ([[B.thuyen-026]]).
+    - Vô tình giải quyết là mặt tích cực của tay sạch: ở gậy gãy thực tế đâm hộ, ở đây việc anh làm vô tình đỡ hộ; cả hai anh không chủ đích ra tay.
+    - Đúng một nửa: theo kiểu giao dịch; vấn đề xong thì đi, lượng lớn mà không ai ở lại. Mầm lớp 11: hết chìa khóa (trượt giải, nền làm bằng công nhận rút đi) thì người ta thôi tìm đến; khác "thứ dựng bằng việc làm chung" ở lại sau cú gãy ([[PAST.T]]).
+  - Claude đề xuất, chờ tác giả: đối với Vũ. Theo Vũ là theo một người dẫn (bọn kia nghe Vũ quát thì đá ăn ý); theo anh là theo một cái chìa khóa.
 
 ### Học tập (tác giả chốt 11/12)
 
