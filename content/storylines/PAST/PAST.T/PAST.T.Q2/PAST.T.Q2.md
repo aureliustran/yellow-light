@@ -57,7 +57,7 @@ Ghi 11/12 (tác giả chốt "ghi vào"). Ý của tác giả ghi theo lời tá
     - Khuếch đại là ấn tượng nhân số người nghe; ba tầng là ba mức công nhận nhìn từ phía người nghe. Đa số ngước nhìn làm khí chất dày, nhưng chỉ tầng 2, 3 thấy anh giỏi đến đâu.
     - Đúng một nửa: người ta ấn tượng với hiểu biết của anh, không phải với anh ([[B.thuyen-023]]); phản ứng với tổ hợp nhìn thấy ([[B.thuyen-038]]). Hào quang càng rộng càng mỏng: mầm của "thứ dựng bằng hào nhoáng" sụp sau lớp 11 ([[PAST.T]]).
     - Trên trang, câu "vừa…, vừa…" là lời người khác; người kể không liệt kê.
-  - Chờ tác giả: ai nói câu "vừa…, vừa…" (bạn, thầy cô, phụ huynh); ghép tính độc lập vào nền [[B.thuyen-041]] như một cái giá đã trả (gốc: không ai dạy, PAST R5; lời không được tin, [[B.thuyen-001]]; tự tra từ khóa, [[PAST.T.PV.NEN-016]]); nối "độc lập nên không điều phối" với giải sân 7 (gánh được thì không cần nhờ, không nhờ thì không biết dẫn; mầm lớp 11).
+  - Chốt lúc viết event (tác giả 13/12): ai nói câu "vừa…, vừa…" (bạn, thầy cô, phụ huynh); ghép tính độc lập vào nền [[B.thuyen-041]] như một cái giá đã trả (gốc: không ai dạy, PAST R5; lời không được tin, [[B.thuyen-001]]; tự tra từ khóa, [[PAST.T.PV.NEN-016]]); nối "độc lập nên không điều phối" với giải sân 7 (gánh được thì không cần nhờ, không nhờ thì không biết dẫn; mầm lớp 11).
 
 ### Học tập (tác giả chốt 11/12)
 
