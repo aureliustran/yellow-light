@@ -73,7 +73,6 @@ Ghi 11/12 (tác giả chốt "ghi vào"). Ý của tác giả ghi theo lời tá
     - Định hướng cho sự mông lung: anh đưa cho người khác thứ chính anh đã chọn ở lớp 7, tham vọng có mốc ([[B.thuyen-040]]); cùng gốc [[FN.thuyen.quan-su]], lần quân sư cho Lâm; về sau dạy Nhi, giáo án Tin, quân sư cho Phong ([[B.thuyen-026]]).
     - Vô tình giải quyết là mặt tích cực của tay sạch: ở gậy gãy thực tế đâm hộ, ở đây việc anh làm vô tình đỡ hộ; cả hai anh không chủ đích ra tay.
     - Đúng một nửa: theo kiểu giao dịch; vấn đề xong thì đi, lượng lớn mà không ai ở lại. Mầm lớp 11: hết chìa khóa (trượt giải, nền làm bằng công nhận rút đi) thì người ta thôi tìm đến; khác "thứ dựng bằng việc làm chung" ở lại sau cú gãy ([[PAST.T]]).
-  - Claude đề xuất, chờ tác giả: đối với Vũ. Theo Vũ là theo một người dẫn (bọn kia nghe Vũ quát thì đá ăn ý); theo anh là theo một cái chìa khóa.
 
 ### Học tập (tác giả chốt 11/12)
 
