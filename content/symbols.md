@@ -2,7 +2,7 @@
 
 Sinh bởi `npm run canon:check`. Không sửa tay. Mã → file → một câu. Mã viết trong backtick để file này không tạo cạnh trong đồ thị.
 
-Có phần đầu (frontmatter): 411 file. Chưa chuyển sang khuôn mới (legacy): 113 file.
+Có phần đầu (frontmatter): 412 file. Chưa chuyển sang khuôn mới (legacy): 113 file.
 
 | Mã | Loại | Trạng thái | File | Tóm tắt |
 | --- | --- | --- | --- | --- |
@@ -63,6 +63,7 @@ Có phần đầu (frontmatter): 411 file. Chưa chuyển sang khuôn mới (leg
 | `CFG.statuses` | `config` | `proposed` | `config/statuses.md` | Mỗi dòng, mỗi file mang một trạng thái. Trạng thái là mức ổn định: tầng nào dựa vào tầng nào thì không được ổn định hơn nó. |
 | `CH.diep-anh` | `character` | `proposed` | `world/characters/diep-anh/CH.diep-anh.md` | Đồng minh của Thuyên, cùng lập phe từ đầu. Con nhà giàu thật từng ngã, ngồi một cái ghế do người khác xếp; nghĩ mình là người chơi cầm lá… |
 | `CH.khai` | `character` | `proposed` | `world/characters/khai/CH.khai.md` | Anh trai Nhi, người kế vị Astrea. Người duy nhất trong nhà nghe Nhi nói hết câu, và là người dọn mọi chuyện cho cô; dạy cô sự khéo. Ở tuy… |
+| `CH.lam` | `character` | `proposed` | `world/characters/lam/CH.lam.md` | Bạn cấp 2 của Thuyên, một trong bộ ba sân bóng (với Vũ). Top 1 đội Toán, con nhà giàu, lớn lên trong tự do khám phá có bố mẹ giám sát. Nh… |
 | `CH.nhi` | `character` | `agreed` | `world/characters/nhi/CH.nhi.md` | Nữ chính. Tiểu thư nổi loạn trong một gia đình siêu giàu luôn sắp đặt chỗ ngồi cho cô; trạng thái mặc định là "ranh con" (khéo léo cộng đ… |
 | `CH.nhi.beliefs` | `character` | `locked` | `world/characters/nhi/CH.nhi.beliefs.md` | Khuôn hai lớp (`schemas/belief.md`): lớp định nghĩa (bắt buộc) và tự thoại (tùy chọn, là công cụ thiết kế, chép lên trang là tùy chọn). M… |
 | `CH.nhi.mechanics` | `character` | `agreed` | `world/characters/nhi/mechanics/CH.nhi.mechanics.md` | Chữ ký mọi hàm, mỗi hàm một dòng. Thân từng hàm ở `FN.nhi.<tên>.md` trong thư mục này. |

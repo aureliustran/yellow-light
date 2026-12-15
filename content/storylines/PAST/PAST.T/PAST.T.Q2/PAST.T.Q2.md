@@ -148,7 +148,7 @@ Ghi 11/12 (tác giả chốt "ghi vào"). Ý của tác giả ghi theo lời tá
 
   > *Tiểu thư nhà thầu đi thích thằng béo như anh? Nó quá mơ hồ, và nếu anh tin rằng cô ấy thích anh nhưng thực tế ngược lại thì nhục vãi cứt. Mà, chắc chắn là không có chuyện đấy, khả năng là đang trêu đùa tình cảm thôi. Dù sao cô ấy cũng là kiểu người dễ yêu đương, sống tình cảm. Thằng Vũ thì suốt ngày bên cạnh bơm thêm hão huyền về việc lớp trưởng yêu mình.*
 
-- **Lần quân sư đầu:** Lâm thích lớp trưởng; anh làm quân sư, Lâm và lớp trưởng yêu nhau ([[FN.thuyen.quan-su]]). Lâm không đoán ra lớp trưởng nghiêng về anh (tác giả 12/12).
+- **Lần quân sư đầu:** Lâm thích lớp trưởng; anh làm quân sư, Lâm và lớp trưởng yêu nhau ([[FN.thuyen.quan-su]]). Lâm không đoán ra lớp trưởng nghiêng về anh (tác giả 12/12). Sau cấp 2 Lâm và Hà Phương sang Mỹ du học, vẫn giữ liên lạc với anh; chuyện hai người sau đó để mở (tác giả 15/12, [[CH.lam]]).
 - **Cơ chế** (Claude đọc, tác giả ok 12/12):
   - Lý do không tin là nỗi nhục nếu đọc sai: mầm của "không cho phép mình biết" ở GĐ1 (Nhi). Đây là chặng dự đoán lớp 9 của [[B.thuyen-014]]; lớp 11 xác nhận.
   - Anh tự đo mình bằng cái vỏ (tiểu thư nhà thầu cạnh thằng béo) rồi kết luận thay cô: [[B.thuyen-038]] áp vào tình cảm.
@@ -175,10 +175,10 @@ Ghi 11/12 (tác giả chốt "ghi vào"). Ý của tác giả ghi theo lời tá
 
 | Lớp | Thân thể | Đấu trường |
 | --- | --- | --- |
-| 7 (2016–17) | thử nhiều môn: chạy bộ vì nghe bảo giảm cân nhanh, nguyền rủa chính mình (nặng, chậm, quãng ngắn, về còn ăn; sau khi biết chế độ ăn ảnh hưởng); chuyển đạp xe; hè có thể học bơi ở hồ bơi mới mở ở trường | phản kháng mãnh liệt, chưa có kết quả |
+| 7 (2016–17) | thử nhiều môn: chạy bộ vì nghe bảo giảm cân nhanh, nguyền rủa chính mình (nặng, chậm, quãng ngắn, về còn ăn; sau khi biết chế độ ăn ảnh hưởng); chuyển đạp xe; hè học bơi (Bơi) | phản kháng mãnh liệt, chưa có kết quả; cuối lớp 7 bóng rổ 3 chọi 3 ở nhà Lâm |
 | 8 (2017–18) | duy trì đạp xe; ăn nhiều đã có chỗ tiêu, người cao lên nên bắt đầu bớt; vẫn bế tắc | Liên Quân (ra 2016, hot từ 2017); sân bóng |
-| 9 (2018–19) | bóng rổ ở sân vận động trường cấp 2 thị trấn: bảng rổ dựng lại, vạch không kẻ | thi chuyên |
-| 10 | vẫn chơi gà ([[PAST.T.Q3]]) | |
+| 9 (2018–19) | tập bóng rổ một mình ở sân vận động trường cấp 2 thị trấn: bảng rổ dựng lại, vạch không kẻ; vẫn đánh ở nhà Lâm | thi chuyên |
+| 10 | vẫn chơi gà ([[PAST.T.Q3]]): quen luật rừng, chưa đánh với người tập bài bản, đánh đúng luật | |
 
 - **Leo có thua** (tác giả chốt 15/12; mỗi đấu trường thắng được trả giá ở chỗ khác, không có một lần thua mất mặt duy nhất):
 
@@ -192,6 +192,15 @@ Ghi 11/12 (tác giả chốt "ghi vào"). Ý của tác giả ghi theo lời tá
   | Ở nhà | thắng lý | không ai chịu; không có quyền lực |
 
 - **Vì sao bế tắc** (tác giả): anh quá mạnh thì thành quyền lực tuyệt đối.
+- **Bơi** (tác giả chốt 15/12): hè lớp 7 (2017) trường mở một hồ bơi dạng bể chứa và mở lớp học bơi; anh đăng ký. Vai rộng, sải tay tương đối dài là lợi thế. Claude đọc (chưa duyệt riêng): bố mẹ cho vì an toàn (phòng đuối nước), cùng khuôn "khoác một công dụng" với điện thoại; lần đầu thân hình là vốn chứ không là gánh: chạy bộ nguyền rủa mình vì nặng, xuống nước thì nổi, sải dài; chạy "nghe bảo" trước đêm bẻ roi, bơi tự đăng ký sau ([[B.thuyen-040]]); môn cá nhân, không khán giả, thuộc thân thể chứ không phải đấu trường quyền lực; sải tay và vai mang sang bóng rổ. Người kể không nói.
+- **Nhà Lâm** (tác giả chốt 15/12; [[CH.lam]]): Lâm con nhà giàu, đam mê Toán và các môn tự nhiên từ nhỏ, theo cách tự do khám phá có bố mẹ giám sát. Lâm hay rủ anh và Vũ sang nhà leo rank cùng hoặc học; lúc ôn đề đội tuyển thì kèm Vũ luôn. Từ cuối lớp 7.
+  - **Bóng rổ:** nhà Lâm rộng, đủ một nửa sân bê tông có cột rổ và kẻ vạch 3 điểm, đủ đánh 3 chọi 3. Rủ mấy đứa trong lớp; hôm nào không đá bóng thì đánh bóng rổ, chơi luật rừng. Lớp 9 anh tập thêm một mình ở sân thị trấn: đã có một khoảng thời gian gắn bó làm lý do để tập tiếp.
+  - **NBA:** nhà Lâm có TV xịn, gói cước xem được NBA, nên mấy đứa xem từ đấy. Thời Cavaliers và Warriors ở đỉnh, nhiều trận kinh điển viết được: Finals 2016 (Lâm kể lại; Lâm fan Steph Curry), Finals 2017, Christmas 2017, Finals 2018. Anh thần tượng Kyrie ([[CH.thuyen]] lối chơi Kyrie).
+  - Claude đọc (chưa duyệt riêng):
+    - Lâm là cái thước bố mẹ dùng ở lớp 6 ([[PAST.T.PV.NEN-012]], [[B.thuyen-030]]); sang nhà Lâm anh thấy tận mắt "để thời gian cho nó khám phá" (xem Điện thoại). Người kể không nối.
+    - Quyền lực của Lâm là chỗ chơi (sân, TV, chủ nhà rủ ai), đứng cạnh quyền lực bằng năng lực của anh.
+    - Fan Curry kể Finals 2016 là kể một trận thua; tâm điểm là cú ba điểm của Kyrie ở game 7 qua tay Curry. Hè 2017 Kyrie đòi rời cái bóng LeBron để tự gánh một đội, đúng lúc Q2 bắt đầu; ở sân bóng hào quang thuộc người khác. Người kể không nối.
+    - Giờ Việt Nam: Finals rơi vào sáng hè, xem trực tiếp được; Christmas game là sáng 26/12, ngày đi học, xem lại. Highlight YouTube trên điện thoại là phần anh tự xem thêm ([[PAST.T.PV.NEN-016]]).
 - **Tập luyện trả quả khác dự định** (tác giả): chưa giảm cân ngay, nhưng chân theo kịp suy nghĩ, cơ thể linh hoạt hơn, cảm được sự di chuyển. Claude đề xuất: tập luyện cho nền, đá nhiều trận mài bước chân; chạy bộ "nghe bảo" trước đêm bẻ roi, bơi sau, đối chiếu ước mơ và tham vọng ([[B.thuyen-040]]).
 - **Liên Quân** (tác giả): kẻ mạnh được định nghĩa theo lý tưởng trẻ con: kỹ năng, di chuyển, đọc tình huống, call team, team không nghe thì chửi, rồi dùng kỹ năng và đọc vị đàn áp đối phương. Gán được "kẻ mạnh" thì các quyền lực mềm khác (học lực…) dễ được củng cố. Tác giả 11/12: Liên Quân giống bóng rổ ở điểm mắt xích mạnh (xem *Sang bóng rổ*): một người gánh được cả trận, hào quang về người gánh. Anh chơi trên điện thoại riêng từ lớp 8 (Đội tuyển thành phố, 15/12). Claude đề xuất: game có bảng điểm nên đóng góp đo được, không bị đổ lỗi bừa; acc nối sang bán acc ở lớp 10 ([[PAST.T.Q3]]). (Sửa 11/12, tác giả: học tập không chỉ được củng cố mà tự là một yếu tố nền của quyền lực, xem *Học tập*; game và sân bóng thêm uy với bạn cùng lứa.)
 - **Replay** (tác giả chốt 11/12): bảng điểm, replay trận đấu là cơ sở để anh blame đồng đội. Anh sẵn sàng đàn áp, chửi những đứa cái tôi cao, hay tự ái; đứa tự nhận lỗi thì anh nói nhẹ nhàng hơn. Claude đề xuất (tác giả lấy): lăng kính khách quan thành vũ khí ([[PAST.T]] hướng 3, [[B.thuyen-021]]); lật ngược sân bóng: không có replay thì anh bị blame, có replay thì anh blame (hướng 16 ở hai đầu); anh bắt người khác theo luật của chính mình ([[FN.thuyen.tu-quyet]]: sai thì nhận, không chối), một điều luật của bộ luật riêng: mục tiêu là đứa không nhận lỗi, không phải đứa chơi dở.
@@ -236,7 +245,7 @@ Ghi 11/12 (tác giả chốt "ghi vào"). Ý của tác giả ghi theo lời tá
     - Không phạm định nghĩa bất bại ([[PAST.T]]): anh không thua trong đối đầu, đội thua. Lần đầu anh thấy giới hạn của việc làm một mình.
     - Lối "chọn tập thể tốt hơn" không có thật ở cấp huyện: vũng bùn là của cả huyện, chỉ mở khi rời huyện (thi chuyên). Lối "chỉnh đốn tư tưởng" lớp 8 anh chưa làm. Lời đàn anh nằm lại như một nhận định đúng anh giữ mà chưa dùng; có thể trổ ở hội bóng rổ về sau (thứ dựng bằng việc làm chung, [[PAST.T]]), chờ tác giả.
     - Nối [[FN.thuyen.tu-quyet]]: bản sớm của mầm "với người mạnh hơn anh thật, nghe như tham khảo có thể thành nghe trễ".
-- **Sang bóng rổ** (tác giả chốt 11/12): bóng đá là môn mắt xích yếu, bóng rổ là môn mắt xích mạnh (tham chiếu kiểm độ thật: Anderson và Sally, *The Numbers Game*, 2013). Ở sân bóng anh là mắt xích quyết định mà hào quang đi về người khác; lớp 9 tập một mình trên sân không kẻ vạch thì không ai đổ lỗi được; lối isolate, bait ở lớp 10 ([[CH.thuyen]] thân thể) là chỗ anh đòi lại hào quang. Sân không vạch cũng là lý do lớp 10 anh gà khi vào sân có luật. Anh Long ([[PAST.T.Q3]]) kéo anh về chơi đồng đội. Liên Quân cùng loại với bóng rổ (tác giả 11/12): anh thắng ở đấu trường mắt xích mạnh (Liên Quân lớp 8, bóng rổ từ lớp 9) và bế tắc ở đấu trường mắt xích yếu (sân bóng).
+- **Sang bóng rổ** (tác giả chốt 11/12): bóng đá là môn mắt xích yếu, bóng rổ là môn mắt xích mạnh (tham chiếu kiểm độ thật: Anderson và Sally, *The Numbers Game*, 2013). Ở sân bóng anh là mắt xích quyết định mà hào quang đi về người khác; lớp 9 tập một mình trên sân không kẻ vạch thì không ai đổ lỗi được; lối isolate, bait ở lớp 10 ([[CH.thuyen]] thân thể) là chỗ anh đòi lại hào quang. Lớp 10 anh gà vì quen luật rừng ở nhà Lâm và chưa đánh với người tập bài bản, đánh đúng luật (tác giả 15/12; thay lý do "sân không vạch"). Anh Long ([[PAST.T.Q3]]) kéo anh về chơi đồng đội. Liên Quân cùng loại với bóng rổ (tác giả 11/12): anh thắng ở đấu trường mắt xích mạnh (Liên Quân lớp 8, bóng rổ từ cuối lớp 7) và bế tắc ở đấu trường mắt xích yếu (sân bóng).
 
 ## gaps
 
@@ -244,10 +253,12 @@ Ghi 11/12 (tác giả chốt "ghi vào"). Ý của tác giả ghi theo lời tá
 - Đấu trường: đã có hướng 11/12 (mục `direction`); mức "leo có thua" đã chốt 15/12 (Leo có thua).
 - Chờ tác giả (11/12): (cách bắt thừa nhận: đã chốt 15/12, hỏi gài để người kia tự nói ra điều kiện, xem Bắt thừa nhận); cái giá "để lại oán" (đứa phải thừa nhận chờ lúc anh sai để đổ lỗi to hơn); nấc "đọc → mồi" (bait) ở sân bóng; giữ chỗ thiếu "nhịp và tốc độ" làm bế tắc hay không; phản ứng khi bị đổ lỗi (chửi lại, im lặng, bỏ đội).
 - Chờ tác giả: nguồn quyền lực mềm (ba nguồn + uy với bạn cùng lứa; chức danh của bố: đã chốt 15/12, không phải nguồn); FN gài thế (tactics của [[V.thuyen-013]]; dời sang [[PAST.T.Q3]], 13/12); (mốc quyền lực cứng: để sang [[PAST.T.Q3]], tác giả 15/12; G1 sửa); thân [[FN.thuyen.di-vong]].
-- Chờ tác giả: lớp 7 cãi mẹ chuyện ăn ([[PAST.T.PV.NEN-004]]) rồi thua; hồ bơi (bể bơi lắp ghép dạy bơi hè, kiểm bối cảnh); từ video vũ trụ sang NBA (K12; gốc video vũ trụ từ lớp 3, [[PAST.T.PV.NEN-016]]); sân thị trấn là trường anh học hay chỗ anh đạp xe tới; bóng rổ lớp 9 là chỗ xả hay việc tính có lời khi cùng năm thi chuyên; môn chuyên cấp 2; (cảnh xem sách bị thầy lờ đi: bỏ 15/12, luật ngầm đứng làm bối cảnh).
+- Chờ tác giả: lớp 7 cãi mẹ chuyện ăn ([[PAST.T.PV.NEN-004]]) rồi thua; (hồ bơi: đã chốt 15/12, Bơi); (NBA: đã chốt 15/12, xem ở nhà Lâm, Nhà Lâm); sân thị trấn là trường anh học hay chỗ anh đạp xe tới; bóng rổ lớp 9 là chỗ xả hay việc tính có lời khi cùng năm thi chuyên; môn chuyên cấp 2; (cảnh xem sách bị thầy lờ đi: bỏ 15/12, luật ngầm đứng làm bối cảnh).
 - (Đã xong 13–15/12, qua Khuếch đại, Người đi theo, Nắm tin về người, Bắt thừa nhận) bảng chuyển năng lực thành quyền lực (nhận dạng pattern → đoán phản ứng, gài thế; kết nối thông tin → nắm tin, định hình góc nhìn; logic, phản biện, diễn đạt → lời có trọng lượng; vị thế đội tuyển → tín nhiệm thể chế; bản lĩnh → uy, người đi theo; tiếng Anh, nhân sinh quan → vốn thông tin) và cảnh mẫu gài thế ghép đủ năng lực (dời sang [[PAST.T.Q3]]); (chia bài giải, sửa sai trước mặt thầy cô: bỏ 12/12, anh không làm bài tập về nhà, thầy cô bộ môn không có đặc quyền riêng); (mốc thể diện với bố mẹ: bỏ 15/12, ở nhà không có quyền lực); (miễn trực nhật: bỏ 12/12, không miễn).
 - Tiếng nói trong trường lớp và người đứng trên ở hai đội: đã chốt 12/12 (Học tập, Tiếng nói cụ thể; Lâm, Hà Phương).
 - Quyền lực mềm khuếch đại qua nhiều sân chơi: đã chốt 13/12 (Quyền lực mềm, Khuếch đại).
 - Kiểm bối cảnh: ngày Liên Quân ra mắt ở Việt Nam; chức năng xem lại trận của Liên Quân có từ 2017–18 chưa (nếu chưa: quay màn hình).
 - Chốt lúc viết event (15/12): đời Xiaomi; thời điểm mua máy (iPhone 8 Plus ra cuối 9/2017, iPhone X đầu 11/2017); barem học sinh giỏi tiếng Anh giống IELTS (tác giả liệt kê); [[PAST.T-012]] "điện thoại cũ màn nứt của mẹ" là vật khác, kiểm lại cảnh ấy.
+- Kyrie (15/12): [[PAST.T-014]] và chương cũ *Sân trọ* (`posts/legacy/06-chuong-04-san-tro.md`) viết như anh mới biết Kyrie qua anh Long. Khi viết lại: cấp 2 anh biết và thích Kyrie (nhà Lâm); lớp 10 anh Long cũng mê, lần đầu anh học lối chơi ấy (video 0.75x, vở). Chưa sửa.
+- Kiểm bối cảnh: kênh phát NBA ở Việt Nam 2017–18.
 - Chưa có lá.

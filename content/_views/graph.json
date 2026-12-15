@@ -4274,6 +4274,16 @@
    "effective": ""
   },
   {
+   "id": "CH.lam",
+   "path": "world/characters/lam/CH.lam.md",
+   "title": "CH.lam · Lâm",
+   "layer": "world",
+   "kind": "character",
+   "status": "proposed",
+   "weight": {},
+   "effective": ""
+  },
+  {
    "id": "CH.nhi.beliefs",
    "path": "world/characters/nhi/CH.nhi.beliefs.md",
    "title": "CH.nhi.beliefs · Niềm tin của Nhi",
@@ -13472,6 +13482,11 @@
   },
   {
    "s": "PAST.T.Q2",
+   "t": "CH.lam",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.Q2",
    "t": "FN.thuyen.cai-goi",
    "type": "link"
   },
@@ -13492,6 +13507,11 @@
   },
   {
    "s": "PAST.T.Q2",
+   "t": "CH.thuyen",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.Q2",
    "t": "B.thuyen-021",
    "type": "link"
   },
@@ -13507,12 +13527,12 @@
   },
   {
    "s": "PAST.T.Q2",
-   "t": "CH.thuyen",
+   "t": "PAST.T-012",
    "type": "link"
   },
   {
    "s": "PAST.T.Q2",
-   "t": "PAST.T-012",
+   "t": "PAST.T-014",
    "type": "link"
   },
   {
@@ -16218,6 +16238,36 @@
   {
    "s": "CH.khai",
    "t": "CH.thuyen.voice",
+   "type": "link"
+  },
+  {
+   "s": "CH.lam",
+   "t": "PAST.T.Q2",
+   "type": "sources"
+  },
+  {
+   "s": "CH.lam",
+   "t": "PAST.T.PV.NEN-012",
+   "type": "sources"
+  },
+  {
+   "s": "CH.lam",
+   "t": "PAST.T.PV.NEN-012",
+   "type": "link"
+  },
+  {
+   "s": "CH.lam",
+   "t": "PAST.T.Q2",
+   "type": "link"
+  },
+  {
+   "s": "CH.lam",
+   "t": "B.thuyen-030",
+   "type": "link"
+  },
+  {
+   "s": "CH.lam",
+   "t": "FN.thuyen.quan-su",
    "type": "link"
   },
   {
@@ -22283,6 +22333,11 @@
   {
    "s": "PAST.T.Q1.NEN-003",
    "t": "mau-nen-q1",
+   "type": "ref"
+  },
+  {
+   "s": "PAST.T.Q2",
+   "t": "posts/legacy/06-chuong-04-san-tro",
    "type": "ref"
   },
   {
