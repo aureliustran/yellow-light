@@ -25,7 +25,7 @@ Từ đứa trẻ vừa thấy cái cân của mình đo được thước của
 
 - **statement:** Dựng quyền lực mềm rồi cứng và bộ luật riêng của anh ([[B.thuyen-037]], [[V.thuyen-013]]); anh thắng nhờ chiến lược người lớn trước những đứa trẻ nghĩ đơn giản, và đàn áp bố mẹ bằng bộ phòng thủ (siết tin, vắng mặt, nắm thể diện).
 - **serves:** [[PAST.T#^G1]]
-- **done-when:** mỗi chặng Q2 của xương sống chuyển tiếp ([[PROP-003]]) có đúng một lá `belief-out`: [[B.thuyen-037]] (lớp 6 → 7), [[B.thuyen-038]] bậc cấp 2, [[B.thuyen-022]] (lớp 8–9), [[B.thuyen-014]] dự đoán (lớp 9) (021, 029, 027, neo cô Toán, đêm bẻ roi, "cục đất" sang [[PAST.T.PV]] 10/12); ít nhất một đấu trường ngoài học hành và ít nhất một lần thua thật.
+- **done-when:** mỗi chặng Q2 của xương sống chuyển tiếp ([[PROP-003]]) có đúng một lá `belief-out`: [[B.thuyen-037]] (lớp 6 → 7), [[B.thuyen-038]] bậc cấp 2, [[B.thuyen-022]] (lớp 8–9), [[B.thuyen-014]] dự đoán (lớp 9) (021, 029, 027, neo cô Toán, đêm bẻ roi, "cục đất" sang [[PAST.T.PV]] 10/12); ít nhất một đấu trường ngoài học hành; có thắng có thua mà vai trò của anh rõ, thua thì phân tích, có khi kết luận không thể thay đổi; không có một lần thua mất mặt duy nhất (để dành cho lớp 11, [[PAST.T.Q4]]) (sửa 15/12).
 - **status:** `proposed`
 
 ## direction `proposed 11/12`
@@ -73,6 +73,9 @@ Ghi 11/12 (tác giả chốt "ghi vào"). Ý của tác giả ghi theo lời tá
     - Định hướng cho sự mông lung: anh đưa cho người khác thứ chính anh đã chọn ở lớp 7, tham vọng có mốc ([[B.thuyen-040]]); cùng gốc [[FN.thuyen.quan-su]], lần quân sư cho Lâm; về sau dạy Nhi, giáo án Tin, quân sư cho Phong ([[B.thuyen-026]]).
     - Vô tình giải quyết là mặt tích cực của tay sạch: ở gậy gãy thực tế đâm hộ, ở đây việc anh làm vô tình đỡ hộ; cả hai anh không chủ đích ra tay.
     - Đúng một nửa: theo kiểu giao dịch; vấn đề xong thì đi, lượng lớn mà không ai ở lại. Mầm lớp 11: hết chìa khóa (trượt giải, nền làm bằng công nhận rút đi) thì người ta thôi tìm đến; khác "thứ dựng bằng việc làm chung" ở lại sau cú gãy ([[PAST.T]]).
+- **Thắng thua** (tác giả chốt 15/12; cơ chế ở [[B.thuyen-010]], cách đo): trừ trận bóng, mỗi lần thắng thua mang tính quyết định và thành tích có lợi về sau (chắc chắn có giải học sinh giỏi) thì anh đi được rất sâu, và thất bại ở gần cuối cho anh nhìn nhận lý do thất bại như một bài học. Không phải lần thua nào cũng nhìn ra mọi thứ: có khi làm tốt hết vẫn thua, và kết luận là không thể thay đổi (giải sân 7). Có thắng có thua, vai trò của anh rất rõ; không có một lần thua mất mặt duy nhất, vì thua một lần rồi sụp đổ (lớp 11) mà đặt ở đây thì thành quyền lực tuyệt đối.
+  - **Thua kiểu Vũ** (đi tặng quà cho con gái, bị chửi): anh không chấp nhận được, vì góc nhìn lợi ích chỉ ra như vậy chả học được gì, còn nhục, quá bất lợi; tới khi Vũ chỉ ngược và anh nhận ra cái lợi của nó (hè lớp 8 lên 9, tác giả đề xuất 15/12; trước lần quân sư cho Lâm). Lúc ấy anh nhìn yêu đương là phí thời gian, chưa háo sắc như bây giờ.
+  - Claude đọc: yêu đương là phí thời gian giải thích việc anh nhường Hà Phương cho Lâm dễ dàng, và nỗi sợ nhục trong độc thoại (tin sai là khoản lỗ không bù). Lớp 11 gãy không vì lần thua đầu, mà vì kiểu thua khác: không cho bài học, rút nền công nhận ([[B.thuyen-041]]), và lý do chỉ ngược vào phần anh không đo ([[B.thuyen-010]] Giá).
 
 ### Học tập (tác giả chốt 11/12)
 
