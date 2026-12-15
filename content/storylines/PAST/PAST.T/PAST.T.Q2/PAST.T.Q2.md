@@ -102,7 +102,6 @@ Ghi 11/12 (tác giả chốt "ghi vào"). Ý của tác giả ghi theo lời tá
     | chửi vì chơi game | đưa bằng chứng: vẫn top, vẫn hai đội tuyển |
 
   - **Cơ chế** (Claude đọc):
-    - Thua ở chỗ không có nền: chuyện ăn, thân thể ([[PAST.T.PV.NEN-004]]).
     - Thắng lý mà không ai chịu: bố mẹ không thừa nhận; ở nhà không có bắt thừa nhận. Mầm của "Tin thì được cái chi" ([[PAST.T-017]]).
     - [[B.thuyen-006]] lật chiều ở nhà: đối đầu trực diện không mất gì vì cái giá bằng không.
     - Điện thoại (xem Đội tuyển thành phố) không đến từ quyền lực của anh: bố mẹ chửi chuyện game mà không thu máy, vì máy gắn với đội tuyển tiếng Anh.
@@ -180,7 +179,7 @@ Ghi 11/12 (tác giả chốt "ghi vào"). Ý của tác giả ghi theo lời tá
 | Lớp | Thân thể | Đấu trường |
 | --- | --- | --- |
 | 7 (2016–17) | thử nhiều môn: chạy bộ vì nghe bảo giảm cân nhanh, nguyền rủa chính mình (nặng, chậm, quãng ngắn, về còn ăn; sau khi biết chế độ ăn ảnh hưởng); chuyển đạp xe; hè học bơi (Bơi) | phản kháng mãnh liệt, chưa có kết quả; cuối lớp 7 bóng rổ 3 chọi 3 ở nhà Lâm |
-| 8 (2017–18) | duy trì đạp xe; ăn nhiều đã có chỗ tiêu, người cao lên nên bắt đầu bớt; vẫn bế tắc | Liên Quân (ra 2016, hot từ 2017); sân bóng |
+| 8 (2017–18) | duy trì đạp xe; ăn nhiều đã có chỗ tiêu, người cao lên nên bắt đầu bớt; dậy thì, học căng, nghĩ liên tục cũng tiêu năng lượng; vẫn bế tắc | Liên Quân (ra 2016, hot từ 2017); sân bóng |
 | 9 (2018–19) | tập bóng rổ một mình ở sân vận động trường cấp 2 thị trấn: bảng rổ dựng lại, vạch không kẻ; vẫn đánh ở nhà Lâm | thi chuyên |
 | 10 | vẫn chơi gà ([[PAST.T.Q3]]): quen luật rừng, chưa đánh với người tập bài bản, đánh đúng luật | |
 
@@ -192,10 +191,11 @@ Ghi 11/12 (tác giả chốt "ghi vào"). Ý của tác giả ghi theo lời tá
   | Sân bóng | khí chất, người ta cần anh trong sân | hào quang về đứa đá công; giải sân 7 thua 4-0, vũng bùn |
   | Liên Quân | **Kim Cương** (2017 chưa có Tinh Anh), đo được | Claude: không chạm đỉnh server |
   | Bóng rổ | lớp 9 tập một mình | lớp 10 vẫn gà khi vào sân có luật |
-  | Thân thể | chân theo kịp suy nghĩ | lớp 8 mới bắt đầu bớt, chưa áp đảo |
+  | Thân thể | chân theo kịp suy nghĩ; cao lên, đỡ béo hơn | vẫn béo; chưa áp đảo |
   | Ở nhà | thắng lý | không ai chịu; không có quyền lực |
 
 - **Vì sao bế tắc** (tác giả): anh quá mạnh thì thành quyền lực tuyệt đối.
+- **Thân thể lớp 7–9** (tác giả chốt 15/12): mẹ để anh ăn nhiều, không có chuyện cãi mẹ về ăn. Anh không tăng cân: cao lên, lượng cơ tăng, lượng mỡ giảm nên chững cân; đỡ béo hơn, trông gọn hơn thật, nhưng vẫn béo. Cơ thể dậy thì để cao lên; cường độ vận động cao cùng việc suy nghĩ liên tục, học căng khiến năng lượng có nhiều chỗ để dùng. Dậy thì chỉ cho chiều cao, không cho quyền lực cứng ([[PAST.T]] hướng 20; quyền lực cứng ở [[PAST.T.Q3]]).
 - **Bơi** (tác giả chốt 15/12): hè lớp 7 (2017) trường mở một hồ bơi dạng bể chứa và mở lớp học bơi; anh đăng ký. Vai rộng, sải tay tương đối dài là lợi thế. Claude đọc (chưa duyệt riêng): bố mẹ cho vì an toàn (phòng đuối nước), cùng khuôn "khoác một công dụng" với điện thoại; lần đầu thân hình là vốn chứ không là gánh: chạy bộ nguyền rủa mình vì nặng, xuống nước thì nổi, sải dài; chạy "nghe bảo" trước đêm bẻ roi, bơi tự đăng ký sau ([[B.thuyen-040]]); môn cá nhân, không khán giả, thuộc thân thể chứ không phải đấu trường quyền lực; sải tay và vai mang sang bóng rổ. Người kể không nói.
 - **Nhà Lâm** (tác giả chốt 15/12; [[CH.lam]]): Lâm con nhà giàu, đam mê Toán và các môn tự nhiên từ nhỏ, theo cách tự do khám phá có bố mẹ giám sát. Lâm hay rủ anh và Vũ sang nhà leo rank cùng hoặc học; lúc ôn đề đội tuyển thì kèm Vũ luôn. Từ cuối lớp 7.
   - **Bóng rổ:** nhà Lâm rộng, đủ một nửa sân bê tông có cột rổ và kẻ vạch 3 điểm, đủ đánh 3 chọi 3. Rủ mấy đứa trong lớp; hôm nào không đá bóng thì đánh bóng rổ, chơi luật rừng. Lớp 9 anh tập thêm một mình ở sân thị trấn: đã có một khoảng thời gian gắn bó làm lý do để tập tiếp.
@@ -257,7 +257,7 @@ Ghi 11/12 (tác giả chốt "ghi vào"). Ý của tác giả ghi theo lời tá
 - Đấu trường: đã có hướng 11/12 (mục `direction`); mức "leo có thua" đã chốt 15/12 (Leo có thua).
 - Chờ tác giả (11/12): (cách bắt thừa nhận: đã chốt 15/12, hỏi gài để người kia tự nói ra điều kiện, xem Bắt thừa nhận); cái giá "để lại oán" (đứa phải thừa nhận chờ lúc anh sai để đổ lỗi to hơn); nấc "đọc → mồi" (bait) ở sân bóng; giữ chỗ thiếu "nhịp và tốc độ" làm bế tắc hay không; phản ứng khi bị đổ lỗi (chửi lại, im lặng, bỏ đội).
 - Chờ tác giả: nguồn quyền lực mềm (ba nguồn + uy với bạn cùng lứa; chức danh của bố: đã chốt 15/12, không phải nguồn); FN gài thế (tactics của [[V.thuyen-013]]; dời sang [[PAST.T.Q3]], 13/12); (mốc quyền lực cứng: để sang [[PAST.T.Q3]], tác giả 15/12; G1 sửa); thân [[FN.thuyen.di-vong]].
-- Chờ tác giả: lớp 7 cãi mẹ chuyện ăn ([[PAST.T.PV.NEN-004]]) rồi thua; (hồ bơi: đã chốt 15/12, Bơi); (NBA: đã chốt 15/12, xem ở nhà Lâm, Nhà Lâm); sân thị trấn là trường anh học hay chỗ anh đạp xe tới; bóng rổ lớp 9 là chỗ xả hay việc tính có lời khi cùng năm thi chuyên; môn chuyên cấp 2; (cảnh xem sách bị thầy lờ đi: bỏ 15/12, luật ngầm đứng làm bối cảnh).
+- Chờ tác giả: (lớp 7 cãi mẹ chuyện ăn: bỏ 15/12, mẹ để anh ăn nhiều); (hồ bơi: đã chốt 15/12, Bơi); (NBA: đã chốt 15/12, xem ở nhà Lâm, Nhà Lâm); sân thị trấn là trường anh học hay chỗ anh đạp xe tới; bóng rổ lớp 9 là chỗ xả hay việc tính có lời khi cùng năm thi chuyên; môn chuyên cấp 2; (cảnh xem sách bị thầy lờ đi: bỏ 15/12, luật ngầm đứng làm bối cảnh).
 - (Đã xong 13–15/12, qua Khuếch đại, Người đi theo, Nắm tin về người, Bắt thừa nhận) bảng chuyển năng lực thành quyền lực (nhận dạng pattern → đoán phản ứng, gài thế; kết nối thông tin → nắm tin, định hình góc nhìn; logic, phản biện, diễn đạt → lời có trọng lượng; vị thế đội tuyển → tín nhiệm thể chế; bản lĩnh → uy, người đi theo; tiếng Anh, nhân sinh quan → vốn thông tin) và cảnh mẫu gài thế ghép đủ năng lực (dời sang [[PAST.T.Q3]]); (chia bài giải, sửa sai trước mặt thầy cô: bỏ 12/12, anh không làm bài tập về nhà, thầy cô bộ môn không có đặc quyền riêng); (mốc thể diện với bố mẹ: bỏ 15/12, ở nhà không có quyền lực); (miễn trực nhật: bỏ 12/12, không miễn).
 - Tiếng nói trong trường lớp và người đứng trên ở hai đội: đã chốt 12/12 (Học tập, Tiếng nói cụ thể; Lâm, Hà Phương).
 - Quyền lực mềm khuếch đại qua nhiều sân chơi: đã chốt 13/12 (Quyền lực mềm, Khuếch đại).
