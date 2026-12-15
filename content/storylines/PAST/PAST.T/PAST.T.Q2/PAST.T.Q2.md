@@ -3,7 +3,7 @@ id: PAST.T.Q2
 kind: node
 parent: "[[PAST.T]]"
 status: proposed
-updated: 2026-12-11
+updated: 2026-12-15
 participants: ["[[CH.thuyen]]"]
 axes: [AX3, AX9, AX5, AX7, AX4]
 beliefs: ["[[B.thuyen-037]]", "[[B.thuyen-038]]", "[[B.thuyen-022]]", "[[B.thuyen-014]]"]
@@ -17,13 +17,13 @@ Quãng 2 của [[PAST.T]] viết lại theo hướng 15/11. Tổ chức năm nod
 
 ## arc
 
-Từ đứa trẻ vừa thấy cái cân của mình đo được thước của người khác (cô Toán), tới một thiếu niên có bộ luật riêng, hạ kẻ đè người bằng đầu óc và cái miệng (chưa có thân hình áp đảo, hướng 20), và đàn áp bố mẹ bằng bộ phòng thủ. Leo có thua: mỗi đấu trường thắng được trả giá ở chỗ khác. `proposed`
+Từ đứa trẻ vừa thấy cái cân của mình đo được thước của người khác (cô Toán), tới một thiếu niên có bộ luật riêng, hạ kẻ đè người bằng đầu óc và cái miệng (chưa có thân hình áp đảo, hướng 20); ở nhà không có quyền lực, không có gì để giữ nên cãi đến cùng (sửa 15/12). Leo có thua: mỗi đấu trường thắng được trả giá ở chỗ khác. `proposed`
 
 ## goals
 
 ### PAST.T.Q2.G1 · Quyền lực mềm, bộ luật riêng
 
-- **statement:** Dựng quyền lực mềm rồi cứng và bộ luật riêng của anh ([[B.thuyen-037]], [[V.thuyen-013]]); anh thắng nhờ chiến lược người lớn trước những đứa trẻ nghĩ đơn giản, và đàn áp bố mẹ bằng bộ phòng thủ (siết tin, vắng mặt, nắm thể diện).
+- **statement:** Dựng quyền lực mềm và bộ luật riêng của anh ([[B.thuyen-037]], [[V.thuyen-013]]); anh thắng nhờ chiến lược người lớn trước những đứa trẻ nghĩ đơn giản. Ở nhà anh không có quyền lực: không có gì để giữ nên cãi đến cùng, bằng cái tôi có nền móng (xem Ở nhà). Quyền lực cứng để sang [[PAST.T.Q3]] (sửa 15/12, tác giả).
 - **serves:** [[PAST.T#^G1]]
 - **done-when:** mỗi chặng Q2 của xương sống chuyển tiếp ([[PROP-003]]) có đúng một lá `belief-out`: [[B.thuyen-037]] (lớp 6 → 7), [[B.thuyen-038]] bậc cấp 2, [[B.thuyen-022]] (lớp 8–9), [[B.thuyen-014]] dự đoán (lớp 9) (021, 029, 027, neo cô Toán, đêm bẻ roi, "cục đất" sang [[PAST.T.PV]] 10/12); ít nhất một đấu trường ngoài học hành; có thắng có thua mà vai trò của anh rõ, thua thì phân tích, có khi kết luận không thể thay đổi; không có một lần thua mất mặt duy nhất (để dành cho lớp 11, [[PAST.T.Q4]]) (sửa 15/12).
 - **status:** `proposed`
@@ -37,7 +37,7 @@ Ghi 11/12 (tác giả chốt "ghi vào"). Ý của tác giả ghi theo lời tá
 - **Định nghĩa** (tác giả 11/12): không phải kẻ mạnh nhất sân, nhưng sự góp mặt của anh quyết định tồn vong của tập thể; anh làm cho người khác thấy điều đó rồi **bắt họ thừa nhận** giá trị của anh. Thừa nhận là cái giá để có anh.
 - **Chế độ PAST, không phải GĐ2:** ở cấp 2 anh đòi sự công nhận ra miệng (đàn áp, có cái thích, [[PAST.T]] hướng 6; [[B.thuyen-024]]); im lặng giữ cái biết cho mình là cách của GĐ2.
 - **Nguồn** (Claude đề xuất; sửa 11/12 theo tác giả): **học vấn đội tuyển** là một nguồn nền (tư duy, bản lĩnh, vị thế; *Học tập*); tin về người (sửa 15/12: ở Q2 là bản đồ năng lực và lý do thất bại, xem Nắm tin về người; hai danh sách mong muốn, nỗi sợ, [[B.thuyen-031]], để lại cho cấp 3 hoặc GĐ2); góc nhìn của người xem; tín nhiệm (học giỏi, lăng kính được tin là khách quan); uy với bạn cùng lứa (game, sân bóng). Đặc điểm: việc ác do người khác hoặc luật làm thay ([[PAST]] R6).
-- **Ba chế độ** (Claude đề xuất): phòng thủ với người mạnh hơn hẳn ([[FN.thuyen.di-vong]], bộ phòng thủ với bố mẹ); dẫn dắt người anh cần dùng ([[FN.thuyen.quan-su]], [[B.thuyen-009]]); hạ kẻ dùng sức đè người (gài thế, [[B.thuyen-037]], [[V.thuyen-013]]); ở Q2 đổi dạng: nói lý rồi nhìn gậy gãy (Nhìn cây gậy gãy), gài thế dời sang [[PAST.T.Q3]] (tác giả 13/12). Quy trình chung: đặt mục đích có hình hài ([[B.thuyen-040]]) → đọc người và đọc luật → tính lợi, mất, chọn phần thiệt lời nhất ([[FN.thuyen.ung-pho]]) → chọn chế độ → lộ trình và dự phòng ([[FN.thuyen.hai-to-nhap]]) → tay sạch.
+- **Ba chế độ** (Claude đề xuất): phòng thủ với người mạnh hơn hẳn ([[FN.thuyen.di-vong]]; với bố mẹ ở Q2 anh không phòng thủ mà cãi, xem Ở nhà, 15/12); dẫn dắt người anh cần dùng ([[FN.thuyen.quan-su]], [[B.thuyen-009]]); hạ kẻ dùng sức đè người (gài thế, [[B.thuyen-037]], [[V.thuyen-013]]); ở Q2 đổi dạng: nói lý rồi nhìn gậy gãy (Nhìn cây gậy gãy), gài thế dời sang [[PAST.T.Q3]] (tác giả 13/12). Quy trình chung: đặt mục đích có hình hài ([[B.thuyen-040]]) → đọc người và đọc luật → tính lợi, mất, chọn phần thiệt lời nhất ([[FN.thuyen.ung-pho]]) → chọn chế độ → lộ trình và dự phòng ([[FN.thuyen.hai-to-nhap]]) → tay sạch.
 - **Đọc luật ngầm của trường** (tác giả 11/12): chạy vài môn quan trọng thì trường nâng điểm và ngó lơ gian lận (xem sách) ở môn phụ, vì học sinh đội tuyển mang thành tích về cho trường; anh làm theo [[FN.thuyen.luoi-co-chon-loc]] và [[FN.thuyen.tu-quyet]] (không sợ sai). Claude đề xuất: đối với lá 5b Q1 (cho xem bài thì bị thu); ưu ái đến từ thành tích của anh, không từ chức danh của bố; mất ở lớp 11 khi trượt giải.
 - **Khuếch đại qua nhiều sân chơi** (tác giả chốt 13/12):
   - **Tổ hợp:** người ta đánh giá kiểu "thằng này vừa giỏi…, vừa giỏi…, vừa làm được…". Việc giải quyết mọi thứ một cách độc lập, ít khi phụ thuộc người khác và nhiều khi còn phải gánh, tạo nên khí chất. Đứa học giỏi muốn chơi thể thao thường phải phụ thuộc đứa chơi thể thao tốt sẵn và khó hướng dẫn hơn: yếu bẩm sinh do mất cân bằng giữa học và tập luyện từ bé. Anh độc lập, tự học nhiều thứ và giỏi nhiều thứ.
@@ -49,6 +49,11 @@ Ghi 11/12 (tác giả chốt "ghi vào"). Ý của tác giả ghi theo lời tá
     | Không giỏi sân nào (đa số) | ngước nhìn; một sân đã ấn tượng | phần đông lớp, khối, nhóm bóng |
     | Giỏi một sân | ấn tượng với hiểu biết sân khác, giải thích theo khung của sân mình; vị thế của anh trong sân làm nền | đứa đá công hay nhất, đứa giỏi Liên Quân |
     | Giỏi nhiều sân (hiếm) | thấy tổ hợp, và thấy các trần | Lâm, Hà Phương, đàn anh từ lò |
+
+  - **Chơi game mà vẫn học bá** (tác giả chốt 15/12): một lớp khuếch đại nữa, kiểu "thằng này thấy suốt ngày chơi game mà sao học bá vậy? đã vậy còn biết đá bóng?" (ý của tác giả; câu chữ chốt lúc viết event). Claude đọc:
+    - Tương phản làm ấn tượng mạnh lên: người ta thấy anh chơi (trên xe bus đội tuyển, giờ ra chơi; xem Đội tuyển thành phố), không thấy anh học, nên thành tích trông như trời cho.
+    - Cùng cái vỏ Hà Phương đọc ở cảnh debate ("thiên bẩm, ỷ lại"): không ai thấy cái giá trước lớp 7 ([[B.thuyen-041]]). Hào quang thật nhưng dựng trên một cách đọc sai, thêm một lý do nó mỏng.
+    - Không phải chiến thuật của anh: anh không dựng hình ảnh "thiên tài lười"; đó là cách người khác nhìn.
 
   - **Cơ chế** (Claude đọc, tác giả ok 13/12):
     - Từng sân anh thay thế được, tổ hợp thì không: "duy nhất, không phải mạnh nhất" kéo từ hai đội tuyển ra mọi sân chơi. Ba mức công nhận (sân bóng ngầm, Liên Quân đo được, học tập thể chế) cộng dồn.
@@ -79,11 +84,42 @@ Ghi 11/12 (tác giả chốt "ghi vào"). Ý của tác giả ghi theo lời tá
 - **Nắm tin về người** (tác giả chốt 15/12): tin anh nắm về người là phép đo của [[B.thuyen-010]] (cách đo) áp lên người khác: năng lực, tư chất, điểm mạnh điểm yếu (có phải hai mặt của một đặc điểm không), và lý do thất bại. Đó là "bản đồ người" ở đầu ra của [[FN.thuyen.lang-kinh]]. Không phải chuyện tầm phào hay bí mật: anh không gom chuyện riêng của ai (tay sạch); thứ anh nắm ai cũng nhìn thấy, chỉ anh đọc ra.
   - **Dùng ở:** người đi theo (nói được vì sao người ta thua: chìa khóa, định hướng); quân sư (biết người thiếu gì, [[FN.thuyen.quan-su]]); sân bóng (mạnh yếu của đồng đội, đối thủ; đọc người qua bóng); gậy gãy (đọc cái gậy, biết nó gãy ở đâu); debate (điểm mù đặc quyền của Hà Phương).
   - **Đúng một nửa** (Claude đọc, tác giả ok 15/12): bản đồ có năng lực, không có cảm xúc ([[B.thuyen-010]] Giá). Anh biết vì sao Lâm kém tiếng Anh nhưng không biết Lâm thích Hà Phương; không tin Hà Phương có cảm tình với mình. Đọc người, mù với mình (H4, [[PAST.T-017]]), mở rộng thành mù cả tình cảm của người khác.
+- **Bắt thừa nhận** (tác giả chốt 15/12): dựa vào tình huống thực tế khi thiếu anh để đặt câu hỏi, bắt người kia thừa nhận. Trước mắt là nói ra miệng; điều kiện chính là thiệt thòi trong tình huống thiếu anh. Anh không cần ra điều kiện, chỉ hỏi gài để người kia nhận ra mình đang trong thế buộc phải tạo điều kiện đó.
+  - **Điều kiện người kia tự nói ra** (Claude suy ra, tác giả ok 15/12): (a) xếp anh đúng chỗ (tiền vệ lệch trái, phòng ngự), không đẩy vào gôn như [[PAST.T.PV.NEN-008]]; (b) thua thì không đổ lỗi cho anh; (c) ở phần anh nắm (phòng ngự, kèm người) thì nghe anh. Liên Quân cùng khuôn (vị trí, call team).
+  - **Cơ chế** (Claude đọc): điều kiện ra từ miệng người kia nên thành mong muốn của họ, không phải của anh: [[B.thuyen-009]] và [[FN.thuyen.quan-su]] dùng làm vũ khí. Trận thua khi thiếu anh là dữ kiện thật, không cãi được ([[B.thuyen-010]]). Dạng nhỏ cấp 2 của gài thế (gài thế đầy đủ ở [[PAST.T.Q3]]).
+- **Ở nhà** (tác giả chốt 15/12): không có quyền lực, vì anh nhận ra quyền lực với bố mẹ không có tác dụng. Bố mẹ không cắt được tiền ăn vặt hay thứ gì thuộc lợi ích riêng, vì từ đầu anh đã không có; thiệt thòi so với nhà người khác khiến bố mẹ không ép được. Bố mẹ dỗi kiểu không nói chuyện thì anh chả để tâm, lúc cần kiểu gì chả phải nói; dỗi kiểu trẻ con như thế anh còn phán xét thẳng bằng lời. Không có gì phải giữ nên cãi đến cùng.
+  - **Cái tôi có nền móng** (tác giả 15/12): anh có thực lực và bằng chứng cho thực lực, nên có chỗ đứng để nói ra quan điểm, nên dám cãi ([[B.thuyen-041]]; từ [[B.thuyen-001]] lời không được tin sang [[B.thuyen-033]] lời cần vị thế). Dám cãi và cãi tốt là hai chuyện.
+  - **Cãi tốt** (Claude đề xuất; khớp dụng học Hà Tĩnh, LAW.dialect.ha-tinh C4: mẹ lèm bèm, bố lệnh cụt; hỏi tu từ, khen ngược, so với con nhà người):
+
+    | Bố mẹ | Anh |
+    | --- | --- |
+    | mẹ lèm bèm nhiều chuyện một lúc | ghim về một chuyện |
+    | hỏi tu từ | trả lời bằng con số |
+    | so với con bác, con nhà người | đặt bằng chứng cạnh nhau, lật cái thước ([[B.thuyen-030]]) |
+    | bố lệnh cụt | hỏi "vì sao" |
+    | dỗi, không nói chuyện | phán xét thẳng bằng lời |
+    | khen ngược | gọi tên phần không nói ra; tàn nhẫn, là giáp nói ([[FAM.T]] R4), người kể không xác nhận |
+    | chửi vì chơi game | đưa bằng chứng: vẫn top, vẫn hai đội tuyển |
+
+  - **Cơ chế** (Claude đọc):
+    - Thua ở chỗ không có nền: chuyện ăn, thân thể ([[PAST.T.PV.NEN-004]]).
+    - Thắng lý mà không ai chịu: bố mẹ không thừa nhận; ở nhà không có bắt thừa nhận. Mầm của "Tin thì được cái chi" ([[PAST.T-017]]).
+    - [[B.thuyen-006]] lật chiều ở nhà: đối đầu trực diện không mất gì vì cái giá bằng không.
+    - Điện thoại (xem Đội tuyển thành phố) không đến từ quyền lực của anh: bố mẹ chửi chuyện game mà không thu máy, vì máy gắn với đội tuyển tiếng Anh.
 
 ### Học tập (tác giả chốt 11/12)
 
 - **Hai tầng:** học chính quy dễ (tư duy logic; khả năng bị khóa trước lớp 7 nay được thả ra; cái giá đã trả trước, [[B.thuyen-041]]); đội tuyển và thi chuyên vừa sức, phải cố. Ôn chuyên cật lực như ch.6 đã đăng.
-- **Mốc:** lớp 7 thi thử vào đội tuyển trường hai môn Toán và tiếng Anh; lớp 7 và 8 giải huyện cả hai môn (giải huyện lớp 7 đầu 2017, trước đêm bẻ roi: vào chuỗi đối ứng của [[PAST.T.PV-002]]); lớp 9 ôn thi tỉnh Toán, **giải ba tỉnh**, kiến thức dùng lại cho thi chuyên Toán (đỗ thứ tư, [[PAST.T-013]]). Lý học tốt từ lớp 7, Hóa từ lớp 8, nhờ logic. Vì ở đội tuyển nên nhà trường nâng điểm.
+- **Mốc:** lớp 7 thi thử vào đội tuyển trường hai môn Toán và tiếng Anh; lớp 7 và 8 giải huyện cả hai môn (giải huyện lớp 7 đầu 2017, trước đêm bẻ roi: vào chuỗi đối ứng của [[PAST.T.PV-002]]); lớp 8 lên thành phố học đội tuyển cả hai môn (xem Đội tuyển thành phố); lớp 9 ôn thi tỉnh Toán, **giải ba tỉnh**, kiến thức dùng lại cho thi chuyên Toán (đỗ thứ tư, [[PAST.T-013]]). Lý học tốt từ lớp 7, Hóa từ lớp 8, nhờ logic. Vì ở đội tuyển nên nhà trường nâng điểm.
+- **Đội tuyển thành phố, lớp 8** (tác giả chốt 15/12; sai lệch với thực tế nhưng có cơ sở): thầy cô hai đội tuyển ở thành phố; anh bắt xe bus cùng các thành viên đội tuyển, thầy cô bộ môn của trường đi cùng. Học cả Toán và tiếng Anh. Ở thành phố nhiều đứa học nhiều môn đội tuyển nên lịch thường tách các môn, anh đi được hai lớp. Mục đích là chuẩn bị thi chuyên và thi học sinh giỏi tỉnh (lớp 9 mới thi; lớp 8 chuẩn bị). Thầy tiếng Anh dạy kèm cả IELTS; barem học sinh giỏi tiếng Anh có nhiều phần giống IELTS (tác giả liệt kê sau).
+  - **"Duy nhất" theo phạm vi** (tác giả 15/12): duy nhất trong phạm vi huyện; ở quy mô tỉnh cũng không quá phổ biến. Nhiều người chuyên một môn, nhưng những đứa giỏi nhất thì trình cách xa, còn những đứa từ hai môn trở lên thì không phải giỏi nhất. Claude đọc: "duy nhất, không phải mạnh nhất" lên cấp tỉnh; lên thành phố anh thấy trần tận mắt (Leo có thua).
+  - **Điện thoại** (tác giả chốt 15/12): học sinh thời 201x ít được mua điện thoại (truyền thông khuyến cáo mạnh, nghiện game hóa rồ, phá hoại); bố mẹ anh gia giáo, khó tính. Lý do là tính đa dụng của điện thoại cảm ứng cho đội tuyển tiếng Anh: nhắn tin, giao tiếp với người nước ngoài; nhiều app học không cần thiết bị khác; nghe podcast, xem video tiếng Anh trên xe bus. Bố mẹ biết nhờ nói chuyện với bố mẹ hai đứa top 1, top 2 đội tiếng Anh (Hà Phương top 1): phụ huynh nhà giàu, tính thoáng, bảo hai đứa vẫn chơi game, chat chit linh tinh nhưng không cần quản gắt, để thời gian cho nó khám phá. Những đứa đội Anh và đội Toán khác cũng dùng điện thoại cảm ứng.
+    - **Tự chọn máy:** năm đấy bố mẹ bảo anh tự chọn, có giới hạn tiền; anh vui vl và chọn theo thông số. Hai đứa top 1, top 2 dùng iPhone đời mới nhất (8 Plus, X); anh chọn một con Xiaomi, thời điểm mạnh nhất của hãng về hiệu năng, độ mượt, độ bền, và làm tốt về giá. Đời máy chốt lúc viết event.
+    - Claude đọc (tác giả chưa duyệt riêng):
+      - Mẫu C6 ([[CH.thuyen.beliefs]]) lặp: máy tính lớp 3 mua học tiếng Anh, anh xem vũ trụ ([[PAST.T.PV.NEN-016]]); điện thoại lớp 8 mua học tiếng Anh, anh leo rank. Anh dùng nó cho cả hai thật.
+      - "So với con nhà người" lật chiều một lần: con nhà người là lý do anh có máy. Anh không phải xin; người thuyết phục là phụ huynh khác, khớp "ở nhà không có quyền lực". Bố mẹ lấy nửa đầu lời khuyên (mua máy), bỏ nửa sau (không quản gắt): game vẫn là cớ để chửi. "Để thời gian cho nó khám phá" là thứ anh chưa từng có (lớp 3 khám phá bằng lén theo lịch, [[PAST.T.Q1-001]]); người kể đặt cạnh, không giải thích.
+      - Tự chọn máy là khoảnh khắc ấm hiếm ở nhà; người kể không bình ([[FAM.T]] R4, mẹ có cái ấm kín). Chọn theo thông số là phép đo [[B.thuyen-010]] áp lên đồ vật, không theo thương hiệu, hào quang.
+      - iPhone cạnh Xiaomi trên xe bus: tương phản đặc quyền và cái giá ở cảnh debate hiện ra bằng đồ vật trước khi ai nói. Sự thoáng của phụ huynh nhà giàu chảy sang nhà anh qua một cuộc nói chuyện: một phần cái máy là đặc quyền của người khác ([[B.thuyen-041]] vế ba). Người kể không nối.
 - **Vì sao chuyên Toán, không chuyên Anh:** anh giỏi tiếng Anh đến mức nhìn ra tiếng Anh là công cụ giao tiếp; anh học tốt nhờ tự tạo môi trường dùng tiếng Anh (video vũ trụ từ lớp 3, [[PAST.T.PV.NEN-016]]), thuần thục nghe, nói, đọc, viết, dùng cho mục đích riêng, không ham đào sâu học thuật ngôn ngữ. Tiếng Anh là công cụ, không phải chuyên môn. Claude đề xuất: ôn tỉnh Toán kiêm ôn chuyên là một lộ trình cho hai mục tiêu ([[FN.thuyen.luoi-co-chon-loc]], [[B.thuyen-040]]); khớp [[ROM.TN]] (dạy tiếng Anh bằng trải nghiệm thật).
 - **Năng lực** (tác giả chốt 11/12): **Toán** là nhận dạng pattern (dạng đề → cách giải; một đề bài là tập hợp nhiều dạng đề và cách giải đối ứng; pattern chính là dạng đề), tư duy logic, khả năng kết nối những thông tin không liên quan tới nhau. **Tiếng Anh:** kiến thức xã hội và nhân sinh quan sâu khiến ý tưởng trong đầu anh đa dạng và có trật tự; để diễn đạt, anh dùng tư duy logic, khả năng kết nối và sắp xếp thông tin từ Toán, và tư duy phản biện. Từng ấy thể hiện sự khác biệt và bản lĩnh đi ngược lối mòn của cách học chính thống để lên đẳng cấp cao hơn.
 - **Học tập là nền của quyền lực** (tác giả chốt 11/12): học chăm lấy điểm cao ở chính quy không được công nhận; học đội tuyển là câu chuyện khác, cần tài năng, tư duy nhanh nhạy. Tư duy, bản lĩnh, vị thế trong học tập cũng định nghĩa được kẻ mạnh. Bản lĩnh cộng vị thế đội tuyển là một yếu tố nền cho quyền lực, không chỉ củng cố. Mồ hôi, nước mắt, máu đã trả bắt đầu có quả ngọt; vẫn phải tiếp tục trả, nhưng ở vị thế khác. Ở trường giá trị của anh thay thế được (người cùng đội tuyển, lứa khác), nên anh không rút, không đòi; đặc quyền mặc định đã đủ (khác sân bóng, nơi anh không thay thế được). Claude đề xuất: năng lực ấy là [[FN.thuyen.nang-khieu]] (nhìn ra lõi, học bằng liên kết) chạy ở đội tuyển; nhận dạng pattern cũng là cách anh đọc bốn hướng qua người ở sân bóng và đọc vị trong Liên Quân; tiếng Anh và nghị luận xã hội cùng một nguồn là nhân sinh quan; bạn bè gọi anh là "thần" ([[PAST.T]] bảng công nhận lớp 8–9).
@@ -92,7 +128,7 @@ Ghi 11/12 (tác giả chốt "ghi vào"). Ý của tác giả ghi theo lời tá
   - **Duy nhất, không phải mạnh nhất:** anh không phải kẻ mạnh nhất ở đội tuyển nào, nhưng là người duy nhất ở cả hai đội và làm tốt: top 5 đội Toán (Lâm top 1), top 3 đội tiếng Anh (lớp trưởng top 1). Đội Toán hầu như ai cũng kém tiếng Anh, đội tiếng Anh hầu như ai cũng kém Toán; anh là người duy nhất đứng được ở cả hai. Điều này đảm bảo anh không thành quyền lực tuyệt đối.
   - **Tiếng nói cụ thể** (tác giả chốt 12/12):
     - **Thầy cô bộ môn:** không có đặc quyền riêng; bài khó không dùng để dạy học sinh bình thường. Đặc quyền nằm hết ở học thêm (dưới).
-    - **Học thêm, bài tập về nhà:** ở quê thì chắc chắn đi học thêm; anh học thêm lớp đội tuyển, và Lý, Hóa. Học thêm khiến nói chuyện với thầy cô dễ hơn; bài thi sát kiến thức học thêm, nên anh không làm bài tập về nhà và thầy cô không để bụng. Đặc quyền mặc định đủ dùng; không miễn trực nhật. Claude ghi: [[PAST.T.PV.NEN-012]] lớp 6 Lâm học thêm, đề trùng bài học thêm, anh thua; từ lớp 7 anh hưởng chính cơ chế ấy. Người kể không nối.
+    - **Học thêm, bài tập về nhà:** ở quê thì chắc chắn đi học thêm; anh học thêm lớp đội tuyển ở trường, và Lý, Hóa; từ lớp 8 thêm lớp đội tuyển trên thành phố (Đội tuyển thành phố). Học thêm khiến nói chuyện với thầy cô dễ hơn; bài thi sát kiến thức học thêm, nên anh không làm bài tập về nhà và thầy cô không để bụng. Đặc quyền mặc định đủ dùng; không miễn trực nhật. Claude ghi: [[PAST.T.PV.NEN-012]] lớp 6 Lâm học thêm, đề trùng bài học thêm, anh thua; từ lớp 7 anh hưởng chính cơ chế ấy. Người kể không nối.
     - **Bạn hỏi bài:** những đứa giỏi nhất mỗi đứa có một nhúm người hỏi; anh là một trong số đó, không độc quyền. Không chỉ học sinh lớp mình; kiểm tra cuối kỳ thì có cả lớp khác sang hỏi. Anh không làm bài tập về nhà nên chẳng có gì cho chép. Câu chọc khá chí mạng khi trả lời (thoại Hà Tĩnh, [[STO.ha-tinh]], LAW.dialect.ha-tinh C4): *"Mi học nhiều hơn tau, tau tưởng mi phải biết chơ."* Nói với một cơ số đứa; anh nghĩ nó không để tâm nên mới nói vậy. Trẻ con có lúc đùa vô duyên, khịa đến mức người ta cay cú, và anh không ngoại lệ (tác giả 12/12). Claude đọc: câu lật sự chăm chỉ của đứa hỏi thành bằng chứng chống lại nó; nói từ vị trí người đã trả giá xong ([[B.thuyen-041]]); anh không tính trước vết cay ấy.
     - **Xích mích:** anh đã có lý lẽ cho bản thân, thậm chí là lý lẽ anh biết nó lệch lạc nhưng đối phương không cãi được và người khác phải thừa nhận (chế độ PAST).
     - **Chức vụ:** không giữ ghế nào (lớp trưởng là Hà Phương). Anh không phải gánh trách nhiệm mà còn được tiếng nói và đặc quyền lười. Ngược sân bóng: ở đó anh gánh lỗi mà không được công.
@@ -144,9 +180,20 @@ Ghi 11/12 (tác giả chốt "ghi vào"). Ý của tác giả ghi theo lời tá
 | 9 (2018–19) | bóng rổ ở sân vận động trường cấp 2 thị trấn: bảng rổ dựng lại, vạch không kẻ | thi chuyên |
 | 10 | vẫn chơi gà ([[PAST.T.Q3]]) | |
 
+- **Leo có thua** (tác giả chốt 15/12; mỗi đấu trường thắng được trả giá ở chỗ khác, không có một lần thua mất mặt duy nhất):
+
+  | Đấu trường | Leo tới | Trần, chỗ thua |
+  | --- | --- | --- |
+  | Học tập | duy nhất ở hai đội tuyển trong huyện; giải huyện lớp 7, 8; giải ba tỉnh Toán lớp 9; đỗ chuyên thứ tư | top 5 đội Toán, top 3 đội tiếng Anh; ở tỉnh những đứa chuyên một môn giỏi nhất trình cách xa |
+  | Sân bóng | khí chất, người ta cần anh trong sân | hào quang về đứa đá công; giải sân 7 thua 4-0, vũng bùn |
+  | Liên Quân | **Kim Cương** (2017 chưa có Tinh Anh), đo được | Claude: không chạm đỉnh server |
+  | Bóng rổ | lớp 9 tập một mình | lớp 10 vẫn gà khi vào sân có luật |
+  | Thân thể | chân theo kịp suy nghĩ | lớp 8 mới bắt đầu bớt, chưa áp đảo |
+  | Ở nhà | thắng lý | không ai chịu; không có quyền lực |
+
 - **Vì sao bế tắc** (tác giả): anh quá mạnh thì thành quyền lực tuyệt đối.
 - **Tập luyện trả quả khác dự định** (tác giả): chưa giảm cân ngay, nhưng chân theo kịp suy nghĩ, cơ thể linh hoạt hơn, cảm được sự di chuyển. Claude đề xuất: tập luyện cho nền, đá nhiều trận mài bước chân; chạy bộ "nghe bảo" trước đêm bẻ roi, bơi sau, đối chiếu ước mơ và tham vọng ([[B.thuyen-040]]).
-- **Liên Quân** (tác giả): kẻ mạnh được định nghĩa theo lý tưởng trẻ con: kỹ năng, di chuyển, đọc tình huống, call team, team không nghe thì chửi, rồi dùng kỹ năng và đọc vị đàn áp đối phương. Gán được "kẻ mạnh" thì các quyền lực mềm khác (học lực…) dễ được củng cố. Tác giả 11/12: Liên Quân giống bóng rổ ở điểm mắt xích mạnh (xem *Sang bóng rổ*): một người gánh được cả trận, hào quang về người gánh. Claude đề xuất: game có bảng điểm nên đóng góp đo được, không bị đổ lỗi bừa; acc nối sang bán acc ở lớp 10 ([[PAST.T.Q3]]). (Sửa 11/12, tác giả: học tập không chỉ được củng cố mà tự là một yếu tố nền của quyền lực, xem *Học tập*; game và sân bóng thêm uy với bạn cùng lứa.)
+- **Liên Quân** (tác giả): kẻ mạnh được định nghĩa theo lý tưởng trẻ con: kỹ năng, di chuyển, đọc tình huống, call team, team không nghe thì chửi, rồi dùng kỹ năng và đọc vị đàn áp đối phương. Gán được "kẻ mạnh" thì các quyền lực mềm khác (học lực…) dễ được củng cố. Tác giả 11/12: Liên Quân giống bóng rổ ở điểm mắt xích mạnh (xem *Sang bóng rổ*): một người gánh được cả trận, hào quang về người gánh. Anh chơi trên điện thoại riêng từ lớp 8 (Đội tuyển thành phố, 15/12). Claude đề xuất: game có bảng điểm nên đóng góp đo được, không bị đổ lỗi bừa; acc nối sang bán acc ở lớp 10 ([[PAST.T.Q3]]). (Sửa 11/12, tác giả: học tập không chỉ được củng cố mà tự là một yếu tố nền của quyền lực, xem *Học tập*; game và sân bóng thêm uy với bạn cùng lứa.)
 - **Replay** (tác giả chốt 11/12): bảng điểm, replay trận đấu là cơ sở để anh blame đồng đội. Anh sẵn sàng đàn áp, chửi những đứa cái tôi cao, hay tự ái; đứa tự nhận lỗi thì anh nói nhẹ nhàng hơn. Claude đề xuất (tác giả lấy): lăng kính khách quan thành vũ khí ([[PAST.T]] hướng 3, [[B.thuyen-021]]); lật ngược sân bóng: không có replay thì anh bị blame, có replay thì anh blame (hướng 16 ở hai đầu); anh bắt người khác theo luật của chính mình ([[FN.thuyen.tu-quyet]]: sai thì nhận, không chối), một điều luật của bộ luật riêng: mục tiêu là đứa không nhận lỗi, không phải đứa chơi dở.
 - **Đối thủ tự ái xuyên hai đấu trường** (tác giả lấy 11/12): đứa tự ái ở sân bóng (chờ lúc anh sai để đổ lỗi) và đứa tự ái trong game là cùng một kiểu người, có thể cùng một người: ở sân bóng anh bị nó đè, trong game anh hạ nó (leo có thua).
 
@@ -194,12 +241,13 @@ Ghi 11/12 (tác giả chốt "ghi vào"). Ý của tác giả ghi theo lời tá
 ## gaps
 
 - `weight`, `style`, `laws`: chưa ghi, theo [[PAST.T]]. Đề xuất ở [[PROP-003]]: R10 cộng bộ kỹ thuật nội tâm (câu 3 chưa trả lời).
-- Đấu trường: đã có hướng 11/12 (mục `direction`); mức "leo có thua" còn mở.
-- Chờ tác giả (11/12): cách bắt thừa nhận ((a) ra điều kiện xếp đội, (b) bắt nói ra miệng, (c) cả hai; Claude nghiêng (c)); cái giá "để lại oán" (đứa phải thừa nhận chờ lúc anh sai để đổ lỗi to hơn); nấc "đọc → mồi" (bait) ở sân bóng; giữ chỗ thiếu "nhịp và tốc độ" làm bế tắc hay không; phản ứng khi bị đổ lỗi (chửi lại, im lặng, bỏ đội).
-- Chờ tác giả: nguồn quyền lực mềm (ba nguồn + uy với bạn cùng lứa; chức danh của bố); FN gài thế (tactics của [[V.thuyen-013]]; dời sang [[PAST.T.Q3]], 13/12); mốc quyền lực cứng (G1 "mềm rồi cứng" trong Q2 hay 15–16 tuổi theo [[PAST.T]] hướng 20; ở Q2 không phải bạo lực, 13/12); thân [[FN.thuyen.di-vong]].
+- Đấu trường: đã có hướng 11/12 (mục `direction`); mức "leo có thua" đã chốt 15/12 (Leo có thua).
+- Chờ tác giả (11/12): (cách bắt thừa nhận: đã chốt 15/12, hỏi gài để người kia tự nói ra điều kiện, xem Bắt thừa nhận); cái giá "để lại oán" (đứa phải thừa nhận chờ lúc anh sai để đổ lỗi to hơn); nấc "đọc → mồi" (bait) ở sân bóng; giữ chỗ thiếu "nhịp và tốc độ" làm bế tắc hay không; phản ứng khi bị đổ lỗi (chửi lại, im lặng, bỏ đội).
+- Chờ tác giả: nguồn quyền lực mềm (ba nguồn + uy với bạn cùng lứa; chức danh của bố); FN gài thế (tactics của [[V.thuyen-013]]; dời sang [[PAST.T.Q3]], 13/12); (mốc quyền lực cứng: để sang [[PAST.T.Q3]], tác giả 15/12; G1 sửa); thân [[FN.thuyen.di-vong]].
 - Chờ tác giả: lớp 7 cãi mẹ chuyện ăn ([[PAST.T.PV.NEN-004]]) rồi thua; hồ bơi (bể bơi lắp ghép dạy bơi hè, kiểm bối cảnh); từ video vũ trụ sang NBA (K12; gốc video vũ trụ từ lớp 3, [[PAST.T.PV.NEN-016]]); sân thị trấn là trường anh học hay chỗ anh đạp xe tới; bóng rổ lớp 9 là chỗ xả hay việc tính có lời khi cùng năm thi chuyên; môn chuyên cấp 2; cảnh xem sách bị thầy lờ đi.
-- Chờ tác giả (Claude đề xuất 11/12): bảng chuyển năng lực thành quyền lực (nhận dạng pattern → đoán phản ứng, gài thế; kết nối thông tin → nắm tin, định hình góc nhìn; logic, phản biện, diễn đạt → lời có trọng lượng; vị thế đội tuyển → tín nhiệm thể chế; bản lĩnh → uy, người đi theo; tiếng Anh, nhân sinh quan → vốn thông tin) và cảnh mẫu gài thế ghép đủ năng lực; (chia bài giải, sửa sai trước mặt thầy cô: bỏ 12/12, anh không làm bài tập về nhà, thầy cô bộ môn không có đặc quyền riêng); mốc thể diện với bố mẹ (giải lớp 7 chưa thành đòn bẩy, sau đêm bẻ roi mới thành); (miễn trực nhật: bỏ 12/12, không miễn).
+- (Đã xong 13–15/12, qua Khuếch đại, Người đi theo, Nắm tin về người, Bắt thừa nhận) bảng chuyển năng lực thành quyền lực (nhận dạng pattern → đoán phản ứng, gài thế; kết nối thông tin → nắm tin, định hình góc nhìn; logic, phản biện, diễn đạt → lời có trọng lượng; vị thế đội tuyển → tín nhiệm thể chế; bản lĩnh → uy, người đi theo; tiếng Anh, nhân sinh quan → vốn thông tin) và cảnh mẫu gài thế ghép đủ năng lực (dời sang [[PAST.T.Q3]]); (chia bài giải, sửa sai trước mặt thầy cô: bỏ 12/12, anh không làm bài tập về nhà, thầy cô bộ môn không có đặc quyền riêng); (mốc thể diện với bố mẹ: bỏ 15/12, ở nhà không có quyền lực); (miễn trực nhật: bỏ 12/12, không miễn).
 - Tiếng nói trong trường lớp và người đứng trên ở hai đội: đã chốt 12/12 (Học tập, Tiếng nói cụ thể; Lâm, Hà Phương).
 - Quyền lực mềm khuếch đại qua nhiều sân chơi: đã chốt 13/12 (Quyền lực mềm, Khuếch đại).
 - Kiểm bối cảnh: ngày Liên Quân ra mắt ở Việt Nam; chức năng xem lại trận của Liên Quân có từ 2017–18 chưa (nếu chưa: quay màn hình).
+- Chốt lúc viết event (15/12): đời Xiaomi; thời điểm mua máy (iPhone 8 Plus ra cuối 9/2017, iPhone X đầu 11/2017); barem học sinh giỏi tiếng Anh giống IELTS (tác giả liệt kê); [[PAST.T-012]] "điện thoại cũ màn nứt của mẹ" là vật khác, kiểm lại cảnh ấy.
 - Chưa có lá.
