@@ -23,7 +23,7 @@ Bạn cấp 2 của Thuyên, một trong bộ ba sân bóng (với Vũ). Top 1 �
 | quê, trường | cùng huyện, cùng trường cấp 2 với Thuyên | `proposed` |
 | gia cảnh | nhà giàu; bố mẹ cho tự do khám phá, có giám sát | tác giả 15/12 |
 | học | đam mê Toán và các môn tự nhiên từ nhỏ; top 1 đội Toán; kém tiếng Anh, nhờ Thuyên kèm | tác giả 12/12, 15/12 |
-| tính | tư duy logic tốt, nhanh nhẹn, khá khôn ngoan trong các mối quan hệ | tác giả 12/12 |
+| tính | tư duy logic tốt, nhanh nhẹn, khá khôn ngoan trong các mối quan hệ; EQ cao, quan tâm cảm xúc người khác | tác giả 12/12, 15/12 |
 | sân bóng | bắt gôn trong bộ ba sân bóng | tác giả 12/12 |
 | nhà | rộng; nửa sân bê tông có cột rổ và vạch 3 điểm, đủ đánh 3 chọi 3; TV xịn, gói cước xem được NBA | tác giả 15/12 |
 | NBA | fan Steph Curry; kể lại Finals 2016 | tác giả 15/12 |
@@ -43,11 +43,11 @@ Bạn cấp 2 của Thuyên, một trong bộ ba sân bóng (với Vũ). Top 1 �
 - **Trần của Thuyên ở đội Toán**, và người Thuyên kèm tiếng Anh ([[PAST.T.Q2]], Lâm, Hà Phương và lần quân sư đầu).
 - **"Con nhà người" có thật:** cái thước bố mẹ Thuyên dùng ở lớp 6 ([[B.thuyen-030]]); từ cuối lớp 7 Thuyên thấy tận nhà Lâm được lớn lên thế nào. Người kể không nối `proposed`.
 - **Quyền lực bằng chỗ chơi** (Claude đề xuất): sân, TV, gói cước là của Lâm; chủ nhà rủ ai. Đứng cạnh quyền lực bằng năng lực của Thuyên.
-- **Lần quân sư đầu** của Thuyên ([[FN.thuyen.quan-su]]).
+- **Lần quân sư đầu** của Thuyên ([[FN.thuyen.quan-su]]); top 2 đội tiếng Anh ("chị cả" của Hà Phương) là nguồn thông tin Lâm khai thác được. Hà Phương chọn Lâm vì Thuyên dồn nén cảm xúc, còn Lâm môn đăng hộ đối, EQ cao, giỏi Toán bù cho cô: hai top 1 yêu nhau (tác giả 15/12).
 
 ## rules
 
-1. Lâm không đoán ra Hà Phương nghiêng về Thuyên (tác giả 12/12).
+1. Lâm không đoán ra Hà Phương nghiêng về Thuyên (tác giả 12/12): cô đủ EQ để thể hiện kín đáo, và lý lẽ chối bỏ của Thuyên thuyết phục (tác giả 15/12).
 2. Rời truyện sau cấp 2 (du học Mỹ); chỉ còn liên lạc, để phần sau không phải sửa nhiều (tác giả 15/12).
 
 ## attributes
