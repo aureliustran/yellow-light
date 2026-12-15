@@ -13527,6 +13527,36 @@
   },
   {
    "s": "PAST.T.Q2",
+   "t": "REG.dau-tri",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.Q2",
+   "t": "REG.lanh-liet-ke",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.Q2",
+   "t": "REG.than-mat",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.Q2",
+   "t": "TEC.lexicon.compound",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.Q2",
+   "t": "LAW.dialect.ha-tinh",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.Q2",
+   "t": "LAW.intimacy.limits",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.Q2",
    "t": "PAST.T-012",
    "type": "link"
   },

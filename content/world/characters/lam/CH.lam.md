@@ -25,9 +25,9 @@ Bạn cấp 2 của Thuyên, một trong bộ ba sân bóng (với Vũ). Top 1 �
 | học | đam mê Toán và các môn tự nhiên từ nhỏ; top 1 đội Toán; kém tiếng Anh, nhờ Thuyên kèm | tác giả 12/12, 15/12 |
 | tính | tư duy logic tốt, nhanh nhẹn, khá khôn ngoan trong các mối quan hệ; EQ cao, quan tâm cảm xúc người khác | tác giả 12/12, 15/12 |
 | sân bóng | bắt gôn trong bộ ba sân bóng | tác giả 12/12 |
-| nhà | rộng; nửa sân bê tông có cột rổ và vạch 3 điểm, đủ đánh 3 chọi 3; TV xịn, gói cước xem được NBA | tác giả 15/12 |
+| nhà | rộng; nửa sân bê tông có cột rổ và vạch 3 điểm, đủ đánh 3 chọi 3; TV xịn, MyTV có gói VTVcab xem được NBA | tác giả 15/12 |
 | NBA | fan Steph Curry; kể lại Finals 2016 | tác giả 15/12 |
-| sau cấp 2 | sang Mỹ du học (cùng Hà Phương); vẫn giữ liên lạc với Thuyên | tác giả 15/12 |
+| sau cấp 2 | sang Mỹ du học (cùng Hà Phương, Uyên); vẫn giữ liên lạc với Thuyên | tác giả 15/12 |
 
 ## record
 
