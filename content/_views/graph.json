@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15",
+ "generated": "2026-12-16",
  "phases": [
   "OPEN",
   "P1",
@@ -13527,6 +13527,11 @@
   },
   {
    "s": "PAST.T.Q2",
+   "t": "REG.noi-tam",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.Q2",
    "t": "REG.dau-tri",
    "type": "link"
   },
@@ -13538,6 +13543,11 @@
   {
    "s": "PAST.T.Q2",
    "t": "REG.than-mat",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.Q2",
+   "t": "CH.thuyen.mechanics",
    "type": "link"
   },
   {

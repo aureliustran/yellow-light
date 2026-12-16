@@ -3,7 +3,7 @@ id: PAST.T.Q2
 kind: node
 parent: "[[PAST.T]]"
 status: proposed
-updated: 2026-12-15
+updated: 2026-12-16
 participants: ["[[CH.thuyen]]"]
 axes: [AX3, AX9, AX5, AX7, AX4]
 beliefs: ["[[B.thuyen-037]]", "[[B.thuyen-038]]", "[[B.thuyen-022]]", "[[B.thuyen-014]]"]
@@ -253,9 +253,25 @@ Ghi 11/12 (tác giả chốt "ghi vào"). Ý của tác giả ghi theo lời tá
 - **Sang bóng rổ** (tác giả chốt 11/12): bóng đá là môn mắt xích yếu, bóng rổ là môn mắt xích mạnh (tham chiếu kiểm độ thật: Anderson và Sally, *The Numbers Game*, 2013). Ở sân bóng anh là mắt xích quyết định mà hào quang đi về người khác; lớp 9 tập một mình trên sân không kẻ vạch thì không ai đổ lỗi được; lối isolate, bait ở lớp 10 ([[CH.thuyen]] thân thể) là chỗ anh đòi lại hào quang. Lớp 10 anh gà vì quen luật rừng ở nhà Lâm và chưa đánh với người tập bài bản, đánh đúng luật (tác giả 15/12; thay lý do "sân không vạch"). Anh Long ([[PAST.T.Q3]]) kéo anh về chơi đồng đội. Liên Quân cùng loại với bóng rổ (tác giả 11/12): anh thắng ở đấu trường mắt xích mạnh (Liên Quân lớp 8, bóng rổ từ cuối lớp 7) và bế tắc ở đấu trường mắt xích yếu (sân bóng).
 
 
-## style `proposed 15/12`
+## style `proposed 16/12`
 
-Chốt 15/12 (tác giả "chốt hết"): chủ đạo [[REG.dau-tri]] xen hài khô (cười nhạo theo PAST.T.Q2.R2); cái giá viết bằng [[REG.lanh-liet-ke]]; hai chỗ ấm hiếm (tự chọn máy, buổi xem NBA ở nhà Lâm) dùng [[REG.than-mat]] liều nhẹ. Từ phức theo [[TEC.lexicon.compound]].
+Chốt 16/12 (tác giả; thay bản 15/12 thiếu R10). Nền là [[REG.noi-tam]] (R10), theo hướng 15/11 và [[PROP-003]] câu 3. Bộ kỹ thuật nội tâm cho Q2 lọc từ bảng "Mượn từ truyện khác: nội tâm" của [[PROP-003]] (chưa thành file `TEC.interiority.*`):
+
+| Kỹ thuật | Mượn từ | Dùng ở Q2 |
+| --- | --- | --- |
+| Lời kể đồng lõa | *Ripley* | xuyên suốt: bắt thừa nhận, câu chọc, debate |
+| Châm ngôn tự chế | *Oregairu* | [[B.thuyen-038]], anh biết mà chối |
+| Độc thoại biện minh | *Death Note* | lý lẽ chối bỏ; [[B.thuyen-037]] |
+| Đặt cạnh, không định nghĩa | tác giả 18/11 | PAST.T.Q2.R1 |
+| Hụt sau khi thắng (tùy chọn, liều nhẹ) | *Kuroko* | cái "thiếu thiếu" ở gậy gãy; bản đầy đủ ở [[PAST.T.Q3]] |
+
+Không dùng ở Q2: giấu nước cờ (gài thế sang [[PAST.T.Q3]]); tính lạnh, dội sau (Q2 không hạ người; sang Q3); hình ảnh xâm nhập (Q4).
+
+Xen theo cảnh: [[REG.dau-tri]] và hài khô (cười nhạo theo PAST.T.Q2.R2); cái giá bằng [[REG.lanh-liet-ke]]; hai chỗ ấm (tự chọn máy, buổi xem NBA) bằng [[REG.than-mat]] liều nhẹ. Theo [[PAST.T]] `voice` quãng 2: tên interlude là cảm xúc anh đè xuống; mở bằng một câu anh viết dở; cắt bên trong interlude bằng đổi bộ từ vựng (DV-012, [[CH.thuyen.mechanics]]). Cái thích không gọi tên, chỉ hiện trong nhịp câu (luật 6 và 8 của R10). Từ phức theo [[TEC.lexicon.compound]].
+
+## weight
+
+Kế thừa [[PAST.T]] `weight`; không ghi bảng riêng (chốt 16/12).
 
 ## laws `proposed 15/12`
 
@@ -273,7 +289,7 @@ Mọi nhân vật Q2 dưới 18 tuổi: không yếu tố gợi dục ([[LAW.int
 
 ## gaps
 
-- `style`, `laws`: ghi 15/12. `weight`: chưa ghi, theo [[PAST.T]]; đề xuất ở [[PROP-003]]: R10 cộng bộ kỹ thuật nội tâm (câu 3 chưa trả lời).
+- `style`, `laws`, `weight`: ghi 15–16/12; [[PROP-003]] câu 3 (R10 cộng bộ kỹ thuật nội tâm) đã trả lời cho Q2 ở `style` 16/12. Việc làm file `TEC.interiority.*` cho các kỹ thuật ấy: chưa.
 - Đấu trường: đã có hướng 11/12 (mục `direction`); mức "leo có thua" đã chốt 15/12 (Leo có thua).
 - Chờ tác giả (11/12): (cách bắt thừa nhận: đã chốt 15/12, hỏi gài để người kia tự nói ra điều kiện, xem Bắt thừa nhận); (cái giá "để lại oán": chốt 15/12, Bắt thừa nhận); (bait ở sân bóng: dời sang bóng rổ lớp 10, 15/12); (thiếu nhịp và tốc độ: giữ, 15/12); (phản ứng khi bị đổ lỗi: đã có ở Cảnh quyền lực mềm, cãi vài câu rồi rút ra, 15/12).
 - Chờ tác giả: nguồn quyền lực mềm (ba nguồn + uy với bạn cùng lứa; chức danh của bố: đã chốt 15/12, không phải nguồn); FN gài thế (tactics của [[V.thuyen-013]]; dời sang [[PAST.T.Q3]], 13/12); (mốc quyền lực cứng: để sang [[PAST.T.Q3]], tác giả 15/12; G1 sửa); (thân [[FN.thuyen.di-vong]]: dời sang [[PAST.T.Q3]], 15/12; bố mẹ không còn thuộc chế độ phòng thủ).
