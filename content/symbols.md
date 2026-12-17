@@ -2,7 +2,7 @@
 
 Sinh bởi `npm run canon:check`. Không sửa tay. Mã → file → một câu. Mã viết trong backtick để file này không tạo cạnh trong đồ thị.
 
-Có phần đầu (frontmatter): 412 file. Chưa chuyển sang khuôn mới (legacy): 113 file.
+Có phần đầu (frontmatter): 415 file. Chưa chuyển sang khuôn mới (legacy): 113 file.
 
 | Mã | Loại | Trạng thái | File | Tóm tắt |
 | --- | --- | --- | --- | --- |
@@ -215,6 +215,9 @@ Có phần đầu (frontmatter): 412 file. Chưa chuyển sang khuôn mới (leg
 | `PAST.T.Q1.NEN-003` | `event` | `proposed` | `storylines/PAST/PAST.T/PAST.T.Q1/PAST.T.Q1.NEN/PAST.T.Q1.NEN-003.md` | Hành động: **lỡ, sai**. Dữ kiện góp cho [[B.thuyen-038]] (mầm: người ta tìm cái xe; trên trang bọn trẻ vô hại, cả hai điều cùng thật), [[… |
 | `PAST.T.Q1.NEN-004` | `event` | `proposed` | `storylines/PAST/PAST.T/PAST.T.Q1/PAST.T.Q1.NEN/PAST.T.Q1.NEN-004.md` | Tác giả chốt 11/12: thay lá cũ [[PAST.T-002]]. Mầm của [[B.thuyen-024]] ([[PAST.T.Q1]] `baseline`: mầm 024 bắt đầu ở tủ kính). Hai chuẩn … |
 | `PAST.T.Q2` | `node` | `proposed` | `storylines/PAST/PAST.T/PAST.T.Q2/PAST.T.Q2.md` | Quãng 2 của [[PAST.T]] viết lại theo hướng 15/11. Tổ chức năm node con `locked 28/11` (tác giả, [[PROP-003]] câu 1); mục tiêu, danh sách … |
+| `PAST.T.Q2-001` | `event` | `proposed` | `storylines/PAST/PAST.T/PAST.T.Q2/PAST.T.Q2-001.md` | Lá `belief-out` của chặng lớp 6 → 7 cho [[B.thuyen-037]] (G1 done-when). Thiết kế nằm ở [[PAST.T.Q2]] *Nhìn cây gậy gãy*; câu chữ chưa viết. |
+| `PAST.T.Q2-008` | `event` | `proposed` | `storylines/PAST/PAST.T/PAST.T.Q2/PAST.T.Q2-008.md` | Lá `belief-out` của chặng lớp 8–9 cho [[B.thuyen-022]] (`locked`; lá không sửa file niềm tin). Thiết kế ở [[PAST.T.Q2]] *Ở nhà* (bảng cãi… |
+| `PAST.T.Q2-011` | `event` | `proposed` | `storylines/PAST/PAST.T/PAST.T.Q2/PAST.T.Q2-011.md` | Lá `belief-out` bậc cấp 2 cho [[B.thuyen-038]] (G1 done-when); [[B.thuyen-038]] `monologue` đã trỏ tới độc thoại lớp 9. Thiết kế ở [[PAST… |
 | `PAST.T.Q3` | `node` | `proposed` | `storylines/PAST/PAST.T/PAST.T.Q3/PAST.T.Q3.md` | Quãng 3 của [[PAST.T]] viết lại theo hướng 15/11. Tổ chức năm node con `locked 28/11` (tác giả, [[PROP-003]] câu 1); mục tiêu, danh sách … |
 | `PAST.T.Q4` | `node` | `proposed` | `storylines/PAST/PAST.T/PAST.T.Q4/PAST.T.Q4.md` | Quãng 4 của [[PAST.T]] viết lại theo hướng 15/11. Tổ chức năm node con `locked 28/11` (tác giả, [[PROP-003]] câu 1); mục tiêu, danh sách … |
 | `PAST.T.Q5` | `node` | `proposed` | `storylines/PAST/PAST.T/PAST.T.Q5/PAST.T.Q5.md` | Quãng 5 của [[PAST.T]] viết lại theo hướng 15/11. Tổ chức năm node con `locked 28/11` (tác giả, [[PROP-003]] câu 1); mục tiêu, danh sách … |

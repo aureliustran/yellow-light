@@ -19,3 +19,5 @@ Lá PAST sinh niềm tin B × tình tiết ngoài PAST dùng B, chưa có cạnh
 | `PAST.T.Q1-001` | `FAM.T-001` | `B.thuyen-024` |
 | `PAST.T.Q1.NEN-004` | `FAM.T-001` | `B.thuyen-024` |
 | `PAST.T.PV-001` | `X-011-001` | `B.thuyen-034` |
+| `PAST.T.Q2-001` | `ROM.TN-003` | `B.thuyen-037` |
+| `PAST.T.Q2-001` | `THR.LAB-001` | `B.thuyen-037` |

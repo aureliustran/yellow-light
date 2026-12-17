@@ -3,7 +3,7 @@ id: PAST.T.Q2
 kind: node
 parent: "[[PAST.T]]"
 status: proposed
-updated: 2026-12-16
+updated: 2026-12-17
 participants: ["[[CH.thuyen]]"]
 axes: [AX3, AX9, AX5, AX7, AX4]
 beliefs: ["[[B.thuyen-037]]", "[[B.thuyen-038]]", "[[B.thuyen-022]]", "[[B.thuyen-014]]"]
@@ -302,7 +302,7 @@ Mọi nhân vật Q2 dưới 18 tuổi: không yếu tố gợi dục ([[LAW.int
 - Kyrie (15/12): [[PAST.T-014]] và chương cũ *Sân trọ* (`posts/legacy/06-chuong-04-san-tro.md`) viết như anh mới biết Kyrie qua anh Long. Khi viết lại: cấp 2 anh biết và thích Kyrie (nhà Lâm); lớp 10 anh Long cũng mê, lần đầu anh học lối chơi ấy (video 0.75x, vở). Chưa sửa.
 - Kiểm bối cảnh (đã tra 15/12): NBA 2016–19 do VTVcab giữ bản quyền; nhà Lâm xem qua MyTV có gói VTVcab.
 - Top 2 đội tiếng Anh: đã chốt 15/12 (Uyên).
-- Chưa có lá. **Khung lá** (chốt 15/12), theo thời gian:
+- Lá đã viết 17/12 (`proposed`, chưa có câu chữ): 1, 8, 11 (ba lá `belief-out`). **Khung lá** (chốt 15/12), theo thời gian; số trong khung là số của id lá:
   1. gậy gãy (lớp 7): `belief-out` [[B.thuyen-037]] (đổi dạng, cái "thiếu thiếu")
   2. bơi (hè lớp 7)
   3. nhà Lâm, Finals 2017 (hè lớp 7)
@@ -315,3 +315,7 @@ Mọi nhân vật Q2 dưới 18 tuổi: không yếu tố gợi dục ([[LAW.int
   10. debate (lớp 9)
   11. anh biết mà chối, lần quân sư đầu (lớp 9): `belief-out` [[B.thuyen-038]] bậc cấp 2
   - Lá đã có: [[PAST.T-012]] (lớp 9, [[B.thuyen-014]] dự đoán), [[PAST.T-013]] (thi chuyên).
+
+## children
+
+[[PAST.T.Q2-001]] *Gậy gãy* · [[PAST.T.Q2-008]] *Bị chửi vì game* · [[PAST.T.Q2-011]] *Anh biết mà chối*.
