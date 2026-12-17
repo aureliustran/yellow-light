@@ -6,7 +6,7 @@ status: proposed
 updated: 2026-12-17
 span: "lớp 7 (2016–17), sau đêm bẻ roi"
 serves: ["[[PAST.T.Q2#^G1]]"]
-event: "Một đứa cái tôi cao đang đè người khác coi thường lý lẽ anh nói; anh ngồi yên trên nền móng của mình, làm điều vẫn làm, rồi nhìn cây gậy của nó tự gãy."
+event: "Một đứa cái tôi cao trong lớp chọn đang khịa một đứa yếu, coi thường lý lẽ anh nói; anh ngồi yên trên nền móng của mình, làm điều vẫn làm, rồi nhìn cây gậy của nó tự gãy."
 participants: ["[[CH.thuyen]]"]
 calls: ["[[FN.thuyen.lang-kinh]]"]
 values: ["[[V.thuyen-013]]", "[[V.thuyen-007]]"]
@@ -14,7 +14,7 @@ beliefs: ["[[B.thuyen-041]]", "[[B.thuyen-037]] (ngo-nhan)"]
 outcome: "Kẻ ấy bẽ mặt mà anh không ra tay; thực tế đâm hộ. Anh cười phì: hóa ra chỉ có vậy."
 reflect: "Lăng kính đọc đúng chỗ cái gậy gãy ([[B.thuyen-041]] tự đúng); cái thích của vế che không được ăn, thành cái thiếu thiếu. Trạng thái, không phải niềm tin mới (tác giả 13/12)."
 belief-out: ["[[B.thuyen-037]] (upgrade, đổi dạng ở Q2)"]
-must-show: "vài câu lý lẽ của anh, ngắn; thái độ coi thường của nó; cái gậy gãy vì việc khác, không vì tay anh; cái cười phì"
+must-show: "vài câu lý lẽ của anh, ngắn; thái độ coi thường của nó; bài kiểm tra trả về, nó điểm kém trước cả lớp đúng chỗ anh nói, không vì tay anh; cái cười phì"
 must-hide: "bạo lực của anh; câu gọi tên cái thích; người kể nối (PAST.T.Q2.R1); câu kết luận nhân sinh"
 aliases: [Gậy gãy]
 sources:
@@ -26,4 +26,4 @@ Lá `belief-out` của chặng lớp 6 → 7 cho [[B.thuyen-037]] (G1 done-when)
 
 - Kỹ thuật: *Hụt sau khi thắng* liều nhẹ (style Q2): câu dồn lúc anh đọc ra cái gậy, rơi khi nó gãy không cần anh.
 - Cảnh cười nhạo theo PAST.T.Q2.R2: ít câu, không cắt nghĩa.
-- **Chốt lúc viết** (Claude đề xuất, chưa duyệt): ai là kẻ đè người và gậy gãy bằng gì. (a) đứa khịa đứa yếu trong lớp chọn, gãy khi bài kiểm tra trả về; (b) đứa ở sân bóng coi thường lời anh về cách chơi, gãy khi đội thua đúng chỗ anh nói. (a) giữ lá ở trường lớp, (b) nối sang lá bắt thừa nhận.
+- Kẻ đè người và cái gậy (tác giả chốt 17/12, theo đề xuất Claude): đứa khịa đứa yếu trong lớp chọn; gậy gãy khi bài kiểm tra trả về, nó điểm kém trước cả lớp đúng chỗ anh đã nói. Lá ở trường lớp, nơi học tập là nền; sân bóng để cho lá bắt thừa nhận.
