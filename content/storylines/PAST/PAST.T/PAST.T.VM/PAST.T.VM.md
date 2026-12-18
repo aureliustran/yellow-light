@@ -21,7 +21,7 @@ Node riêng giữa [[PAST.T.Q2]] và [[PAST.T.Q3]] (tác giả 18/12), như [[PA
 
 ## arc
 
-Từ lúc đỗ chuyên tới trước ngày nhập học lớp 10: quãng anh thấy cơ thể mình đổi. Anh chưa từng cao hơn Vũ; hè này anh cao hơn, to khỏe hơn cả Vũ. Lần đầu anh có quyền lực cứng ([[PAST.T]] hướng 20), đúng lúc rời huyện, nơi người ta còn nhớ anh béo, lùn. Cùng hè, hội nhà giàu trong huyện (Lâm, Hà Phương, Uyên; [[CH.lam]]) sang Mỹ du học: thứ cơ thể không đổi được. `proposed`
+Từ lúc đỗ chuyên tới trước ngày nhập học lớp 10: quãng anh thấy cơ thể mình đổi. Anh chưa từng cao hơn Vũ; hè này anh cao hơn, to khỏe hơn cả Vũ. Lần đầu anh có quyền lực cứng ([[PAST.T]] hướng 20), đúng lúc rời huyện, nơi người ta còn nhớ anh béo, lùn. Cùng hè, hội nhà giàu trong huyện (Lâm, Hà Phương, Uyên và những đứa con nhà giàu khác; [[CH.lam]]) sang Mỹ du học: thứ cơ thể không đổi được. `proposed`
 
 ## goals
 
@@ -45,7 +45,7 @@ Tác giả 18/12: "Theo đề xuất Claude".
 - **Tiệc tạm biệt Lâm** (tác giả 18/12): trước khi Lâm, Hà Phương, Uyên sang Mỹ; sau đó vẫn giữ liên lạc ([[CH.lam]] luật 2: rời truyện, chỉ còn liên lạc). Toàn bộ chuyện hội nhà giàu đi du học dồn vào tiệc; tiệc đặt ở node này, mốc cuối lớp 9, sau đỗ chuyên (6–7/2019), trước khi Lâm đi (tác giả 18/12: "Đặt ở VM"; phương án đặt cuối [[PAST.T.Q2]] bỏ).
 - **Chi tiết tiệc** (Claude đề xuất, tác giả duyệt 18/12):
   - ở nhà Lâm, nửa sân bê tông có cột rổ ([[CH.lam]] nhà); bộ ba đánh trận 3 chọi 3 luật rừng cuối cùng;
-  - có mặt bộ ba, Hà Phương, Uyên; có thể có bố mẹ Lâm. Chuyện du học (tên trường, tiền, visa) ra từ miệng người lớn; anh ghi nhận, người kể không nối;
+  - có mặt bộ ba, Hà Phương, Uyên, những đứa con nhà giàu khác cũng đi du học (tác giả 18/12: "Con nhà giàu có những đứa khác"; tên, số người chốt lúc viết); có thể có bố mẹ Lâm. Chuyện du học (tên trường, tiền, visa) ra từ miệng người lớn; anh ghi nhận, người kể không nối;
   - thân thể mới lên trang mà không ai gọi tên (trên sân anh đè được Lâm, người bắt gôn); khoảnh khắc nhận ra vẫn để ở cảnh dọn nhà Vũ;
   - giữ liên lạc qua Facebook Messenger; nối dòng vật chứng Ayanokoji ở [[PAST.T.Q2-011]] (avatar Facebook, Vũ chụp màn hình): Lâm vẫn thấy profile anh từ bên Mỹ.
 - **Thứ tự trong quãng** (tác giả 18/12): đỗ chuyên ([[PAST.T-013]]) → tiệc tạm biệt Lâm (du học) → dọn nhà Vũ lên thành phố (khoảnh khắc nhận ra) → tập một mình → nhập học.
