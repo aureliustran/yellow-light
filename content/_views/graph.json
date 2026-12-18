@@ -3758,6 +3758,18 @@
    "effective": ""
   },
   {
+   "id": "PAST.T.VM",
+   "path": "storylines/PAST/PAST.T/PAST.T.VM/PAST.T.VM.md",
+   "title": "PAST.T.VM · Cái vỏ mới (hè 2019)",
+   "layer": "storylines",
+   "kind": "node",
+   "status": "proposed",
+   "weight": {
+    "P1": "A"
+   },
+   "effective": ""
+  },
+  {
    "id": "PAST.T",
    "path": "storylines/PAST/PAST.T/PAST.T.md",
    "title": "PAST.T · Quá khứ của Thuyên",
@@ -14772,6 +14784,11 @@
   },
   {
    "s": "PAST.T.Q2",
+   "t": "PAST.T.VM",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.Q2",
    "t": "PAST.T.Q2-003",
    "type": "link"
   },
@@ -14863,6 +14880,11 @@
   {
    "s": "PAST.T.Q3",
    "t": "B.thuyen-039",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.Q3",
+   "t": "PAST.T.VM",
    "type": "link"
   },
   {
@@ -15008,6 +15030,116 @@
   {
    "s": "PAST.T.Q5",
    "t": "PAST.T-027",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.VM",
+   "t": "PAST.T",
+   "type": "parent"
+  },
+  {
+   "s": "PAST.T.VM",
+   "t": "CH.thuyen",
+   "type": "participants"
+  },
+  {
+   "s": "PAST.T.VM",
+   "t": "CH.vu",
+   "type": "participants"
+  },
+  {
+   "s": "PAST.T.VM",
+   "t": "CH.lam",
+   "type": "participants"
+  },
+  {
+   "s": "PAST.T.VM",
+   "t": "B.thuyen-038",
+   "type": "beliefs"
+  },
+  {
+   "s": "PAST.T.VM",
+   "t": "B.thuyen-041",
+   "type": "beliefs"
+  },
+  {
+   "s": "PAST.T.VM",
+   "t": "PAST.T",
+   "type": "sources"
+  },
+  {
+   "s": "PAST.T.VM",
+   "t": "PAST.T.Q2",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.VM",
+   "t": "PAST.T.Q3",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.VM",
+   "t": "PAST.T.PV",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.VM",
+   "t": "PAST.T",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.VM",
+   "t": "CH.lam",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.VM",
+   "t": "B.thuyen-038",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.VM",
+   "t": "PAST.T-013",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.VM",
+   "t": "CH.vu",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.VM",
+   "t": "AX3",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.VM",
+   "t": "AX4",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.VM",
+   "t": "PAST.T.Q1",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.VM",
+   "t": "PAST.T-015",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.VM",
+   "t": "B.thuyen-041",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.VM",
+   "t": "PAST.T.Q4",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.VM",
+   "t": "CH.thuyen",
    "type": "link"
   },
   {
@@ -17508,6 +17640,11 @@
   {
    "s": "CH.lam",
    "t": "PAST.T.Q2",
+   "type": "link"
+  },
+  {
+   "s": "CH.lam",
+   "t": "PAST.T.VM",
    "type": "link"
   },
   {

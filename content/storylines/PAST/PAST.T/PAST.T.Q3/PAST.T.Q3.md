@@ -3,7 +3,7 @@ id: PAST.T.Q3
 kind: node
 parent: "[[PAST.T]]"
 status: proposed
-updated: 2026-11-28
+updated: 2026-12-18
 participants: ["[[CH.thuyen]]"]
 axes: [AX3, AX9, AX4, AX7]
 beliefs: ["[[B.thuyen-021]]", "[[B.thuyen-029]]", "[[B.thuyen-037]]", "[[B.thuyen-014]]", "[[B.thuyen-038]]", "[[B.thuyen-039]]"]
@@ -31,4 +31,5 @@ Từ một cậu học sinh chuyên còn gà ở sân bóng, tới kẻ bất b�
 ## gaps
 
 - `weight`, `style`, `laws`: chưa ghi, theo [[PAST.T]]. Đề xuất ở [[PROP-003]]: R10 cộng bộ kỹ thuật nội tâm (câu 3 chưa trả lời).
+- Quãng trước Q3 (hè 2019: đỗ chuyên, cơ thể đổi, lên thành phố, tập một mình, tiệc tạm biệt Lâm) là node riêng [[PAST.T.VM]] (tác giả 18/12); Q3 mở thẳng ở sân trọ.
 - Chưa có lá.

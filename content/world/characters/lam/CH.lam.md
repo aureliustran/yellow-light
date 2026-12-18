@@ -2,7 +2,7 @@
 id: CH.lam
 kind: character
 status: proposed
-updated: 2026-12-15
+updated: 2026-12-18
 aliases: [lam, Lâm]
 exports: []
 sources:
@@ -37,6 +37,7 @@ Bạn cấp 2 của Thuyên, một trong bộ ba sân bóng (với Vũ). Top 1 �
 | bộ ba sân bóng; giải sân 7 thua 4-0, nước chè với đàn anh | lớp 8 | tác giả 12/12 | [[PAST.T.Q2]] (chưa có lá) |
 | nhà Lâm: leo rank, ôn đề đội tuyển (kèm Vũ), bóng rổ luật rừng, xem NBA | từ cuối lớp 7 | tác giả 15/12 | [[PAST.T.Q2]] (chưa có lá) |
 | yêu Hà Phương nhờ Thuyên làm quân sư | lớp 9 | tác giả 12/12 | [[PAST.T.Q2]] (chưa có lá) |
+| tiệc tạm biệt trước khi sang Mỹ; sau đó giữ liên lạc | hè 2019 | tác giả 18/12 | [[PAST.T.VM]] (chưa có lá) |
 
 ## purpose
 

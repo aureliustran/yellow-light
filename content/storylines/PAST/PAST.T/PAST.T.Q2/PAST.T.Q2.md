@@ -3,7 +3,7 @@ id: PAST.T.Q2
 kind: node
 parent: "[[PAST.T]]"
 status: proposed
-updated: 2026-12-17
+updated: 2026-12-18
 participants: ["[[CH.thuyen]]"]
 axes: [AX3, AX9, AX5, AX7, AX4]
 beliefs: ["[[B.thuyen-037]]", "[[B.thuyen-038]]", "[[B.thuyen-022]]", "[[B.thuyen-014]]"]
@@ -336,7 +336,7 @@ Mọi nhân vật Q2 dưới 18 tuổi: không yếu tố gợi dục ([[LAW.int
   9. Vũ chỉ ngược (hè lớp 8 lên 9)
   10. debate (lớp 9)
   11. anh biết mà chối, lần quân sư đầu (lớp 9): `belief-out` [[B.thuyen-038]] bậc cấp 2
-  - Lá đã có: [[PAST.T-012]] (lớp 9, [[B.thuyen-014]] dự đoán), [[PAST.T-013]] (thi chuyên).
+  - Lá đã có: [[PAST.T-012]] (lớp 9, [[B.thuyen-014]] dự đoán). [[PAST.T-013]] (thi chuyên) chuyển sang làm cảnh mở của [[PAST.T.VM]] (tác giả 18/12).
 
 ## children
 
