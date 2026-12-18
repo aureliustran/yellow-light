@@ -11,11 +11,11 @@ event: "Giải sân 7 loại trực tiếp; trận đầu gặp một đội t�
 participants: ["[[CH.thuyen]]", "[[CH.vu]]", "[[CH.lam]]"]
 calls: ["[[FN.thuyen.lang-kinh]]", "[[FN.thuyen.tu-quyet]]"]
 values: ["[[V.thuyen-012]]", "[[V.thuyen-014]]"]
-beliefs: ["[[B.thuyen-010]]", "[[B.thuyen-033]]", "[[B.thuyen-041]]", "[[B.thuyen-024]]"]
+beliefs: ["[[B.thuyen-010]]", "[[B.thuyen-033]]", "[[B.thuyen-041]]", "[[B.thuyen-024]]", "[[B.thuyen-023]] (mầm)", "[[B.thuyen-038]]", "[[B.thuyen-014]]"]
 outcome: "Bị loại ngay vòng đầu. Anh ghi nhận lời đàn anh mà không đổi gì; vẫn đá với nhóm ấy, vì các nhóm khác trong huyện cũng tư duy như vậy và đây là nhóm lớp chọn, dễ nói chuyện."
 reflect: "Anh đo đúng: đồng đội nghe theo đứa có hào quang, đứa đá công hay nhất, dù biết nó đá theo bản năng và cái tôi cao; đoán đúng, không phải đổ lỗi. Làm tốt hết vẫn thua, kết luận là không thể thay đổi ([[B.thuyen-010]]): lần đầu anh thấy giới hạn của việc làm một mình. Lời 'không điều phối' nằm lại như một nhận định đúng anh giữ mà chưa dùng."
 belief-out: ["[[B.thuyen-033]] (piece, sân bóng: đúng mà không có vị thế ra lệnh)"]
-must-show: "trận 4-0 qua vài mảnh (anh đọc trận, kèm người đúng mà đồng đội bị khai thác); bát nước chè; nhận xét của đàn anh (đầu óc tốt, đọc trận, kèm người tốt; không ra lệnh, không điều phối); câu đáp của anh; câu 'vũng bùn' và 'chung số phận nếu không chỉnh đốn tư tưởng hoặc chọn một tập thể tốt hơn'; Vũ ức chế"
+must-show: "trận 4-0 qua vài mảnh (anh đọc trận, kèm người đúng mà đồng đội bị khai thác); bát nước chè; nhận xét của đàn anh (đầu óc tốt, đọc trận, kèm người tốt; không ra lệnh, không điều phối); câu đáp của anh; câu 'vũng bùn' và 'chung số phận nếu không chỉnh đốn tư tưởng hoặc chọn một tập thể tốt hơn'; Vũ ức chế; mảnh gom (style Q2, Gom mảnh qua tác phẩm): Code Geass, Hội Hiệp sĩ Đen phản Zero, anh rút câu đúng một nửa về người đi theo (chốt 18/12)"
 must-hide: "anh đổ lỗi; người kể phán anh đúng hay sai; người kể nối với hội bóng rổ, anh Long, lớp 11 (PAST.T.Q2.R1); tên lò"
 aliases: [Giải sân 7, Nước chè]
 sources:

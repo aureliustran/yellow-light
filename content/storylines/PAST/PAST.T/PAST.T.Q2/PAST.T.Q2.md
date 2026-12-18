@@ -268,6 +268,19 @@ Chốt 16/12 (tác giả; thay bản 15/12 thiếu R10). Nền là [[REG.noi-tam
 | Độc thoại biện minh | *Death Note* | lý lẽ chối bỏ; [[B.thuyen-037]] |
 | Đặt cạnh, không định nghĩa | tác giả 18/11 | PAST.T.Q2.R1 |
 | Hụt sau khi thắng (tùy chọn, liều nhẹ) | *Kuroko* | cái "thiếu thiếu" ở gậy gãy; bản đầy đủ ở [[PAST.T.Q3]] |
+| Gom mảnh qua tác phẩm (thêm 18/12) | tác giả 18/12 | xem dưới |
+
+**Gom mảnh qua tác phẩm** (tác giả chốt 18/12; câu chữ Claude soạn theo ý tác giả): các mảnh niềm tin rải ở nhiều lá, người kể không nối (PAST.T.Q2.R1); người gom là anh. Đơn vị gom: (a) một tình tiết chủ chốt (bước ngoặt của truyện), hoặc (b) một chuỗi sự kiện hoàn chỉnh (một arc có đầu, nút, kết; thay cho toàn bộ nội dung, vì đúc kết từ cả bộ khó viết). Nguồn: phim, truyện, anime; gu của anh là đấu trí cao (xem Liên Quân, Mảnh chèn); tác phẩm có yếu tố gợi dục thì loại (PAST.T.Q2.R4). Đơn vị ấy cho anh cái khung để xếp các mảnh đã có; anh rút ra một câu đúng một nửa (*Châm ngôn tự chế*). Trên trang: tình tiết hoặc chuỗi kể ít câu, không tóm cả bộ; người kể không nối, không bình. Mỗi lần gom là một mảnh chèn ngắn ở lá chứa mảnh cuối; mỗi niềm tin gom một lần trong Q2; một tác phẩm dùng được nhiều lần. Đã chốt (18/12):
+
+| Tác phẩm | Đơn vị | Gom | Lá |
+| --- | --- | --- | --- |
+| *Death Note* | (a) Lind L. Tailor: L đưa người thế thân lên truyền hình gọi Kira là kẻ ác; Kira không chịu được lời khích, giết người ấy, tự lộ vùng Kanto | [[B.thuyen-037]], nền [[B.thuyen-041]] (cái tôi mỏng tự gãy khi bị khích) | lá 5 hoặc lá 1, chốt sau |
+| *Code Geass* | (b) Hội Hiệp sĩ Đen phản Zero (R2): Schneizel phơi bày Geass, người theo Zero quay lưng | [[B.thuyen-023]] (mầm; `locked`, không sửa), [[B.thuyen-038]], [[B.thuyen-014]]; mục Người đi theo | [[PAST.T.Q2-007]] |
+| *Code Geass* | (b) Narita và Shirley: chiến dịch của Zero làm bố Shirley chết; Lelouch xóa trí nhớ cô | [[B.thuyen-041]] (nền xây bằng máu người khác; [[OBJ-002]]) | [[PAST.T.Q2-010]] |
+
+Anh đọc lệch (Claude đề xuất): Death Note: thấy cái tôi mỏng của kẻ khác gãy, không thấy định nghĩa "kẻ ác" nở theo nhu cầu (mầm [[PAST.T.Q3]]); Hiệp sĩ Đen: "người theo kiểu giao dịch là tự nhiên, cứ giữ chìa khóa", không thấy mình cũng sẽ bị bỏ (mầm lớp 11); Narita: dùng cái giá người khác trả để đánh Hà Phương, không quay lại hỏi chính mình. Tên tình tiết theo trí nhớ, số tập tra lúc viết.
+
+Chờ tác giả: *COTE* (Claude đề xuất (b) kỳ thi trên đảo, gom [[B.thuyen-038]], [[B.thuyen-041]], [[B.thuyen-009]] ở [[PAST.T.Q2-011]]); câu đùa "Ayanokoji Việt Nam" (tác giả 18/12: anh đùa với bọn bạn, lên đại học bị lấy ra trêu; Claude đề xuất Vũ giữ câu đùa, [[CH.vu]] cùng ra Hà Nội): mảnh ở [[PAST.T.Q2-004]], lá riêng, hay để mở. Kho dự phòng (Claude đề xuất): *Liar Game*, *One Outs*, *Moneyball*, *The Promised Neverland* (1/2019). Đã loại: *Kakegurui*, *No Game No Life* (R4); *Prison Break*, *Sherlock*, *3 Idiots* (lệch chức năng); ở *Code Geass*: thảm sát Euphemia (quá nặng cho Q2), Rolo, Zero Requiem (hợp phase sau).
 
 Không dùng ở Q2: giấu nước cờ (gài thế sang [[PAST.T.Q3]]); tính lạnh, dội sau (Q2 không hạ người; sang Q3); hình ảnh xâm nhập (Q4).
 

@@ -14,7 +14,7 @@ beliefs: ["[[B.thuyen-041]]", "[[B.thuyen-038]]", "[[B.thuyen-001]]", "[[B.thuye
 outcome: "Không ai thắng: thầy nói một câu chuyển bài, không phán. Hai người thấy được đầu óc nhau, chưa thấy con người nhau."
 reflect: "Cái giá lên bàn như một luận điểm, nỗi đau vẫn giấu (không phạm [[B.thuyen-014]]). Lời phản bác đúng một nửa: cái giá là thật, đặc quyền của anh cũng thật (máy tính từ lớp 3, học thêm); anh không mù đặc quyền của mình mà dùng cái giá để che nó. Hai cái nền đặt cạnh nhau: nền của cô xây bằng máu người khác, nền của anh bằng máu của chính anh."
 belief-out: ["[[B.thuyen-041]] (piece, hai cái nền đặt cạnh nhau)"]
-must-show: "đề bài trên bảng; bài nói của Hà Phương (đam mê, khách hàng nước ngoài, 'ỷ lại'); câu đáp của anh bằng tiếng Anh, lời mình, thô hơn bài đăng; nửa câu 'nền xây bằng mồ hôi, nước mắt, máu' ra thành tiếng; một đứa con công nhân nhà thầu nhà Hà Phương ngồi nghe mà không hiểu; câu chuyển bài của thầy"
+must-show: "đề bài trên bảng; bài nói của Hà Phương (đam mê, khách hàng nước ngoài, 'ỷ lại'); câu đáp của anh bằng tiếng Anh, lời mình, thô hơn bài đăng; nửa câu 'nền xây bằng mồ hôi, nước mắt, máu' ra thành tiếng; một đứa con công nhân nhà thầu nhà Hà Phương ngồi nghe mà không hiểu; câu chuyển bài của thầy; mảnh gom (style Q2): Code Geass, Narita và Shirley, trước hoặc sau cảnh debate (chốt 18/12)"
 must-hide: "người kể nối đứa con công nhân với lời anh (PAST.T.Q2.R1); độc thoại 'Bọn nó đâu biết…' ra thành tiếng; người kể phán ai thắng; câu gọi tên 'thích'; bắt thừa nhận (cô không phải đối thủ)"
 aliases: [Debate]
 sources:
