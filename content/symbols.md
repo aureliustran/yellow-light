@@ -2,7 +2,7 @@
 
 Sinh bởi `npm run canon:check`. Không sửa tay. Mã → file → một câu. Mã viết trong backtick để file này không tạo cạnh trong đồ thị.
 
-Có phần đầu (frontmatter): 417 file. Chưa chuyển sang khuôn mới (legacy): 113 file.
+Có phần đầu (frontmatter): 419 file. Chưa chuyển sang khuôn mới (legacy): 113 file.
 
 | Mã | Loại | Trạng thái | File | Tóm tắt |
 | --- | --- | --- | --- | --- |
@@ -217,8 +217,10 @@ Có phần đầu (frontmatter): 417 file. Chưa chuyển sang khuôn mới (leg
 | `PAST.T.Q2` | `node` | `proposed` | `storylines/PAST/PAST.T/PAST.T.Q2/PAST.T.Q2.md` | Quãng 2 của [[PAST.T]] viết lại theo hướng 15/11. Tổ chức năm node con `locked 28/11` (tác giả, [[PROP-003]] câu 1); mục tiêu, danh sách … |
 | `PAST.T.Q2-001` | `event` | `proposed` | `storylines/PAST/PAST.T/PAST.T.Q2/PAST.T.Q2-001.md` | Lá `belief-out` của chặng lớp 6 → 7 cho [[B.thuyen-037]] (G1 done-when). Thiết kế nằm ở [[PAST.T.Q2]] *Nhìn cây gậy gãy*; câu chữ chưa viết. |
 | `PAST.T.Q2-005` | `event` | `proposed` | `storylines/PAST/PAST.T/PAST.T.Q2/PAST.T.Q2-005.md` | Lá sân bóng của Q2 (G1: một đấu trường ngoài học hành, lần thắng). Thiết kế ở [[PAST.T.Q2]] *Bắt thừa nhận* và *Sân bóng*; câu chữ chưa v… |
+| `PAST.T.Q2-006` | `event` | `proposed` | `storylines/PAST/PAST.T/PAST.T.Q2/PAST.T.Q2-006.md` | Mồi của [[PAST.T.Q2-009]]. Thiết kế ở [[PAST.T.Q2]] *Bộ ba sân bóng* (Vũ và hộp Milo) và *Thắng thua* (Thua kiểu Vũ); câu chữ chưa viết. |
 | `PAST.T.Q2-007` | `event` | `proposed` | `storylines/PAST/PAST.T/PAST.T.Q2/PAST.T.Q2-007.md` | Lá thua của sân bóng (G1: có thua, có khi kết luận không thể thay đổi; không phải một lần thua mất mặt duy nhất). Thiết kế ở [[PAST.T.Q2]… |
 | `PAST.T.Q2-008` | `event` | `proposed` | `storylines/PAST/PAST.T/PAST.T.Q2/PAST.T.Q2-008.md` | Lá `belief-out` của chặng lớp 8–9 cho [[B.thuyen-022]] (`locked`; lá không sửa file niềm tin). Thiết kế ở [[PAST.T.Q2]] *Ở nhà* (bảng cãi… |
+| `PAST.T.Q2-009` | `event` | `proposed` | `storylines/PAST/PAST.T/PAST.T.Q2/PAST.T.Q2-009.md` | Tiền đề của [[PAST.T.Q2-011]] (lần quân sư đầu). Thiết kế ở [[PAST.T.Q2]] *Thắng thua* (Thua kiểu Vũ); câu chữ chưa viết. |
 | `PAST.T.Q2-011` | `event` | `proposed` | `storylines/PAST/PAST.T/PAST.T.Q2/PAST.T.Q2-011.md` | Lá `belief-out` bậc cấp 2 cho [[B.thuyen-038]] (G1 done-when); [[B.thuyen-038]] `monologue` đã trỏ tới độc thoại lớp 9. Thiết kế ở [[PAST… |
 | `PAST.T.Q3` | `node` | `proposed` | `storylines/PAST/PAST.T/PAST.T.Q3/PAST.T.Q3.md` | Quãng 3 của [[PAST.T]] viết lại theo hướng 15/11. Tổ chức năm node con `locked 28/11` (tác giả, [[PROP-003]] câu 1); mục tiêu, danh sách … |
 | `PAST.T.Q4` | `node` | `proposed` | `storylines/PAST/PAST.T/PAST.T.Q4/PAST.T.Q4.md` | Quãng 4 của [[PAST.T]] viết lại theo hướng 15/11. Tổ chức năm node con `locked 28/11` (tác giả, [[PROP-003]] câu 1); mục tiêu, danh sách … |

@@ -10,6 +10,7 @@ event: "Hà Phương nghiêng về anh; anh biết mà chối bằng lý lẽ, r
 participants: ["[[CH.thuyen]]", "[[CH.lam]]", "[[CH.vu]]"]
 calls: ["[[FN.thuyen.cai-goi]]", "[[FN.thuyen.quan-su]]", "[[FN.thuyen.nhuong]]"]
 values: ["[[V.thuyen-010]]", "[[V.thuyen-014]]"]
+caused-by: ["[[PAST.T.Q2-009]] (via [[B.thuyen-010]])"]
 beliefs: ["[[B.thuyen-014]] (dự đoán)", "[[B.thuyen-010]]", "[[B.thuyen-009]]"]
 outcome: "Lâm và Hà Phương yêu nhau, thành câu chuyện hai top 1; Lâm không đoán ra cô từng nghiêng về anh."
 reflect: "Anh đo mình bằng cái vỏ rồi kết luận thay cô; 'chắc chắn' lùi xuống 'khả năng': anh tự thuyết phục, và biết mình thao túng bằng lý lẽ. Lần quân sư thành công nên anh tin khuôn ấy chạy."

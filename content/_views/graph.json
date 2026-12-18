@@ -3628,6 +3628,16 @@
    "effective": ""
   },
   {
+   "id": "PAST.T.Q2-006",
+   "path": "storylines/PAST/PAST.T/PAST.T.Q2/PAST.T.Q2-006.md",
+   "title": "PAST.T.Q2-006 · Hộp Milo (lớp 8)",
+   "layer": "storylines",
+   "kind": "event",
+   "status": "proposed",
+   "weight": {},
+   "effective": ""
+  },
+  {
    "id": "PAST.T.Q2-007",
    "path": "storylines/PAST/PAST.T/PAST.T.Q2/PAST.T.Q2-007.md",
    "title": "PAST.T.Q2-007 · Giải sân 7 (lớp 8)",
@@ -3641,6 +3651,16 @@
    "id": "PAST.T.Q2-008",
    "path": "storylines/PAST/PAST.T/PAST.T.Q2/PAST.T.Q2-008.md",
    "title": "PAST.T.Q2-008 · Bị chửi vì game (lớp 8)",
+   "layer": "storylines",
+   "kind": "event",
+   "status": "proposed",
+   "weight": {},
+   "effective": ""
+  },
+  {
+   "id": "PAST.T.Q2-009",
+   "path": "storylines/PAST/PAST.T/PAST.T.Q2/PAST.T.Q2-009.md",
+   "title": "PAST.T.Q2-009 · Vũ chỉ ngược (hè lớp 8 lên 9)",
    "layer": "storylines",
    "kind": "event",
    "status": "proposed",
@@ -13421,6 +13441,81 @@
    "type": "link"
   },
   {
+   "s": "PAST.T.Q2-006",
+   "t": "PAST.T.Q2",
+   "type": "parent"
+  },
+  {
+   "s": "PAST.T.Q2-006",
+   "t": "PAST.T.Q2",
+   "type": "serves"
+  },
+  {
+   "s": "PAST.T.Q2-006",
+   "t": "CH.thuyen",
+   "type": "participants"
+  },
+  {
+   "s": "PAST.T.Q2-006",
+   "t": "CH.vu",
+   "type": "participants"
+  },
+  {
+   "s": "PAST.T.Q2-006",
+   "t": "FN.thuyen.lang-kinh",
+   "type": "calls"
+  },
+  {
+   "s": "PAST.T.Q2-006",
+   "t": "V.thuyen-009",
+   "type": "values"
+  },
+  {
+   "s": "PAST.T.Q2-006",
+   "t": "V.thuyen-012",
+   "type": "values"
+  },
+  {
+   "s": "PAST.T.Q2-006",
+   "t": "B.thuyen-010",
+   "type": "beliefs"
+  },
+  {
+   "s": "PAST.T.Q2-006",
+   "t": "B.thuyen-033",
+   "type": "beliefs"
+  },
+  {
+   "s": "PAST.T.Q2-006",
+   "t": "B.thuyen-010",
+   "type": "belief-out"
+  },
+  {
+   "s": "PAST.T.Q2-006",
+   "t": "PAST.T.Q2",
+   "type": "sources"
+  },
+  {
+   "s": "PAST.T.Q2-006",
+   "t": "PAST.T.Q2-009",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.Q2-006",
+   "t": "PAST.T.Q2",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.Q2-006",
+   "t": "PAST.T.Q2-011",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.Q2-006",
+   "t": "CH.vu",
+   "type": "link"
+  },
+  {
    "s": "PAST.T.Q2-007",
    "t": "PAST.T.Q2",
    "type": "parent"
@@ -13616,6 +13711,101 @@
    "type": "link"
   },
   {
+   "s": "PAST.T.Q2-009",
+   "t": "PAST.T.Q2",
+   "type": "parent"
+  },
+  {
+   "s": "PAST.T.Q2-009",
+   "t": "PAST.T.Q2",
+   "type": "serves"
+  },
+  {
+   "s": "PAST.T.Q2-009",
+   "t": "PAST.T.Q2-006",
+   "type": "caused-by"
+  },
+  {
+   "s": "PAST.T.Q2-009",
+   "t": "B.thuyen-010",
+   "type": "caused-by"
+  },
+  {
+   "s": "PAST.T.Q2-009",
+   "t": "CH.thuyen",
+   "type": "participants"
+  },
+  {
+   "s": "PAST.T.Q2-009",
+   "t": "CH.vu",
+   "type": "participants"
+  },
+  {
+   "s": "PAST.T.Q2-009",
+   "t": "CH.lam",
+   "type": "participants"
+  },
+  {
+   "s": "PAST.T.Q2-009",
+   "t": "FN.thuyen.lang-kinh",
+   "type": "calls"
+  },
+  {
+   "s": "PAST.T.Q2-009",
+   "t": "V.thuyen-012",
+   "type": "values"
+  },
+  {
+   "s": "PAST.T.Q2-009",
+   "t": "V.thuyen-009",
+   "type": "values"
+  },
+  {
+   "s": "PAST.T.Q2-009",
+   "t": "B.thuyen-010",
+   "type": "beliefs"
+  },
+  {
+   "s": "PAST.T.Q2-009",
+   "t": "B.thuyen-026",
+   "type": "beliefs"
+  },
+  {
+   "s": "PAST.T.Q2-009",
+   "t": "FN.thuyen.quan-su",
+   "type": "reflect"
+  },
+  {
+   "s": "PAST.T.Q2-009",
+   "t": "CH.vu",
+   "type": "reflect"
+  },
+  {
+   "s": "PAST.T.Q2-009",
+   "t": "B.thuyen-010",
+   "type": "belief-out"
+  },
+  {
+   "s": "PAST.T.Q2-009",
+   "t": "PAST.T.Q2",
+   "type": "sources"
+  },
+  {
+   "s": "PAST.T.Q2-009",
+   "t": "PAST.T.Q2-011",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.Q2-009",
+   "t": "PAST.T.Q2",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.Q2-009",
+   "t": "FN.thuyen.tu-quyet",
+   "type": "link"
+  },
+  {
    "s": "PAST.T.Q2-011",
    "t": "PAST.T.Q2",
    "type": "parent"
@@ -13664,6 +13854,16 @@
    "s": "PAST.T.Q2-011",
    "t": "V.thuyen-014",
    "type": "values"
+  },
+  {
+   "s": "PAST.T.Q2-011",
+   "t": "PAST.T.Q2-009",
+   "type": "caused-by"
+  },
+  {
+   "s": "PAST.T.Q2-011",
+   "t": "B.thuyen-010",
+   "type": "caused-by"
   },
   {
    "s": "PAST.T.Q2-011",
@@ -14097,12 +14297,22 @@
   },
   {
    "s": "PAST.T.Q2",
+   "t": "PAST.T.Q2-006",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.Q2",
    "t": "PAST.T.Q2-007",
    "type": "link"
   },
   {
    "s": "PAST.T.Q2",
    "t": "PAST.T.Q2-008",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.Q2",
+   "t": "PAST.T.Q2-009",
    "type": "link"
   },
   {
