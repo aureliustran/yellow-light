@@ -7,6 +7,7 @@ updated: 2026-12-17
 span: "lớp 8 (2017–18)"
 serves: ["[[PAST.T.Q2#^G1]]"]
 event: "Anh lỡ khoe vừa lên Kim Cương; bố mẹ cầm chính nó làm bằng chứng nghiện, chửi anh vì chơi Liên Quân; anh cãi đến cùng bằng bằng chứng (vẫn top, vẫn hai đội tuyển), mặt lạnh; không ai chịu ai."
+caused-by: ["[[PAST.T.Q2-004]] (via [[B.thuyen-030]])"]
 participants: ["[[CH.thuyen]]"]
 calls: ["[[FN.thuyen.vo-cam]]"]
 values: ["[[V.thuyen-006]]", "[[V.thuyen-010]]"]

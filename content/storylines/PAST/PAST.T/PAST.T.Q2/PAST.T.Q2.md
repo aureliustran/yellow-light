@@ -149,7 +149,7 @@ Ghi 11/12 (tác giả chốt "ghi vào"). Ý của tác giả ghi theo lời tá
 
   > *Tiểu thư nhà thầu đi thích thằng béo như anh? Nó quá mơ hồ, và nếu anh tin rằng cô ấy thích anh nhưng thực tế ngược lại thì nhục vãi cứt. Mà, chắc chắn là không có chuyện đấy, khả năng là đang trêu đùa tình cảm thôi. Dù sao cô ấy cũng là kiểu người dễ yêu đương, sống tình cảm. Thằng Vũ thì suốt ngày bên cạnh bơm thêm hão huyền về việc lớp trưởng yêu mình.*
 
-- **Lý lẽ chối bỏ** (tác giả chốt 15/12): anh biết sự thật mà chối bằng lý lẽ, và lý lẽ thuyết phục: béo, xấu, thẳng tính đến mức vô duyên; người nhà hào môn với kẻ con quan chức, không cùng địa vị xã hội; đặc biệt học vẫn còn không bằng (lấy cớ cô top 1, anh top 3). Thực ra anh biết mình thao túng bằng lý lẽ: nói dối mà nghe như nói thẳng, dựa vào nhiều cơ sở thật. Vô duyên nhiều khi là lớp mặt nạ hoặc lớp lý lẽ chối bỏ. Lợi thế của anh toàn ẩn (quyền lực mềm), không dễ nhận diện, nên anh không sợ người khác dùng nó làm lập luận chống lại mình. Claude đề xuất: người nghe là Vũ (lúc Vũ bơm hão huyền) và Lâm (lúc nhờ anh làm quân sư).
+- **Lý lẽ chối bỏ** (tác giả chốt 15/12): anh biết sự thật mà chối bằng lý lẽ, và lý lẽ thuyết phục: béo, xấu, thẳng tính đến mức vô duyên; người nhà hào môn với kẻ con quan chức, không cùng địa vị xã hội; đặc biệt học vẫn còn không bằng (lấy cớ cô top 1, anh top 3). Thực ra anh biết mình thao túng bằng lý lẽ: nói dối mà nghe như nói thẳng, dựa vào nhiều cơ sở thật. Vô duyên nhiều khi là lớp mặt nạ hoặc lớp lý lẽ chối bỏ. Lợi thế của anh toàn ẩn (quyền lực mềm), không dễ nhận diện, nên anh không sợ người khác dùng nó làm lập luận chống lại mình. Người nghe là Vũ (lúc Vũ bơm hão huyền) và Lâm (lúc nhờ anh làm quân sư) (Claude đề xuất, tác giả chốt 17/12; [[PAST.T.Q2-011]]).
 - **Lần quân sư đầu:** Lâm thích lớp trưởng; anh làm quân sư, Lâm và lớp trưởng yêu nhau ([[FN.thuyen.quan-su]]); chị cả là nguồn thông tin cho Lâm. Lâm không đoán ra lớp trưởng nghiêng về anh (tác giả 12/12), vì cô đủ EQ để thể hiện kín đáo, và lý lẽ chối bỏ của anh thuyết phục (tác giả 15/12).
 - **Hà Phương chọn Lâm** (tác giả chốt 15/12): không vì tiêu chuẩn của chị cả. Đơn giản vì lúc đấy anh dồn nén cảm xúc, kể cả có thích cũng tự gạt bỏ, không đón nhận tình cảm của cô, nên cô thấy Lâm sáng giá hơn: môn đăng hộ đối, EQ cao, quan tâm cảm xúc người khác, đã vậy còn học giỏi thứ bù được cho cô (Toán và tiếng Anh), thành câu chuyện hai top 1 yêu nhau. Tình huống ngược so với Thuyên, Nhi, Phong ([[ROM.TN]]). Sau cấp 2 Lâm và Hà Phương sang Mỹ du học, vẫn giữ liên lạc với anh; chuyện hai người sau đó để mở (tác giả 15/12, [[CH.lam]]).
 - **Cơ chế** (Claude đọc, tác giả ok 12/12):
@@ -306,9 +306,12 @@ Mọi nhân vật Q2 dưới 18 tuổi: không yếu tố gợi dục ([[LAW.int
 - Kyrie (15/12): [[PAST.T-014]] và chương cũ *Sân trọ* (`posts/legacy/06-chuong-04-san-tro.md`) viết như anh mới biết Kyrie qua anh Long. Khi viết lại: cấp 2 anh biết và thích Kyrie (nhà Lâm); lớp 10 anh Long cũng mê, lần đầu anh học lối chơi ấy (video 0.75x, vở). Chưa sửa.
 - Kiểm bối cảnh (đã tra 15/12): NBA 2016–19 do VTVcab giữ bản quyền; nhà Lâm xem qua MyTV có gói VTVcab.
 - Top 2 đội tiếng Anh: đã chốt 15/12 (Uyên).
-- Lá đã viết (`proposed`, chưa có câu chữ): 1, 8, 11 (ba lá `belief-out`, 17/12); 2, 3, 4, 5, 6, 7, 9, 10 (18/12). Đủ khung 11 lá. **Khung lá** (chốt 15/12), theo thời gian; số trong khung là số của id lá:
+- Lá đã viết (`proposed`, chưa có câu chữ): 1, 8, 11 (ba lá `belief-out`, 17/12); 3, 4, 5, 6, 7, 9, 10 (18/12). Lá 2 *Bơi* `superseded` 18/12, ghép thành mảnh trong lá 3 (mức C).
+- **Mức từng lá** (Claude đề xuất, tác giả duyệt 18/12; cơ sở chia liều trong interlude, trần [[PAST.T]] P1 S+; `weight` của node vẫn kế thừa): 11 *Anh biết mà chối* S+; 1 *Gậy gãy*, 5 *Bắt thừa nhận*, 8 *Bị chửi vì game*, 10 *Debate*, [[PAST.T-012]] S; 7 *Giải sân 7*, 9 *Vũ chỉ ngược* A; 3 *Nhà Lâm*, 4 *Tự chọn điện thoại*, 6 *Hộp Milo* B; bơi C (mảnh trong lá 3). Lá 11 chạy phản biện độc lập trước câu chữ ([[CFG.levels]]).
+- **Học tập ở Q2: mức B** (chốt 18/12): không có lá riêng; giải huyện, giải ba tỉnh Toán lớp 9 đứng làm bối cảnh, xuống trang qua lá 1 (bài kiểm tra, người đi theo), 4 (đội tuyển thành phố, chơi game mà vẫn học bá), 10 (debate); mốc cuối ở [[PAST.T-013]].
+- **Chất liệu không có lá riêng, đặt vào lá** (chốt 18/12): Người đi theo → lá 1; Chơi game mà vẫn học bá → lá 4; câu "vừa…, vừa…" (một đứa trong nhóm bóng nói) → lá 5; Liên Quân → mảnh chèn (lá 5, 8). **Khung lá** (chốt 15/12), theo thời gian; số trong khung là số của id lá:
   1. gậy gãy (lớp 7): `belief-out` [[B.thuyen-037]] (đổi dạng, cái "thiếu thiếu")
-  2. bơi (hè lớp 7)
+  2. ~~bơi (hè lớp 7)~~ ghép vào lá 3 (18/12)
   3. nhà Lâm, Finals 2017 (hè lớp 7)
   4. tự chọn điện thoại, xe bus đội tuyển thành phố (đầu lớp 8)
   5. bắt thừa nhận ở sân bóng (lớp 8)
@@ -322,4 +325,4 @@ Mọi nhân vật Q2 dưới 18 tuổi: không yếu tố gợi dục ([[LAW.int
 
 ## children
 
-[[PAST.T.Q2-001]] *Gậy gãy* · [[PAST.T.Q2-002]] *Bơi* · [[PAST.T.Q2-003]] *Nhà Lâm* · [[PAST.T.Q2-004]] *Tự chọn điện thoại* · [[PAST.T.Q2-005]] *Bắt thừa nhận* · [[PAST.T.Q2-006]] *Hộp Milo* · [[PAST.T.Q2-007]] *Giải sân 7* · [[PAST.T.Q2-008]] *Bị chửi vì game* · [[PAST.T.Q2-009]] *Vũ chỉ ngược* · [[PAST.T.Q2-010]] *Debate* · [[PAST.T.Q2-011]] *Anh biết mà chối*.
+[[PAST.T.Q2-001]] *Gậy gãy* · [[PAST.T.Q2-003]] *Nhà Lâm* · [[PAST.T.Q2-004]] *Tự chọn điện thoại* · [[PAST.T.Q2-005]] *Bắt thừa nhận* · [[PAST.T.Q2-006]] *Hộp Milo* · [[PAST.T.Q2-007]] *Giải sân 7* · [[PAST.T.Q2-008]] *Bị chửi vì game* · [[PAST.T.Q2-009]] *Vũ chỉ ngược* · [[PAST.T.Q2-010]] *Debate* · [[PAST.T.Q2-011]] *Anh biết mà chối*.

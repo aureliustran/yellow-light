@@ -7,8 +7,10 @@ Sinh bởi `npm run canon:check` từ trường `caused-by` (khai ở phía kế
 | Nguyên nhân | Kết quả | via |
 | --- | --- | --- |
 | `PAST.T.Q2-005` | `PAST.T.Q2-007` | `B.thuyen-024` |
+| `PAST.T.Q2-004` | `PAST.T.Q2-008` | `B.thuyen-030` |
 | `PAST.T.Q2-006` | `PAST.T.Q2-009` | `B.thuyen-010` |
 | `PAST.T.Q2-009` | `PAST.T.Q2-011` | `B.thuyen-010` |
+| `PAST.T.Q2-010` | `PAST.T.Q2-011` | `B.thuyen-038` |
 
 ## Gợi ý
 

@@ -2,7 +2,7 @@
 id: PAST.T.Q2-002
 kind: event
 parent: "[[PAST.T.Q2]]"
-status: proposed
+status: superseded
 updated: 2026-12-18
 span: "hè lớp 7 (2017)"
 serves: ["[[PAST.T.Q2#^G1]]"]
@@ -21,6 +21,8 @@ sources:
   - "[[PAST.T.Q2]] Bơi (tác giả chốt 15/12; Claude đọc duyệt 18/12); khung lá 2 (chốt 15/12)"
 ---
 # PAST.T.Q2-002 · Bơi (hè lớp 7)
+
+`superseded 18/12` (tác giả, theo đề xuất Claude khi rà theo mức): bơi ở mức C, ghép thành một mảnh trong [[PAST.T.Q2-003]] (cùng hè 2017); `belief-out` [[B.thuyen-040]] chuyển sang lá ấy. Giữ để tra lịch sử.
 
 Lá thân thể của Q2. Thiết kế ở [[PAST.T.Q2]] *Bơi*, *Đấu trường và thân thể*; câu chữ chưa viết.
 

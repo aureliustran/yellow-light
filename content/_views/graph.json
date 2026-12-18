@@ -3623,7 +3623,7 @@
    "title": "PAST.T.Q2-002 · Bơi (hè lớp 7)",
    "layer": "storylines",
    "kind": "event",
-   "status": "proposed",
+   "status": "superseded",
    "weight": {},
    "effective": ""
   },
@@ -13432,12 +13432,17 @@
   },
   {
    "s": "PAST.T.Q2-002",
-   "t": "PAST.T.Q2",
+   "t": "PAST.T.Q2-003",
    "type": "link"
   },
   {
    "s": "PAST.T.Q2-002",
    "t": "B.thuyen-040",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.Q2-002",
+   "t": "PAST.T.Q2",
    "type": "link"
   },
   {
@@ -13497,7 +13502,17 @@
   },
   {
    "s": "PAST.T.Q2-003",
+   "t": "B.thuyen-040",
+   "type": "beliefs"
+  },
+  {
+   "s": "PAST.T.Q2-003",
    "t": "B.thuyen-030",
+   "type": "belief-out"
+  },
+  {
+   "s": "PAST.T.Q2-003",
+   "t": "B.thuyen-040",
    "type": "belief-out"
   },
   {
@@ -13533,6 +13548,11 @@
   {
    "s": "PAST.T.Q2-003",
    "t": "PAST.T-014",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.Q2-003",
+   "t": "PAST.T.Q2-002",
    "type": "link"
   },
   {
@@ -13672,7 +13692,7 @@
   },
   {
    "s": "PAST.T.Q2-005",
-   "t": "V.thuyen-010",
+   "t": "V.thuyen-007",
    "type": "values"
   },
   {
@@ -13929,6 +13949,16 @@
    "s": "PAST.T.Q2-008",
    "t": "PAST.T.Q2",
    "type": "serves"
+  },
+  {
+   "s": "PAST.T.Q2-008",
+   "t": "PAST.T.Q2-004",
+   "type": "caused-by"
+  },
+  {
+   "s": "PAST.T.Q2-008",
+   "t": "B.thuyen-030",
+   "type": "caused-by"
   },
   {
    "s": "PAST.T.Q2-008",
@@ -14247,6 +14277,16 @@
   },
   {
    "s": "PAST.T.Q2-011",
+   "t": "PAST.T.Q2-010",
+   "type": "caused-by"
+  },
+  {
+   "s": "PAST.T.Q2-011",
+   "t": "B.thuyen-038",
+   "type": "caused-by"
+  },
+  {
+   "s": "PAST.T.Q2-011",
    "t": "B.thuyen-014",
    "type": "beliefs"
   },
@@ -14258,6 +14298,11 @@
   {
    "s": "PAST.T.Q2-011",
    "t": "B.thuyen-009",
+   "type": "beliefs"
+  },
+  {
+   "s": "PAST.T.Q2-011",
+   "t": "B.thuyen-038",
    "type": "beliefs"
   },
   {
@@ -14293,6 +14338,11 @@
   {
    "s": "PAST.T.Q2-011",
    "t": "PAST.T-012",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.Q2-011",
+   "t": "CFG.levels",
    "type": "link"
   },
   {
@@ -14567,6 +14617,11 @@
   },
   {
    "s": "PAST.T.Q2",
+   "t": "PAST.T.Q2-011",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.Q2",
    "t": "CH.lam",
    "type": "link"
   },
@@ -14677,12 +14732,12 @@
   },
   {
    "s": "PAST.T.Q2",
-   "t": "PAST.T.Q2-001",
+   "t": "CFG.levels",
    "type": "link"
   },
   {
    "s": "PAST.T.Q2",
-   "t": "PAST.T.Q2-002",
+   "t": "PAST.T.Q2-001",
    "type": "link"
   },
   {
@@ -14713,11 +14768,6 @@
   {
    "s": "PAST.T.Q2",
    "t": "PAST.T.Q2-010",
-   "type": "link"
-  },
-  {
-   "s": "PAST.T.Q2",
-   "t": "PAST.T.Q2-011",
    "type": "link"
   },
   {

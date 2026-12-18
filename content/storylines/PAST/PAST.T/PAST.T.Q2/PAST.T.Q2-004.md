@@ -14,7 +14,7 @@ beliefs: ["[[B.thuyen-041]]", "[[B.thuyen-010]]", "[[B.thuyen-030]]"]
 outcome: "Anh có máy riêng: nghe podcast, xem video tiếng Anh trên xe bus, nhắn tin với người nước ngoài; và leo rank Liên Quân. Anh dùng cho cả hai thật."
 reflect: "Chọn theo thông số là phép đo [[B.thuyen-010]] áp lên đồ vật, không theo thương hiệu. Anh không phải xin: con nhà người là lý do anh có máy, sự thoáng của phụ huynh nhà giàu chảy sang nhà anh qua một cuộc nói chuyện; một phần cái máy là đặc quyền của người khác."
 belief-out: ["[[B.thuyen-041]] (piece, vế ba: một phần cái máy là đặc quyền của người khác)"]
-must-show: "bố mẹ bảo 'tự chọn'; anh vui vl, so thông số (chip, pin, giá); cái giới hạn tiền; xe bus, tai nghe, podcast; iPhone cạnh Xiaomi, không ai nói gì"
+must-show: "bố mẹ bảo 'tự chọn'; anh vui vl, so thông số (chip, pin, giá); cái giới hạn tiền; xe bus, tai nghe, podcast; iPhone cạnh Xiaomi, không ai nói gì; người ta thấy anh chơi trên xe bus, không thấy anh học (chơi game mà vẫn học bá, chốt 18/12)"
 must-hide: "người kể bình khoảnh khắc ấm ([[FAM.T]] R4); người kể nối với máy tính lớp 3, cảnh debate (PAST.T.Q2.R1); người kể so đặc quyền"
 aliases: [Tự chọn điện thoại, Xe bus đội tuyển]
 sources:
