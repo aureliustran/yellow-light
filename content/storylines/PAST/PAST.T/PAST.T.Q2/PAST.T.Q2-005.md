@@ -28,6 +28,6 @@ Lá sân bóng của Q2 (G1: một đấu trường ngoài học hành, lần th
   - Đứa phải thừa nhận là đứa đá công hay nhất, đứa có hào quang. Nó là đối thủ tự ái xuyên hai đấu trường: ở sân bóng chờ anh sai để đổ lỗi to hơn, trong Liên Quân anh hạ nó; ở [[PAST.T.Q2]] lá 7 (giải sân 7) nó là đứa đồng đội nghe theo.
   - Anh vắng ở trận thua vì tự rút ra sau khi cãi, cho chúng tự thấy kết quả; không phải vì đi đội tuyển.
   - Lá đứng trước lá 7 trong lớp 8: cái oán có trước; ở nước chè, lời "không điều phối" chạm đúng chỗ anh vừa thắng mà vẫn không ra lệnh.
-- **Claude đề xuất (chưa duyệt):** `belief-out` là một mảnh của [[B.thuyen-024]] (`locked`; lá không sửa file niềm tin): từ cấp 2 anh giành công nhận bằng cái cân của mình (đo thước của chúng: chúng cần thắng), không bằng thước của người khác.
+- **`belief-out`** (Claude đề xuất, tác giả duyệt 18/12): một mảnh của [[B.thuyen-024]] (`locked`; lá không sửa file niềm tin): từ cấp 2 anh giành công nhận bằng cái cân của mình (đo thước của chúng: chúng cần thắng), không bằng thước của người khác.
 - Kỹ thuật (style Q2): *Lời kể đồng lõa*, bám nhịp anh tính nước; câu thừa nhận là lời người khác. Rút ra là món "vắng mặt" của bộ phòng thủ dùng lên bạn bè ([[B.thuyen-006]]).
 - Chốt lúc viết: câu hỏi gài cụ thể; thoại theo C4 (PAST.T.Q2.R3); Vũ, Lâm đứng đâu trong trận thua.
