@@ -42,12 +42,13 @@ Tác giả 18/12: "Theo đề xuất Claude".
 - **Niềm tin:** [[B.thuyen-038]] `(piece)`: đổi cái vỏ thì cách được đối xử đổi theo; lên thành phố không ai biết anh từng béo, lùn. Bậc đệm trước diễn giải lớp 10–11. Anh đọc lệch: vượt Vũ là thắng một thứ hạng, Vũ chưa từng coi đó là cuộc đua ([[AX4]]).
 - **Tập một mình:** lần đầu cơ thể đáp lại: chạy không hụt hơi, nhảy chạm chỗ trước không với tới. Vang ngược [[PAST.T.Q1]] `NEN` (ra xóm anh được gọi vì cái thân và thành trò đùa). Vẫn luật rừng, vẫn tự tin; lớp 10 gặp người tập bài bản mới thấy mình gà ([[PAST.T.Q3]]), nên khuôn của [[PAST.T-015]] (thấy mình gà → luyện) giữ. Khác cảnh lớp 9 tập một mình trên sân không kẻ vạch ([[PAST.T.Q2]] *Sang bóng rổ*): hè 2019 ở một sân công cộng trên thành phố, trước khi gặp hội sân trọ.
 - **Du học đặt cạnh:** hội nhà giàu đi du học là cái vỏ cơ thể không đổi được, cái nền tiền của [[B.thuyen-041]]. Đặt cạnh, không định nghĩa ([[PAST.T.Q2]] `style`). Anh ghi nhận, không muốn: không đụng mồi du học `locked 27/10` ([[PAST.T]] §8.6; anh chọn du học sau cú trượt, [[PAST.T.Q4]]).
-- **Tiệc tạm biệt Lâm** (tác giả 18/12): trước khi Lâm, Hà Phương, Uyên sang Mỹ; sau đó vẫn giữ liên lạc ([[CH.lam]] luật 2: rời truyện, chỉ còn liên lạc). Chi tiết chưa bàn.
+- **Tiệc tạm biệt Lâm** (tác giả 18/12): trước khi Lâm, Hà Phương, Uyên sang Mỹ; sau đó vẫn giữ liên lạc ([[CH.lam]] luật 2: rời truyện, chỉ còn liên lạc). Toàn bộ chuyện hội nhà giàu đi du học dồn vào tiệc; tiệc đặt ở node này, mốc cuối lớp 9, sau đỗ chuyên (6–7/2019), trước khi Lâm đi (tác giả 18/12: "Đặt ở VM"; phương án đặt cuối [[PAST.T.Q2]] bỏ).
+- **Thứ tự trong quãng** (tác giả 18/12): đỗ chuyên ([[PAST.T-013]]) → tiệc tạm biệt Lâm (du học) → dọn nhà Vũ lên thành phố (khoảnh khắc nhận ra) → tập một mình → nhập học.
 - **Mức:** A ở P1 (dưới trần S+ của [[PAST.T]]): lần đầu có quyền lực cứng, chỗ đệm cho B-038.
 
 ## gaps
 
-- Tiệc tạm biệt Lâm: ở đâu (nhà Lâm, nửa sân có rổ?), ai có mặt, thân thể mới có lên trang ở tiệc không, giữ liên lạc bằng gì; chưa bàn.
+- Tiệc tạm biệt Lâm: ở đâu, ai có mặt, thân thể mới có lên trang ở tiệc không, giữ liên lạc bằng gì; đang bàn (18/12).
 - `style`, `laws`: chưa ghi, theo [[PAST.T]] và [[PAST.T.Q2]].
 - Kiểm lúc viết lá: lịch thi vào lớp 10 chuyên Hà Tĩnh 2019 (theo trí nhớ: đầu tháng 6) và ngày nhập học (khoảng tháng 8); số đo của anh và Vũ năm 15 tuổi (canon người lớn: anh 1m83, Vũ 1m78; [[CH.thuyen]], [[CH.vu]]).
 - Chưa có lá.
