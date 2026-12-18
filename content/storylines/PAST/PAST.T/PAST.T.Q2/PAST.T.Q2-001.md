@@ -14,7 +14,7 @@ beliefs: ["[[B.thuyen-041]]", "[[B.thuyen-037]] (ngo-nhan)"]
 outcome: "Kẻ ấy bẽ mặt mà anh không ra tay; thực tế đâm hộ. Anh cười phì: hóa ra chỉ có vậy."
 reflect: "Lăng kính đọc đúng chỗ cái gậy gãy ([[B.thuyen-041]] tự đúng); cái thích của vế che không được ăn, thành cái thiếu thiếu. Trạng thái, không phải niềm tin mới (tác giả 13/12)."
 belief-out: ["[[B.thuyen-037]] (upgrade, đổi dạng ở Q2)"]
-must-show: "vài câu lý lẽ của anh, ngắn; thái độ coi thường của nó; bài kiểm tra trả về, nó điểm kém trước cả lớp đúng chỗ anh nói, không vì tay anh; cái cười phì; cảnh người đi theo: sau bài kiểm tra trả về, người ta tìm đến hỏi bài anh (chốt 18/12)"
+must-show: "vài câu lý lẽ của anh, ngắn; thái độ coi thường của nó; bài kiểm tra trả về, nó điểm kém trước cả lớp đúng chỗ anh nói, không vì tay anh; cái cười phì; cảnh người đi theo: sau bài kiểm tra trả về, người ta tìm đến hỏi bài anh (chốt 18/12); mảnh gom (style Q2, Gom mảnh qua tác phẩm): Death Note, tình tiết Lind L. Tailor, cái tôi mỏng tự gãy khi bị khích (chốt 18/12)"
 must-hide: "bạo lực của anh; câu gọi tên cái thích; người kể nối (PAST.T.Q2.R1); câu kết luận nhân sinh"
 aliases: [Gậy gãy]
 sources:

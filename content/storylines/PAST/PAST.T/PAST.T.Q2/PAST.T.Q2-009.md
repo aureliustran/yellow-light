@@ -15,7 +15,7 @@ beliefs: ["[[B.thuyen-010]]", "[[B.thuyen-026]]"]
 outcome: "Anh không cãi được: lời Vũ đúng theo chính phép đo của anh. Anh không thử như Vũ; anh nhận ra mình lấy được dữ kiện ấy miễn phí qua lần sai của Vũ."
 reflect: "Kiểu thua anh gạt đi hóa ra có bài học; anh sửa phép đo, không sửa mình: thua cho dữ kiện thì là phép đo, và dữ kiện ấy anh không cần tự trả. Từ đây cách hỏi han, tiếp cận của Vũ thành một nguồn của [[FN.thuyen.quan-su]] (lẽ thứ ba); anh học thuộc mà không làm ([[CH.vu]])."
 belief-out: ["[[B.thuyen-010]] (piece, thua cũng là phép đo nếu cho dữ kiện)"]
-must-show: "câu khịa nhắc lại; lời Vũ, giọng tự tin, không biện hộ; anh im hoặc hỏi lại một câu; Lâm ở bên"
+must-show: "câu khịa nhắc lại; lời Vũ, giọng tự tin, không biện hộ; anh im hoặc hỏi lại một câu; Lâm ở bên; mạch Ayanokoji: anh kể nghiêm túc rằng mình giống Ayanokoji, Vũ và Lâm cười (cảnh cười nhạo lật chiều, PAST.T.Q2.R2; chốt 18/12)"
 must-hide: "anh thừa nhận ra miệng là Vũ đúng; người kể gọi tên bài học; người kể nối với Lâm, Hà Phương (PAST.T.Q2.R1); yếu tố gợi dục (PAST.T.Q2.R4)"
 aliases: [Vũ chỉ ngược]
 sources:

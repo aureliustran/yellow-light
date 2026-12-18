@@ -15,7 +15,7 @@ beliefs: ["[[B.thuyen-014]] (dự đoán)", "[[B.thuyen-010]]", "[[B.thuyen-009]
 outcome: "Lâm và Hà Phương yêu nhau, thành câu chuyện hai top 1; Lâm không đoán ra cô từng nghiêng về anh."
 reflect: "Anh đo mình bằng cái vỏ rồi kết luận thay cô; 'chắc chắn' lùi xuống 'khả năng': anh tự thuyết phục, và biết mình thao túng bằng lý lẽ. Lần quân sư thành công nên anh tin khuôn ấy chạy."
 belief-out: ["[[B.thuyen-038]] (piece, bậc cấp 2)"]
-must-show: "các dấu hiệu (cô lại chỗ anh trong giờ Toán; 'Sao không hỏi thằng Lâm ấy?'; giấu mặt, bị đánh; xích sát); độc thoại nguyên văn (tác giả 12/12, giữ 'yêu mình'); lý lẽ chối bỏ nói ra với Vũ và với Lâm; Uyên là nguồn tin cho Lâm"
+must-show: "các dấu hiệu (cô lại chỗ anh trong giờ Toán; 'Sao không hỏi thằng Lâm ấy?'; giấu mặt, bị đánh; xích sát); độc thoại nguyên văn (tác giả 12/12, giữ 'yêu mình'); lý lẽ chối bỏ nói ra với Vũ và với Lâm; Uyên là nguồn tin cho Lâm; một dòng mạch Ayanokoji: tên ingame `ayanokoji.` trên bảng xếp hạng, avatar Facebook hình Ayanokoji, Vũ chụp màn hình cả hai; người kể không nối với lá 9 (chốt 18/12)"
 must-hide: "yếu tố gợi dục (PAST.T.Q2.R4, [[LAW.intimacy.limits]]); người kể nối với Nhi, Phong (PAST.T.Q2.R1); câu gọi tên 'thích' trong lời kể"
 aliases: [Anh biết mà chối]
 sources:
