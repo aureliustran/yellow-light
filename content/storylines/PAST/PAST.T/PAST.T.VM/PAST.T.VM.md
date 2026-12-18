@@ -6,7 +6,7 @@ status: proposed
 updated: 2026-12-18
 participants: ["[[CH.thuyen]]", "[[CH.vu]]", "[[CH.lam]]"]
 axes: [AX9, AX3, AX4]
-beliefs: ["[[B.thuyen-038]]", "[[B.thuyen-041]]"]
+beliefs: ["[[B.thuyen-038]]", "[[B.thuyen-041]]", "[[B.thuyen-024]]"]
 weight: {P1: A}
 aliases: [VM · Cái vỏ mới]
 sources:
@@ -36,7 +36,7 @@ Từ lúc đỗ chuyên tới trước ngày nhập học lớp 10: quãng anh t
 
 Tác giả 18/12: "Theo đề xuất Claude".
 
-- **Cảnh mở:** [[PAST.T-013]] (thi chuyên, đỗ chuyên Toán thứ tư, Casio dây rộng) chuyển sang làm cảnh mở của quãng này; trước đây ghi là lá đã có của [[PAST.T.Q2]].
+- **Cảnh mở:** [[PAST.T-013]] (thi chuyên, đỗ chuyên Toán thứ tư, Casio dây rộng) chuyển sang làm cảnh mở của quãng này; trước đây ghi là lá đã có của [[PAST.T.Q2]]. Dựng lại thành [[PAST.T.VM-001]]; [[PAST.T-013]] `superseded` (tác giả duyệt 18/12).
 - **Khoảnh khắc nhận ra ở vật, không ở lời kể:** lúc khiêng đồ dọn nhà Vũ lên thành phố ([[CH.vu]]: nhà chuyển lên khi Vũ vào cấp 3), anh nhấc được thứ Vũ phải gọi người phụ. Vũ nói thẳng một câu; Vũ giữ chỗ mạnh của mình (thương bằng hành động). Phép so nằm ở anh, không ở Vũ ([[CH.vu]] luật 4: lời kể không lấy thân hình Vũ làm trò cười). Vũ là cây thước của anh ([[AX3]]).
 - **Lên thành phố:** nhà Vũ chuyển hẳn lên; anh ở trọ một mình. Đi cùng chuyến, khác hoàn cảnh.
 - **Niềm tin:** [[B.thuyen-038]] `(piece)`: đổi cái vỏ thì cách được đối xử đổi theo; lên thành phố không ai biết anh từng béo, lùn. Bậc đệm trước diễn giải lớp 10–11. Anh đọc lệch: vượt Vũ là thắng một thứ hạng, Vũ chưa từng coi đó là cuộc đua ([[AX4]]).
@@ -55,4 +55,8 @@ Tác giả 18/12: "Theo đề xuất Claude".
 
 - `style`, `laws`: chưa ghi, theo [[PAST.T]] và [[PAST.T.Q2]].
 - Kiểm lúc viết lá: lịch thi vào lớp 10 chuyên Hà Tĩnh 2019 (theo trí nhớ: đầu tháng 6) và ngày nhập học (khoảng tháng 8); số đo của anh và Vũ năm 15 tuổi (canon người lớn: anh 1m83, Vũ 1m78; [[CH.thuyen]], [[CH.vu]]).
-- Chưa có lá.
+- **Lá** (Claude đề xuất, tác giả duyệt 18/12): ba lá; tập một mình là mảnh chèn trong [[PAST.T.VM-003]]; lá tiệc ra [[B.thuyen-038]] (gia thế) thay [[B.thuyen-041]], đứng cạnh mảnh thân hình của lá 3. Lời hứa gặp lại ở [[PAST.T.VM-002]].
+
+## children
+
+[[PAST.T.VM-001]] *Đỗ chuyên* · [[PAST.T.VM-002]] *Tiệc tạm biệt Lâm* · [[PAST.T.VM-003]] *Cái vỏ mới*.

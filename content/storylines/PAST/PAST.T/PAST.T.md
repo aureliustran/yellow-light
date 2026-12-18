@@ -649,7 +649,7 @@ Bảng sinh tay tạm, cho tới khi `canon:check` sinh từ các lá:
 | [[PAST.T-010]] | 1.8 | 2018-07 | Giấy khen, 47 lượt thích, lớp 8; giải huyện học ít vẫn có (vị trí: pro… | `agreed` |
 | [[PAST.T-011]] | 1.9 | lớp 9 (2018–19) | Bài văn *Ước mơ của em*, 6,5; họp phụ huynh, 'cục đất'. | `agreed` |
 | [[PAST.T-012]] | 1.10 | lớp 9 (2018–19) | Phiếu khảo sát tâm lý: trả lời thật thì không ai gọi. | `agreed` |
-| [[PAST.T-013]] | 1.11 | 2019-06 | Phiếu thi chuyên ('Có rứa mới bằng con nhà người ta'), đỗ chuyên Toán… | `agreed` |
+| [[PAST.T-013]] | 1.11 | 2019-06 | Phiếu thi chuyên ('Có rứa mới bằng con nhà người ta'), đỗ chuyên Toán… | `superseded` → [[PAST.T.VM-001]] |
 | [[PAST.T-014]] | Hoan hỉ | lớp 10 (2019–20) | Sân trọ: gà (ném vào chậu cây), anh Long, Kyrie, đổi tay qua người anh… | `proposed` |
 | [[PAST.T-015]] | Hiếu thắng | lớp 10–11 (2019–21) | Ám ảnh luyện tập: 5 giờ, chạy, hít đất, hít xà; vở giáo án; chuyên sâu… | `proposed` |
 | [[PAST.T-016]] | Kiêu hãnh | thu lớp 11 (2020) | Giải Nhất tỉnh môn Tin; đứng đầu kỳ chọn đội tuyển Tin; cày lén; giữ g… | `proposed` |

@@ -2,7 +2,7 @@
 
 Sinh bởi `npm run canon:check`. Không sửa tay. Mã → file → một câu. Mã viết trong backtick để file này không tạo cạnh trong đồ thị.
 
-Có phần đầu (frontmatter): 424 file. Chưa chuyển sang khuôn mới (legacy): 113 file.
+Có phần đầu (frontmatter): 427 file. Chưa chuyển sang khuôn mới (legacy): 113 file.
 
 | Mã | Loại | Trạng thái | File | Tóm tắt |
 | --- | --- | --- | --- | --- |
@@ -172,7 +172,7 @@ Có phần đầu (frontmatter): 424 file. Chưa chuyển sang khuôn mới (leg
 | `PAST.T-010` | `event` | `agreed` | `storylines/PAST/PAST.T/PAST.T-010.md` | Giấy khen, 47 lượt thích, lớp 8; giải huyện học ít vẫn có (vị trí: proposed); bác Hùng bình luận "con bác năm ngoái giải tỉnh rồi đó"; vỏ… |
 | `PAST.T-011` | `event` | `agreed` | `storylines/PAST/PAST.T/PAST.T-011.md` | Bài văn *Ước mơ của em*, 6,5; họp phụ huynh, "cục đất". |
 | `PAST.T-012` | `event` | `agreed` | `storylines/PAST/PAST.T/PAST.T-012.md` | Phiếu khảo sát tâm lý: trả lời thật thì không ai gọi. |
-| `PAST.T-013` | `event` | `agreed` | `storylines/PAST/PAST.T/PAST.T-013.md` | Phiếu thi chuyên ("Có rứa mới bằng con nhà người ta"), đỗ chuyên Toán thứ tư, mẹ gọi sang nhà bác Hùng, Casio dây rộng. |
+| `PAST.T-013` | `event` | `superseded` | `storylines/PAST/PAST.T/PAST.T-013.md` | `superseded 18/12`: dùng lại thành [[PAST.T.VM-001]] (node [[PAST.T.VM]], tác giả duyệt 18/12). Giữ để tra lịch sử. |
 | `PAST.T-014` | `event` | `proposed` | `storylines/PAST/PAST.T/PAST.T-014.md` | Sân trọ: gà (ném vào chậu cây), anh Long, Kyrie, đổi tay qua người anh Long; tếu sinh (Ngạo + Trào vô hại). |
 | `PAST.T-015` | `event` | `proposed` | `storylines/PAST/PAST.T/PAST.T-015.md` | Ám ảnh luyện tập: 5 giờ, chạy, hít đất, hít xà; vở giáo án; chuyên sâu thay vì dàn trải; tiếp thu kỹ thuật phức tạp bằng cách tổ hợp các … |
 | `PAST.T-016` | `event` | `proposed` | `storylines/PAST/PAST.T/PAST.T-016.md` | Giải Nhất tỉnh môn Tin; đứng đầu kỳ chọn đội tuyển Tin; cày lén; giữ giáo án riêng. |
@@ -230,6 +230,9 @@ Có phần đầu (frontmatter): 424 file. Chưa chuyển sang khuôn mới (leg
 | `PAST.T.Q4` | `node` | `proposed` | `storylines/PAST/PAST.T/PAST.T.Q4/PAST.T.Q4.md` | Quãng 4 của [[PAST.T]] viết lại theo hướng 15/11. Tổ chức năm node con `locked 28/11` (tác giả, [[PROP-003]] câu 1); mục tiêu, danh sách … |
 | `PAST.T.Q5` | `node` | `proposed` | `storylines/PAST/PAST.T/PAST.T.Q5/PAST.T.Q5.md` | Quãng 5 của [[PAST.T]] viết lại theo hướng 15/11. Tổ chức năm node con `locked 28/11` (tác giả, [[PROP-003]] câu 1); mục tiêu, danh sách … |
 | `PAST.T.VM` | `node` | `proposed` | `storylines/PAST/PAST.T/PAST.T.VM/PAST.T.VM.md` | Node riêng giữa [[PAST.T.Q2]] và [[PAST.T.Q3]] (tác giả 18/12), như [[PAST.T.PV]] giữa Q1 và Q2. Tên là tên tạm. Đã thêm vào danh sách no… |
+| `PAST.T.VM-001` | `event` | `proposed` | `storylines/PAST/PAST.T/PAST.T.VM/PAST.T.VM-001.md` | Cảnh mở của [[PAST.T.VM]], dựng lại từ [[PAST.T-013]]. Câu chữ chưa viết. |
+| `PAST.T.VM-002` | `event` | `proposed` | `storylines/PAST/PAST.T/PAST.T.VM/PAST.T.VM-002.md` | Toàn bộ chuyện hội nhà giàu đi du học dồn vào lá này (tác giả 18/12). Câu chữ chưa viết. |
+| `PAST.T.VM-003` | `event` | `proposed` | `storylines/PAST/PAST.T/PAST.T.VM/PAST.T.VM-003.md` | Khoảnh khắc nhận ra của [[PAST.T.VM]]; tập một mình là mảnh chèn trong lá, không thành lá riêng (tác giả duyệt 18/12). Câu chữ chưa viết. |
 | `PAT.caught-caring` | `style` | `proposed` | `lib/patterns/PAT.caught-caring.md` | Người **bắt** xâu lại từng việc người **để ý** đã làm và gọi tên nó. Người để ý **không chối**: dò lại như dò một bài không có lỗi, nhận,… |
 | `PAT.humor.beat` | `style` | `proposed` | `lib/patterns/PAT.humor.beat.md` | Mười bước để sinh một nhịp hài `[đề xuất]`. |
 | `PAT.humor.game` | `style` | `proposed` | `lib/patterns/PAT.humor.game.md` | Khuôn một cảnh hài: tiền đề là một sự thật cộng một nỗi đau phóng đại sự thật ấy; trò của cảnh tách khỏi cốt. |

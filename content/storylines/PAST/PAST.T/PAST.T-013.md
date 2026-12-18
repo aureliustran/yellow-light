@@ -2,8 +2,8 @@
 id: PAST.T-013
 kind: event
 parent: "[[PAST.T]]"
-status: agreed
-updated: 2026-11-10
+status: superseded
+updated: 2026-12-18
 date: "2019-06"
 serves: ["[[PAST.T#^G1]]"]
 event: "Phiếu thi chuyên ('Có rứa mới bằng con nhà người ta'), đỗ chuyên Toán thứ tư, mẹ gọi sang nhà bác Hùng, Casio dây rộng."
@@ -16,6 +16,8 @@ sources:
   - "_archive/tuyen/qua-khu/thuyen.md §1–3"
 ---
 # PAST.T-013 · 1.11
+
+`superseded 18/12`: dùng lại thành [[PAST.T.VM-001]] (node [[PAST.T.VM]], tác giả duyệt 18/12). Giữ để tra lịch sử.
 
 Phiếu thi chuyên ("Có rứa mới bằng con nhà người ta"), đỗ chuyên Toán thứ tư, mẹ gọi sang nhà bác Hùng, Casio dây rộng.
 
