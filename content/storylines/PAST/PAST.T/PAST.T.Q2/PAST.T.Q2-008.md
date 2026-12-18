@@ -14,7 +14,7 @@ beliefs: ["[[B.thuyen-041]]", "[[B.thuyen-030]]", "[[B.thuyen-006]]"]
 outcome: "Thắng lý mà không ai chịu; bố mẹ chửi nhưng không thu máy, vì máy gắn với đội tuyển tiếng Anh."
 reflect: "Thứ anh chia sẻ thành cớ để làm anh đau, đúng nhãn cũ; tỏ ra vô cảm là cách đối phó ([[FN.thuyen.vo-cam]]), không sinh niềm tin mới. Ở nhà không có gì để giữ nên cãi đến cùng."
 belief-out: ["[[B.thuyen-022]] (piece)"]
-must-show: "câu khoe Kim Cương và mặt anh lạnh xuống; thoại bố mẹ theo C4 (mẹ lèm bèm, bố lệnh cụt; hỏi tu từ, so với con nhà người); hai, ba nước trong bảng cãi tốt; cái máy vẫn nằm lại với anh"
+must-show: "câu khoe Kim Cương và mặt anh lạnh xuống; thoại bố mẹ theo C4 (mẹ lèm bèm, bố lệnh cụt; hỏi tu từ, so với con nhà người); hai, ba nước trong bảng cãi tốt; cái máy vẫn nằm lại với anh; mảnh chèn: cày game buổi tối, trốn trong chăn, khi đã xử lý xong phần cần tập trung (tác giả 18/12)"
 must-hide: "người kể đồng tình với giáp ([[FAM.T]] R4); câu gọi tên cảm xúc; người kể phán ai thắng"
 aliases: [Bị chửi vì game]
 sources:
