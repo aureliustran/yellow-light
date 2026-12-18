@@ -14,7 +14,7 @@ beliefs: ["[[B.thuyen-024]]", "[[B.thuyen-009]]", "[[B.thuyen-041]]", "[[B.thuye
 outcome: "Chúng nói ra miệng: xếp anh đúng chỗ (tiền vệ lệch trái, phòng ngự), thua thì không đổ lỗi cho anh, ở phần phòng ngự thì nghe anh. Đứa đá công hay nhất nói theo mà để lại oán."
 reflect: "Trận thua khi thiếu anh là dữ kiện không cãi được ([[B.thuyen-010]]); điều kiện ra từ miệng người kia nên thành mong muốn của họ ([[B.thuyen-009]]). Anh đọc đó là thắng trọn; anh không đọc cái oán."
 belief-out: ["[[B.thuyen-024]] (piece, giành công nhận bằng cái cân)"]
-must-show: "vài câu lý của anh, ngắn; cãi cùn theo cảm xúc; trận thua khi thiếu anh (vấp nhau, không ai nhường, không ai xử lý sai lầm); câu hỏi gài; điều kiện do chính chúng nói; ánh mắt hoặc câu của đứa đá công hay nhất mang oán"
+must-show: "vài câu lý của anh, ngắn; cãi cùn theo cảm xúc; trận thua khi thiếu anh (vấp nhau, không ai nhường, không ai xử lý sai lầm); câu hỏi gài; điều kiện do chính chúng nói; ánh mắt hoặc câu của đứa đá công hay nhất mang oán; mảnh chèn: giờ thể dục lập team 5 đánh rank, lag vì share 4G, bảng điểm hạ chính đứa đá công hay nhất (tác giả 18/12)"
 must-hide: "anh ra điều kiện; người kể gọi tên khí chất hay quyền lực; người kể nối (PAST.T.Q2.R1); lời đàn anh ở giải sân 7"
 aliases: [Bắt thừa nhận]
 sources:
