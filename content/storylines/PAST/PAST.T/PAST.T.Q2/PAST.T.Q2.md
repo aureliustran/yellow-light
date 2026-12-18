@@ -115,7 +115,7 @@ Ghi 11/12 (tác giả chốt "ghi vào"). Ý của tác giả ghi theo lời tá
   - **"Duy nhất" theo phạm vi** (tác giả 15/12): duy nhất trong phạm vi huyện; ở quy mô tỉnh cũng không quá phổ biến. Nhiều người chuyên một môn, nhưng những đứa giỏi nhất thì trình cách xa, còn những đứa từ hai môn trở lên thì không phải giỏi nhất. Claude đọc: "duy nhất, không phải mạnh nhất" lên cấp tỉnh; lên thành phố anh thấy trần tận mắt (Leo có thua).
   - **Điện thoại** (tác giả chốt 15/12): học sinh thời 201x ít được mua điện thoại (truyền thông khuyến cáo mạnh, nghiện game hóa rồ, phá hoại); bố mẹ anh gia giáo, khó tính. Lý do là tính đa dụng của điện thoại cảm ứng cho đội tuyển tiếng Anh: nhắn tin, giao tiếp với người nước ngoài; nhiều app học không cần thiết bị khác; nghe podcast, xem video tiếng Anh trên xe bus. Bố mẹ biết nhờ nói chuyện với bố mẹ hai đứa top 1, top 2 đội tiếng Anh (Hà Phương top 1): phụ huynh nhà giàu, tính thoáng, bảo hai đứa vẫn chơi game, chat chit linh tinh nhưng không cần quản gắt, để thời gian cho nó khám phá. Những đứa đội Anh và đội Toán khác cũng dùng điện thoại cảm ứng.
     - **Tự chọn máy:** năm đấy bố mẹ bảo anh tự chọn, có giới hạn tiền; anh vui vl và chọn theo thông số. Hai đứa top 1, top 2 dùng iPhone đời mới nhất (8 Plus, X); anh chọn một con Xiaomi, thời điểm mạnh nhất của hãng về hiệu năng, độ mượt, độ bền, và làm tốt về giá. Đời máy chốt lúc viết event.
-    - Claude đọc (tác giả chưa duyệt riêng):
+    - Claude đọc (tác giả duyệt 18/12):
       - Mẫu C6 ([[CH.thuyen.beliefs]]) lặp: máy tính lớp 3 mua học tiếng Anh, anh xem vũ trụ ([[PAST.T.PV.NEN-016]]); điện thoại lớp 8 mua học tiếng Anh, anh leo rank. Anh dùng nó cho cả hai thật.
       - "So với con nhà người" lật chiều một lần: con nhà người là lý do anh có máy. Anh không phải xin; người thuyết phục là phụ huynh khác, khớp "ở nhà không có quyền lực". Bố mẹ lấy nửa đầu lời khuyên (mua máy), bỏ nửa sau (không quản gắt): game vẫn là cớ để chửi. "Để thời gian cho nó khám phá" là thứ anh chưa từng có (lớp 3 khám phá bằng lén theo lịch, [[PAST.T.Q1-001]]); người kể đặt cạnh, không giải thích.
       - Tự chọn máy là khoảnh khắc ấm hiếm ở nhà; người kể không bình ([[FAM.T]] R4, mẹ có cái ấm kín). Chọn theo thông số là phép đo [[B.thuyen-010]] áp lên đồ vật, không theo thương hiệu, hào quang.
@@ -197,11 +197,11 @@ Ghi 11/12 (tác giả chốt "ghi vào"). Ý của tác giả ghi theo lời tá
 
 - **Vì sao bế tắc** (tác giả): anh quá mạnh thì thành quyền lực tuyệt đối.
 - **Thân thể lớp 7–9** (tác giả chốt 15/12): mẹ để anh ăn nhiều, không có chuyện cãi mẹ về ăn. Anh không tăng cân: cao lên, lượng cơ tăng, lượng mỡ giảm nên chững cân; đỡ béo hơn, trông gọn hơn thật, nhưng vẫn béo. Cơ thể dậy thì để cao lên; cường độ vận động cao cùng việc suy nghĩ liên tục, học căng khiến năng lượng có nhiều chỗ để dùng. Dậy thì chỉ cho chiều cao, không cho quyền lực cứng ([[PAST.T]] hướng 20; quyền lực cứng ở [[PAST.T.Q3]]).
-- **Bơi** (tác giả chốt 15/12): hè lớp 7 (2017) trường mở một hồ bơi dạng bể chứa và mở lớp học bơi; anh đăng ký. Vai rộng, sải tay tương đối dài là lợi thế. Claude đọc (chưa duyệt riêng): bố mẹ cho vì an toàn (phòng đuối nước), cùng khuôn "khoác một công dụng" với điện thoại; lần đầu thân hình là vốn chứ không là gánh: chạy bộ nguyền rủa mình vì nặng, xuống nước thì nổi, sải dài; chạy "nghe bảo" trước đêm bẻ roi, bơi tự đăng ký sau ([[B.thuyen-040]]); môn cá nhân, không khán giả, thuộc thân thể chứ không phải đấu trường quyền lực; sải tay và vai mang sang bóng rổ. Người kể không nói.
+- **Bơi** (tác giả chốt 15/12): hè lớp 7 (2017) trường mở một hồ bơi dạng bể chứa và mở lớp học bơi; anh đăng ký. Vai rộng, sải tay tương đối dài là lợi thế. Claude đọc (tác giả duyệt 18/12): bố mẹ cho vì an toàn (phòng đuối nước), cùng khuôn "khoác một công dụng" với điện thoại; lần đầu thân hình là vốn chứ không là gánh: chạy bộ nguyền rủa mình vì nặng, xuống nước thì nổi, sải dài; chạy "nghe bảo" trước đêm bẻ roi, bơi tự đăng ký sau ([[B.thuyen-040]]); môn cá nhân, không khán giả, thuộc thân thể chứ không phải đấu trường quyền lực; sải tay và vai mang sang bóng rổ. Người kể không nói.
 - **Nhà Lâm** (tác giả chốt 15/12; [[CH.lam]]): Lâm con nhà giàu, đam mê Toán và các môn tự nhiên từ nhỏ, theo cách tự do khám phá có bố mẹ giám sát. Lâm hay rủ anh và Vũ sang nhà leo rank cùng hoặc học; lúc ôn đề đội tuyển thì kèm Vũ luôn. Từ cuối lớp 7.
   - **Bóng rổ:** nhà Lâm rộng, đủ một nửa sân bê tông có cột rổ và kẻ vạch 3 điểm, đủ đánh 3 chọi 3. Rủ mấy đứa trong lớp; hôm nào không đá bóng thì đánh bóng rổ, chơi luật rừng. Lớp 9 anh tập thêm một mình ở sân thị trấn: đã có một khoảng thời gian gắn bó làm lý do để tập tiếp.
   - **NBA:** nhà Lâm có TV xịn, gói cước xem được NBA (MyTV có gói VTVcab: VTVcab giữ bản quyền NBA 2016–19, kênh Thể thao TV; chốt 15/12), nên mấy đứa xem từ đấy. Thời Cavaliers và Warriors ở đỉnh, nhiều trận kinh điển viết được: Finals 2016 (Lâm kể lại; Lâm fan Steph Curry), Finals 2017, Christmas 2017, Finals 2018. Anh thần tượng Kyrie ([[CH.thuyen]] lối chơi Kyrie).
-  - Claude đọc (chưa duyệt riêng):
+  - Claude đọc (tác giả duyệt 18/12):
     - Lâm là cái thước bố mẹ dùng ở lớp 6 ([[PAST.T.PV.NEN-012]], [[B.thuyen-030]]); sang nhà Lâm anh thấy tận mắt "để thời gian cho nó khám phá" (xem Điện thoại). Người kể không nối.
     - Quyền lực của Lâm là chỗ chơi (sân, TV, chủ nhà rủ ai), đứng cạnh quyền lực bằng năng lực của anh.
     - Fan Curry kể Finals 2016 là kể một trận thua; tâm điểm là cú ba điểm của Kyrie ở game 7 qua tay Curry. Hè 2017 Kyrie đòi rời cái bóng LeBron để tự gánh một đội, đúng lúc Q2 bắt đầu; ở sân bóng hào quang thuộc người khác. Người kể không nối.
@@ -298,11 +298,11 @@ Mọi nhân vật Q2 dưới 18 tuổi: không yếu tố gợi dục ([[LAW.int
 - Tiếng nói trong trường lớp và người đứng trên ở hai đội: đã chốt 12/12 (Học tập, Tiếng nói cụ thể; Lâm, Hà Phương).
 - Quyền lực mềm khuếch đại qua nhiều sân chơi: đã chốt 13/12 (Quyền lực mềm, Khuếch đại).
 - Kiểm bối cảnh (đã tra 15/12): Liên Quân ra mắt ở Việt Nam tháng 11/2016 (nguồn ghi 14/11; có nguồn ghi closed beta 21/11). Năm có replay không tìm được: bảng điểm, lịch sử đấu là cơ sở chính; replay giữ nhưng không ghi năm, cần thì quay màn hình.
-- Chốt lúc viết event (15/12): đời Xiaomi; thời điểm mua máy (iPhone 8 Plus ra cuối 9/2017, iPhone X đầu 11/2017); barem học sinh giỏi tiếng Anh giống IELTS (tác giả liệt kê); [[PAST.T-012]] "điện thoại cũ màn nứt của mẹ" là vật khác, kiểm lại cảnh ấy.
+- Chốt lúc viết event (15/12): (đời Xiaomi: Redmi Note 4, chốt 18/12); (thời điểm mua máy: đầu lớp 8, 9/2017; iPhone cạnh Xiaomi cuối 2017, chốt 18/12); barem học sinh giỏi tiếng Anh giống IELTS (tác giả liệt kê); [[PAST.T-012]] "điện thoại cũ màn nứt của mẹ" là vật khác, kiểm lại cảnh ấy.
 - Kyrie (15/12): [[PAST.T-014]] và chương cũ *Sân trọ* (`posts/legacy/06-chuong-04-san-tro.md`) viết như anh mới biết Kyrie qua anh Long. Khi viết lại: cấp 2 anh biết và thích Kyrie (nhà Lâm); lớp 10 anh Long cũng mê, lần đầu anh học lối chơi ấy (video 0.75x, vở). Chưa sửa.
 - Kiểm bối cảnh (đã tra 15/12): NBA 2016–19 do VTVcab giữ bản quyền; nhà Lâm xem qua MyTV có gói VTVcab.
 - Top 2 đội tiếng Anh: đã chốt 15/12 (Uyên).
-- Lá đã viết (`proposed`, chưa có câu chữ): 1, 8, 11 (ba lá `belief-out`, 17/12); 5, 6, 7, 9, 10 (18/12). **Khung lá** (chốt 15/12), theo thời gian; số trong khung là số của id lá:
+- Lá đã viết (`proposed`, chưa có câu chữ): 1, 8, 11 (ba lá `belief-out`, 17/12); 2, 3, 4, 5, 6, 7, 9, 10 (18/12). Đủ khung 11 lá. **Khung lá** (chốt 15/12), theo thời gian; số trong khung là số của id lá:
   1. gậy gãy (lớp 7): `belief-out` [[B.thuyen-037]] (đổi dạng, cái "thiếu thiếu")
   2. bơi (hè lớp 7)
   3. nhà Lâm, Finals 2017 (hè lớp 7)
@@ -318,4 +318,4 @@ Mọi nhân vật Q2 dưới 18 tuổi: không yếu tố gợi dục ([[LAW.int
 
 ## children
 
-[[PAST.T.Q2-001]] *Gậy gãy* · [[PAST.T.Q2-005]] *Bắt thừa nhận* · [[PAST.T.Q2-006]] *Hộp Milo* · [[PAST.T.Q2-007]] *Giải sân 7* · [[PAST.T.Q2-008]] *Bị chửi vì game* · [[PAST.T.Q2-009]] *Vũ chỉ ngược* · [[PAST.T.Q2-010]] *Debate* · [[PAST.T.Q2-011]] *Anh biết mà chối*.
+[[PAST.T.Q2-001]] *Gậy gãy* · [[PAST.T.Q2-002]] *Bơi* · [[PAST.T.Q2-003]] *Nhà Lâm* · [[PAST.T.Q2-004]] *Tự chọn điện thoại* · [[PAST.T.Q2-005]] *Bắt thừa nhận* · [[PAST.T.Q2-006]] *Hộp Milo* · [[PAST.T.Q2-007]] *Giải sân 7* · [[PAST.T.Q2-008]] *Bị chửi vì game* · [[PAST.T.Q2-009]] *Vũ chỉ ngược* · [[PAST.T.Q2-010]] *Debate* · [[PAST.T.Q2-011]] *Anh biết mà chối*.

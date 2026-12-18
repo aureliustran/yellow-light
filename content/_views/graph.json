@@ -3618,6 +3618,36 @@
    "effective": ""
   },
   {
+   "id": "PAST.T.Q2-002",
+   "path": "storylines/PAST/PAST.T/PAST.T.Q2/PAST.T.Q2-002.md",
+   "title": "PAST.T.Q2-002 · Bơi (hè lớp 7)",
+   "layer": "storylines",
+   "kind": "event",
+   "status": "proposed",
+   "weight": {},
+   "effective": ""
+  },
+  {
+   "id": "PAST.T.Q2-003",
+   "path": "storylines/PAST/PAST.T/PAST.T.Q2/PAST.T.Q2-003.md",
+   "title": "PAST.T.Q2-003 · Nhà Lâm, Finals 2017 (cuối lớp 7)",
+   "layer": "storylines",
+   "kind": "event",
+   "status": "proposed",
+   "weight": {},
+   "effective": ""
+  },
+  {
+   "id": "PAST.T.Q2-004",
+   "path": "storylines/PAST/PAST.T/PAST.T.Q2/PAST.T.Q2-004.md",
+   "title": "PAST.T.Q2-004 · Tự chọn điện thoại, xe bus đội tuyển (đầu lớp 8)",
+   "layer": "storylines",
+   "kind": "event",
+   "status": "proposed",
+   "weight": {},
+   "effective": ""
+  },
+  {
    "id": "PAST.T.Q2-005",
    "path": "storylines/PAST/PAST.T/PAST.T.Q2/PAST.T.Q2-005.md",
    "title": "PAST.T.Q2-005 · Bắt thừa nhận (lớp 8)",
@@ -13351,6 +13381,256 @@
    "type": "link"
   },
   {
+   "s": "PAST.T.Q2-002",
+   "t": "PAST.T.Q2",
+   "type": "parent"
+  },
+  {
+   "s": "PAST.T.Q2-002",
+   "t": "PAST.T.Q2",
+   "type": "serves"
+  },
+  {
+   "s": "PAST.T.Q2-002",
+   "t": "CH.thuyen",
+   "type": "participants"
+  },
+  {
+   "s": "PAST.T.Q2-002",
+   "t": "FN.thuyen.lang-kinh",
+   "type": "calls"
+  },
+  {
+   "s": "PAST.T.Q2-002",
+   "t": "V.thuyen-001",
+   "type": "values"
+  },
+  {
+   "s": "PAST.T.Q2-002",
+   "t": "V.thuyen-008",
+   "type": "values"
+  },
+  {
+   "s": "PAST.T.Q2-002",
+   "t": "B.thuyen-040",
+   "type": "beliefs"
+  },
+  {
+   "s": "PAST.T.Q2-002",
+   "t": "B.thuyen-010",
+   "type": "beliefs"
+  },
+  {
+   "s": "PAST.T.Q2-002",
+   "t": "B.thuyen-040",
+   "type": "belief-out"
+  },
+  {
+   "s": "PAST.T.Q2-002",
+   "t": "PAST.T.Q2",
+   "type": "sources"
+  },
+  {
+   "s": "PAST.T.Q2-002",
+   "t": "PAST.T.Q2",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.Q2-002",
+   "t": "B.thuyen-040",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.Q2-002",
+   "t": "CH.thuyen",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.Q2-003",
+   "t": "PAST.T.Q2",
+   "type": "parent"
+  },
+  {
+   "s": "PAST.T.Q2-003",
+   "t": "PAST.T.Q2",
+   "type": "serves"
+  },
+  {
+   "s": "PAST.T.Q2-003",
+   "t": "CH.thuyen",
+   "type": "participants"
+  },
+  {
+   "s": "PAST.T.Q2-003",
+   "t": "CH.lam",
+   "type": "participants"
+  },
+  {
+   "s": "PAST.T.Q2-003",
+   "t": "CH.vu",
+   "type": "participants"
+  },
+  {
+   "s": "PAST.T.Q2-003",
+   "t": "FN.thuyen.lang-kinh",
+   "type": "calls"
+  },
+  {
+   "s": "PAST.T.Q2-003",
+   "t": "V.thuyen-008",
+   "type": "values"
+  },
+  {
+   "s": "PAST.T.Q2-003",
+   "t": "V.thuyen-006",
+   "type": "values"
+  },
+  {
+   "s": "PAST.T.Q2-003",
+   "t": "B.thuyen-030",
+   "type": "beliefs"
+  },
+  {
+   "s": "PAST.T.Q2-003",
+   "t": "B.thuyen-010",
+   "type": "beliefs"
+  },
+  {
+   "s": "PAST.T.Q2-003",
+   "t": "B.thuyen-030",
+   "type": "belief-out"
+  },
+  {
+   "s": "PAST.T.Q2-003",
+   "t": "PAST.T.Q2",
+   "type": "sources"
+  },
+  {
+   "s": "PAST.T.Q2-003",
+   "t": "PAST.T.Q2",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.Q2-003",
+   "t": "CH.lam",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.Q2-003",
+   "t": "PAST.T.PV.NEN-012",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.Q2-003",
+   "t": "B.thuyen-030",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.Q2-003",
+   "t": "CH.thuyen",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.Q2-003",
+   "t": "PAST.T-014",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.Q2-004",
+   "t": "PAST.T.Q2",
+   "type": "parent"
+  },
+  {
+   "s": "PAST.T.Q2-004",
+   "t": "PAST.T.Q2",
+   "type": "serves"
+  },
+  {
+   "s": "PAST.T.Q2-004",
+   "t": "CH.thuyen",
+   "type": "participants"
+  },
+  {
+   "s": "PAST.T.Q2-004",
+   "t": "FN.thuyen.lang-kinh",
+   "type": "calls"
+  },
+  {
+   "s": "PAST.T.Q2-004",
+   "t": "V.thuyen-002",
+   "type": "values"
+  },
+  {
+   "s": "PAST.T.Q2-004",
+   "t": "V.thuyen-009",
+   "type": "values"
+  },
+  {
+   "s": "PAST.T.Q2-004",
+   "t": "B.thuyen-041",
+   "type": "beliefs"
+  },
+  {
+   "s": "PAST.T.Q2-004",
+   "t": "B.thuyen-010",
+   "type": "beliefs"
+  },
+  {
+   "s": "PAST.T.Q2-004",
+   "t": "B.thuyen-030",
+   "type": "beliefs"
+  },
+  {
+   "s": "PAST.T.Q2-004",
+   "t": "B.thuyen-010",
+   "type": "reflect"
+  },
+  {
+   "s": "PAST.T.Q2-004",
+   "t": "B.thuyen-041",
+   "type": "belief-out"
+  },
+  {
+   "s": "PAST.T.Q2-004",
+   "t": "FAM.T",
+   "type": "must-hide"
+  },
+  {
+   "s": "PAST.T.Q2-004",
+   "t": "PAST.T.Q2",
+   "type": "sources"
+  },
+  {
+   "s": "PAST.T.Q2-004",
+   "t": "PAST.T.Q2",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.Q2-004",
+   "t": "PAST.T.PV.NEN-016",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.Q2-004",
+   "t": "PAST.T.Q2-010",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.Q2-004",
+   "t": "B.thuyen-041",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.Q2-004",
+   "t": "PAST.T.Q2-008",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.Q2-004",
+   "t": "PAST.T-012",
+   "type": "link"
+  },
+  {
    "s": "PAST.T.Q2-005",
    "t": "PAST.T.Q2",
    "type": "parent"
@@ -14388,6 +14668,21 @@
   {
    "s": "PAST.T.Q2",
    "t": "PAST.T.Q2-001",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.Q2",
+   "t": "PAST.T.Q2-002",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.Q2",
+   "t": "PAST.T.Q2-003",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.Q2",
+   "t": "PAST.T.Q2-004",
    "type": "link"
   },
   {
