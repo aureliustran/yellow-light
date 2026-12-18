@@ -23,7 +23,7 @@ Từ đứa trẻ vừa thấy cái cân của mình đo được thước của
 
 ### PAST.T.Q2.G1 · Quyền lực mềm, bộ luật riêng
 
-- **statement:** Dựng quyền lực mềm và bộ luật riêng của anh ([[B.thuyen-037]], [[V.thuyen-013]]); anh thắng nhờ chiến lược người lớn trước những đứa trẻ nghĩ đơn giản. Ở nhà anh không có quyền lực: không có gì để giữ nên cãi đến cùng, bằng cái tôi có nền móng (xem Ở nhà). Quyền lực cứng để sang [[PAST.T.Q3]] (sửa 15/12, tác giả).
+- **statement:** Dựng quyền lực mềm và bộ luật riêng của anh ([[B.thuyen-037]], [[V.thuyen-013]]); anh thắng nhờ chiến lược người lớn trước những đứa trẻ nghĩ đơn giản. Ở nhà anh không có quyền lực: không có gì để giữ nên cãi đến cùng, bằng cái tôi có nền móng (xem Ở nhà). Quyền lực cứng để sang [[PAST.T.Q3]] (sửa 15/12, tác giả). Đọc 18/12 (tác giả): cứng và mềm là cách anh dùng quyền lực, không phải bản chất; các cụm "quyền lực mềm", "quyền lực cứng" trong node này đọc theo nghĩa ấy ([[PAST.T.Q3]] `direction`).
 - **serves:** [[PAST.T#^G1]]
 - **done-when:** mỗi chặng Q2 của xương sống chuyển tiếp ([[PROP-003]]) có đúng một lá `belief-out`: [[B.thuyen-037]] (lớp 6 → 7), [[B.thuyen-038]] bậc cấp 2, [[B.thuyen-022]] (lớp 8–9), [[B.thuyen-014]] dự đoán (lớp 9) (021, 029, 027, neo cô Toán, đêm bẻ roi, "cục đất" sang [[PAST.T.PV]] 10/12); ít nhất một đấu trường ngoài học hành; có thắng có thua mà vai trò của anh rõ, thua thì phân tích, có khi kết luận không thể thay đổi; không có một lần thua mất mặt duy nhất (để dành cho lớp 11, [[PAST.T.Q4]]) (sửa 15/12).
 - **status:** `proposed`
