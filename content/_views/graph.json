@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17",
+ "generated": "2026-12-18",
  "phases": [
   "OPEN",
   "P1",
@@ -3611,6 +3611,16 @@
    "id": "PAST.T.Q2-001",
    "path": "storylines/PAST/PAST.T/PAST.T.Q2/PAST.T.Q2-001.md",
    "title": "PAST.T.Q2-001 · Gậy gãy (lớp 7)",
+   "layer": "storylines",
+   "kind": "event",
+   "status": "proposed",
+   "weight": {},
+   "effective": ""
+  },
+  {
+   "id": "PAST.T.Q2-005",
+   "path": "storylines/PAST/PAST.T/PAST.T.Q2/PAST.T.Q2-005.md",
+   "title": "PAST.T.Q2-005 · Bắt thừa nhận (lớp 8)",
    "layer": "storylines",
    "kind": "event",
    "status": "proposed",
@@ -13301,6 +13311,106 @@
    "type": "link"
   },
   {
+   "s": "PAST.T.Q2-005",
+   "t": "PAST.T.Q2",
+   "type": "parent"
+  },
+  {
+   "s": "PAST.T.Q2-005",
+   "t": "PAST.T.Q2",
+   "type": "serves"
+  },
+  {
+   "s": "PAST.T.Q2-005",
+   "t": "CH.thuyen",
+   "type": "participants"
+  },
+  {
+   "s": "PAST.T.Q2-005",
+   "t": "CH.vu",
+   "type": "participants"
+  },
+  {
+   "s": "PAST.T.Q2-005",
+   "t": "CH.lam",
+   "type": "participants"
+  },
+  {
+   "s": "PAST.T.Q2-005",
+   "t": "FN.thuyen.ung-pho",
+   "type": "calls"
+  },
+  {
+   "s": "PAST.T.Q2-005",
+   "t": "FN.thuyen.quan-su",
+   "type": "calls"
+  },
+  {
+   "s": "PAST.T.Q2-005",
+   "t": "V.thuyen-013",
+   "type": "values"
+  },
+  {
+   "s": "PAST.T.Q2-005",
+   "t": "V.thuyen-010",
+   "type": "values"
+  },
+  {
+   "s": "PAST.T.Q2-005",
+   "t": "B.thuyen-024",
+   "type": "beliefs"
+  },
+  {
+   "s": "PAST.T.Q2-005",
+   "t": "B.thuyen-009",
+   "type": "beliefs"
+  },
+  {
+   "s": "PAST.T.Q2-005",
+   "t": "B.thuyen-041",
+   "type": "beliefs"
+  },
+  {
+   "s": "PAST.T.Q2-005",
+   "t": "B.thuyen-006",
+   "type": "beliefs"
+  },
+  {
+   "s": "PAST.T.Q2-005",
+   "t": "B.thuyen-010",
+   "type": "reflect"
+  },
+  {
+   "s": "PAST.T.Q2-005",
+   "t": "B.thuyen-009",
+   "type": "reflect"
+  },
+  {
+   "s": "PAST.T.Q2-005",
+   "t": "B.thuyen-024",
+   "type": "belief-out"
+  },
+  {
+   "s": "PAST.T.Q2-005",
+   "t": "PAST.T.Q2",
+   "type": "sources"
+  },
+  {
+   "s": "PAST.T.Q2-005",
+   "t": "PAST.T.Q2",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.Q2-005",
+   "t": "B.thuyen-024",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.Q2-005",
+   "t": "B.thuyen-006",
+   "type": "link"
+  },
+  {
    "s": "PAST.T.Q2-008",
    "t": "PAST.T.Q2",
    "type": "parent"
@@ -13853,6 +13963,11 @@
   {
    "s": "PAST.T.Q2",
    "t": "PAST.T.Q2-001",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.Q2",
+   "t": "PAST.T.Q2-005",
    "type": "link"
   },
   {
