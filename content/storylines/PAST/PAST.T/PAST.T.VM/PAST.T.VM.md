@@ -17,7 +17,7 @@ sources:
 ---
 # PAST.T.VM · Cái vỏ mới (hè 2019)
 
-Node riêng giữa [[PAST.T.Q2]] và [[PAST.T.Q3]] (tác giả 18/12), như [[PAST.T.PV]] giữa Q1 và Q2. Tên là tên tạm. Danh sách node con ở [[PAST.T]] `goals` là `locked 28/11`: dòng thêm node này chờ tác giả duyệt câu chữ.
+Node riêng giữa [[PAST.T.Q2]] và [[PAST.T.Q3]] (tác giả 18/12), như [[PAST.T.PV]] giữa Q1 và Q2. Tên là tên tạm. Đã thêm vào danh sách node con `locked 28/11` ở [[PAST.T]] `goals` (tác giả duyệt câu chữ 18/12).
 
 ## arc
 
@@ -48,7 +48,6 @@ Tác giả 18/12: "Theo đề xuất Claude".
 ## gaps
 
 - Tiệc tạm biệt Lâm: ở đâu (nhà Lâm, nửa sân có rổ?), ai có mặt, thân thể mới có lên trang ở tiệc không, giữ liên lạc bằng gì; chưa bàn.
-- Dòng thêm node ở [[PAST.T]] `goals` (`locked 28/11`): chờ tác giả duyệt câu chữ.
 - `style`, `laws`: chưa ghi, theo [[PAST.T]] và [[PAST.T.Q2]].
 - Kiểm lúc viết lá: lịch thi vào lớp 10 chuyên Hà Tĩnh 2019 (theo trí nhớ: đầu tháng 6) và ngày nhập học (khoảng tháng 8); số đo của anh và Vũ năm 15 tuổi (canon người lớn: anh 1m83, Vũ 1m78; [[CH.thuyen]], [[CH.vu]]).
 - Chưa có lá.

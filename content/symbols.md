@@ -229,7 +229,7 @@ Có phần đầu (frontmatter): 424 file. Chưa chuyển sang khuôn mới (leg
 | `PAST.T.Q3` | `node` | `proposed` | `storylines/PAST/PAST.T/PAST.T.Q3/PAST.T.Q3.md` | Quãng 3 của [[PAST.T]] viết lại theo hướng 15/11. Tổ chức năm node con `locked 28/11` (tác giả, [[PROP-003]] câu 1); mục tiêu, danh sách … |
 | `PAST.T.Q4` | `node` | `proposed` | `storylines/PAST/PAST.T/PAST.T.Q4/PAST.T.Q4.md` | Quãng 4 của [[PAST.T]] viết lại theo hướng 15/11. Tổ chức năm node con `locked 28/11` (tác giả, [[PROP-003]] câu 1); mục tiêu, danh sách … |
 | `PAST.T.Q5` | `node` | `proposed` | `storylines/PAST/PAST.T/PAST.T.Q5/PAST.T.Q5.md` | Quãng 5 của [[PAST.T]] viết lại theo hướng 15/11. Tổ chức năm node con `locked 28/11` (tác giả, [[PROP-003]] câu 1); mục tiêu, danh sách … |
-| `PAST.T.VM` | `node` | `proposed` | `storylines/PAST/PAST.T/PAST.T.VM/PAST.T.VM.md` | Node riêng giữa [[PAST.T.Q2]] và [[PAST.T.Q3]] (tác giả 18/12), như [[PAST.T.PV]] giữa Q1 và Q2. Tên là tên tạm. Danh sách node con ở [[P… |
+| `PAST.T.VM` | `node` | `proposed` | `storylines/PAST/PAST.T/PAST.T.VM/PAST.T.VM.md` | Node riêng giữa [[PAST.T.Q2]] và [[PAST.T.Q3]] (tác giả 18/12), như [[PAST.T.PV]] giữa Q1 và Q2. Tên là tên tạm. Đã thêm vào danh sách no… |
 | `PAT.caught-caring` | `style` | `proposed` | `lib/patterns/PAT.caught-caring.md` | Người **bắt** xâu lại từng việc người **để ý** đã làm và gọi tên nó. Người để ý **không chối**: dò lại như dò một bài không có lỗi, nhận,… |
 | `PAT.humor.beat` | `style` | `proposed` | `lib/patterns/PAT.humor.beat.md` | Mười bước để sinh một nhịp hài `[đề xuất]`. |
 | `PAT.humor.game` | `style` | `proposed` | `lib/patterns/PAT.humor.game.md` | Khuôn một cảnh hài: tiền đề là một sự thật cộng một nỗi đau phóng đại sự thật ấy; trò của cảnh tách khỏi cốt. |

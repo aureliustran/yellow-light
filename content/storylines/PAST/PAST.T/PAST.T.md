@@ -3,7 +3,7 @@ id: PAST.T
 kind: node
 parent: "[[PAST]]"
 status: agreed
-updated: 2026-12-11
+updated: 2026-12-18
 participants: ["[[CH.thuyen]]"]
 axes: [AX1, AX2, AX3, AX4, AX5, AX7, AX9]
 weight: {OPEN: SS, P1: S+, P2: B, BREAK: A, AFTER: S}
@@ -160,7 +160,7 @@ Canon hiện có hai nguồn nói về hài của Thuyên, và chúng chưa kh�
 
 ## goals
 
-Node con `locked 28/11` (tác giả, [[PROP-003]] câu 1; thêm [[PAST.T.PV]] 10/12): [[PAST.T.Q1]], [[PAST.T.PV]], [[PAST.T.Q2]] phục vụ G1; [[PAST.T.Q3]], [[PAST.T.Q4]] phục vụ G2; [[PAST.T.Q5]] phục vụ G3. Lá mới mang id node con; lá cũ 001…027 `superseded` khi được dùng lại.
+Node con `locked 28/11` (tác giả, [[PROP-003]] câu 1; thêm [[PAST.T.PV]] 10/12, [[PAST.T.VM]] 18/12): [[PAST.T.Q1]], [[PAST.T.PV]], [[PAST.T.Q2]], [[PAST.T.VM]] phục vụ G1; [[PAST.T.Q3]], [[PAST.T.Q4]] phục vụ G2; [[PAST.T.Q5]] phục vụ G3. Lá mới mang id node con; lá cũ 001…027 `superseded` khi được dùng lại.
 
 ### PAST.T.G1 · Quãng 1: Áp suất không (mầm non → lớp 9)
 
