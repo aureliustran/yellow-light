@@ -3668,6 +3668,16 @@
    "effective": ""
   },
   {
+   "id": "PAST.T.Q2-010",
+   "path": "storylines/PAST/PAST.T/PAST.T.Q2/PAST.T.Q2-010.md",
+   "title": "PAST.T.Q2-010 · Debate (lớp 9)",
+   "layer": "storylines",
+   "kind": "event",
+   "status": "proposed",
+   "weight": {},
+   "effective": ""
+  },
+  {
    "id": "PAST.T.Q2-011",
    "path": "storylines/PAST/PAST.T/PAST.T.Q2/PAST.T.Q2-011.md",
    "title": "PAST.T.Q2-011 · Anh biết mà chối (lớp 9)",
@@ -13806,6 +13816,96 @@
    "type": "link"
   },
   {
+   "s": "PAST.T.Q2-010",
+   "t": "PAST.T.Q2",
+   "type": "parent"
+  },
+  {
+   "s": "PAST.T.Q2-010",
+   "t": "PAST.T.Q2",
+   "type": "serves"
+  },
+  {
+   "s": "PAST.T.Q2-010",
+   "t": "CH.thuyen",
+   "type": "participants"
+  },
+  {
+   "s": "PAST.T.Q2-010",
+   "t": "FN.thuyen.lang-kinh",
+   "type": "calls"
+  },
+  {
+   "s": "PAST.T.Q2-010",
+   "t": "V.thuyen-006",
+   "type": "values"
+  },
+  {
+   "s": "PAST.T.Q2-010",
+   "t": "V.thuyen-010",
+   "type": "values"
+  },
+  {
+   "s": "PAST.T.Q2-010",
+   "t": "B.thuyen-041",
+   "type": "beliefs"
+  },
+  {
+   "s": "PAST.T.Q2-010",
+   "t": "B.thuyen-038",
+   "type": "beliefs"
+  },
+  {
+   "s": "PAST.T.Q2-010",
+   "t": "B.thuyen-001",
+   "type": "beliefs"
+  },
+  {
+   "s": "PAST.T.Q2-010",
+   "t": "B.thuyen-040",
+   "type": "beliefs"
+  },
+  {
+   "s": "PAST.T.Q2-010",
+   "t": "B.thuyen-014",
+   "type": "beliefs"
+  },
+  {
+   "s": "PAST.T.Q2-010",
+   "t": "B.thuyen-014",
+   "type": "reflect"
+  },
+  {
+   "s": "PAST.T.Q2-010",
+   "t": "B.thuyen-041",
+   "type": "belief-out"
+  },
+  {
+   "s": "PAST.T.Q2-010",
+   "t": "PAST.T.Q2",
+   "type": "sources"
+  },
+  {
+   "s": "PAST.T.Q2-010",
+   "t": "PAST.T.Q2-011",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.Q2-010",
+   "t": "PAST.T.Q2",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.Q2-010",
+   "t": "OBJ-002",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.Q2-010",
+   "t": "B.thuyen-041",
+   "type": "link"
+  },
+  {
    "s": "PAST.T.Q2-011",
    "t": "PAST.T.Q2",
    "type": "parent"
@@ -14313,6 +14413,11 @@
   {
    "s": "PAST.T.Q2",
    "t": "PAST.T.Q2-009",
+   "type": "link"
+  },
+  {
+   "s": "PAST.T.Q2",
+   "t": "PAST.T.Q2-010",
    "type": "link"
   },
   {
