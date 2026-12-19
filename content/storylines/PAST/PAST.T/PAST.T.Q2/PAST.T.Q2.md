@@ -3,7 +3,7 @@ id: PAST.T.Q2
 kind: node
 parent: "[[PAST.T]]"
 status: proposed
-updated: 2026-12-18
+updated: 2026-12-19
 participants: ["[[CH.thuyen]]"]
 axes: [AX3, AX9, AX5, AX7, AX4]
 beliefs: ["[[B.thuyen-037]]", "[[B.thuyen-038]]", "[[B.thuyen-022]]", "[[B.thuyen-014]]"]
@@ -181,7 +181,7 @@ Ghi 11/12 (tác giả chốt "ghi vào"). Ý của tác giả ghi theo lời tá
 | --- | --- | --- |
 | 7 (2016–17) | thử nhiều môn: chạy bộ vì nghe bảo giảm cân nhanh, nguyền rủa chính mình (nặng, chậm, quãng ngắn, về còn ăn; sau khi biết chế độ ăn ảnh hưởng); chuyển đạp xe; hè học bơi (Bơi) | phản kháng mãnh liệt, chưa có kết quả; cuối lớp 7 bóng rổ 3 chọi 3 ở nhà Lâm |
 | 8 (2017–18) | duy trì đạp xe; ăn nhiều đã có chỗ tiêu, người cao lên nên bắt đầu bớt; dậy thì, học căng, nghĩ liên tục cũng tiêu năng lượng; vẫn bế tắc | Liên Quân (ra 2016, hot từ 2017); sân bóng |
-| 9 (2018–19) | tập bóng rổ một mình ở sân vận động trường cấp 2 thị trấn: bảng rổ dựng lại, vạch không kẻ; vẫn đánh ở nhà Lâm | thi chuyên |
+| 9 (2018–19) | tập bóng rổ một mình ở sân vận động thị trấn (sân vận động chung của trường cấp 2 và cấp 3 thị trấn; tác giả chốt 19/12): bảng rổ dựng lại, vạch không kẻ; vẫn đánh ở nhà Lâm | thi chuyên |
 | 10 | vẫn chơi gà ([[PAST.T.Q3]]): quen luật rừng, chưa đánh với người tập bài bản, đánh đúng luật | |
 
 - **Leo có thua** (tác giả chốt 15/12; mỗi đấu trường thắng được trả giá ở chỗ khác, không có một lần thua mất mặt duy nhất):
@@ -311,7 +311,7 @@ Mọi nhân vật Q2 dưới 18 tuổi: không yếu tố gợi dục ([[LAW.int
 - Đấu trường: đã có hướng 11/12 (mục `direction`); mức "leo có thua" đã chốt 15/12 (Leo có thua).
 - Chờ tác giả (11/12): (cách bắt thừa nhận: đã chốt 15/12, hỏi gài để người kia tự nói ra điều kiện, xem Bắt thừa nhận); (cái giá "để lại oán": chốt 15/12, Bắt thừa nhận); (bait ở sân bóng: dời sang bóng rổ lớp 10, 15/12); (thiếu nhịp và tốc độ: giữ, 15/12); (phản ứng khi bị đổ lỗi: đã có ở Cảnh quyền lực mềm, cãi vài câu rồi rút ra, 15/12).
 - Chờ tác giả: nguồn quyền lực mềm (ba nguồn + uy với bạn cùng lứa; chức danh của bố: đã chốt 15/12, không phải nguồn); FN gài thế (tactics của [[V.thuyen-013]]; dời sang [[PAST.T.Q3]], 13/12); (mốc quyền lực cứng: để sang [[PAST.T.Q3]], tác giả 15/12; G1 sửa); (thân [[FN.thuyen.di-vong]]: dời sang [[PAST.T.Q3]], 15/12; bố mẹ không còn thuộc chế độ phòng thủ).
-- Chờ tác giả: (lớp 7 cãi mẹ chuyện ăn: bỏ 15/12, mẹ để anh ăn nhiều); (hồ bơi: đã chốt 15/12, Bơi); (NBA: đã chốt 15/12, xem ở nhà Lâm, Nhà Lâm); (sân thị trấn: sân vận động trường cấp 2 anh học, 15/12); (bóng rổ lớp 9: tập tiếp vì đã gắn bó, 15/12); (môn chuyên: xem Vì sao chuyên Toán, 15/12); (cảnh xem sách bị thầy lờ đi: bỏ 15/12, luật ngầm đứng làm bối cảnh).
+- Chờ tác giả: (lớp 7 cãi mẹ chuyện ăn: bỏ 15/12, mẹ để anh ăn nhiều); (hồ bơi: đã chốt 15/12, Bơi); (NBA: đã chốt 15/12, xem ở nhà Lâm, Nhà Lâm); (sân thị trấn: sân vận động trường cấp 2 anh học, 15/12; sửa 19/12, tác giả: sân vận động trường cấp 2, cấp 3 thị trấn, gọi tắt sân vận động thị trấn); (bóng rổ lớp 9: tập tiếp vì đã gắn bó, 15/12); (môn chuyên: xem Vì sao chuyên Toán, 15/12); (cảnh xem sách bị thầy lờ đi: bỏ 15/12, luật ngầm đứng làm bối cảnh).
 - (Đã xong 13–15/12, qua Khuếch đại, Người đi theo, Nắm tin về người, Bắt thừa nhận) bảng chuyển năng lực thành quyền lực (nhận dạng pattern → đoán phản ứng, gài thế; kết nối thông tin → nắm tin, định hình góc nhìn; logic, phản biện, diễn đạt → lời có trọng lượng; vị thế đội tuyển → tín nhiệm thể chế; bản lĩnh → uy, người đi theo; tiếng Anh, nhân sinh quan → vốn thông tin) và cảnh mẫu gài thế ghép đủ năng lực (dời sang [[PAST.T.Q3]]); (chia bài giải, sửa sai trước mặt thầy cô: bỏ 12/12, anh không làm bài tập về nhà, thầy cô bộ môn không có đặc quyền riêng); (mốc thể diện với bố mẹ: bỏ 15/12, ở nhà không có quyền lực); (miễn trực nhật: bỏ 12/12, không miễn).
 - Tiếng nói trong trường lớp và người đứng trên ở hai đội: đã chốt 12/12 (Học tập, Tiếng nói cụ thể; Lâm, Hà Phương).
 - Quyền lực mềm khuếch đại qua nhiều sân chơi: đã chốt 13/12 (Quyền lực mềm, Khuếch đại).
