@@ -21,13 +21,13 @@ Node riêng giữa [[PAST.T.Q2]] và [[PAST.T.Q3]] (tác giả 18/12), như [[PA
 
 ## arc
 
-Từ lúc đỗ chuyên tới trước ngày nhập học lớp 10: quãng anh thấy cơ thể mình đổi. Anh chưa từng cao hơn Vũ; hè này anh cao hơn, to khỏe hơn cả Vũ. Lần đầu anh có quyền lực cứng ([[PAST.T]] hướng 20), đúng lúc rời huyện, nơi người ta còn nhớ anh béo, lùn. Cùng hè, hội nhà giàu trong huyện (Lâm, Hà Phương, Uyên và những đứa con nhà giàu khác; [[CH.lam]]) sang Mỹ du học: thứ cơ thể không đổi được. `proposed`
+Từ lúc đỗ chuyên tới trước ngày nhập học lớp 10: quãng anh thấy cơ thể mình đổi. Anh chưa từng cao hơn Vũ; hè này anh cao hơn, to khỏe hơn cả Vũ. Lần đầu thể chất thành một phần năng lực của anh ([[PAST.T]] hướng 20; cứng, mềm là cách dùng, hướng 3 sửa 18/12), đúng lúc rời huyện, nơi người ta còn nhớ anh béo, lùn. Cùng hè, hội nhà giàu trong huyện (Lâm, Hà Phương, Uyên và những đứa con nhà giàu khác; [[CH.lam]]) sang Mỹ du học: thứ cơ thể không đổi được. `proposed`
 
 ## goals
 
 ### PAST.T.VM.G1 · Cơ thể đổi, cái vỏ đổi
 
-- **statement:** Cho anh quyền lực cứng lần đầu, qua thân thể, không qua nắm đấm; đặt cạnh nó cái nền tiền mà cơ thể không đổi được (du học của hội nhà giàu). Người kể không nối.
+- **statement:** Cho anh thể chất làm một phần năng lực lần đầu (thêm cách dùng trực diện, không qua nắm đấm); đặt cạnh nó cái nền tiền mà cơ thể không đổi được (du học của hội nhà giàu). Người kể không nối.
 - **serves:** [[PAST.T#^G1]] (ranh G1 và G2: quãng đóng quãng 1, mở đường cho G2)
 - **done-when:** khoảnh khắc nhận ra có lá; [[B.thuyen-038]] có `(piece)`; tiệc tạm biệt Lâm có lá; tập một mình có lá hoặc mảnh; quãng đóng trước ngày nhập học lớp 10.
 - **status:** `proposed`
@@ -46,11 +46,11 @@ Tác giả 18/12: "Theo đề xuất Claude".
 - **Chi tiết tiệc** (Claude đề xuất, tác giả duyệt 18/12):
   - ở nhà Lâm, nửa sân bê tông có cột rổ ([[CH.lam]] nhà); bộ ba đánh trận 3 chọi 3 luật rừng cuối cùng;
   - có mặt bộ ba, Hà Phương, Uyên, những đứa con nhà giàu khác cũng đi du học (tác giả 18/12: "Con nhà giàu có những đứa khác"; tên, số người chốt lúc viết); có thể có bố mẹ Lâm. Chuyện du học (tên trường, tiền, visa) ra từ miệng người lớn; anh ghi nhận, người kể không nối;
-  - thân thể mới lên trang mà không ai gọi tên (trên sân anh đè được Lâm, người bắt gôn); khoảnh khắc nhận ra vẫn để ở cảnh dọn nhà Vũ;
+  - thể chất mới lên trang trên sân mà không ai gọi tên (cách thể hiện để lúc viết event; sửa 19/12, tác giả); khoảnh khắc nhận ra vẫn để ở cảnh dọn nhà Vũ;
   - giữ liên lạc qua Facebook Messenger; nối dòng vật chứng Ayanokoji ở [[PAST.T.Q2-011]] (avatar Facebook, Vũ chụp màn hình): Lâm vẫn thấy profile anh từ bên Mỹ.
 - **Thứ tự trong quãng** (tác giả 18/12; sửa 19/12): đỗ chuyên ([[PAST.T.VM-001]]) → tiệc tạm biệt Lâm (du học) → sân vận động thị trấn với Vũ (Lâm đi, không còn nhà Lâm) → dọn nhà Vũ lên thành phố (khoảnh khắc nhận ra) → tập một mình ở sân sau dãy trọ → nhập học.
 - **Sân vận động thị trấn với Vũ** (tác giả 19/12; duyệt 19/12): sau khi Lâm đi, cô đơn hơn, không chơi được ở nhà Lâm; anh và Vũ ra sân vận động thị trấn (sân chung của trường cấp 2 và cấp 3 thị trấn). Mảnh chèn ở đầu [[PAST.T.VM-003]]; mở mạch sân quê của [[PAST.T.Q3]].
-- **Mức:** A ở P1 (dưới trần S+ của [[PAST.T]]): lần đầu có quyền lực cứng, chỗ đệm cho B-038.
+- **Mức:** A ở P1 (dưới trần S+ của [[PAST.T]]): lần đầu thể chất thành năng lực, chỗ đệm cho B-038.
 
 ## gaps
 

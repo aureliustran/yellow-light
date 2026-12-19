@@ -58,7 +58,7 @@ Tác giả 18/12: "Theo đề xuất đi" (khung nhịp và sáu điểm, điể
   - **Khớp [[B.thuyen-026]]** (`locked`; Claude đọc, tác giả duyệt 19/12): anh không ngại hỏi từ trước ([[FN.thuyen.hoi-chon-loc]]: tự tìm trước, hỏi có chọn lọc); nỗi sợ ở [[PAST.T.Q2]] là sợ bày tỏ (yêu đương, nhục), không phải sợ hỏi. Cái mới ở Q3: bộ lọc mở rộng (người giỏi hơn ở khắp nơi, ai cũng là nguồn) và hỏi công khai, chấp nhận lộ ra mình gà trước đối thủ, bỏ bước tự tìm trước khi hỏi nhanh hơn. Đó là chỗ "thẳng".
   - **Ranh giới** (Claude đọc): hỏi kỹ thuật, bài, cách làm, lối chơi; không hỏi bên trong mình ([[V.thuyen-010]]) và không hỏi ai cầm thước (điểm mù, [[FN.thuyen.lang-kinh]], [[FN.thuyen.phuong-trinh]]). Đúng một nửa: hỏi thẳng mọi thứ, trừ hai thứ cần hỏi nhất.
 - **Bất bại** (hướng 8, Claude đọc): thua lần đầu để học, không thua lần hai; không ai thắng anh hai lần trong cùng một cuộc đấu. Cạnh đề xuất cũ "bất bại một phần vì chọn trận" ([[PAST.T]] `direction`).
-- **Thân thể** từ [[PAST.T.VM]] là một phần năng lực (sân, thể lực): thêm cách dùng trực diện trên sân (mẫu hủy diệt trên sân, [[PAST.T]] hướng 4), không đổi được vị thế.
+- **Thể chất** từ [[PAST.T.VM]] là một phần năng lực (sân, thể lực): thêm cách dùng trực diện trên sân (mẫu hủy diệt trên sân, [[PAST.T]] hướng 4), không đổi được vị thế.
 - Chưa thêm niềm tin mới; nếu cảnh hỏi cần `belief-out` thì đề xuất lúc dựng lá.
 
 ### Các điểm khác

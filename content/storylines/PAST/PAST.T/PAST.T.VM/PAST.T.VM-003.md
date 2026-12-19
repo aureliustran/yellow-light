@@ -11,7 +11,7 @@ participants: ["[[CH.thuyen]]", "[[CH.vu]]"]
 values: ["[[V.thuyen-001]]", "[[V.thuyen-005]]"]
 beliefs: ["[[B.thuyen-038]]"]
 outcome: "Anh cao hơn, to khỏe hơn Vũ; ở trọ một mình; tập một mình theo luật rừng, tự tin."
-reflect: "Lần đầu anh có quyền lực cứng, bằng thân thể. Anh đọc việc vượt Vũ như thắng một thứ hạng; Vũ chưa từng coi đó là cuộc đua."
+reflect: "Lần đầu thể chất thành một phần năng lực của anh, thêm một cách dùng trực diện. Anh đọc việc vượt Vũ như thắng một thứ hạng; Vũ chưa từng coi đó là cuộc đua."
 belief-out: ["[[B.thuyen-038]] (piece, cái vỏ đổi được: thân hình; lên thành phố không ai biết anh từng béo, lùn)"]
 must-show: "một món đồ nặng; Vũ gọi người phụ, anh nhấc một mình; câu nói thẳng của Vũ; Vũ giữ chỗ mạnh của mình (thương bằng hành động); nhà Vũ chuyển hẳn lên, anh ở trọ một mình (đi cùng chuyến, khác hoàn cảnh); mảnh tập một mình: sân công cộng, chạy không hụt hơi, nhảy chạm chỗ trước không với tới, vẫn luật rừng"
 must-hide: "lời kể lấy thân hình Vũ làm trò cười ([[CH.vu]] luật 4); người kể nối với [[PAST.T.Q1]] NEN (vang ngược để người đọc tự thấy); chữ 'quyền lực cứng' trên trang; tên cảm xúc; anh thấy mình gà (để ở [[PAST.T.Q3]])"
