@@ -3,7 +3,7 @@ id: PAST.T.VM
 kind: node
 parent: "[[PAST.T]]"
 status: proposed
-updated: 2026-12-18
+updated: 2026-12-19
 participants: ["[[CH.thuyen]]", "[[CH.vu]]", "[[CH.lam]]"]
 axes: [AX9, AX3, AX4]
 beliefs: ["[[B.thuyen-038]]", "[[B.thuyen-041]]", "[[B.thuyen-024]]"]
@@ -40,7 +40,7 @@ Tác giả 18/12: "Theo đề xuất Claude".
 - **Khoảnh khắc nhận ra ở vật, không ở lời kể:** lúc khiêng đồ dọn nhà Vũ lên thành phố ([[CH.vu]]: nhà chuyển lên khi Vũ vào cấp 3), anh nhấc được thứ Vũ phải gọi người phụ. Vũ nói thẳng một câu; Vũ giữ chỗ mạnh của mình (thương bằng hành động). Phép so nằm ở anh, không ở Vũ ([[CH.vu]] luật 4: lời kể không lấy thân hình Vũ làm trò cười). Vũ là cây thước của anh ([[AX3]]).
 - **Lên thành phố:** nhà Vũ chuyển hẳn lên; anh ở trọ một mình. Đi cùng chuyến, khác hoàn cảnh.
 - **Niềm tin:** [[B.thuyen-038]] `(piece)`: đổi cái vỏ thì cách được đối xử đổi theo; lên thành phố không ai biết anh từng béo, lùn. Bậc đệm trước diễn giải lớp 10–11. Anh đọc lệch: vượt Vũ là thắng một thứ hạng, Vũ chưa từng coi đó là cuộc đua ([[AX4]]).
-- **Tập một mình:** lần đầu cơ thể đáp lại: chạy không hụt hơi, nhảy chạm chỗ trước không với tới. Vang ngược [[PAST.T.Q1]] `NEN` (ra xóm anh được gọi vì cái thân và thành trò đùa). Vẫn luật rừng, vẫn tự tin; lớp 10 gặp người tập bài bản mới thấy mình gà ([[PAST.T.Q3]]), nên khuôn của [[PAST.T-015]] (thấy mình gà → luyện) giữ. Khác cảnh lớp 9 tập một mình trên sân không kẻ vạch ([[PAST.T.Q2]] *Sang bóng rổ*): hè 2019 ở một sân công cộng trên thành phố, trước khi gặp hội sân trọ.
+- **Tập một mình:** lần đầu cơ thể đáp lại: chạy không hụt hơi, nhảy chạm chỗ trước không với tới. Vang ngược [[PAST.T.Q1]] `NEN` (ra xóm anh được gọi vì cái thân và thành trò đùa). Vẫn luật rừng, vẫn tự tin; lớp 10 gặp người tập bài bản mới thấy mình gà ([[PAST.T.Q3]]), nên khuôn của [[PAST.T-015]] (thấy mình gà → luyện) giữ. Khác cảnh lớp 9 tập một mình trên sân không kẻ vạch ([[PAST.T.Q2]] *Sang bóng rổ*): hè 2019 ở một sân công cộng trên thành phố, trước khi gặp hội sân trọ. Sửa 19/12 (duyệt): sân ấy là sân nhà văn hóa phường sau dãy trọ; hè anh tập buổi sáng, tối hội ra chơi ([[PAST.T.Q3-001]]).
 - **Du học đặt cạnh:** hội nhà giàu đi du học là cái vỏ cơ thể không đổi được, cái nền tiền của [[B.thuyen-041]]. Đặt cạnh, không định nghĩa ([[PAST.T.Q2]] `style`). Anh ghi nhận, không muốn: không đụng mồi du học `locked 27/10` ([[PAST.T]] §8.6; anh chọn du học sau cú trượt, [[PAST.T.Q4]]).
 - **Tiệc tạm biệt Lâm** (tác giả 18/12): trước khi Lâm, Hà Phương, Uyên sang Mỹ; sau đó vẫn giữ liên lạc ([[CH.lam]] luật 2: rời truyện, chỉ còn liên lạc). Toàn bộ chuyện hội nhà giàu đi du học dồn vào tiệc; tiệc đặt ở node này, mốc cuối lớp 9, sau đỗ chuyên (6–7/2019), trước khi Lâm đi (tác giả 18/12: "Đặt ở VM"; phương án đặt cuối [[PAST.T.Q2]] bỏ).
 - **Chi tiết tiệc** (Claude đề xuất, tác giả duyệt 18/12):
@@ -48,7 +48,8 @@ Tác giả 18/12: "Theo đề xuất Claude".
   - có mặt bộ ba, Hà Phương, Uyên, những đứa con nhà giàu khác cũng đi du học (tác giả 18/12: "Con nhà giàu có những đứa khác"; tên, số người chốt lúc viết); có thể có bố mẹ Lâm. Chuyện du học (tên trường, tiền, visa) ra từ miệng người lớn; anh ghi nhận, người kể không nối;
   - thân thể mới lên trang mà không ai gọi tên (trên sân anh đè được Lâm, người bắt gôn); khoảnh khắc nhận ra vẫn để ở cảnh dọn nhà Vũ;
   - giữ liên lạc qua Facebook Messenger; nối dòng vật chứng Ayanokoji ở [[PAST.T.Q2-011]] (avatar Facebook, Vũ chụp màn hình): Lâm vẫn thấy profile anh từ bên Mỹ.
-- **Thứ tự trong quãng** (tác giả 18/12): đỗ chuyên ([[PAST.T-013]]) → tiệc tạm biệt Lâm (du học) → dọn nhà Vũ lên thành phố (khoảnh khắc nhận ra) → tập một mình → nhập học.
+- **Thứ tự trong quãng** (tác giả 18/12; sửa 19/12): đỗ chuyên ([[PAST.T.VM-001]]) → tiệc tạm biệt Lâm (du học) → sân vận động thị trấn với Vũ (Lâm đi, không còn nhà Lâm) → dọn nhà Vũ lên thành phố (khoảnh khắc nhận ra) → tập một mình ở sân sau dãy trọ → nhập học.
+- **Sân vận động thị trấn với Vũ** (tác giả 19/12; duyệt 19/12): sau khi Lâm đi, cô đơn hơn, không chơi được ở nhà Lâm; anh và Vũ ra sân vận động thị trấn (sân chung của trường cấp 2 và cấp 3 thị trấn). Mảnh chèn ở đầu [[PAST.T.VM-003]]; mở mạch sân quê của [[PAST.T.Q3]].
 - **Mức:** A ở P1 (dưới trần S+ của [[PAST.T]]): lần đầu có quyền lực cứng, chỗ đệm cho B-038.
 
 ## gaps

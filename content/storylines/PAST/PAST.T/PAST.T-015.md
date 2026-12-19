@@ -3,7 +3,7 @@ id: PAST.T-015
 kind: event
 parent: "[[PAST.T]]"
 status: proposed
-updated: 2026-11-10
+updated: 2026-12-19
 span: "lớp 10–11 (2019–21)"
 serves: ["[[PAST.T#^G2]]"]
 event: "Ám ảnh luyện tập: 5 giờ, chạy, hít đất, hít xà; vở giáo án; chuyên sâu thay vì dàn trải; tiếp thu kỹ thuật phức tạp bằng cách tổ hợp các kỹ thuật nhỏ."
@@ -17,6 +17,8 @@ sources:
   - "_archive/tuyen/qua-khu/thuyen-hai-cai-toi.md §5 (T3b)"
 ---
 # PAST.T-015 · Hiếu thắng
+
+Phần lớp 10 dùng lại ở [[PAST.T.Q3-003]] (19/12); phần HSG Tin (lớp 11) chờ nhịp 5 của [[PAST.T.Q3]]. `superseded` khi dùng hết.
 
 Ám ảnh luyện tập: 5 giờ, chạy, hít đất, hít xà; vở giáo án; chuyên sâu thay vì dàn trải; tiếp thu kỹ thuật phức tạp bằng cách tổ hợp các kỹ thuật nhỏ.
 

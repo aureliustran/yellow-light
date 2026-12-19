@@ -2,8 +2,8 @@
 id: PAST.T-014
 kind: event
 parent: "[[PAST.T]]"
-status: proposed
-updated: 2026-11-10
+status: superseded
+updated: 2026-12-19
 span: "lớp 10 (2019–20)"
 serves: ["[[PAST.T#^G2]]"]
 event: "Sân trọ: gà (ném vào chậu cây), anh Long, Kyrie, đổi tay qua người anh Long; tếu sinh (Ngạo + Trào vô hại)."
@@ -16,6 +16,8 @@ sources:
   - "_archive/tuyen/qua-khu/thuyen.md §1–3"
 ---
 # PAST.T-014 · Hoan hỉ
+
+`superseded 19/12`: dùng lại thành [[PAST.T.Q3-001]] (node [[PAST.T.Q3]], tác giả duyệt 19/12). Giữ để tra lịch sử.
 
 Sân trọ: gà (ném vào chậu cây), anh Long, Kyrie, đổi tay qua người anh Long; tếu sinh (Ngạo + Trào vô hại).
 

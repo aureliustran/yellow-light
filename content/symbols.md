@@ -2,7 +2,7 @@
 
 Sinh bởi `npm run canon:check`. Không sửa tay. Mã → file → một câu. Mã viết trong backtick để file này không tạo cạnh trong đồ thị.
 
-Có phần đầu (frontmatter): 427 file. Chưa chuyển sang khuôn mới (legacy): 113 file.
+Có phần đầu (frontmatter): 430 file. Chưa chuyển sang khuôn mới (legacy): 113 file.
 
 | Mã | Loại | Trạng thái | File | Tóm tắt |
 | --- | --- | --- | --- | --- |
@@ -173,8 +173,8 @@ Có phần đầu (frontmatter): 427 file. Chưa chuyển sang khuôn mới (leg
 | `PAST.T-011` | `event` | `agreed` | `storylines/PAST/PAST.T/PAST.T-011.md` | Bài văn *Ước mơ của em*, 6,5; họp phụ huynh, "cục đất". |
 | `PAST.T-012` | `event` | `agreed` | `storylines/PAST/PAST.T/PAST.T-012.md` | Phiếu khảo sát tâm lý: trả lời thật thì không ai gọi. |
 | `PAST.T-013` | `event` | `superseded` | `storylines/PAST/PAST.T/PAST.T-013.md` | `superseded 18/12`: dùng lại thành [[PAST.T.VM-001]] (node [[PAST.T.VM]], tác giả duyệt 18/12). Giữ để tra lịch sử. |
-| `PAST.T-014` | `event` | `proposed` | `storylines/PAST/PAST.T/PAST.T-014.md` | Sân trọ: gà (ném vào chậu cây), anh Long, Kyrie, đổi tay qua người anh Long; tếu sinh (Ngạo + Trào vô hại). |
-| `PAST.T-015` | `event` | `proposed` | `storylines/PAST/PAST.T/PAST.T-015.md` | Ám ảnh luyện tập: 5 giờ, chạy, hít đất, hít xà; vở giáo án; chuyên sâu thay vì dàn trải; tiếp thu kỹ thuật phức tạp bằng cách tổ hợp các … |
+| `PAST.T-014` | `event` | `superseded` | `storylines/PAST/PAST.T/PAST.T-014.md` | `superseded 19/12`: dùng lại thành [[PAST.T.Q3-001]] (node [[PAST.T.Q3]], tác giả duyệt 19/12). Giữ để tra lịch sử. |
+| `PAST.T-015` | `event` | `proposed` | `storylines/PAST/PAST.T/PAST.T-015.md` | Phần lớp 10 dùng lại ở [[PAST.T.Q3-003]] (19/12); phần HSG Tin (lớp 11) chờ nhịp 5 của [[PAST.T.Q3]]. `superseded` khi dùng hết. |
 | `PAST.T-016` | `event` | `proposed` | `storylines/PAST/PAST.T/PAST.T-016.md` | Giải Nhất tỉnh môn Tin; đứng đầu kỳ chọn đội tuyển Tin; cày lén; giữ giáo án riêng. |
 | `PAST.T-017` | `event` | `proposed` | `storylines/PAST/PAST.T/PAST.T-017.md` | Bố mẹ gạt "Tin thì được cái chi"; *Không bao giờ đủ*; cô bạn mập mờ thấy anh buồn, anh dập bằng "Tao số một tỉnh" (Ngạo lần đầu mất vỏ); … |
 | `PAST.T-018` | `event` | `proposed` | `storylines/PAST/PAST.T/PAST.T-018.md` | Thi học sinh giỏi quốc gia môn Tin: khinh bài dễ, dồn giờ cho bài khó. 13/3/2021, giữa tiết Hóa: không giải. Đáy: phẳng, tếu tắt. Ôm gối … |
@@ -227,6 +227,9 @@ Có phần đầu (frontmatter): 427 file. Chưa chuyển sang khuôn mới (leg
 | `PAST.T.Q2-010` | `event` | `proposed` | `storylines/PAST/PAST.T/PAST.T.Q2/PAST.T.Q2-010.md` | Nền của [[PAST.T.Q2-011]]: hai người thấy đầu óc nhau trước khi Hà Phương nghiêng về anh. Thiết kế ở [[PAST.T.Q2]] *Cảnh debate*; câu chữ… |
 | `PAST.T.Q2-011` | `event` | `proposed` | `storylines/PAST/PAST.T/PAST.T.Q2/PAST.T.Q2-011.md` | Lá `belief-out` bậc cấp 2 cho [[B.thuyen-038]] (G1 done-when); [[B.thuyen-038]] `monologue` đã trỏ tới độc thoại lớp 9. Thiết kế ở [[PAST… |
 | `PAST.T.Q3` | `node` | `proposed` | `storylines/PAST/PAST.T/PAST.T.Q3/PAST.T.Q3.md` | Quãng 3 của [[PAST.T]] viết lại theo hướng 15/11. Tổ chức năm node con `locked 28/11` (tác giả, [[PROP-003]] câu 1); mục tiêu, danh sách … |
+| `PAST.T.Q3-001` | `event` | `proposed` | `storylines/PAST/PAST.T/PAST.T.Q3/PAST.T.Q3-001.md` | Nhịp 1 của [[PAST.T.Q3]], dựng lại từ [[PAST.T-014]]. Câu chữ chưa viết. |
+| `PAST.T.Q3-002` | `event` | `proposed` | `storylines/PAST/PAST.T/PAST.T.Q3/PAST.T.Q3-002.md` | Nhịp 2 của [[PAST.T.Q3]]: gài thế đầy đủ lần đầu. Đối tượng là một kẻ đè người thật, để đối chiếu sạch với nhịp 6 (phá luật). Câu chữ chư… |
+| `PAST.T.Q3-003` | `event` | `proposed` | `storylines/PAST/PAST.T/PAST.T.Q3/PAST.T.Q3-003.md` | Nhịp 3 và 4 của [[PAST.T.Q3]]: ám ảnh luyện tập, kèm mảnh chèn bán acc. Dựng lại phần lớp 10 của [[PAST.T-015]]. Câu chữ chưa viết. |
 | `PAST.T.Q4` | `node` | `proposed` | `storylines/PAST/PAST.T/PAST.T.Q4/PAST.T.Q4.md` | Quãng 4 của [[PAST.T]] viết lại theo hướng 15/11. Tổ chức năm node con `locked 28/11` (tác giả, [[PROP-003]] câu 1); mục tiêu, danh sách … |
 | `PAST.T.Q5` | `node` | `proposed` | `storylines/PAST/PAST.T/PAST.T.Q5/PAST.T.Q5.md` | Quãng 5 của [[PAST.T]] viết lại theo hướng 15/11. Tổ chức năm node con `locked 28/11` (tác giả, [[PROP-003]] câu 1); mục tiêu, danh sách … |
 | `PAST.T.VM` | `node` | `proposed` | `storylines/PAST/PAST.T/PAST.T.VM/PAST.T.VM.md` | Node riêng giữa [[PAST.T.Q2]] và [[PAST.T.Q3]] (tác giả 18/12), như [[PAST.T.PV]] giữa Q1 và Q2. Tên là tên tạm. Đã thêm vào danh sách no… |

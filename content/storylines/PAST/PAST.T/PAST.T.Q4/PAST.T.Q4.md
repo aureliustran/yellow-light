@@ -3,7 +3,7 @@ id: PAST.T.Q4
 kind: node
 parent: "[[PAST.T]]"
 status: proposed
-updated: 2026-11-28
+updated: 2026-12-19
 participants: ["[[CH.thuyen]]"]
 axes: [AX3, AX7, AX4, AX9, AX2]
 beliefs: ["[[B.thuyen-021]]", "[[B.thuyen-024]]", "[[B.thuyen-023]]", "[[B.thuyen-029]]", "[[B.thuyen-016]]", "[[B.thuyen-018]]"]
@@ -32,4 +32,5 @@ Từ cú trượt quốc gia (13/3/2021, không giải: lần gãy của PAST.T,
 
 - `weight`, `style`, `laws`: chưa ghi, theo [[PAST.T]]. Đề xuất ở [[PROP-003]]: đảo tỷ lệ theo luật 7 của R10, *Hình ảnh xâm nhập*.
 - Kẻ chế giễu sau cú trượt, anh Long, Hiếu chờ tác giả ([[PROP-003]] câu 5).
+- Mạch sân quê (sân vận động thị trấn, mỗi lần về quê) chạy tiếp từ [[PAST.T.Q3]] `direction` (tác giả 19/12).
 - Chưa có lá.
